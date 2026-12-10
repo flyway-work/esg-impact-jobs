@@ -1,0 +1,48 @@
+name: Suggest a Visa-Sponsoring ESG / Impact Organization
+description: Submit an ESG, climate, sustainability, or social-impact organization with public visa-sponsorship or work-permit evidence.
+title: "[Visa Org]: "
+labels: ["visa-evidence"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Help expand Flyway's open directory of visa-sponsoring ESG, climate, and social-impact organizations.
+        Please include a public URL and verbatim quote from an official employer policy or job posting.
+  - type: input
+    id: organization
+    attributes:
+      label: Organization name
+      placeholder: e.g. Climeworks, IRENA, One Acre Fund
+    validations:
+      required: true
+  - type: input
+    id: countries
+    attributes:
+      label: Country / Countries covered
+      placeholder: e.g. DE, CH, US, UK, NL
+    validations:
+      required: true
+  - type: dropdown
+    id: support_type
+    attributes:
+      label: Support type
+      options:
+        - Work visa sponsorship available
+        - Employer handles work-permit processing
+        - Immigration & visa application assistance
+    validations:
+      required: true
+  - type: input
+    id: evidence_url
+    attributes:
+      label: Official evidence URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: Verbatim quote from the source
+      placeholder: Paste the exact sentence confirming visa sponsorship or work-permit support.
+    validations:
+      required: true

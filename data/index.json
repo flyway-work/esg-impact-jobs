@@ -1,0 +1,34 @@
+{
+  "name": "Flyway ESG & Impact Jobs Open Directory",
+  "website": "https://theflyway.work",
+  "repository": "https://github.com/flyway-work/esg-impact-jobs",
+  "license": "CC-BY-4.0 (attribution to Flyway https://theflyway.work)",
+  "synced_at_utc": "2026-12-10T10:06:50Z",
+  "snapshot_date": "2026-12-10",
+  "summary": {
+    "active_remote_jobs": 697,
+    "active_remote_visa_friendly_jobs": 193,
+    "active_remote_career_changer_jobs": 39,
+    "verified_visa_orgs_with_quotes": 111,
+    "verified_visa_evidence_quotes": 155,
+    "all_visa_friendly_employers": 207,
+    "active_topic_collections": 73,
+    "active_working_languages": 12,
+    "active_countries": 54,
+    "active_hiring_organizations": 115,
+    "career_guides": 10
+  },
+  "agent_endpoints": {
+    "index_json": "https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/index.json",
+    "remote_jobs_json": "https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/remote-jobs.json",
+    "remote_jobs_csv": "https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/remote-jobs.csv",
+    "visa_organizations_json": "https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/visa-organizations.json",
+    "visa_organizations_csv": "https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/visa-organizations.csv",
+    "topics_json": "https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/topics.json",
+    "schema_json": "https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/schema.json",
+    "flyway_llms_txt": "https://theflyway.work/llms.txt",
+    "flyway_llms_full_txt": "https://theflyway.work/llms-full.txt",
+    "flyway_insights_json": "https://theflyway.work/insights/data.json"
+  },
+  "usage_note": "Every job and organization links directly to its live page on https://theflyway.work where users can read the full posting, filter across all open roles, and access the official employer link."
+}

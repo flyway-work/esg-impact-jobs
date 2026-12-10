@@ -1,0 +1,4450 @@
+{
+  "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
+  "seed_updated_at": "2026-12-10",
+  "verified_with_evidence_count": 111,
+  "total_evidence_quotes": 155,
+  "all_visa_friendly_employers_count": 207,
+  "verified_with_evidence": [
+    {
+      "organization": "80,000 Hours",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Recruiting Associate/Specialist (historical announcement, August 2025)",
+          "quote": "We can sponsor visas for roles based in the UK, and sponsored staff are generally expected to work from the London office.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://80000hours.org/2025/08/recruiting-associate-specialist/"
+        },
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Head of Legal/General Counsel (closed, October 2026 announcement)",
+          "quote": "We can sponsor UK visas.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://80000hours.org/2026/10/head-of-legal-general-counsel/"
+        }
+      ]
+    },
+    {
+      "organization": "African Women’s Development Fund",
+      "countries": [
+        "GH"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "GH",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "Knowledge Management Specialist, Ghana national office role (closed 8 October 2019)",
+          "quote": "AWDF will assist non-Ghanaian hires with work/resident permit processes",
+          "checked_at": "2026-11-25",
+          "source_url": "https://awdf.org/fr/wp-content/uploads/2019/09/Knowledge-Management-Specialist.pdf"
+        }
+      ]
+    },
+    {
+      "organization": "Anthropic",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Research Engineer, Pretraining Scaling (4938432008), San Francisco onsite",
+          "quote": "We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/4938432008"
+        }
+      ]
+    },
+    {
+      "organization": "Arcadia Impact",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Programme Operations Associate, LASR Labs (London)",
+          "quote": "Visas: We are able to sponsor visas",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.arcadiaimpact.org/careers/programme-operations-associate"
+        },
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Director of Operations (historical; deadline 2026-10-31)",
+          "quote": "We can sponsor UK work visas if required.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.arcadiaimpact.org/careers/director-of-operations"
+        }
+      ]
+    },
+    {
+      "organization": "Atlassian",
+      "countries": [
+        "AU"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "AU",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "exact_vacancy",
+          "role": "2012 Sydney software developer recruiting campaign",
+          "quote": "We’ll arrange work VISAs for those hired as well as their partners",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.atlassian.com/blog/2012/03/europe-were-coming-for-your-geeks"
+        }
+      ]
+    },
+    {
+      "organization": "Carnegie Mellon University",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "prepares and submits the H-1B application for most departments on campus",
+          "checked_at": "2026-11-24",
+          "source_url": "https://www.cmu.edu/oie/pre-arrival-and-settling-in/scholars/instructions/h1b-workers/index.html"
+        }
+      ]
+    },
+    {
+      "organization": "Center for Global Development",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Fellow/Senior Fellow, Market Shaping Accelerator",
+          "quote": "CGD will sponsor United States work authorization for this position.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://centerforglobaldevelopment.applytojob.com/apply/nDb6lMwpMb/FellowSenior-Fellow-Market-Shaping-Accelerator"
+        }
+      ]
+    },
+    {
+      "organization": "Centre for the Governance of AI (GovAI)",
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Research Scholar, London option",
+          "quote": "We are able to sponsor visas in the UK.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.governance.ai/post/research-scholar"
+        },
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Salaried UK Summer Fellowship 2027, Applied Track, London",
+          "quote": "We are able to sponsor temporary work visas.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.governance.ai/post/uk-summer-fellowship-2027-applied-track"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Research Scholar, Washington DC office option, exceptional cases only",
+          "quote": "We can only support visa sponsorship in exceptional cases in the US",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.governance.ai/post/research-scholar"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Historical 2026 Head of Hiring, Washington DC office option, closed November 22",
+          "quote": "We are able to sponsor visas in the UK and the US, and can support relocation.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.governance.ai/post/head-of-hiring"
+        }
+      ]
+    },
+    {
+      "organization": "CGIAR System Organization",
+      "countries": [
+        "FR"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "FR",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "official_policy",
+          "role": null,
+          "quote": "grants the System Organization (including certain of its staff) privileges and immunities in France",
+          "checked_at": "2026-11-25",
+          "source_url": "https://cgspace.cgiar.org/bitstreams/4d51b9b8-a791-4644-a1da-7966783b3dac/download"
+        },
+        {
+          "country": "FR",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "official_policy",
+          "role": null,
+          "quote": "A special residence permit issued by the competent French authorities, for themselves, their spouses and dependent children",
+          "checked_at": "2026-11-25",
+          "source_url": "https://cgspace.cgiar.org/server/api/core/bitstreams/6f19a932-8e28-43b3-a19b-d4a3c7492b6e/content"
+        }
+      ]
+    },
+    {
+      "organization": "Chatham House",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Historical 2026–27 Stavros Niarchos Foundation Academy Fellowship",
+          "quote": "Chatham House will sponsor a fellow’s visa",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.chathamhouse.org/academy/fellowships-and-leadership-programme/stavros-niarchos-foundation-academy-fellowship"
+        }
+      ]
+    },
+    {
+      "organization": "ClientEarth",
+      "countries": [
+        "GLOBAL"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "GLOBAL",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "Occasionally, if a role is particularly hard to fill we will be able to provide visa sponsorship.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://jobs.clientearth.org/faqs"
+        }
+      ]
+    },
+    {
+      "organization": "Corning",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Staff Scientist, Optical Modeling (75425), Corning, NY onsite",
+          "quote": "This position supports immigration sponsorship.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://corningjobs.corning.com/job/Corning-Staff-Scientist%2C-Optical-Modeling-NY-14831/1398749100/"
+        }
+      ]
+    },
+    {
+      "organization": "Crop Trust",
+      "countries": [
+        "DE"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "DE",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "government_policy",
+          "role": "Bonn headquarters officials, Article 12 §§1(c), 3–4 and Article 13",
+          "quote": "The Trust shall communicate annually to the Government a list of officials of the Trust.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://dserver.bundestag.de/btd/17/107/1710756.pdf"
+        }
+      ]
+    },
+    {
+      "organization": "Development Innovation Lab (DIL)",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_hr_policy",
+          "role": "US Development Innovation Lab direct university hires",
+          "quote": "The University of Chicago has the ability to support work authorization when specific conditions are met.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://dil.uchicago.edu/faq-dil-recruitment/"
+        }
+      ]
+    },
+    {
+      "organization": "Diakonia",
+      "countries": [
+        "TH"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "TH",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "exact_vacancy",
+          "role": "Diakonia Asia Regional Office — Chiang Mai staff permit administration (historical scope)",
+          "quote": "Handle visa and work permit application and renewal for local and foreign staff.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.diakonia.se/en/about-us/job-opportunities/office-administrator/"
+        }
+      ]
+    },
+    {
+      "organization": "Emory University",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "Emory must file an I-129 on behalf of all H-1B and O-1 nonimmigrant employees.",
+          "checked_at": "2026-11-24",
+          "source_url": "https://isss.emory.edu/life-in-the-US/change-of-status"
+        }
+      ]
+    },
+    {
+      "organization": "ERA",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": "In-person Cambridge ERA Fellowship, winter 2027",
+          "quote": "Yes, we will sponsor your visa and support international participants in their visa application process.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://erafellowship.org/faq"
+        }
+      ]
+    },
+    {
+      "organization": "European Molecular Biology Laboratory (EMBL)",
+      "countries": [
+        "DE",
+        "ES",
+        "FR",
+        "GB",
+        "IT"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing",
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "DE",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_hr_policy",
+          "role": "Direct EMBL Heidelberg and Hamburg hires",
+          "quote": "EMBL will register you with the Ministry of Foreign Affairs",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.embl.org/careers/international-applicants/"
+        },
+        {
+          "country": "ES",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_hr_policy",
+          "role": "Direct EMBL Barcelona hires",
+          "quote": "an accreditation card which allows you to work at EMBL",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.embl.org/careers/international-applicants/"
+        },
+        {
+          "country": "FR",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_hr_policy",
+          "role": "Direct EMBL Grenoble hires",
+          "quote": "supporting letters from our HR team",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.embl.org/careers/international-applicants/"
+        },
+        {
+          "country": "GB",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_hr_policy",
+          "role": "Direct EMBL-EBI Hinxton hires",
+          "quote": "can apply for an exempt vignette",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.embl.org/careers/international-applicants/"
+        },
+        {
+          "country": "IT",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_hr_policy",
+          "role": "Direct EMBL Rome hires",
+          "quote": "supporting letters from our HR team",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.embl.org/careers/international-applicants/"
+        }
+      ]
+    },
+    {
+      "organization": "FAO",
+      "countries": [
+        "IT"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "IT",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "government_policy",
+          "role": "Qualifying Rome headquarters officers under Article XIII",
+          "quote": "shall be supplied with a special card certifying the fact that they are officers of FAO",
+          "checked_at": "2026-11-25",
+          "source_url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201409/volume-1409-I-23602-English.pdf"
+        },
+        {
+          "country": "IT",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Rome headquarters Protocol function; read with agreement Articles XIII and XIV",
+          "quote": "liaison with the host government regarding implementation of the Headquarters Agreement, and the issuance of travel documents, visas and identity cards",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.fao.org/4/Y9859e/Y9859e06.htm"
+        }
+      ]
+    },
+    {
+      "organization": "FAR.AI",
+      "countries": [
+        "SG",
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "SG",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Research Engineer, Singapore on-site option",
+          "quote": "We sponsor visas for in-person employees",
+          "checked_at": "2026-11-25",
+          "source_url": "https://jobs.ashbyhq.com/far.ai/52e76732-999b-402f-a908-c4e8b3e7714b"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Research Engineer, Berkeley on-site option",
+          "quote": "We sponsor visas for in-person employees",
+          "checked_at": "2026-11-25",
+          "source_url": "https://jobs.ashbyhq.com/far.ai/52e76732-999b-402f-a908-c4e8b3e7714b"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Technical Program Manager, Research, Bay Area in-office option",
+          "quote": "We can sponsor US visas.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://jobs.ashbyhq.com/far.ai/00763d58-c6ae-4334-a521-71e734a6a65b"
+        }
+      ]
+    },
+    {
+      "organization": "Farmless",
+      "countries": [
+        "NL"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "NL",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": "Farmless Amsterdam in-person hiring FAQ",
+          "quote": "can support relocation and visa sponsorship for exceptional candidates",
+          "checked_at": "2026-11-25",
+          "source_url": "https://farmless.com/careers"
+        }
+      ]
+    },
+    {
+      "organization": "Forethought",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "We expect to be able to sponsor UK work visas for research roles in most cases.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.forethought.org/careers"
+        }
+      ]
+    },
+    {
+      "organization": "Gatsby Africa",
+      "countries": [
+        "KE",
+        "TZ"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "KE",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "Head of Operations, Kenya Branch (historical operating scope)",
+          "quote": "supporting them and any accompanied partners/dependents to obtain the relevant permits",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.gatsby.org.uk/uploads/africa/about/pdf/head-of-operations-gatsby-africa-kenya-branch-job-description.pdf"
+        },
+        {
+          "country": "TZ",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "Senior Manager, Institutional Functions (July 2017 candidate pack)",
+          "quote": "Gatsby Africa will provide support with work permit applications.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.gatsby.org.uk/sminstfunc"
+        }
+      ]
+    },
+    {
+      "organization": "Gavi, the Vaccine Alliance",
+      "countries": [
+        "CH",
+        "US"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing",
+        "Immigration & visa application assistance",
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "CH",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_hr_policy",
+          "role": "Geneva internships",
+          "quote": "Gavi will help you with your visa application by sending an invitation letter to the embassy.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.gavi.org/work-with-us/internship-programme"
+        },
+        {
+          "country": "CH",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_hr_policy",
+          "role": "Geneva internships",
+          "quote": "our international organisation status allows us to provide work permits to candidates from anywhere in the world",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.gavi.org/work-with-us/internship-programme"
+        },
+        {
+          "country": "CH",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_hr_policy",
+          "role": "Geneva international employees",
+          "quote": "Our international employees will obtain a “Carte de légitimation” work permit",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.gavi.org/about-us/work-us/benefits"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_hr_policy",
+          "role": "Washington, DC direct hires when eligible",
+          "quote": "in some instances we may be able to apply for a H1-B visa.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.gavi.org/about-us/work-us/benefits"
+        }
+      ]
+    },
+    {
+      "organization": "Generality Labs",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Applied Research Scientist, London",
+          "quote": "We’re able to sponsor visas",
+          "checked_at": "2026-11-26",
+          "source_url": "https://generality.org/careers/applied-research-scientist/"
+        }
+      ]
+    },
+    {
+      "organization": "GFZ Helmholtz-Zentrum für Geoforschung",
+      "countries": [
+        "DE"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "DE",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_hr_policy",
+          "role": "International doctoral researchers, postdocs and guest researchers",
+          "quote": "Visa: Hosting Agreement, arranging appointments with the local immigration offices in Germany",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.gfz.de/en/centre/international/welcome-center/service-for-internationals"
+        }
+      ]
+    },
+    {
+      "organization": "Ghent University",
+      "countries": [
+        "BE"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "BE",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "It is the university’s responsibility as an employer to apply for the authorisations you need",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.ugent.be/plone_portal/en/work/talent/next-steps"
+        }
+      ]
+    },
+    {
+      "organization": "Goodfire",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "People Lead, San Francisco, employer immigration-process responsibilities",
+          "quote": "Oversee visa and immigration processes, partnering with external counsel/vendors to support employees",
+          "checked_at": "2026-11-26",
+          "source_url": "https://job-boards.greenhouse.io/goodfire/jobs/5420138008"
+        }
+      ]
+    },
+    {
+      "organization": "Gray Swan",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "Visa sponsorship: Great work knows no borders. We’ll help with the paperwork.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.grayswan.ai/careers"
+        }
+      ]
+    },
+    {
+      "organization": "Harvard University",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "The University generally provides visa sponsorship only for researchers and faculty members.",
+          "checked_at": "2026-11-24",
+          "source_url": "https://www.hio.harvard.edu/visas-immigration/administrators/sponsorship"
+        }
+      ]
+    },
+    {
+      "organization": "IDinsight",
+      "countries": [
+        "IN"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "IN",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "IDinsight sponsors work authorization for international workers in our primary regions of work (Africa and Asia).",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.idinsight.org/about/careers/frequently-asked-questions/"
+        },
+        {
+          "country": "IN",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "India Director, New Delhi, historical",
+          "quote": "will support successful candidates to secure work authorization in India",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.idinsight.org/wp-content/uploads/2022/05/IDinsight-India_Director_May-2022.pdf"
+        }
+      ]
+    },
+    {
+      "organization": "INRAE",
+      "countries": [
+        "FR"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "FR",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Qualifying France student internships hosted by an INRAE centre",
+          "quote": "le centre INRAE qui vous accueille doit effectuer une « Demande d’avis sur convention de stage »",
+          "checked_at": "2026-11-25",
+          "source_url": "https://guide-accueils-internationaux.inrae.fr/venir-a-inrae/etudiant-stagiaire-a-inrae/avant-le-demarrage-de-votre-stage/"
+        }
+      ]
+    },
+    {
+      "organization": "Inter-Parliamentary Union (IPU)",
+      "countries": [
+        "CH"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "CH",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Corroborates supported overseas staff recruitment, not application to every post",
+          "quote": "Professional staff are usually hired internationally",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.ipu.org/node/11845"
+        },
+        {
+          "country": "CH",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "government_policy",
+          "role": "Swiss Mission sections 1, 2 and 9 name the IPU and require institutional FDFA legitimation registration",
+          "quote": "the international organisation must register them with the Swiss Mission",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.eda.admin.ch/dam/mission-onu-omc-aele-geneve/en/documents/Lignes-directrices-Organisations-internationales_EN.pdf"
+        }
+      ]
+    },
+    {
+      "organization": "International Seabed Authority",
+      "countries": [
+        "JM"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "JM",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Headquarters Agreement Article 32(1)(g), treaty-covered Authority officials",
+          "quote": "Exemption from immigration restrictions and alien registration procedures",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.isa.org.jm/wp-content/uploads/2023/03/BasicTexts-EN.pdf"
+        },
+        {
+          "country": "JM",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Headquarters Agreement Article 37, covered officials roster",
+          "quote": "The Secretary-General shall communicate to the Government a list of persons referred to in articles 32, 33, 34 and 35",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.isa.org.jm/wp-content/uploads/2023/03/BasicTexts-EN.pdf"
+        }
+      ]
+    },
+    {
+      "organization": "International Telecommunication Union",
+      "countries": [
+        "CH"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "CH",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "ITU onboarding guidance: attestation/permit; HR support by contract type",
+          "quote": "A legitimation card is issued to ITU staff members by the Swiss authorities.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.itu.int/itudoc/gs/promo/gs/admin/81023.pdf"
+        },
+        {
+          "country": "CH",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "government_policy",
+          "role": "Swiss Mission sections 1, 2 and 9: ITU is named and formal institutional filing is required",
+          "quote": "the international organisation must register them with the Swiss Mission",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.eda.admin.ch/dam/mission-onu-omc-aele-geneve/en/documents/Lignes-directrices-Organisations-internationales_EN.pdf"
+        }
+      ]
+    },
+    {
+      "organization": "Johns Hopkins University",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "JHU limits H-1B sponsorship to full-time positions only.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://ois.jhu.edu/department-administrators/h-1b-employees/h-1b-process-and-obligations-of-sponsorship/"
+        }
+      ]
+    },
+    {
+      "organization": "Lawrence Livermore National Laboratory",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "Yes. Our Immigration team works with you to get work authorization for both full-time roles and internships.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.llnl.gov/join-our-team/careers/events-resources"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "visa sponsorship support varies by position and department",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.llnl.gov/join-our-team/careers/student-internship-veteran-programs"
+        }
+      ]
+    },
+    {
+      "organization": "London Initiative for Safe AI",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "Member Experience Associate, London",
+          "quote": "LISA can support visa applications for the right candidate.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.safeai.org.uk/member-experience-associate"
+        }
+      ]
+    },
+    {
+      "organization": "London School of Economics and Political Science",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "LSE will ordinarily consider Skilled Worker visa sponsorship for Professional Services roles at Band 6 and above",
+          "checked_at": "2026-11-25",
+          "source_url": "https://info.lse.ac.uk/staff/services/Policies-and-procedures/Assets/Documents/recSkiWorVis.pdf"
+        }
+      ]
+    },
+    {
+      "organization": "London School of Hygiene & Tropical Medicine",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Press Officer x2, CEN-COMMS-2026-01, historical closed recruitment",
+          "quote": "only applicants under certain circumstances may qualify for sponsorship for this role.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://jobs.lshtm.ac.uk/Upload/vacancies/files/7375/CEN-COMMS-2026-01-%20JD%20-%20revised.pdf"
+        }
+      ]
+    },
+    {
+      "organization": "McGill University",
+      "countries": [
+        "CA"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "evidence": [
+        {
+          "country": "CA",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "Immigration Services will assist in securing work permits for tenure-stream and tenured academic and librarian staff",
+          "checked_at": "2026-11-24",
+          "source_url": "https://www.mcgill.ca/apo/immigration/tenure-stream-contract-academic-staff"
+        }
+      ]
+    },
+    {
+      "organization": "McKinsey",
+      "countries": [
+        "AE"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "AE",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_hr_policy",
+          "role": "Direct Abu Dhabi office hires after offer",
+          "quote": "Yes—once you receive an offer, we’ll guide you through the process to ensure a smooth relocation.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.mckinsey.com/middle-east/careers"
+        }
+      ]
+    },
+    {
+      "organization": "Médecins Sans Frontières",
+      "countries": [
+        "CD",
+        "NG"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "CD",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Operational Centre Brussels international mobility, page 2; documentation explicitly includes visas and work permits",
+          "quote": "Their core responsibilities include ensuring that international mobile staff (IMS) have the necessary documentation",
+          "checked_at": "2026-11-25",
+          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
+        },
+        {
+          "country": "CD",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Nigeria and DRC operating model, page 2",
+          "quote": "In two countries, Nigeria and the DRC, mobility functions are delegated to locally hired mobility officers",
+          "checked_at": "2026-11-25",
+          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
+        },
+        {
+          "country": "NG",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Nigeria and DRC operating model, page 2",
+          "quote": "In two countries, Nigeria and the DRC, mobility functions are delegated to locally hired mobility officers",
+          "checked_at": "2026-11-25",
+          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
+        },
+        {
+          "country": "NG",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Operational Centre Brussels international mobility, page 2; documentation explicitly includes visas and work permits",
+          "quote": "Their core responsibilities include ensuring that international mobile staff (IMS) have the necessary documentation",
+          "checked_at": "2026-11-25",
+          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
+        }
+      ]
+    },
+    {
+      "organization": "Meridian Cambridge",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "Visas: We can sponsor UK work visas.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.meridiancambridge.org/eoi"
+        },
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Senior Technical AI Safety Research Manager, Cambridge",
+          "quote": "Visa sponsorship available",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.meridiancambridge.org/senior-technical-ai-safety-research-manager"
+        }
+      ]
+    },
+    {
+      "organization": "Michigan State University",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "OISS prepares the H-1B petition.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://oiss.isp.msu.edu/hosting-and-hiring-units/h-1b-employees"
+        }
+      ]
+    },
+    {
+      "organization": "MIT",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_hr_policy",
+          "role": "Paid MIT academic staff and certain direct-research titles",
+          "quote": "MIT employment-based sponsorship for H-1B status may be available for salaried positions",
+          "checked_at": "2026-11-25",
+          "source_url": "https://ischo.mit.edu/mit-administrators/mit-visa-sponsorship-policies-mit-policies-and-procedures-section-711/71131-1"
+        }
+      ]
+    },
+    {
+      "organization": "MIT FutureTech",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": "MIT sponsorship-policy appointment category, not a job-specific promise",
+          "quote": "for certain sponsored research positions at the Postdoctoral Associate level and above",
+          "checked_at": "2026-11-26",
+          "source_url": "https://ischo.mit.edu/mit-administrators/mit-visa-sponsorship-policies-mit-policies-and-procedures-section-711/71131-1"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "MIT sponsors visas only for certain academic and research positions.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://policies.mit.edu/policies-procedures/70-general-employment-policies/711-employment-or-appointment-foreign-nationals"
+        }
+      ]
+    },
+    {
+      "organization": "ML Alignment & Theory Scholars (MATS)",
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Research Manager, London option",
+          "quote": "Visa sponsorship may be possible but is not guaranteed",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.matsprogram.org/careers/research-manager-berkeley-london"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Research Manager, Berkeley option",
+          "quote": "Visa sponsorship may be possible but is not guaranteed",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.matsprogram.org/careers/research-manager-berkeley-london"
+        }
+      ]
+    },
+    {
+      "organization": "ML4Good",
+      "countries": [
+        "FR"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "FR",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Co-Director, Paris, closed 2026-11-17",
+          "quote": "Visa sponsorship: Available",
+          "checked_at": "2026-11-26",
+          "source_url": "https://ml4good.org/jobs/co-director/"
+        }
+      ]
+    },
+    {
+      "organization": "Nagoya University Gender Research Library",
+      "countries": [
+        "JP"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "evidence": [
+        {
+          "country": "JP",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "外国人研究者の受け入れにかかる在留資格認定証明書代理申請（国際総務係）",
+          "checked_at": "2026-11-24",
+          "source_url": "https://web.cshe.nagoya-u.ac.jp/support/teacher/portal/resource/"
+        },
+        {
+          "country": "JP",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "名古屋大学では、あなたに代わって出入国在留管理局へ在留資格認定証明書（Certificate of Eligibility）を申請します。",
+          "checked_at": "2026-11-24",
+          "source_url": "https://life.gmc.nagoya-u.ac.jp/ja/arrival/visa/"
+        }
+      ]
+    },
+    {
+      "organization": "Neolithic",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Engineering Member of Technical Staff, San Francisco",
+          "quote": "Benefits through our fiscal sponsor, BERI, and US visa sponsorship.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://neolithic.org/careers/founding-member-of-technical-staff/"
+        }
+      ]
+    },
+    {
+      "organization": "Northeastern University",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "The Office of the General Counsel has the authority for immigration and work authorization sponsorship on behalf of the university.",
+          "checked_at": "2026-11-24",
+          "source_url": "https://policies.northeastern.edu/policy409/"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "hiring, onboarding, and retaining international faculty and staff for work sponsorship in accordance with U.S. law and university policy",
+          "checked_at": "2026-11-24",
+          "source_url": "https://generalcounsel.northeastern.edu/immigration/"
+        }
+      ]
+    },
+    {
+      "organization": "ODI",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_hr_policy",
+          "role": "Appointable direct ODI Global UK candidates",
+          "quote": "ODI Global can provide work sponsorship for appointable candidates",
+          "checked_at": "2026-11-25",
+          "source_url": "https://odi.org/en/careers/careers-faqs/"
+        }
+      ]
+    },
+    {
+      "organization": "One Acre Fund",
+      "countries": [
+        "BI",
+        "CD",
+        "KE",
+        "MW",
+        "ZM"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "BI",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "Program Expansion Associate (Fixed-term)",
+          "quote": "One Acre Fund can support a work permit for this role.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://oneacrefund.org/vacancies/program-expansion-associate-fixed-term"
+        },
+        {
+          "country": "CD",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "DRC People Operations & Safety Associate",
+          "quote": "One Acre Fund can support a work permit for this role.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://oneacrefund.org/vacancies/drc-people-operations-safety-associate-fixed-term"
+        },
+        {
+          "country": "KE",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "Tupande Research and Evaluations Lead (8222538)",
+          "quote": "One Acre Fund can support a work permit for this role.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://oneacrefund.org/vacancies/tupande-research-and-evaluations-lead?gh_jid=8222538"
+        },
+        {
+          "country": "MW",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "Program Expansion Associate (Fixed-term)",
+          "quote": "One Acre Fund can support a work permit for this role.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://oneacrefund.org/vacancies/program-expansion-associate-fixed-term"
+        },
+        {
+          "country": "ZM",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "Program Expansion Associate (Fixed-term)",
+          "quote": "One Acre Fund can support a work permit for this role.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://oneacrefund.org/vacancies/program-expansion-associate-fixed-term"
+        }
+      ]
+    },
+    {
+      "organization": "Organisation for Economic Co-operation and Development (OECD)",
+      "countries": [
+        "FR"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "FR",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_hr_policy",
+          "role": "Young Associates Programme, Paris",
+          "quote": "OECD visa team will assist you in obtaining the visa to reside and work in France.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.oecd.org/content/dam/oecd/en/about/careers/young-associates/Young%20Associates%20Programme-FAQ.pdf"
+        }
+      ]
+    },
+    {
+      "organization": "Pacific Community (SPC)",
+      "countries": [
+        "FJ",
+        "NC"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "FJ",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_policy",
+          "role": "Internationally advertised appointments (EPAI)",
+          "quote": "The HR A&O Officer will coordinate with the Travel Unit and government authorities as applicable.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.spc.int/sites/default/files/tenderfiles/2025-02/Annex%207-%20HR%20Standard%20Operation%20Procedure-Onboarding.pdf"
+        },
+        {
+          "country": "NC",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_policy",
+          "role": "Internationally advertised appointments (EPAI)",
+          "quote": "The HR A&O Officer will coordinate with the Travel Unit and government authorities as applicable.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.spc.int/sites/default/files/tenderfiles/2025-02/Annex%207-%20HR%20Standard%20Operation%20Procedure-Onboarding.pdf"
+        }
+      ]
+    },
+    {
+      "organization": "Pasteur Institute",
+      "countries": [
+        "FR"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "FR",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "Platform administration vacancy documents onboarding support, Paris",
+          "quote": "les accompagner dans leurs démarches administratives (visa, titre de séjour..)",
+          "checked_at": "2026-11-26",
+          "source_url": "https://emploi.pasteur.fr/offre-de-emploi/emploi-assistant-administratif-plateformes-technologiques-h-f-x_18016.aspx?LCID=1036"
+        }
+      ]
+    },
+    {
+      "organization": "Penn State",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "The university offers visa sponsorship and work eligibility for full-time academic teaching or research positions",
+          "checked_at": "2026-11-24",
+          "source_url": "https://global.psu.edu/page/who-we-sponsor"
+        }
+      ]
+    },
+    {
+      "organization": "Princeton AI Lab",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": "Approved Princeton University full-time academic appointments",
+          "quote": "Scholars with an approved full-time appointment through the Office of the Dean of the Faculty (ODOF) generally qualify for Princeton visa sponsorship.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://davisic.princeton.edu/new-students-scholars/new-scholars-and-faculty"
+        }
+      ]
+    },
+    {
+      "organization": "Principles of Intelligence",
+      "countries": [
+        "ZA"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "ZA",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "Research Manager, Cape Town fellowship execution",
+          "quote": "Short-term visa support letters available for travel purposes",
+          "checked_at": "2026-11-26",
+          "source_url": "https://princint.ai/now-hiring-research-manager-winter-2026-2027-pibbss-fellowship/"
+        }
+      ]
+    },
+    {
+      "organization": "Reflection AI",
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Research Program Manager – Model Development, London option",
+          "quote": "We sponsor visas to help exceptional talent join our team and support long-term immigration pathways where applicable.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://jobs.ashbyhq.com/reflectionai/5455860d-867a-4d3f-a811-34c00090f5b2"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Corporate Finance Lead",
+          "quote": "We sponsor visas to help exceptional talent join our team and support long-term immigration pathways where applicable.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://jobs.ashbyhq.com/reflectionai/ffe2e0d9-1dbb-4f93-b2a7-c1d39c5f4567"
+        }
+      ]
+    },
+    {
+      "organization": "RIKEN Plant Genome Expression Laboratory",
+      "countries": [
+        "JP"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing",
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "evidence": [
+        {
+          "country": "JP",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "RIKEN will apply for the COE (Certificate of Eligibility) in lieu of you.",
+          "checked_at": "2026-11-24",
+          "source_url": "https://www.riken.jp/en/careers/newcomers/visa/researcher/"
+        },
+        {
+          "country": "JP",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "visa categories, which are sponsored by RIKEN",
+          "checked_at": "2026-11-24",
+          "source_url": "https://www.riken.jp/en/careers/newcomers/visa/index.html"
+        }
+      ]
+    },
+    {
+      "organization": "Royal Botanic Garden Edinburgh",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "As a Sponsor Body for UK visas we follow strict adherence to Home Office instructions for recruiting and appointing those who meet the criteria",
+          "checked_at": "2026-11-24",
+          "source_url": "https://www.rbge.org.uk/about-us/corporate-information/corporate-policies/modern-slavery-statement/"
+        }
+      ]
+    },
+    {
+      "organization": "Rutgers University–New Brunswick",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "Rutgers Global–International Faculty and Scholar Services is charged with filing all H-1B petitions on behalf of the university.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://global.rutgers.edu/visa-types"
+        }
+      ]
+    },
+    {
+      "organization": "SASH",
+      "countries": [
+        "SG"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "SG",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Head of Operations, Singapore hybrid option",
+          "quote": "London (UK) or Singapore preferred (we can sponsor work visas).",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.aisafety.sg/careers/head-of-operations"
+        }
+      ]
+    },
+    {
+      "organization": "Stanford University",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "Stanford may use H-1B visas to accommodate temporary employment in professional, specialty occupations.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://bechtel.stanford.edu/departments/employment-visas/h-1b-employment-visa"
+        }
+      ]
+    },
+    {
+      "organization": "Stanford University, Human-Centered Artificial Intelligence",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": "Stanford HAI postdoctoral appointments administered through Stanford OPA",
+          "quote": "International postdocs are sponsored on J-1 Research Scholar visas.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://postdocs.stanford.edu/postdoc-admins/how-quick-links/request-visas-postdoctoral-scholars"
+        }
+      ]
+    },
+    {
+      "organization": "Stanford Woods Institute for the Environment",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": "Eligible Stanford University departmental appointments",
+          "quote": "Only the Bechtel International Center can submit H-1B visa applications on behalf of Stanford University",
+          "checked_at": "2026-11-26",
+          "source_url": "https://bechtel.stanford.edu/departments/employment-visas/h-1b-employment-visa/h-1b-employment-visa-departments"
+        }
+      ]
+    },
+    {
+      "organization": "Stockholm International Peace Research Institute (SIPRI)",
+      "countries": [
+        "SE"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "SE",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "For staff recruited from outside Sweden, SIPRI provides support with work and residence permits.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.sipri.org/about/vacancies"
+        }
+      ]
+    },
+    {
+      "organization": "Swedish University of Agricultural Sciences",
+      "countries": [
+        "SE"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "SE",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Covered SLU employees in Sweden",
+          "quote": "When the documentation is complete, the HR Administrator will register the application online at the Migration Agency website.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://internt.slu.se/en/targeted-info/administrativa-roller/personalrollen-personalregistreringsrollen/work-and-residence-permit/"
+        }
+      ]
+    },
+    {
+      "organization": "Technical University of Darmstadt",
+      "countries": [
+        "DE"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "DE",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "Die Aufnahmevereinbarung wird in zweifacher Ausfertigung erstellt und ist zentral zu zeichnen. Dies wird im Dezernat VII, Personal- und Rechtsangelegenheiten, übernommen.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.intern.tu-darmstadt.de/verwaltung/dez_vii/info_a_z_vii/informationen_a_z_allgemein_vii/artikel_details_de_en_246913.de.jsp"
+        }
+      ]
+    },
+    {
+      "organization": "Tesla",
+      "countries": [
+        "AU"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "AU",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Automotive Service Technicians, Perth, Req. ID 286880",
+          "quote": "Automotive Service Technicians, Perth - Hiring at all experience levels, Visa Sponsorship Available",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.tesla.com/careers/search/job/automotive-service-technicians-perth-hiring-at-all-experience-levels-visa-sponsorship-available-286880"
+        }
+      ]
+    },
+    {
+      "organization": "Texas A&M University",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": "Eligible direct appointments, subject to the H-1B pause above",
+          "quote": "Sponsorship for nonimmigrant statuses (H-1B, O-1, TN, E-3) is based on the position and at the discretion of the hiring unit.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://facultyaffairs.tamu.edu.prod.sites-marcom.cloud.tamu.edu/immigration-affairs/resources-for-hiring-units/guidelines-for-employing-international-employees.html"
+        }
+      ]
+    },
+    {
+      "organization": "Topos Institute",
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Oxford Research Software Engineer (UK-2026-RSE-1)",
+          "quote": "Topos will consider sponsoring UK visas for applicants.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://topos.institute/community/jobs/uk-2026-rse-1/"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Berkeley Postdoctoral Researcher (CA-2026-Postdoc-03)",
+          "quote": "Visa sponsorship available for exceptional candidates",
+          "checked_at": "2026-11-25",
+          "source_url": "https://topos.institute/community/jobs/ca-2026-postdoc-03/"
+        }
+      ]
+    },
+    {
+      "organization": "Trajectory Labs",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Member of Technical Staff, Automating AI Safety Research",
+          "quote": "We sponsor visas, although we cannot successfully sponsor every visa for every role or candidate.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://jobs.ashbyhq.com/trajectory-labs/b531d706-f527-4bc3-a546-eab667248f84"
+        }
+      ]
+    },
+    {
+      "organization": "Transluce",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Governance & Policy Fellow (R13), employer text captured 2026-10-20",
+          "quote": "We are open to sponsoring international visas.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://jobs.gem.com/transluce/am9icG9zdDpVz8DJmgMdoy_WaOqlBt2o"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Business Operations Manager, employer text captured 2026-10-20",
+          "quote": "We are open to sponsoring international visas for exceptional candidates.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://jobs.gem.com/transluce/am9icG9zdDp5dZgeXztj3LSo6bEBsrDb"
+        }
+      ]
+    },
+    {
+      "organization": "Transparency International",
+      "countries": [
+        "DE"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "DE",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Research Coordinator and Data Analyst – Political and Judicial Integrity",
+          "quote": "Relocation package incl. sponsorship of work permit if needed and eligible.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://transparency.softgarden.io/job/68612183?l=en"
+        },
+        {
+          "country": "DE",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Project Associate",
+          "quote": "relocation package incl. sponsorship of work permit if needed and eligible",
+          "checked_at": "2026-11-26",
+          "source_url": "https://transparency.softgarden.io/job/68690948?l=en"
+        }
+      ]
+    },
+    {
+      "organization": "Tufts University",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "the International Center will submit a Form I-129 Petition for Nonimmigrant Worker to USCIS",
+          "checked_at": "2026-11-25",
+          "source_url": "https://icenter.tufts.edu/departments/h1b-workers/"
+        }
+      ]
+    },
+    {
+      "organization": "Ubongo",
+      "countries": [
+        "TZ"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "TZ",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "Intern Ubongoer (historical brochure)",
+          "quote": "Foreign interns will receive a letter of invitation to process visa application.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://ubongo.org/wp-content/uploads/2017/01/InternshipBrochure_UbongoLearning_20161207.pptx.pdf"
+        }
+      ]
+    },
+    {
+      "organization": "UC Berkeley",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_hr_policy",
+          "role": "Eligible UC Berkeley postdoctoral appointments",
+          "quote": "will support applications from departments for postdoctoral scholars for H-1B visas if the request for H-1B is approved at the Deans level",
+          "checked_at": "2026-11-25",
+          "source_url": "https://internationaloffice.berkeley.edu/node/149"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_hr_policy",
+          "role": null,
+          "quote": "The H-1B petition is filed by the employer, rather than the employee.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://internationaloffice.berkeley.edu/ucb_departments/h-1b/general"
+        }
+      ]
+    },
+    {
+      "organization": "UC San Diego",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_hr_policy",
+          "role": "Eligible direct UC San Diego fully salaried specialty appointments",
+          "quote": "The university sponsors only full-time (100% FTE) H-1B employment",
+          "checked_at": "2026-11-25",
+          "source_url": "https://iseo.ucsd.edu/campus-partners/hosting-scholars/h1b.html"
+        }
+      ]
+    },
+    {
+      "organization": "UN Economic Commission for Africa",
+      "countries": [
+        "ET"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "ET",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "official_policy",
+          "role": null,
+          "quote": "The Unit assists international staff members and their dependants, with a continuous contract of 1 year and above, in securing their Ethiopian resident identification cards.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.uneca.org/fr/node/1890"
+        }
+      ]
+    },
+    {
+      "organization": "UNESCO",
+      "countries": [
+        "FR"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "FR",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_hr_policy",
+          "role": "Non-EU international staff appointed to Paris HQ",
+          "quote": "In order to facilitate this process, you must send a legible copy of your passport",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.unesco.org/sites/default/files/medias/fichiers/2024/02/Brochure%20staff%20benefits%20-%20HR%20International%20Staff.pdf?hub=132389"
+        }
+      ]
+    },
+    {
+      "organization": "UNICEF",
+      "countries": [
+        "FJ"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "evidence": [
+        {
+          "country": "FJ",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "Suva vacancy 596074; International Professional category statement",
+          "quote": "Issuance of a visa by the host country of the duty station is required for IP positions and will be facilitated by UNICEF.",
+          "checked_at": "2026-11-24",
+          "source_url": "https://jobs.unicef.org/cw/en-us/job/596074"
+        }
+      ]
+    },
+    {
+      "organization": "UNIDO",
+      "countries": [
+        "AT"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "AT",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_hr_policy",
+          "role": "UNIDO internship programme at Vienna headquarters",
+          "quote": "UNIDO provides a support letter for visa applications.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://careers.unido.org/content/Internship/?locale=en_US"
+        }
+      ]
+    },
+    {
+      "organization": "University of British Columbia",
+      "countries": [
+        "CA"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "evidence": [
+        {
+          "country": "CA",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "you can work with UBC's Human Resources team to acquire a work permit for the new employee",
+          "checked_at": "2026-11-24",
+          "source_url": "https://hr.ubc.ca/working-ubc/foreign-workers-and-work-permits"
+        }
+      ]
+    },
+    {
+      "organization": "University of California, Los Angeles",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing",
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "the Dashew Center staff will assist with counseling, and preparation and filing of petitions and applications for that person.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://internationalcenter.ucla.edu/employment-based/overview"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": "Qualifying UCLA academic and research appointments",
+          "quote": "UCLA will support H-1B status for an individual who has been offered a full-time temporary position",
+          "checked_at": "2026-11-25",
+          "source_url": "https://internationalcenter.ucla.edu/employment-based/h-1b"
+        }
+      ]
+    },
+    {
+      "organization": "University of Canterbury",
+      "countries": [
+        "NZ"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "NZ",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "such as providing employer letter of support where applicable",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.canterbury.ac.nz/about-uc/work-at-uc/relocating/visas-and-immigration"
+        }
+      ]
+    },
+    {
+      "organization": "University of Chicago",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_hr_policy",
+          "role": "Eligible university department hires",
+          "quote": "Hiring someone who requires H-1B status through the University",
+          "checked_at": "2026-11-25",
+          "source_url": "https://internationalaffairs.uchicago.edu/sites/internationalaffairs.uchicago.edu/files/uploads/docs/H-1B%20at-a-glance.pdf"
+        }
+      ]
+    },
+    {
+      "organization": "University of Exeter",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "If visa sponsorship is possible, we will start the process of requesting a certificate of sponsorship on your behalf",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.exeter.ac.uk/about/prospective/recruitment-journey/offer-process/"
+        }
+      ]
+    },
+    {
+      "organization": "University of Georgia",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": "Qualifying direct University of Georgia appointments",
+          "quote": "UGA Hiring Departments will initiate visa sponsorship with Immigration Services.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://globalengagement.uga.edu/immigration/uga-departments/temporary-work-visa/"
+        }
+      ]
+    },
+    {
+      "organization": "University of Hong Kong",
+      "countries": [
+        "HK"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "evidence": [
+        {
+          "country": "HK",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "The University will be the sponsor of your employment/training visa application",
+          "checked_at": "2026-11-24",
+          "source_url": "https://onboard.hku.hk/visa-application/"
+        }
+      ]
+    },
+    {
+      "organization": "University of Liverpool",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "to allow The University to apply for a Certificate of Sponsorship and the relevant Right to Work if required",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.liverpool.ac.uk/legal/data_protection/privacy-notices/privacy-notice-for-job-applicants/"
+        }
+      ]
+    },
+    {
+      "organization": "University of Maryland",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "ISSS will prepare, organize, and mail the H-1B I-129 petition to USCIS.",
+          "checked_at": "2026-11-24",
+          "source_url": "https://marylandglobal.umd.edu/global-learning-all/international-students-scholars/departments/h-1b-faculty/h-1b-application-process"
+        }
+      ]
+    },
+    {
+      "organization": "University of Melbourne",
+      "countries": [
+        "AU"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "AU",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "Overseas applicants for senior appointments or research positions may be employer-sponsored for appropriate working visas.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://about.unimelb.edu.au/careers/application-overview"
+        }
+      ]
+    },
+    {
+      "organization": "University of Michigan",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "the International Center will make a determination, on a case-by-case basis, whether H-1B sponsorship may be appropriate for a given position",
+          "checked_at": "2026-11-24",
+          "source_url": "https://internationalcenter.umich.edu/fsis/nonimmigrant-statuses-processes"
+        }
+      ]
+    },
+    {
+      "organization": "University of North Carolina at Chapel Hill",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "Export Compliance and Science and Security approvals are both required to proceed in the visa sponsorship process.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://research.unc.edu/wp-content/uploads/2024/08/QRC-ECSS-Visa-Review-Guidance.pdf"
+        }
+      ]
+    },
+    {
+      "organization": "University of Oregon",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "Whether or not visa sponsorship is available is dependent on each position and hiring department",
+          "checked_at": "2026-11-24",
+          "source_url": "https://hr.uoregon.edu/frequently-asked-questions-applicants"
+        }
+      ]
+    },
+    {
+      "organization": "University of Oslo",
+      "countries": [
+        "NO"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "NO",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "ISMO offer to apply on behalf of all internationals who are formally employed by UiO, including family members.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.uio.no/english/about/vacancies/ismo/before-arrival/visa-permits/non-eu-eea-employed.html"
+        }
+      ]
+    },
+    {
+      "organization": "University of Otago",
+      "countries": [
+        "NZ"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "NZ",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "We will do what we can to support you with your Visa application.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.otago.ac.nz/humanresources/join-otago/lifestyle-and-culture/immigration-and-visas"
+        }
+      ]
+    },
+    {
+      "organization": "University of Oxford",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "the University's Staff Immigration Team will issue a Certificate of Sponsorship and assist you with the visa application",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.ox.ac.uk/about/jobs/explore-our-careers/applications-process/pre-employment-screening"
+        }
+      ]
+    },
+    {
+      "organization": "University of Southampton",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "Sponsorship is typically only available for University of Southampton jobs at level 4 and above",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.southampton.ac.uk/hr/services/international-immigration/index.page"
+        }
+      ]
+    },
+    {
+      "organization": "University of Southern Denmark",
+      "countries": [
+        "DK"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "DK",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "We can help you with issues such as residence and work permit",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.sdu.dk/en/om-sdu/job-sdu/~/link.aspx?_id=ED68F394C71A4F6787FA728B426BE87E&_z=z"
+        }
+      ]
+    },
+    {
+      "organization": "University of Twente",
+      "countries": [
+        "NL"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing",
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "NL",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "They will help you and your family with the applications for visas, residence permits and work permits.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.utwente.nl/en/service-portal/employment-personal-development/international-staff-and-guests/visa-and-residence-permit-procedure"
+        },
+        {
+          "country": "NL",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "The University of Twente applies for a working permit from the Dutch Employment Insurance Agency.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.utwente.nl/en/service-portal/employment-personal-development/international-staff-and-guests/work-permit"
+        }
+      ]
+    },
+    {
+      "organization": "University of Washington",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "The University of Washington provides TN, H-1B, and E-3 visa sponsorship for qualifying, specialized staff positions.",
+          "checked_at": "2026-11-24",
+          "source_url": "https://hr.uw.edu/policies/staff-visa-sponsorship/"
+        }
+      ]
+    },
+    {
+      "organization": "UNOPS",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Internationally recruited fixed-term professional staff posted to a US duty station",
+          "quote": "Should your appointment be in the United States and you are neither a US national nor a permanent resident, you must hold a valid G-4 visa for your appointment.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://content.unops.org/HR-Documents/Recruitment/3_Conditions_of_Service_FTA_international.pdf"
+        }
+      ]
+    },
+    {
+      "organization": "Wellcome Trust",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_hr_policy",
+          "role": "Successful direct Wellcome Trust applicants when sponsorship can be offered",
+          "quote": "However, Wellcome is not always able to offer visa sponsorship.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://wellcome.org/jobs/job-applicants-outside-uk"
+        }
+      ]
+    },
+    {
+      "organization": "WFP",
+      "countries": [
+        "IT"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "IT",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_hr_policy",
+          "role": "WFP Rome headquarters internships",
+          "quote": "support with VISA applications, if applicable",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.wfp.org/careers/contract-types"
+        }
+      ]
+    },
+    {
+      "organization": "World Bank Group / IFC",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "U.S. roles: Non-U.S. citizens need either permanent residency or a G4 visa (sponsored by the WBG).",
+          "checked_at": "2026-11-24",
+          "source_url": "https://www.worldbank.org/ext/en/careers/faqs"
+        }
+      ]
+    },
+    {
+      "organization": "World Meteorological Organization",
+      "countries": [
+        "CH"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "evidence": [
+        {
+          "country": "CH",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Internationally recruited Professional staff at WMO Geneva headquarters",
+          "quote": "Professional staff are recruited internationally and work in a range of functional profiles at Headquarters in Geneva",
+          "checked_at": "2026-11-26",
+          "source_url": "https://wmo.int/jobs/professional-staff"
+        }
+      ]
+    },
+    {
+      "organization": "Yale Economic Growth Center",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_hr_policy",
+          "role": "Yale Tobin Pre-Doctoral Fellows",
+          "quote": "Yes; we sponsor J-1 visas.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://tobin.yale.edu/faqs"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_hr_policy",
+          "role": "Yale EGC-linked, on-campus 2027–28 Tobin research fellow appointments",
+          "quote": "The University will sponsor visas for accepted international candidates",
+          "checked_at": "2026-11-25",
+          "source_url": "https://tobin.yale.edu/programs/pre-doctoral-fellows-program/apply"
+        }
+      ]
+    }
+  ],
+  "all_visa_friendly_employers": [
+    {
+      "organization": "Penn State",
+      "open_jobs_seed": 151,
+      "open_remote_jobs_seed": 7,
+      "categories": [
+        "Carbon & Energy",
+        "Circular Economy",
+        "Climate & Environment",
+        "Environmental Communications",
+        "Environmental Education",
+        "ESG & Reporting",
+        "Global Health",
+        "Impact Research",
+        "Nature & Biodiversity",
+        "Policy & Programs",
+        "Social Impact",
+        "Sustainable Agriculture",
+        "Water & Sanitation",
+        "其他"
+      ]
+    },
+    {
+      "organization": "ERM",
+      "open_jobs_seed": 96,
+      "open_remote_jobs_seed": 4,
+      "categories": [
+        "Circular Economy",
+        "Climate & Environment",
+        "environment",
+        "Environment",
+        "esg",
+        "ESG & Reporting",
+        "Impact Research",
+        "Policy & Programs",
+        "sustainability",
+        "Sustainability",
+        "Sustainable Finance",
+        "其他"
+      ]
+    },
+    {
+      "organization": "Northeastern University",
+      "open_jobs_seed": 47,
+      "open_remote_jobs_seed": 6,
+      "categories": [
+        "Climate & Environment",
+        "Impact Research",
+        "Nature & Biodiversity",
+        "Policy & Programs",
+        "Sustainability",
+        "其他"
+      ]
+    },
+    {
+      "organization": "Solidarités International",
+      "open_jobs_seed": 30,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Impact Research",
+        "International Development",
+        "Policy & Programs",
+        "Sustainable Agriculture",
+        "Water & Sanitation",
+        "其他"
+      ]
+    },
+    {
+      "organization": "SLR Consulting",
+      "open_jobs_seed": 24,
+      "open_remote_jobs_seed": 15,
+      "categories": [
+        "Climate & Environment",
+        "Environment",
+        "ESG & Reporting",
+        "sustainability",
+        "Water & Sanitation"
+      ]
+    },
+    {
+      "organization": "Nanyang Technological University",
+      "open_jobs_seed": 22,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Carbon & Energy",
+        "Climate & Environment",
+        "Policy & Programs",
+        "Sustainability"
+      ]
+    },
+    {
+      "organization": "GiveDirectly",
+      "open_jobs_seed": 17,
+      "open_remote_jobs_seed": 16,
+      "categories": [
+        "Fundraising",
+        "Impact Research",
+        "International Development",
+        "其他"
+      ]
+    },
+    {
+      "organization": "Prosper Global",
+      "open_jobs_seed": 16,
+      "open_remote_jobs_seed": 3,
+      "categories": [
+        "Energy Transition",
+        "Impact Research",
+        "International Development"
+      ]
+    },
+    {
+      "organization": "University of Georgia",
+      "open_jobs_seed": 14,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Impact Research",
+        "其他"
+      ]
+    },
+    {
+      "organization": "GiveWell",
+      "open_jobs_seed": 13,
+      "open_remote_jobs_seed": 13,
+      "categories": [
+        "International Development"
+      ]
+    },
+    {
+      "organization": "NVIDIA",
+      "open_jobs_seed": 12,
+      "open_remote_jobs_seed": 12,
+      "categories": [
+        "Carbon & Energy",
+        "Impact Research",
+        "其他"
+      ]
+    },
+    {
+      "organization": "Teach For All",
+      "open_jobs_seed": 11,
+      "open_remote_jobs_seed": 11,
+      "categories": [
+        "International Development",
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "PATH",
+      "open_jobs_seed": 10,
+      "open_remote_jobs_seed": 7,
+      "categories": [
+        "International Development"
+      ]
+    },
+    {
+      "organization": "Harvard University",
+      "open_jobs_seed": 9,
+      "open_remote_jobs_seed": 5,
+      "categories": [
+        "Other",
+        "其他"
+      ]
+    },
+    {
+      "organization": "Johns Hopkins University",
+      "open_jobs_seed": 9,
+      "open_remote_jobs_seed": 8,
+      "categories": [
+        "impact_research",
+        "Nature & Biodiversity",
+        "policy"
+      ]
+    },
+    {
+      "organization": "Ocean Conservancy",
+      "open_jobs_seed": 8,
+      "open_remote_jobs_seed": 8,
+      "categories": [
+        "Carbon & Energy",
+        "Climate & Environment",
+        "Nature & Biodiversity",
+        "Policy & Programs",
+        "其他"
+      ]
+    },
+    {
+      "organization": "Trajectory Labs",
+      "open_jobs_seed": 7,
+      "open_remote_jobs_seed": 7,
+      "categories": [
+        "Impact Research"
+      ]
+    },
+    {
+      "organization": "University of Washington",
+      "open_jobs_seed": 7,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "Clean Air Task Force",
+      "open_jobs_seed": 6,
+      "open_remote_jobs_seed": 6,
+      "categories": [
+        "Climate & Environment"
+      ]
+    },
+    {
+      "organization": "ICRISAT - The International Crops Research Institute for the Semi-Arid Tropics",
+      "open_jobs_seed": 6,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Environmental Communications",
+        "Policy & Programs",
+        "Sustainable Agriculture"
+      ]
+    },
+    {
+      "organization": "IDinsight",
+      "open_jobs_seed": 6,
+      "open_remote_jobs_seed": 4,
+      "categories": [
+        "Impact Research",
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "IRC - International Rescue Committee",
+      "open_jobs_seed": 6,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Emory University",
+      "open_jobs_seed": 5,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "Human Rights Watch",
+      "open_jobs_seed": 5,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Human Rights",
+        "Impact Research",
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Lawrence Livermore National Laboratory",
+      "open_jobs_seed": 5,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate & Environment",
+        "Impact Research"
+      ]
+    },
+    {
+      "organization": "One Acre Fund",
+      "open_jobs_seed": 5,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "Policy & Programs",
+        "sustainability",
+        "Sustainable Agriculture",
+        "其他"
+      ]
+    },
+    {
+      "organization": "Rutgers, The State University of New Jersey",
+      "open_jobs_seed": 5,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "The University of Hong Kong",
+      "open_jobs_seed": 5,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate",
+        "ESG & Sustainability",
+        "其他"
+      ]
+    },
+    {
+      "organization": "Clinton Health Access Initiative (CHAI)",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 4,
+      "categories": [
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Cohere",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 4,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "EcoVadis",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 4,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "International Food Policy Research Institute (IFPRI)",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Impact Research",
+        "其他"
+      ]
+    },
+    {
+      "organization": "Interpol",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Last Mile Health",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "other",
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Microsoft",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 4,
+      "categories": [
+        "Carbon & Energy",
+        "其他"
+      ]
+    },
+    {
+      "organization": "ŌURA",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 4,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "Rutgers University–New Brunswick",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "University of Michigan",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "Voltus",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 4,
+      "categories": [
+        "Carbon & Energy",
+        "Energy",
+        "Energy & Clean Tech"
+      ]
+    },
+    {
+      "organization": "Atlassian",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 3,
+      "categories": [
+        "ESG & Reporting",
+        "其他"
+      ]
+    },
+    {
+      "organization": "Conservation X Labs",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "Biodiversity & Conservation",
+        "Climate & Environment",
+        "Climate Data & Technology"
+      ]
+    },
+    {
+      "organization": "e.l.f. Beauty",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "organization": "International Telecommunication Union (ITU)",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Impact Research"
+      ]
+    },
+    {
+      "organization": "Jhpiego",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "Policy & Programs",
+        "Public Health"
+      ]
+    },
+    {
+      "organization": "LMH - Last Mile Health",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Michigan State University",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Impact Research",
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "National University of Singapore",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Impact Research",
+        "其他"
+      ]
+    },
+    {
+      "organization": "Precision Development",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "International Development",
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Reflective",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 3,
+      "categories": [
+        "Policy & Programs",
+        "其他"
+      ]
+    },
+    {
+      "organization": "Right To Play",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Texas A&M University",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Impact Research"
+      ]
+    },
+    {
+      "organization": "University of Maryland, College Park",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Sustainable Agriculture",
+        "Sustainable Transportation"
+      ]
+    },
+    {
+      "organization": "Aspen Institute",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "其他",
+        "Impact Research"
+      ]
+    },
+    {
+      "organization": "Baker Tilly (US)",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "Sustainable Finance",
+        "其他"
+      ]
+    },
+    {
+      "organization": "Carnegie Mellon University",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "Center for Strategic and International Studies",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "Educate!",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "Policy & Programs",
+        "其他"
+      ]
+    },
+    {
+      "organization": "Environmental Defense Fund",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "Sustainable Finance"
+      ]
+    },
+    {
+      "organization": "Experian",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "International Rescue Committee",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "Program Management"
+      ]
+    },
+    {
+      "organization": "LMU Munich",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "Rare",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "Nature & Biodiversity",
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Swedish University of Agricultural Sciences",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate & Environment"
+      ]
+    },
+    {
+      "organization": "Transparency International",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "Impact Research",
+        "International Development"
+      ]
+    },
+    {
+      "organization": "UNITAR - United Nations Institute for Training and Research",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "University of California, Los Angeles",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate & Environment"
+      ]
+    },
+    {
+      "organization": "Youth Impact",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "Operations & Management",
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Anthropic",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "CDRI - Coalition for Disaster Resilient Infrastructure",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Carbon & Energy"
+      ]
+    },
+    {
+      "organization": "CHAI - Clinton Health Access Initiative",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Citi",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Sustainable Finance"
+      ]
+    },
+    {
+      "organization": "Climeworks",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Carbon & Energy"
+      ]
+    },
+    {
+      "organization": "Convergent Research",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Other"
+      ]
+    },
+    {
+      "organization": "École normale supérieure – PSL",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "EVERY™",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "sustainable_agriculture"
+      ]
+    },
+    {
+      "organization": "Evidence Action",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "FAO - Food and Agriculture Organization of the United Nations",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Water & Sanitation"
+      ]
+    },
+    {
+      "organization": "Forest Stewardship Council (FSC)",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "International Development"
+      ]
+    },
+    {
+      "organization": "Forethought",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "Ghent University",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Carbon & Energy"
+      ]
+    },
+    {
+      "organization": "Ginkgo Bioworks",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "Greenpeace UK",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Environmental Communications"
+      ]
+    },
+    {
+      "organization": "ILRI - International Livestock Research Institute",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Water & Sanitation"
+      ]
+    },
+    {
+      "organization": "Landell Mills",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Impact Research"
+      ]
+    },
+    {
+      "organization": "McGill University",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "Medair",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "MINES Paris – PSL",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "MIT",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "OECD",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "OpenAI",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "Pact",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Social Impact"
+      ]
+    },
+    {
+      "organization": "Population Services International",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "International Development"
+      ]
+    },
+    {
+      "organization": "Sesame Workshop",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "Stanford Center for Human and Planetary Health",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Environmental Communications"
+      ]
+    },
+    {
+      "organization": "Tesla",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Carbon & Energy"
+      ]
+    },
+    {
+      "organization": "The Hershey Company",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "ESG"
+      ]
+    },
+    {
+      "organization": "Transluce",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "UNESCO",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "United Nations Foundation",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Climate & Environment"
+      ]
+    },
+    {
+      "organization": "University of Lapland",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Climate Change"
+      ]
+    },
+    {
+      "organization": "University of Twente",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate & Energy"
+      ]
+    },
+    {
+      "organization": "Verra",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Carbon & Energy"
+      ]
+    },
+    {
+      "organization": "Action contre la Faim France",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "AECOM",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "African Development Bank",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "ALIMA",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Brookings Institution",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Catholic Relief Services",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "CBSS - Council of the Baltic Sea States",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "CDC Foundation",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "CERN - European Organization for Nuclear Research",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Chan Zuckerberg Initiative",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "CIP - International Potato Center",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "ClientEarth",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Coffee Quality Institute",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Committee to Protect Journalists",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Conservation X Labs Inc",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Danish Refugee Council",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Development Media International (DMI)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Diakonia Sweden",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Digital Green",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "ECPAT International",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "EUROCONTROL - Supporting European Aviation",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Food and Agriculture Organization of the United Nations (FAO)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Ford Foundation",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Fusion for Energy",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Future of Life Institute",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Gates Foundation",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Gavi, Vaccine Alliance",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Geneva Centre for Security Sector Governance",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "GGGI - Global Green Growth Institute",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Global Greengrants Fund",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Google",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "GovAI",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Helvetas",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "HOPE International",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "ICRAF - The World Agroforestry Centre",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "ICRC - International Committee of the Red Cross",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "IDB",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "IDB Group",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "IDB Lab",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Institut Pasteur",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "International Centre for Migration Policy Development (ICMPD)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "International Criminal Court (ICC)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "International Medical Corps",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "International Seabed Authority",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "International Union for Conservation of Nature",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Ipas",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "IsDB - Islamic Development Bank",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Kraft Heinz",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "L’Oréal",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Lead Exposure Elimination Project",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Lead Exposure Elimination Project (LEEP)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "London School of Economics and Political Science",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "London School of Hygiene & Tropical Medicine",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "LUT University",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Malaria Consortium",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Mars",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Médecins du Monde",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Médecins Sans Frontières",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Médecins Sans Frontières en Suisse",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Minority Rights Group",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Monterey Bay Aquarium",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "MSF Belgium",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "MSF Netherlands (OCA)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "MSF Norway",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "OPCW - Organisation for the Prohibition of Chemical Weapons",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "OSCE - Organization for Security and Co-operation in Europe",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Oxfam GB",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Pacific Community (SPC)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Partnership on AI",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "People in Need",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Permanent Court of Arbitration",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Plan International",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Première Urgence Internationale",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Principles of Intelligence",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Relief International",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Resolve to Save Lives",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Southern African Development Community (SADC) Secretariat",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Stockholm Environment Institute (SEI)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Target",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Technische Universität Darmstadt",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "The Recycling Partnership",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "The University of Melbourne",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Ubongo",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "UNDP",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "UNDP - United Nations Development Programme",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "UNIDO",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "United Nations Capital Development Fund (UNCDF)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "United Nations Development Programme",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "United Nations Environment Programme (UNEP)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "United Nations World Food Programme (WFP)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "University of North Carolina at Chapel Hill",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "University of Oslo",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "University of Otago",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "University of Oxford",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "University of Southampton",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "UNOPS",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "UNOPS - United Nations Office for Project Services",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "UPSIDE Foods",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "WCO - World Customs Organization",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Wellcome Trust",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "WeWorld",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "WFP - World Food Programme",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "WHO - World Health Organization",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "World Food Programme (WFP)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "World Meteorological Organization",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Flyway ESG & Impact Jobs Open Directory Schema",
+  "description": "Schema for machine-readable datasets in flyway-work/esg-impact-jobs, maintained by Flyway (https://theflyway.work).",
+  "type": "object",
+  "properties": {
+    "remote_job": {
+      "type": "object",
+      "required": ["id", "title", "organization", "category", "sector", "flyway_url", "source"],
+      "properties": {
+        "id": { "type": "string", "format": "uuid" },
+        "title": { "type": "string" },
+        "organization": { "type": "string" },
+        "organization_url": { "type": "string", "format": "uri" },
+        "sector": { "type": "string" },
+        "category": { "type": "string" },
+        "summary": { "type": "string" },
+        "location": { "type": "string" },
+        "work_formats": { "type": "array", "items": { "type": "string" } },
+        "languages": { "type": "array", "items": { "type": "string" } },
+        "compensation": { "type": ["string", "null"] },
+        "visa_friendly": { "type": "boolean" },
+        "open_to_career_changers": { "type": "boolean" },
+        "deadline": { "type": ["string", "null"] },
+        "flyway_url": { "type": "string", "format": "uri" },
+        "source": { "type": "string" }
+      }
+    },
+    "visa_organization": {
+      "type": "object",
+      "required": ["organization", "countries", "support_types", "flyway_url", "evidence"],
+      "properties": {
+        "organization": { "type": "string" },
+        "countries": { "type": "array", "items": { "type": "string" } },
+        "support_types": { "type": "array", "items": { "type": "string" } },
+        "latest_checked_at": { "type": ["string", "null"] },
+        "active_open_jobs_on_flyway": { "type": ["integer", "null"] },
+        "active_remote_jobs_on_flyway": { "type": "integer" },
+        "flyway_url": { "type": "string", "format": "uri" },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "country": { "type": "string" },
+              "outcome": { "type": "string" },
+              "support_type": { "type": "string" },
+              "role": { "type": ["string", "null"] },
+              "quote": { "type": "string" },
+              "checked_at": { "type": ["string", "null"] },
+              "source_url": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}
