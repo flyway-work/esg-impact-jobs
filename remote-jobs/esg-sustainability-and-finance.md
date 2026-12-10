@@ -1,7 +1,7 @@
 # Remote Jobs — ESG, Corporate Sustainability & Sustainable Finance
 
 > Auto-updated daily · Last synced: **2026-12-10** (UTC) · **191** open remote roles  
-> Full filters, search, and original employer links: **[Browse on Flyway](https://theflyway.work/topics/esg-sustainability)**
+> Full filters, search, and original employer links: **[View on Flyway](https://theflyway.work/topics/esg-sustainability)**
 
 Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, green investment, and corporate sustainability advisory.
 

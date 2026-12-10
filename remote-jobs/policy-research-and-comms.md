@@ -1,7 +1,7 @@
 # Remote Jobs — Policy, Impact Research, Communications & Data
 
 > Auto-updated daily · Last synced: **2026-12-10** (UTC) · **132** open remote roles  
-> Full filters, search, and original employer links: **[Browse on Flyway](https://theflyway.work/topics/remote-research)**
+> Full filters, search, and original employer links: **[View on Flyway](https://theflyway.work/topics/remote-research)**
 
 Remote roles across climate & impact policy, empirical research, science/grant communications, data analysis, and software/technology for impact.
 

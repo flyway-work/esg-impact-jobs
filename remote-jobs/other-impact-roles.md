@@ -1,7 +1,7 @@
 # Remote Jobs — Operations, Program Delivery & Cross-Cutting Impact Roles
 
 > Auto-updated daily · Last synced: **2026-12-10** (UTC) · **5** open remote roles  
-> Full filters, search, and original employer links: **[Browse on Flyway](https://theflyway.work/topics/remote-project-operations)**
+> Full filters, search, and original employer links: **[View on Flyway](https://theflyway.work/topics/remote-project-operations)**
 
 Remote operations, finance, program management, and cross-cutting roles inside climate, ESG, and social-impact organizations.
 

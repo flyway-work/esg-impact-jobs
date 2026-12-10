@@ -92,18 +92,18 @@ Showing **12** of **207** verified visa-friendly employers (**111** with **155**
 
 | Organization | Open Jobs on Flyway | Remote Jobs | Evidence Countries | Live Flyway Page |
 | --- | ---: | ---: | --- | --- |
-| **Penn State** | 151 | 7 | US | [View open roles](https://theflyway.work/organizations/penn-state) |
-| **ERM** | 96 | 4 | Verified employer | [View open roles](https://theflyway.work/explore?q=ERM) |
-| **Northeastern University** | 42 | 5 | US | [View open roles](https://theflyway.work/organizations/northeastern-university) |
-| **Solidarités International** | 30 | 0 | Verified employer | [View open roles](https://theflyway.work/organizations/solidarites-international) |
-| **SLR Consulting** | 23 | 15 | Verified employer | [View open roles](https://theflyway.work/organizations/slr-consulting) |
-| **Nanyang Technological University** | 20 | 0 | Verified employer | [View open roles](https://theflyway.work/organizations/nanyang-technological-university) |
-| **GiveDirectly** | 17 | 16 | Verified employer | [View open roles](https://theflyway.work/organizations/givedirectly) |
-| **University of Georgia** | 14 | 1 | US | [View open roles](https://theflyway.work/organizations/university-of-georgia) |
-| **GiveWell** | 13 | 13 | Verified employer | [View open roles](https://theflyway.work/organizations/givewell) |
-| **NVIDIA** | 12 | 2 | Verified employer | [View open roles](https://theflyway.work/explore?q=NVIDIA) |
-| **Teach For All** | 11 | 11 | Verified employer | [View open roles](https://theflyway.work/organizations/teach-for-all) |
-| **PATH** | 10 | 7 | Verified employer | [View open roles](https://theflyway.work/organizations/path) |
+| **Penn State** | 151 | 7 | US | [View on Flyway](https://theflyway.work/organizations/penn-state) |
+| **ERM** | 97 | 4 | Verified employer | [View on Flyway](https://theflyway.work/organizations/erm) |
+| **Northeastern University** | 42 | 5 | US | [View on Flyway](https://theflyway.work/organizations/northeastern-university) |
+| **Solidarités International** | 30 | 0 | Verified employer | [View on Flyway](https://theflyway.work/organizations/solidarites-international) |
+| **SLR Consulting** | 23 | 15 | Verified employer | [View on Flyway](https://theflyway.work/organizations/slr-consulting) |
+| **Nanyang Technological University** | 20 | 0 | Verified employer | [View on Flyway](https://theflyway.work/organizations/nanyang-technological-university) |
+| **GiveDirectly** | 17 | 16 | Verified employer | [View on Flyway](https://theflyway.work/organizations/givedirectly) |
+| **University of Georgia** | 14 | 1 | US | [View on Flyway](https://theflyway.work/organizations/university-of-georgia) |
+| **GiveWell** | 13 | 13 | Verified employer | [View on Flyway](https://theflyway.work/organizations/givewell) |
+| **NVIDIA** | 12 | 2 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=NVIDIA) |
+| **Teach For All** | 11 | 11 | Verified employer | [View on Flyway](https://theflyway.work/organizations/teach-for-all) |
+| **PATH** | 10 | 7 | Verified employer | [View on Flyway](https://theflyway.work/organizations/path) |
 
 ---
 
@@ -121,6 +121,6 @@ Showing **12** of **207** verified visa-friendly employers (**111** with **155**
 ## Automated Daily Sync & Contributing
 
 - **Daily refresh:** GitHub Actions runs `node scripts/sync.mjs` daily at **01:30 UTC** using public Flyway endpoints (no private credentials) and updates this repository automatically when listings or counts change.
-- **Last synced (UTC):** `2026-12-10T10:06:50Z`
+- **Last synced (UTC):** `2026-12-10T10:15:51Z`
 - **Source & attribution:** All job listings, topic counts, and employer visa evidence are maintained by [**Flyway**](https://theflyway.work). Dataset licensed under [CC BY 4.0](./LICENSE) (please attribute **Flyway — https://theflyway.work** when reusing or citing).
 - **Contribute:** Know an ESG, climate, or social-impact organization that sponsors visas? [Open an Issue with public evidence](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml) or read [CONTRIBUTING.md](./CONTRIBUTING.md).

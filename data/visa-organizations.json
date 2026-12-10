@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-10T10:06:50Z",
+  "synced_at_utc": "2026-12-10T10:15:51Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 111,
@@ -607,10 +607,10 @@
         "Employer handles work-permit processing"
       ],
       "latest_checked_at": "2026-11-25",
-      "active_open_jobs_on_flyway": null,
+      "active_open_jobs_on_flyway": 1,
       "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": false,
-      "flyway_url": "https://theflyway.work/explore?q=FAO",
+      "has_dedicated_flyway_page": true,
+      "flyway_url": "https://theflyway.work/organizations/fao",
       "evidence": [
         {
           "country": "IT",
@@ -3497,7 +3497,7 @@
     },
     {
       "organization": "ERM",
-      "active_open_jobs_on_flyway": 96,
+      "active_open_jobs_on_flyway": 97,
       "active_remote_jobs_on_flyway": 4,
       "has_verbatim_evidence_record": false,
       "countries_with_evidence": [],
@@ -3515,7 +3515,7 @@
         "Sustainable Finance",
         "其他"
       ],
-      "flyway_url": "https://theflyway.work/explore?q=ERM",
+      "flyway_url": "https://theflyway.work/organizations/erm",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -3726,6 +3726,18 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Rutgers, The State University of New Jersey",
+      "active_open_jobs_on_flyway": 8,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "其他"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/rutgers-the-state-university-of-new-jersey",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Trajectory Labs",
       "active_open_jobs_on_flyway": 7,
       "active_remote_jobs_on_flyway": 7,
@@ -3868,18 +3880,6 @@
         "International Development"
       ],
       "flyway_url": "https://theflyway.work/organizations/prosper-global",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Rutgers, The State University of New Jersey",
-      "active_open_jobs_on_flyway": 5,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "其他"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=Rutgers%2C%20The%20State%20University%20of%20New%20Jersey",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {

@@ -7,15 +7,12 @@ Expired roles are removed automatically every day. Every role links directly to 
 
 ## Browse by Sector
 
-| Sector | Open Remote Jobs | Direct File | Live Flyway Hub |
-| --- | ---: | --- | --- |
-| **Climate, Energy, Nature & Environment** | 264 | [View list](./climate-and-energy.md) | [Filter on Flyway](https://theflyway.work/topics/climate) |
-| **ESG, Corporate Sustainability & Sustainable Finance** | 191 | [View list](./esg-sustainability-and-finance.md) | [Filter on Flyway](https://theflyway.work/topics/esg-sustainability) |
-| **International Development, Global Health & Social Impact** | 105 | [View list](./international-development-and-impact.md) | [Filter on Flyway](https://theflyway.work/topics/international-development) |
-| **Policy, Impact Research, Communications & Data** | 132 | [View list](./policy-research-and-comms.md) | [Filter on Flyway](https://theflyway.work/topics/remote-research) |
-| **Operations, Program Delivery & Cross-Cutting Impact Roles** | 5 | [View list](./other-impact-roles.md) | [Filter on Flyway](https://theflyway.work/topics/remote-project-operations) |
+| Sector | Open Remote Jobs | Live on Flyway |
+| --- | ---: | --- |
+| [**Climate, Energy, Nature & Environment**](./climate-and-energy.md) | 264 | [View on Flyway](https://theflyway.work/topics/climate) |
+| [**ESG, Corporate Sustainability & Sustainable Finance**](./esg-sustainability-and-finance.md) | 191 | [View on Flyway](https://theflyway.work/topics/esg-sustainability) |
+| [**International Development, Global Health & Social Impact**](./international-development-and-impact.md) | 105 | [View on Flyway](https://theflyway.work/topics/international-development) |
+| [**Policy, Impact Research, Communications & Data**](./policy-research-and-comms.md) | 132 | [View on Flyway](https://theflyway.work/topics/remote-research) |
+| [**Operations, Program Delivery & Cross-Cutting Impact Roles**](./other-impact-roles.md) | 5 | [View on Flyway](https://theflyway.work/topics/remote-project-operations) |
 
-## Machine-Readable Data (For AI Agents)
-
-- JSON: [`data/remote-jobs.json`](../data/remote-jobs.json)
-- CSV: [`data/remote-jobs.csv`](../data/remote-jobs.csv)
+*For AI agents: [`data/remote-jobs.json`](../data/remote-jobs.json) · [`data/remote-jobs.csv`](../data/remote-jobs.csv)*

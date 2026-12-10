@@ -315,6 +315,13 @@ async function main() {
   const liveOrgMap = new Map();
   for (const o of llms.organizations) {
     liveOrgMap.set(normKey(o.label), o);
+    const noParen = normKey(o.label.replace(/\s*\([^)]*\)/g, ''));
+    if (noParen && !liveOrgMap.has(noParen)) liveOrgMap.set(noParen, o);
+    const slugPart = (o.url.match(/\/organizations\/([^/?#]+)/) || [])[1];
+    if (slugPart) {
+      const slugKey = normKey(slugPart.replace(/-/g, ' '));
+      if (slugKey && !liveOrgMap.has(slugKey)) liveOrgMap.set(slugKey, o);
+    }
   }
 
   // Count remote jobs per org
@@ -496,7 +503,7 @@ All **${llms.topics.length}** active topic collections on Flyway. Each collectio
 
 | Topic Collection | Live Flyway Link | Summary |
 | --- | --- | --- |
-${llms.topics.map(t => `| **${mdCell(t.label)}** | [Browse on Flyway](${t.url}) | ${mdCell(t.description)} |`).join('\n')}
+${llms.topics.map(t => `| **${mdCell(t.label)}** | [View on Flyway](${t.url}) | ${mdCell(t.description)} |`).join('\n')}
 `;
   writeFile('topics/fields-and-formats.md', fieldsMd);
 
@@ -524,7 +531,7 @@ ${llms.cities.map(c => `- [**${c.label}**](${c.url})${c.description ? ` — ${c.
 
 | Country / Territory | Live Flyway Page | Details |
 | --- | --- | --- |
-${llms.countries.map(c => `| **${mdCell(c.label)}** | [View jobs](${c.url}) | ${mdCell(c.description)} |`).join('\n')}
+${llms.countries.map(c => `| **${mdCell(c.label)}** | [View on Flyway](${c.url}) | ${mdCell(c.description)} |`).join('\n')}
 `;
   writeFile('topics/regions-languages-and-guides.md', regionsMd);
 
@@ -538,14 +545,11 @@ Expired roles are removed automatically every day. Every role links directly to 
 
 ## Browse by Sector
 
-| Sector | Open Remote Jobs | Direct File | Live Flyway Hub |
-| --- | ---: | --- | --- |
-${SECTORS.map(s => `| **${s.title}** | ${jobsBySector[s.slug].length} | [View list](./${s.slug}.md) | [Filter on Flyway](${s.topicUrl}) |`).join('\n')}
+| Sector | Open Remote Jobs | Live on Flyway |
+| --- | ---: | --- |
+${SECTORS.map(s => `| [**${s.title}**](./${s.slug}.md) | ${jobsBySector[s.slug].length} | [View on Flyway](${s.topicUrl}) |`).join('\n')}
 
-## Machine-Readable Data (For AI Agents)
-
-- JSON: [\`data/remote-jobs.json\`](../data/remote-jobs.json)
-- CSV: [\`data/remote-jobs.csv\`](../data/remote-jobs.csv)
+*For AI agents: [\`data/remote-jobs.json\`](../data/remote-jobs.json) · [\`data/remote-jobs.csv\`](../data/remote-jobs.csv)*
 `;
   writeFile('remote-jobs/README.md', remoteReadme);
 
@@ -564,7 +568,7 @@ ${SECTORS.map(s => `| **${s.title}** | ${jobsBySector[s.slug].length} | [View li
     const md = `# Remote Jobs — ${s.title}
 
 > Auto-updated daily · Last synced: **${today}** (UTC) · **${list.length}** open remote roles  
-> Full filters, search, and original employer links: **[Browse on Flyway](${s.topicUrl})**
+> Full filters, search, and original employer links: **[View on Flyway](${s.topicUrl})**
 
 ${s.description}
 
@@ -600,7 +604,7 @@ Finding climate, ESG, sustainability, research, and international development em
 
 | Organization | Open Jobs on Flyway | Remote Jobs | Evidence Countries | Live Flyway Page |
 | --- | ---: | ---: | --- | --- |
-${allVisaFriendly.slice(0, 20).map(o => `| **${mdCell(o.organization)}** | ${o.active_open_jobs_on_flyway} | ${o.active_remote_jobs_on_flyway} | ${mdCell(o.countries_with_evidence.join(', ') || 'Verified employer')} | [View jobs on Flyway](${o.flyway_url}) |`).join('\n')}
+${allVisaFriendly.slice(0, 20).map(o => `| **${mdCell(o.organization)}** | ${o.active_open_jobs_on_flyway} | ${o.active_remote_jobs_on_flyway} | ${mdCell(o.countries_with_evidence.join(', ') || 'Verified employer')} | [View on Flyway](${o.flyway_url}) |`).join('\n')}
 
 Know an ESG, climate, or social-impact organization with public visa-sponsorship evidence? [Submit an organization via Issue](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml).
 `;
@@ -610,8 +614,7 @@ Know an ESG, climate, or social-impact organization with public visa-sponsorship
     const primary = o.evidence[0];
     const extraCount = o.evidence.length > 1 ? ` (+${o.evidence.length - 1} more in JSON)` : '';
     const quoteSnippet = primary.quote.length > 180 ? primary.quote.slice(0, 177) + '...' : primary.quote;
-    const openLabel = o.active_open_jobs_on_flyway != null ? `${o.active_open_jobs_on_flyway} open` : 'Search';
-    return `| **${mdCell(o.organization)}** | ${mdCell(o.countries.join(', '))} | ${mdCell(o.support_types.join('; '))} | "${mdCell(quoteSnippet)}"${extraCount} | ${mdCell(o.latest_checked_at || '2026-11')} | [${openLabel} on Flyway](${o.flyway_url}) |`;
+    return `| **${mdCell(o.organization)}** | ${mdCell(o.countries.join(', '))} | ${mdCell(o.support_types.join('; '))} | "${mdCell(quoteSnippet)}"${extraCount} | ${mdCell(o.latest_checked_at || '2026-11')} | [View on Flyway](${o.flyway_url}) |`;
   }).join('\n');
 
   const verifiedEvidenceMd = `# Verified Visa-Sponsoring ESG & Impact Organizations (With Evidence)
@@ -723,7 +726,7 @@ Showing **${topVisaActive.length}** of **${allVisaFriendly.length}** verified vi
 
 | Organization | Open Jobs on Flyway | Remote Jobs | Evidence Countries | Live Flyway Page |
 | --- | ---: | ---: | --- | --- |
-${topVisaActive.map(o => `| **${mdCell(o.organization)}** | ${o.active_open_jobs_on_flyway} | ${o.active_remote_jobs_on_flyway} | ${mdCell(o.countries_with_evidence.join(', ') || 'Verified employer')} | [View open roles](${o.flyway_url}) |`).join('\n')}
+${topVisaActive.map(o => `| **${mdCell(o.organization)}** | ${o.active_open_jobs_on_flyway} | ${o.active_remote_jobs_on_flyway} | ${mdCell(o.countries_with_evidence.join(', ') || 'Verified employer')} | [View on Flyway](${o.flyway_url}) |`).join('\n')}
 
 ---
 

@@ -7,7 +7,7 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | Organization | Open Jobs | Remote Jobs | Verbatim Quote Record | Flyway Page |
 | --- | ---: | ---: | --- | --- |
 | **Penn State** | 151 | 7 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/penn-state) |
-| **ERM** | 96 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=ERM) |
+| **ERM** | 97 | 4 | Employer registry | [View on Flyway](https://theflyway.work/organizations/erm) |
 | **Northeastern University** | 42 | 5 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/northeastern-university) |
 | **Solidarités International** | 30 | 0 | Employer registry | [View on Flyway](https://theflyway.work/organizations/solidarites-international) |
 | **SLR Consulting** | 23 | 15 | Employer registry | [View on Flyway](https://theflyway.work/organizations/slr-consulting) |
@@ -22,6 +22,7 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Johns Hopkins University** | 9 | 8 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/johns-hopkins-university) |
 | **International Rescue Committee** | 8 | 2 | Employer registry | [View on Flyway](https://theflyway.work/organizations/international-rescue-committee) |
 | **Ocean Conservancy** | 8 | 8 | Employer registry | [View on Flyway](https://theflyway.work/organizations/ocean-conservancy) |
+| **Rutgers, The State University of New Jersey** | 8 | 0 | Employer registry | [View on Flyway](https://theflyway.work/organizations/rutgers-the-state-university-of-new-jersey) |
 | **Trajectory Labs** | 7 | 7 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/trajectory-labs) |
 | **University of Washington** | 7 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Washington) |
 | **Clean Air Task Force** | 6 | 6 | Employer registry | [View on Flyway](https://theflyway.work/organizations/clean-air-task-force) |
@@ -32,7 +33,6 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Lawrence Livermore National Laboratory** | 5 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Lawrence%20Livermore%20National%20Laboratory) |
 | **One Acre Fund** | 5 | 2 | Yes (BI, CD, KE, MW, ZM) | [View on Flyway](https://theflyway.work/organizations/one-acre-fund) |
 | **Prosper Global** | 5 | 3 | Employer registry | [View on Flyway](https://theflyway.work/organizations/prosper-global) |
-| **Rutgers, The State University of New Jersey** | 5 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Rutgers%2C%20The%20State%20University%20of%20New%20Jersey) |
 | **The University of Hong Kong** | 5 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=The%20University%20of%20Hong%20Kong) |
 | **Clinton Health Access Initiative (CHAI)** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Clinton%20Health%20Access%20Initiative%20(CHAI)) |
 | **Cohere** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Cohere) |
