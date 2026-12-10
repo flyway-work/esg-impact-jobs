@@ -88,7 +88,7 @@ Showing the latest **15** of **697** open remote roles. Browse all sectors in [*
 
 ## Verified Visa-Sponsoring Organizations Hiring Now (Preview)
 
-Showing **12** of **207** verified visa-friendly employers (**111** with **155** verbatim policy/posting quotes). See full evidence in [**`visa-sponsoring-organizations/`**](./visa-sponsoring-organizations/README.md) or browse live openings at [**theflyway.work/topics/visa-friendly**](https://theflyway.work/topics/visa-friendly).
+Showing **12** of **207** verified visa-friendly employers (**111** with **160** verbatim policy/posting quotes). See full evidence in [**`visa-sponsoring-organizations/`**](./visa-sponsoring-organizations/README.md) or browse live openings at [**theflyway.work/topics/visa-friendly**](https://theflyway.work/topics/visa-friendly).
 
 | Organization | Open Jobs on Flyway | Remote Jobs | Evidence Countries | Live Flyway Page |
 | --- | ---: | ---: | --- | --- |
@@ -121,6 +121,6 @@ Showing **12** of **207** verified visa-friendly employers (**111** with **155**
 ## Automated Daily Sync & Contributing
 
 - **Daily refresh:** GitHub Actions runs `node scripts/sync.mjs` daily at **01:30 UTC** using public Flyway endpoints (no private credentials) and updates this repository automatically when listings or counts change.
-- **Last synced (UTC):** `2026-12-10T10:44:03Z`
+- **Last synced (UTC):** `2026-12-10T10:44:47Z`
 - **Source & attribution:** All job listings, topic counts, and employer visa evidence are maintained by [**Flyway**](https://theflyway.work). Dataset licensed under [CC BY 4.0](./LICENSE) (please attribute **Flyway — https://theflyway.work** when reusing or citing).
 - **Contribute:** Know an ESG, climate, or social-impact organization that sponsors visas? [Open an Issue with public evidence](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml) or read [CONTRIBUTING.md](./CONTRIBUTING.md).

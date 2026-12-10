@@ -2,7 +2,7 @@
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
   "seed_updated_at": "2026-12-10",
   "verified_with_evidence_count": 111,
-  "total_evidence_quotes": 155,
+  "total_evidence_quotes": 160,
   "all_visa_friendly_employers_count": 207,
   "verified_with_evidence": [
     {
@@ -56,6 +56,16 @@
           "quote": "AWDF will assist non-Ghanaian hires with work/resident permit processes",
           "checked_at": "2026-11-25",
           "source_url": "https://awdf.org/fr/wp-content/uploads/2019/09/Knowledge-Management-Specialist.pdf"
+        },
+        {
+          "country": "GH",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "Programme Officer – Donor Liaison, Ghana national role (historical 2019)",
+          "quote": "AWDF will assist non-Ghanaian hires with work/resident permit processes",
+          "checked_at": "2026-11-25",
+          "source_url": "https://awdf.org/fr/wp-content/uploads/2019/09/PROGRAMME-OFFICER-DONOR-LIAISON.pdf"
         }
       ]
     },
@@ -176,6 +186,16 @@
           "quote": "CGD will sponsor United States work authorization for this position.",
           "checked_at": "2026-11-26",
           "source_url": "https://centerforglobaldevelopment.applytojob.com/apply/nDb6lMwpMb/FellowSenior-Fellow-Market-Shaping-Accelerator"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Policy Fellow, Market Shaping Accelerator",
+          "quote": "CGD will sponsor United States work authorization for this position.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://centerforglobaldevelopment.applytojob.com/apply/P4s4wWPxHN/Policy-Fellow-Market-Shaping-Accelerator"
         }
       ]
     },
@@ -327,6 +347,16 @@
           "quote": "This position supports immigration sponsorship.",
           "checked_at": "2026-11-25",
           "source_url": "https://corningjobs.corning.com/job/Corning-Staff-Scientist%2C-Optical-Modeling-NY-14831/1398749100/"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Senior Development Scientist – Glass Melting Process (79066), Corning, NY onsite",
+          "quote": "This position supports immigration sponsorship.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://corningjobs.corning.com/job/Corning-Senior-Development-Scientist-Glass-Melting-Process-NY-14831/1443889500/"
         }
       ]
     },
@@ -733,6 +763,16 @@
           "quote": "We’re able to sponsor visas",
           "checked_at": "2026-11-26",
           "source_url": "https://generality.org/careers/applied-research-scientist/"
+        },
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Senior Product Engineer (Inspect Evals), London, historical",
+          "quote": "We’re able to sponsor visas",
+          "checked_at": "2026-11-26",
+          "source_url": "https://generality.org/careers/senior-product-engineer/"
         }
       ]
     },
@@ -1351,6 +1391,16 @@
           "quote": "Visa sponsorship may be possible but is not guaranteed",
           "checked_at": "2026-11-26",
           "source_url": "https://www.matsprogram.org/careers/research-manager-berkeley-london"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Community Manager, Berkeley",
+          "quote": "Visa sponsorship may be possible but is not guaranteed",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.matsprogram.org/careers/community-manager-berkeley"
         }
       ]
     },
@@ -2935,7 +2985,7 @@
     },
     {
       "organization": "ERM",
-      "open_jobs_seed": 96,
+      "open_jobs_seed": 97,
       "open_remote_jobs_seed": 4,
       "categories": [
         "Circular Economy",
@@ -3412,8 +3462,8 @@
     },
     {
       "organization": "Aspen Institute",
-      "open_jobs_seed": 2,
-      "open_remote_jobs_seed": 1,
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 2,
       "categories": [
         "其他",
         "Impact Research"
@@ -3817,6 +3867,14 @@
       ]
     },
     {
+      "organization": "Médecins Sans Frontières",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
       "organization": "Action contre la Faim France",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4154,12 +4212,6 @@
     },
     {
       "organization": "Médecins du Monde",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
-      "organization": "Médecins Sans Frontières",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
