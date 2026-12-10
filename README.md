@@ -28,7 +28,7 @@ This repository is automatically synced **every day** from [**Flyway**](https://
 
 | Folder | What You'll Find | Current Snapshot (2026-12-10) |
 | --- | --- | --- |
-| [**`topics/`**](./topics/README.md) | Curated topic hubs, world regions, 54+ countries, 12 working languages & 10 career guides | **73** topics · **115** org pages |
+| [**`topics/`**](./topics/README.md) | Curated topic hubs, world regions, 54+ countries, 12 working languages & 10 career guides | **73** topics |
 | [**`remote-jobs/`**](./remote-jobs/README.md) | All currently open remote ESG, climate & impact roles organized by sector (links to live Flyway pages) | **697** open remote jobs (193 visa-friendly) |
 | [**`visa-sponsoring-organizations/`**](./visa-sponsoring-organizations/README.md) | Verified ESG & impact employers offering visa sponsorship or work-permit assistance, with verbatim quotes | **207** visa-friendly orgs (111 with policy/job quotes) |
 | [**`data/`**](./data/README.md) | Clean JSON & CSV datasets + schema specifically structured for AI agents & scripts | `remote-jobs.json`, `visa-organizations.json`, `topics.json` |
