@@ -16,7 +16,7 @@
 [![Languages](https://img.shields.io/badge/Working_Languages-12-48627f?style=flat-square)](./topics/regions-languages-and-guides.md)
 [![License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-555555?style=flat-square)](./LICENSE)
 
-[Explore Live Jobs on Flyway](https://theflyway.work/explore) · [Visa-Friendly Jobs](https://theflyway.work/topics/visa-friendly) · [Open to Career Changers](https://theflyway.work/topics/entry-level) · [Use with AI Agents](#search-this-directory-with-an-ai-agent) · [Structured JSON/CSV](./data/README.md)
+[Explore Live Jobs on Flyway](https://theflyway.work/explore) · [Visa-Friendly Jobs](https://theflyway.work/topics/visa-friendly) · [Open to Career Changers](https://theflyway.work/explore?career_changers=yes) · [Use with AI Agents](#search-this-directory-with-an-ai-agent) · [Structured JSON/CSV](./data/README.md)
 
 </div>
 
@@ -42,7 +42,7 @@ This repository is automatically synced **every day** from [**Flyway**](https://
 ### Direct Raw Data URLs for Agents
 
 - **Master index & live counts:** `https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/index.json`
-- **All open remote jobs (JSON):** `https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/remote-jobs.json`
+- **All open remote jobs (JSON):** `https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/remote-jobs.json` (lightweight per-sector JSONs in `data/remote-jobs/` for web chat agents)
 - **Verified visa-sponsoring organizations & quotes (JSON):** `https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/visa-organizations.json`
 - **All Flyway topic & language hubs (JSON):** `https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/topics.json`
 - **Flyway live LLM directory:** `https://theflyway.work/llms-full.txt`
@@ -82,7 +82,7 @@ Showing the latest **15** of **697** open remote roles. Browse all sectors in [*
 | [**Senior Forward Deployed Engineer**](https://theflyway.work/jobs/52746640-fb10-4436-9414-0accb252999a) | [The Agency Fund](https://theflyway.work/organizations/the-agency-fund) | Policy & Programs | Worldwide | — |
 | [**Forward Deployed Engineer Lead**](https://theflyway.work/jobs/97ecad46-ff3d-4276-ad68-1ce46baa5e1a) | [The Agency Fund](https://theflyway.work/organizations/the-agency-fund) | Policy & Programs | Worldwide | — |
 | [**Forward Deployed Engineer (India-based)**](https://theflyway.work/jobs/fb3f4058-5069-420b-8747-a1b5a2730736) | [The Agency Fund](https://theflyway.work/organizations/the-agency-fund) | Policy & Programs | India | — |
-| [**Senior Associate, Grant Proposals & Fund Development**](https://theflyway.work/jobs/2ff1b6d9-da1d-42e3-9c18-1b3a9b420b28) | [Global Impact](https://theflyway.work/organizations/global-impact) | Policy & Programs | United States | USD 62,000–72,000, |
+| [**Senior Associate, Grant Proposals & Fund Development**](https://theflyway.work/jobs/2ff1b6d9-da1d-42e3-9c18-1b3a9b420b28) | [Global Impact](https://theflyway.work/organizations/global-impact) | Policy & Programs | United States | USD 62,000–72,000 |
 
 ---
 
@@ -121,6 +121,6 @@ Showing **12** of **207** verified visa-friendly employers (**111** with **155**
 ## Automated Daily Sync & Contributing
 
 - **Daily refresh:** GitHub Actions runs `node scripts/sync.mjs` daily at **01:30 UTC** using public Flyway endpoints (no private credentials) and updates this repository automatically when listings or counts change.
-- **Last synced (UTC):** `2026-12-10T10:36:38Z`
+- **Last synced (UTC):** `2026-12-10T10:44:03Z`
 - **Source & attribution:** All job listings, topic counts, and employer visa evidence are maintained by [**Flyway**](https://theflyway.work). Dataset licensed under [CC BY 4.0](./LICENSE) (please attribute **Flyway — https://theflyway.work** when reusing or citing).
 - **Contribute:** Know an ESG, climate, or social-impact organization that sponsors visas? [Open an Issue with public evidence](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml) or read [CONTRIBUTING.md](./CONTRIBUTING.md).

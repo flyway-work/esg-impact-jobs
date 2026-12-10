@@ -93,6 +93,7 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Landell Mills** | 1 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Landell%20Mills) |
 | **McGill University** | 1 | 0 | Yes (CA) | [View on Flyway](https://theflyway.work/explore?q=McGill%20University) |
 | **Medair** | 1 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Medair) |
+| **Médecins Sans Frontières** | 1 | 0 | Yes (CD, NG) | [View on Flyway](https://theflyway.work/explore?q=M%C3%A9decins%20Sans%20Fronti%C3%A8res) |
 | **MINES Paris – PSL** | 1 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=MINES%20Paris%20%E2%80%93%20PSL) |
 | **MIT** | 1 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=MIT) |
 | **OECD** | 1 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=OECD) |
@@ -109,107 +110,106 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **University of Lapland** | 1 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Lapland) |
 | **University of Twente** | 1 | 0 | Yes (NL) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Twente) |
 | **Verra** | 1 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Verra) |
-| **Action contre la Faim France** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Action%20contre%20la%20Faim%20France) |
-| **AECOM** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=AECOM) |
-| **African Development Bank** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=African%20Development%20Bank) |
-| **ALIMA** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=ALIMA) |
-| **Brookings Institution** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Brookings%20Institution) |
-| **Catholic Relief Services** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Catholic%20Relief%20Services) |
-| **CBSS - Council of the Baltic Sea States** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=CBSS%20-%20Council%20of%20the%20Baltic%20Sea%20States) |
-| **CDC Foundation** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=CDC%20Foundation) |
-| **CERN - European Organization for Nuclear Research** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=CERN%20-%20European%20Organization%20for%20Nuclear%20Research) |
-| **Chan Zuckerberg Initiative** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Chan%20Zuckerberg%20Initiative) |
-| **CIP - International Potato Center** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=CIP%20-%20International%20Potato%20Center) |
-| **ClientEarth** | 0 | 0 | Yes (GLOBAL) | [View on Flyway](https://theflyway.work/explore?q=ClientEarth) |
-| **Coffee Quality Institute** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Coffee%20Quality%20Institute) |
-| **Committee to Protect Journalists** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Committee%20to%20Protect%20Journalists) |
-| **Conservation X Labs Inc** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Conservation%20X%20Labs%20Inc) |
-| **Danish Refugee Council** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Danish%20Refugee%20Council) |
-| **Development Media International (DMI)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Development%20Media%20International%20(DMI)) |
-| **Diakonia Sweden** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Diakonia%20Sweden) |
-| **Digital Green** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Digital%20Green) |
-| **ECPAT International** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=ECPAT%20International) |
-| **EUROCONTROL - Supporting European Aviation** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=EUROCONTROL%20-%20Supporting%20European%20Aviation) |
-| **Ford Foundation** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Ford%20Foundation) |
-| **Fusion for Energy** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Fusion%20for%20Energy) |
-| **Future of Life Institute** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Future%20of%20Life%20Institute) |
-| **Gates Foundation** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Gates%20Foundation) |
-| **Gavi, Vaccine Alliance** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Gavi%2C%20Vaccine%20Alliance) |
-| **Geneva Centre for Security Sector Governance** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Geneva%20Centre%20for%20Security%20Sector%20Governance) |
-| **GGGI - Global Green Growth Institute** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=GGGI%20-%20Global%20Green%20Growth%20Institute) |
-| **Global Greengrants Fund** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Global%20Greengrants%20Fund) |
-| **Google** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Google) |
-| **GovAI** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=GovAI) |
-| **Helvetas** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Helvetas) |
-| **HOPE International** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=HOPE%20International) |
-| **ICRAF - The World Agroforestry Centre** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=ICRAF%20-%20The%20World%20Agroforestry%20Centre) |
-| **ICRC - International Committee of the Red Cross** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=ICRC%20-%20International%20Committee%20of%20the%20Red%20Cross) |
-| **IDB** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=IDB) |
-| **IDB Group** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=IDB%20Group) |
-| **IDB Lab** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=IDB%20Lab) |
-| **Institut Pasteur** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Institut%20Pasteur) |
-| **International Centre for Migration Policy Development (ICMPD)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Centre%20for%20Migration%20Policy%20Development%20(ICMPD)) |
-| **International Criminal Court (ICC)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Criminal%20Court%20(ICC)) |
-| **International Medical Corps** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Medical%20Corps) |
-| **International Seabed Authority** | 0 | 0 | Yes (JM) | [View on Flyway](https://theflyway.work/explore?q=International%20Seabed%20Authority) |
-| **International Union for Conservation of Nature** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Union%20for%20Conservation%20of%20Nature) |
-| **Ipas** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Ipas) |
-| **IsDB - Islamic Development Bank** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=IsDB%20-%20Islamic%20Development%20Bank) |
-| **Kraft Heinz** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Kraft%20Heinz) |
-| **L’Oréal** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=L%E2%80%99Or%C3%A9al) |
-| **Lead Exposure Elimination Project** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Lead%20Exposure%20Elimination%20Project) |
-| **Lead Exposure Elimination Project (LEEP)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Lead%20Exposure%20Elimination%20Project%20(LEEP)) |
-| **London School of Economics and Political Science** | 0 | 0 | Yes (GB) | [View on Flyway](https://theflyway.work/explore?q=London%20School%20of%20Economics%20and%20Political%20Science) |
-| **London School of Hygiene & Tropical Medicine** | 0 | 0 | Yes (GB) | [View on Flyway](https://theflyway.work/explore?q=London%20School%20of%20Hygiene%20%26%20Tropical%20Medicine) |
-| **LUT University** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=LUT%20University) |
-| **Malaria Consortium** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Malaria%20Consortium) |
-| **Mars** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Mars) |
-| **Médecins du Monde** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=M%C3%A9decins%20du%20Monde) |
-| **Médecins Sans Frontières** | 0 | 0 | Yes (CD, NG) | [View on Flyway](https://theflyway.work/explore?q=M%C3%A9decins%20Sans%20Fronti%C3%A8res) |
-| **Médecins Sans Frontières en Suisse** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=M%C3%A9decins%20Sans%20Fronti%C3%A8res%20en%20Suisse) |
-| **Minority Rights Group** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Minority%20Rights%20Group) |
-| **Monterey Bay Aquarium** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Monterey%20Bay%20Aquarium) |
-| **MSF Belgium** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=MSF%20Belgium) |
-| **MSF Netherlands (OCA)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=MSF%20Netherlands%20(OCA)) |
-| **MSF Norway** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=MSF%20Norway) |
-| **OPCW - Organisation for the Prohibition of Chemical Weapons** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=OPCW%20-%20Organisation%20for%20the%20Prohibition%20of%20Chemical%20Weapons) |
-| **OSCE - Organization for Security and Co-operation in Europe** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=OSCE%20-%20Organization%20for%20Security%20and%20Co-operation%20in%20Europe) |
-| **Oxfam GB** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Oxfam%20GB) |
-| **Pacific Community (SPC)** | 0 | 0 | Yes (FJ, NC) | [View on Flyway](https://theflyway.work/explore?q=Pacific%20Community%20(SPC)) |
-| **Partnership on AI** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Partnership%20on%20AI) |
-| **People in Need** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=People%20in%20Need) |
-| **Permanent Court of Arbitration** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Permanent%20Court%20of%20Arbitration) |
-| **Plan International** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Plan%20International) |
-| **Première Urgence Internationale** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Premi%C3%A8re%20Urgence%20Internationale) |
-| **Principles of Intelligence** | 0 | 0 | Yes (ZA) | [View on Flyway](https://theflyway.work/explore?q=Principles%20of%20Intelligence) |
-| **Relief International** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Relief%20International) |
-| **Resolve to Save Lives** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Resolve%20to%20Save%20Lives) |
-| **Southern African Development Community (SADC) Secretariat** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Southern%20African%20Development%20Community%20(SADC)%20Secretariat) |
-| **Stockholm Environment Institute (SEI)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Stockholm%20Environment%20Institute%20(SEI)) |
-| **Target** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Target) |
-| **Technische Universität Darmstadt** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Technische%20Universit%C3%A4t%20Darmstadt) |
-| **The Recycling Partnership** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=The%20Recycling%20Partnership) |
-| **The University of Melbourne** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=The%20University%20of%20Melbourne) |
-| **Ubongo** | 0 | 0 | Yes (TZ) | [View on Flyway](https://theflyway.work/explore?q=Ubongo) |
-| **UNDP** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=UNDP) |
-| **UNDP - United Nations Development Programme** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=UNDP%20-%20United%20Nations%20Development%20Programme) |
-| **UNIDO** | 0 | 0 | Yes (AT) | [View on Flyway](https://theflyway.work/explore?q=UNIDO) |
-| **United Nations Capital Development Fund (UNCDF)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=United%20Nations%20Capital%20Development%20Fund%20(UNCDF)) |
-| **United Nations Development Programme** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=United%20Nations%20Development%20Programme) |
-| **United Nations Environment Programme (UNEP)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=United%20Nations%20Environment%20Programme%20(UNEP)) |
-| **United Nations World Food Programme (WFP)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=United%20Nations%20World%20Food%20Programme%20(WFP)) |
-| **University of North Carolina at Chapel Hill** | 0 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20North%20Carolina%20at%20Chapel%20Hill) |
-| **University of Oslo** | 0 | 0 | Yes (NO) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Oslo) |
-| **University of Otago** | 0 | 0 | Yes (NZ) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Otago) |
-| **University of Oxford** | 0 | 0 | Yes (GB) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Oxford) |
-| **University of Southampton** | 0 | 0 | Yes (GB) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Southampton) |
-| **UNOPS** | 0 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=UNOPS) |
-| **UNOPS - United Nations Office for Project Services** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=UNOPS%20-%20United%20Nations%20Office%20for%20Project%20Services) |
-| **UPSIDE Foods** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=UPSIDE%20Foods) |
-| **WCO - World Customs Organization** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=WCO%20-%20World%20Customs%20Organization) |
-| **Wellcome Trust** | 0 | 0 | Yes (GB) | [View on Flyway](https://theflyway.work/explore?q=Wellcome%20Trust) |
-| **WeWorld** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=WeWorld) |
-| **WFP - World Food Programme** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=WFP%20-%20World%20Food%20Programme) |
-| **WHO - World Health Organization** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=WHO%20-%20World%20Health%20Organization) |
-| **World Food Programme (WFP)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=World%20Food%20Programme%20(WFP)) |
-| **World Meteorological Organization** | 0 | 0 | Yes (CH) | [View on Flyway](https://theflyway.work/explore?q=World%20Meteorological%20Organization) |
+| **Action contre la Faim France** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **AECOM** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **African Development Bank** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **ALIMA** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Brookings Institution** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Catholic Relief Services** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **CBSS - Council of the Baltic Sea States** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **CDC Foundation** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **CERN - European Organization for Nuclear Research** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Chan Zuckerberg Initiative** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **CIP - International Potato Center** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **ClientEarth** | 0 | 0 | Yes (GLOBAL) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Coffee Quality Institute** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Committee to Protect Journalists** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Conservation X Labs Inc** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Danish Refugee Council** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Development Media International (DMI)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Diakonia Sweden** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Digital Green** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **ECPAT International** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **EUROCONTROL - Supporting European Aviation** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Ford Foundation** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Fusion for Energy** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Future of Life Institute** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Gates Foundation** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Gavi, Vaccine Alliance** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Geneva Centre for Security Sector Governance** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **GGGI - Global Green Growth Institute** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Global Greengrants Fund** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Google** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **GovAI** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Helvetas** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **HOPE International** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **ICRAF - The World Agroforestry Centre** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **ICRC - International Committee of the Red Cross** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **IDB** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **IDB Group** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **IDB Lab** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Institut Pasteur** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **International Centre for Migration Policy Development (ICMPD)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **International Criminal Court (ICC)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **International Medical Corps** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **International Seabed Authority** | 0 | 0 | Yes (JM) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **International Union for Conservation of Nature** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Ipas** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **IsDB - Islamic Development Bank** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Kraft Heinz** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **L’Oréal** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Lead Exposure Elimination Project** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Lead Exposure Elimination Project (LEEP)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **London School of Economics and Political Science** | 0 | 0 | Yes (GB) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **London School of Hygiene & Tropical Medicine** | 0 | 0 | Yes (GB) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **LUT University** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Malaria Consortium** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Mars** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Médecins du Monde** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Médecins Sans Frontières en Suisse** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Minority Rights Group** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Monterey Bay Aquarium** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **MSF Belgium** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **MSF Netherlands (OCA)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **MSF Norway** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **OPCW - Organisation for the Prohibition of Chemical Weapons** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **OSCE - Organization for Security and Co-operation in Europe** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Oxfam GB** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Pacific Community (SPC)** | 0 | 0 | Yes (FJ, NC) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Partnership on AI** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **People in Need** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Permanent Court of Arbitration** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Plan International** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Première Urgence Internationale** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Principles of Intelligence** | 0 | 0 | Yes (ZA) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Relief International** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Resolve to Save Lives** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Southern African Development Community (SADC) Secretariat** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Stockholm Environment Institute (SEI)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Target** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Technische Universität Darmstadt** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **The Recycling Partnership** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **The University of Melbourne** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Ubongo** | 0 | 0 | Yes (TZ) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **UNDP** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **UNDP - United Nations Development Programme** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **UNIDO** | 0 | 0 | Yes (AT) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **United Nations Capital Development Fund (UNCDF)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **United Nations Development Programme** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **United Nations Environment Programme (UNEP)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **United Nations World Food Programme (WFP)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **University of North Carolina at Chapel Hill** | 0 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **University of Oslo** | 0 | 0 | Yes (NO) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **University of Otago** | 0 | 0 | Yes (NZ) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **University of Oxford** | 0 | 0 | Yes (GB) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **University of Southampton** | 0 | 0 | Yes (GB) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **UNOPS** | 0 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **UNOPS - United Nations Office for Project Services** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **UPSIDE Foods** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **WCO - World Customs Organization** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **Wellcome Trust** | 0 | 0 | Yes (GB) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **WeWorld** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **WFP - World Food Programme** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **WHO - World Health Organization** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **World Food Programme (WFP)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **World Meteorological Organization** | 0 | 0 | Yes (CH) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |

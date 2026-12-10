@@ -155,7 +155,7 @@ function parseCardsFromTopicHtml(html) {
       .filter(p => p.text);
 
     const formats = [];
-    const languages = [];
+    const rawLanguages = [];
     let compensation = null;
     let location = null;
     let visaFriendly = false;
@@ -167,9 +167,9 @@ function parseCardsFromTopicHtml(html) {
       if (/mode-remote|engagement-tag|hours-tag|term-tag/.test(c) || /^(Remote|Part-time|Contract|Short-term|Internship|Fellowship|Flexible|Full-time)$/i.test(t)) {
         if (!formats.includes(t)) formats.push(t);
       } else if (/pill-comp/.test(c)) {
-        compensation = t;
+        compensation = t.replace(/[,;:\s]+$/, '').trim() || null;
       } else if (/pill-language/.test(c)) {
-        languages.push(t);
+        rawLanguages.push(t);
       } else if (/visa-friendly-tag/i.test(c) || /visa[- ]friendly|visa sponsor/i.test(t)) {
         visaFriendly = true;
       } else if (/pill-career-changers/i.test(c) || /career changer/i.test(t)) {
@@ -178,6 +178,14 @@ function parseCardsFromTopicHtml(html) {
         location = t;
       }
     }
+
+    const languageRequirement = rawLanguages.length ? rawLanguages.join(' · ') : null;
+    const languages = [...new Set(
+      rawLanguages
+        .flatMap(s => s.split(/\s+(?:or|and)\s+|\s*[+,\/;]\s*/i))
+        .map(s => s.replace(/^\s*(?:fluent|working|native|proficiency|in)\s+/i, '').trim())
+        .filter(Boolean)
+    )];
 
     // Extract deadline / posted meta if present in footer
     const footer = chunk.slice(chunk.indexOf('edition-footer'));
@@ -189,11 +197,12 @@ function parseCardsFromTopicHtml(html) {
       title,
       organization,
       organization_url: orgPath ? `${ORIGIN}${orgPath}` : `${ORIGIN}/explore?q=${encodeURIComponent(organization)}`,
-      category,
+      category: category === '其他' ? 'Other' : category,
       summary,
       location: location || 'See Flyway listing',
       work_formats: formats.length ? formats : ['Remote'],
       languages,
+      language_requirement: languageRequirement,
       compensation,
       visa_friendly: visaFriendly,
       open_to_career_changers: careerChangers,
@@ -324,46 +333,73 @@ async function main() {
     }
   }
 
-  // Count remote jobs per org
+  // Count remote & visa-topic jobs per org
   const remoteCountByOrg = new Map();
   for (const j of remoteJobs) {
     const k = normKey(j.organization);
     remoteCountByOrg.set(k, (remoteCountByOrg.get(k) || 0) + 1);
   }
+  const visaTopicCountByOrg = new Map();
+  for (const j of visaTopicJobs) {
+    const k = normKey(j.organization);
+    visaTopicCountByOrg.set(k, (visaTopicCountByOrg.get(k) || 0) + 1);
+  }
 
   // Load verified visa seed and enrich with live Flyway links & counts
   const visaSeed = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'visa-evidence-seed.json'), 'utf8'));
+  const seedOrgMap = new Map();
+  for (const s of visaSeed.all_visa_friendly_employers) {
+    seedOrgMap.set(normKey(s.organization), s);
+  }
+  const cleanCategoryList = (arr = []) => [...new Set(arr.map(c => (c === '其他' ? 'Other' : String(c || '').trim())).filter(Boolean))];
 
   const verifiedWithEvidence = visaSeed.verified_with_evidence.map(item => {
     const k = normKey(item.organization);
     const live = liveOrgMap.get(k);
-    const flywayOrgUrl = live ? live.url : `${ORIGIN}/explore?q=${encodeURIComponent(item.organization)}`;
+    const seedOrg = seedOrgMap.get(k);
+    const activeRemote = remoteCountByOrg.get(k) || 0;
+    const activeOpen = live?.open_jobs ?? Math.max(visaTopicCountByOrg.get(k) || 0, activeRemote, seedOrg?.open_jobs_seed ?? 0);
+    const currentlyHiring = activeOpen > 0;
+    const flywayOrgUrl = live
+      ? live.url
+      : currentlyHiring
+        ? `${ORIGIN}/explore?q=${encodeURIComponent(item.organization)}`
+        : `${ORIGIN}/topics/visa-friendly`;
     return {
       organization: item.organization,
       countries: item.countries,
       support_types: item.support_types,
       latest_checked_at: item.latest_checked_at,
-      active_open_jobs_on_flyway: live?.open_jobs ?? null,
-      active_remote_jobs_on_flyway: remoteCountByOrg.get(k) || 0,
+      currently_hiring: currentlyHiring,
+      active_open_jobs_on_flyway: activeOpen,
+      active_remote_jobs_on_flyway: activeRemote,
       has_dedicated_flyway_page: Boolean(live),
       flyway_url: flywayOrgUrl,
       evidence: item.evidence,
       source: 'Flyway (https://theflyway.work/topics/visa-friendly)',
     };
-  });
+  }).sort((a, b) => b.active_open_jobs_on_flyway - a.active_open_jobs_on_flyway || a.organization.localeCompare(b.organization));
 
   const allVisaFriendly = visaSeed.all_visa_friendly_employers.map(item => {
     const k = normKey(item.organization);
     const live = liveOrgMap.get(k);
     const evMatch = verifiedWithEvidence.find(v => normKey(v.organization) === k);
+    const activeRemote = remoteCountByOrg.get(k) || item.open_remote_jobs_seed || 0;
+    const activeOpen = live?.open_jobs ?? Math.max(visaTopicCountByOrg.get(k) || 0, activeRemote, item.open_jobs_seed ?? 0);
+    const currentlyHiring = activeOpen > 0;
     return {
       organization: item.organization,
-      active_open_jobs_on_flyway: live?.open_jobs ?? item.open_jobs_seed ?? 0,
-      active_remote_jobs_on_flyway: remoteCountByOrg.get(k) || item.open_remote_jobs_seed || 0,
+      currently_hiring: currentlyHiring,
+      active_open_jobs_on_flyway: activeOpen,
+      active_remote_jobs_on_flyway: activeRemote,
       has_verbatim_evidence_record: Boolean(evMatch),
       countries_with_evidence: evMatch ? evMatch.countries : [],
-      categories: item.categories || [],
-      flyway_url: live ? live.url : `${ORIGIN}/explore?q=${encodeURIComponent(item.organization)}`,
+      categories: cleanCategoryList(item.categories),
+      flyway_url: live
+        ? live.url
+        : currentlyHiring
+          ? `${ORIGIN}/explore?q=${encodeURIComponent(item.organization)}`
+          : `${ORIGIN}/topics/visa-friendly`,
       source: 'Flyway (https://theflyway.work/topics/visa-friendly)',
     };
   }).sort((a, b) => b.active_open_jobs_on_flyway - a.active_open_jobs_on_flyway || a.organization.localeCompare(b.organization));
@@ -404,6 +440,7 @@ async function main() {
     agent_endpoints: {
       index_json: `${REPO_RAW}/data/index.json`,
       remote_jobs_json: `${REPO_RAW}/data/remote-jobs.json`,
+      remote_jobs_by_sector_json: Object.fromEntries(SECTORS.map(s => [s.slug, `${REPO_RAW}/data/remote-jobs/${s.slug}.json`])),
       remote_jobs_csv: `${REPO_RAW}/data/remote-jobs.csv`,
       visa_organizations_json: `${REPO_RAW}/data/visa-organizations.json`,
       visa_organizations_csv: `${REPO_RAW}/data/visa-organizations.csv`,
@@ -438,9 +475,21 @@ async function main() {
     jobs: remoteJobs.map(j => ({ ...j, sector: bucketSector(j.category) })),
   }, null, 2) + '\n');
 
+  for (const s of SECTORS) {
+    const sectorList = jobsBySector[s.slug].map(j => ({ ...j, sector: s.slug }));
+    writeFile(`data/remote-jobs/${s.slug}.json`, JSON.stringify({
+      synced_at_utc: syncedAt,
+      sector: s.slug,
+      title: s.title,
+      source: s.topicUrl,
+      count: sectorList.length,
+      jobs: sectorList,
+    }, null, 2) + '\n');
+  }
+
   writeFile('data/remote-jobs.csv', toCsv(
     remoteJobs.map(j => ({ ...j, sector: bucketSector(j.category) })),
-    ['id', 'title', 'organization', 'sector', 'category', 'location', 'work_formats', 'languages', 'compensation', 'visa_friendly', 'open_to_career_changers', 'deadline', 'flyway_url', 'organization_url'],
+    ['id', 'title', 'organization', 'sector', 'category', 'location', 'work_formats', 'languages', 'language_requirement', 'compensation', 'visa_friendly', 'open_to_career_changers', 'deadline', 'flyway_url', 'organization_url'],
   ));
 
   writeFile('data/visa-organizations.json', JSON.stringify({
@@ -614,7 +663,8 @@ Know an ESG, climate, or social-impact organization with public visa-sponsorship
     const primary = o.evidence[0];
     const extraCount = o.evidence.length > 1 ? ` (+${o.evidence.length - 1} more in JSON)` : '';
     const quoteSnippet = primary.quote.length > 180 ? primary.quote.slice(0, 177) + '...' : primary.quote;
-    return `| **${mdCell(o.organization)}** | ${mdCell(o.countries.join(', '))} | ${mdCell(o.support_types.join('; '))} | "${mdCell(quoteSnippet)}"${extraCount} | ${mdCell(o.latest_checked_at || '2026-11')} | [View on Flyway](${o.flyway_url}) |`;
+    const openDisplay = o.active_open_jobs_on_flyway > 0 ? String(o.active_open_jobs_on_flyway) : '0 (none open today)';
+    return `| **${mdCell(o.organization)}** | ${mdCell(o.countries.join(', '))} | ${mdCell(o.support_types.join('; '))} | "${mdCell(quoteSnippet)}"${extraCount} | ${openDisplay} | ${mdCell(o.latest_checked_at || '2026-11')} | [View on Flyway](${o.flyway_url}) |`;
   }).join('\n');
 
   const verifiedEvidenceMd = `# Verified Visa-Sponsoring ESG & Impact Organizations (With Evidence)
@@ -622,10 +672,10 @@ Know an ESG, climate, or social-impact organization with public visa-sponsorship
 > Last synced: **${today}** (UTC) · **${verifiedWithEvidence.length}** organizations · **${totalQuotes}** verbatim evidence quotes  
 > Browse live visa-friendly openings: **[theflyway.work/topics/visa-friendly](${ORIGIN}/topics/visa-friendly)**
 
-For all ${totalQuotes} full quotes and source URLs (including multiple countries per organization), query [\`data/visa-organizations.json\`](../data/visa-organizations.json).
+Sorted with organizations actively hiring on Flyway first. For all ${totalQuotes} full quotes and source URLs (including multiple countries per organization), query [\`data/visa-organizations.json\`](../data/visa-organizations.json).
 
-| Organization | Countries | Support Type | Verbatim Evidence Quote | Checked | Flyway Jobs |
-| --- | --- | --- | --- | --- | --- |
+| Organization | Countries | Support Type | Verbatim Evidence Quote | Open Jobs | Checked | Flyway |
+| --- | --- | --- | --- | ---: | --- | --- |
 ${evidenceRowsMd}
 `;
   writeFile('visa-sponsoring-organizations/verified-with-evidence.md', verifiedEvidenceMd);
@@ -664,7 +714,7 @@ ${allVisaFriendly.map(o => `| **${mdCell(o.organization)}** | ${o.active_open_jo
 [![Languages](https://img.shields.io/badge/Working_Languages-${llms.languages.length}-48627f?style=flat-square)](./topics/regions-languages-and-guides.md)
 [![License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-555555?style=flat-square)](./LICENSE)
 
-[Explore Live Jobs on Flyway](${ORIGIN}/explore) · [Visa-Friendly Jobs](${ORIGIN}/topics/visa-friendly) · [Open to Career Changers](${ORIGIN}/topics/entry-level) · [Use with AI Agents](#search-this-directory-with-an-ai-agent) · [Structured JSON/CSV](./data/README.md)
+[Explore Live Jobs on Flyway](${ORIGIN}/explore) · [Visa-Friendly Jobs](${ORIGIN}/topics/visa-friendly) · [Open to Career Changers](${ORIGIN}/explore?career_changers=yes) · [Use with AI Agents](#search-this-directory-with-an-ai-agent) · [Structured JSON/CSV](./data/README.md)
 
 </div>
 
@@ -690,7 +740,7 @@ This repository is automatically synced **every day** from [**Flyway**](${ORIGIN
 ### Direct Raw Data URLs for Agents
 
 - **Master index & live counts:** \`${REPO_RAW}/data/index.json\`
-- **All open remote jobs (JSON):** \`${REPO_RAW}/data/remote-jobs.json\`
+- **All open remote jobs (JSON):** \`${REPO_RAW}/data/remote-jobs.json\` (lightweight per-sector JSONs in \`data/remote-jobs/\` for web chat agents)
 - **Verified visa-sponsoring organizations & quotes (JSON):** \`${REPO_RAW}/data/visa-organizations.json\`
 - **All Flyway topic & language hubs (JSON):** \`${REPO_RAW}/data/topics.json\`
 - **Flyway live LLM directory:** \`${ORIGIN}/llms-full.txt\`
@@ -757,4 +807,3 @@ main().catch(err => {
   console.error('[sync] Failed:', err);
   process.exit(1);
 });
-                                              

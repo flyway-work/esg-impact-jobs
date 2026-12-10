@@ -3,7 +3,7 @@
   "website": "https://theflyway.work",
   "repository": "https://github.com/flyway-work/esg-impact-jobs",
   "license": "CC-BY-4.0 (attribution to Flyway https://theflyway.work)",
-  "synced_at_utc": "2026-12-10T10:36:38Z",
+  "synced_at_utc": "2026-12-10T10:44:03Z",
   "snapshot_date": "2026-12-10",
   "summary": {
     "active_remote_jobs": 697,
@@ -21,6 +21,13 @@
   "agent_endpoints": {
     "index_json": "https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/index.json",
     "remote_jobs_json": "https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/remote-jobs.json",
+    "remote_jobs_by_sector_json": {
+      "climate-and-energy": "https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/remote-jobs/climate-and-energy.json",
+      "esg-sustainability-and-finance": "https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/remote-jobs/esg-sustainability-and-finance.json",
+      "international-development-and-impact": "https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/remote-jobs/international-development-and-impact.json",
+      "policy-research-and-comms": "https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/remote-jobs/policy-research-and-comms.json",
+      "other-impact-roles": "https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/remote-jobs/other-impact-roles.json"
+    },
     "remote_jobs_csv": "https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/remote-jobs.csv",
     "visa_organizations_json": "https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/visa-organizations.json",
     "visa_organizations_csv": "https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/visa-organizations.csv",

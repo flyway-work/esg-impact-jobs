@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-10T10:36:38Z",
+  "synced_at_utc": "2026-12-10T10:44:03Z",
   "source": "https://theflyway.work/topics/remote",
   "count": 697,
   "jobs": [
@@ -17,6 +17,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 104,170/year · USD 21,393/year",
       "visa_friendly": true,
       "open_to_career_changers": true,
@@ -39,6 +40,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 99,940 · GBP 66,150 · USD 65,000",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -61,6 +63,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -83,6 +86,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 81,000 · GBP 52,920 · USD 46,930",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -105,6 +109,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 114,660 · GBP 77,600 · USD 83,820",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -127,6 +132,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 46,930 · USD 38,560 · GBP 52,920 · USD 81,000",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -149,6 +155,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 32,760",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -171,6 +178,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 99,440/year · USD 21,393/year",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -194,6 +202,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 75,000–100,000/year · USD 90,000–120,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -217,6 +226,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 75,000–100,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -239,6 +249,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -262,6 +273,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -285,6 +297,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -308,6 +321,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -331,7 +345,8 @@
       "languages": [
         "English"
       ],
-      "compensation": "USD 62,000–72,000,",
+      "language_requirement": "English",
+      "compensation": "USD 62,000–72,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
@@ -354,6 +369,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "EUR 28,000–36,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -377,6 +393,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 75,000–100,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -400,6 +417,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 75,000–100,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -423,6 +441,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 75,000–100,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -446,6 +465,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 75,000–100,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -469,6 +489,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 75,000–100,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -492,6 +513,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 75,000–100,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -514,6 +536,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "GBP 77,600",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -537,6 +560,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -560,6 +584,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "EUR 20,000",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -583,6 +608,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -606,6 +632,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -628,6 +655,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -650,6 +678,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -673,6 +702,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -697,6 +727,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 85,000–120,000",
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -719,6 +750,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 130,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -739,8 +771,10 @@
         "Remote"
       ],
       "languages": [
-        "English or Spanish"
+        "English",
+        "Spanish"
       ],
+      "language_requirement": "English or Spanish",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -764,6 +798,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 75,000–100,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -787,6 +822,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -810,6 +846,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -831,8 +868,10 @@
         "Full-time"
       ],
       "languages": [
-        "English + Spanish"
+        "English",
+        "Spanish"
       ],
+      "language_requirement": "English + Spanish",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -856,6 +895,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -879,6 +919,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -902,6 +943,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -926,6 +968,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -949,6 +992,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 98,500–123,100/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -972,6 +1016,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -994,6 +1039,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 65,000–80,000/year",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -1014,8 +1060,11 @@
         "Remote"
       ],
       "languages": [
-        "English or French or Portuguese"
+        "English",
+        "French",
+        "Portuguese"
       ],
+      "language_requirement": "English or French or Portuguese",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1036,8 +1085,11 @@
         "Remote"
       ],
       "languages": [
-        "English or French or Portuguese"
+        "English",
+        "French",
+        "Portuguese"
       ],
+      "language_requirement": "English or French or Portuguese",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1059,8 +1111,10 @@
         "Full-time"
       ],
       "languages": [
-        "English + German"
+        "English",
+        "German"
       ],
+      "language_requirement": "English + German",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1085,6 +1139,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1109,6 +1164,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1130,8 +1186,10 @@
         "Full-time"
       ],
       "languages": [
-        "English + Mandarin Chinese"
+        "English",
+        "Mandarin Chinese"
       ],
+      "language_requirement": "English + Mandarin Chinese",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1155,6 +1213,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 98,000–120,000/year",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -1178,6 +1237,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 95,000–100,000/year",
       "visa_friendly": true,
       "open_to_career_changers": true,
@@ -1201,6 +1261,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 71,000–88,700/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1224,6 +1285,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1247,6 +1309,7 @@
       "languages": [
         "Spanish"
       ],
+      "language_requirement": "Spanish",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1268,6 +1331,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1289,6 +1353,7 @@
         "Contract"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1310,7 +1375,8 @@
         "Contract"
       ],
       "languages": [],
-      "compensation": "EUR 7,000–9,000,",
+      "language_requirement": null,
+      "compensation": "EUR 7,000–9,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
@@ -1332,6 +1398,7 @@
         "Contract"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1354,6 +1421,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 80,000–85,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1377,6 +1445,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1400,6 +1469,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1423,6 +1493,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1445,6 +1516,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 30–35/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1468,6 +1540,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 3,900/month",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1491,6 +1564,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 60,000–70,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1514,6 +1588,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1537,6 +1612,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1559,6 +1635,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 130,000–150,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1581,6 +1658,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -1603,6 +1681,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 204,300–266,725 · USD 183,870–240,053 · USD 169,569–221,382",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -1627,6 +1706,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -1650,6 +1730,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -1672,6 +1753,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -1693,6 +1775,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1714,6 +1797,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1736,6 +1820,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1758,6 +1843,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 28.12–34.33/hour",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -1778,6 +1864,7 @@
         "Remote"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": "USD 52.79–68.73/hour",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -1798,8 +1885,11 @@
         "Remote"
       ],
       "languages": [
-        "English or French or German"
+        "English",
+        "French",
+        "German"
       ],
+      "language_requirement": "English or French or German",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -1822,6 +1912,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -1845,6 +1936,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -1868,6 +1960,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -1891,6 +1984,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -1915,6 +2009,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -1938,6 +2033,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -1959,6 +2055,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -1982,6 +2079,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2005,6 +2103,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2028,6 +2127,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2051,6 +2151,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2074,6 +2175,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2098,6 +2200,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2121,6 +2224,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2145,6 +2249,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2168,6 +2273,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2190,8 +2296,10 @@
         "Open-ended"
       ],
       "languages": [
-        "English + German"
+        "English",
+        "German"
       ],
+      "language_requirement": "English + German",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2215,6 +2323,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 28–35/hour",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2237,6 +2346,7 @@
       "languages": [
         "French"
       ],
+      "language_requirement": "French",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2260,6 +2370,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2284,6 +2395,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2308,6 +2420,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2328,8 +2441,10 @@
         "Remote"
       ],
       "languages": [
-        "English + Hindi"
+        "English",
+        "Hindi"
       ],
+      "language_requirement": "English + Hindi",
       "compensation": "INR 8,00,000–12,00,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2352,6 +2467,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2373,8 +2489,10 @@
         "Full-time"
       ],
       "languages": [
-        "English + Japanese"
+        "English",
+        "Japanese"
       ],
+      "language_requirement": "English + Japanese",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2397,6 +2515,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2420,6 +2539,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2443,6 +2563,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2466,6 +2587,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2489,6 +2611,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2511,6 +2634,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2534,6 +2658,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2556,6 +2681,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -2578,6 +2704,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2601,6 +2728,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2623,6 +2751,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2645,6 +2774,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2667,6 +2797,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2689,6 +2820,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2711,6 +2843,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2734,6 +2867,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2757,6 +2891,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2779,6 +2914,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2802,6 +2938,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 40,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2824,6 +2961,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2847,6 +2985,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2870,6 +3009,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2893,6 +3033,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2916,6 +3057,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2940,6 +3082,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2963,6 +3106,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 80,000–150,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -2986,6 +3130,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3009,6 +3154,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3031,6 +3177,7 @@
       "languages": [
         "Estonian"
       ],
+      "language_requirement": "Estonian",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3054,6 +3201,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 130,720–150,800",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3075,8 +3223,10 @@
         "Full-time"
       ],
       "languages": [
-        "English + German"
+        "English",
+        "German"
       ],
+      "language_requirement": "English + German",
       "compensation": "EUR 55,000–65,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3098,8 +3248,10 @@
         "Part-time"
       ],
       "languages": [
-        "English + German"
+        "English",
+        "German"
       ],
+      "language_requirement": "English + German",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3123,6 +3275,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3147,6 +3300,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 72,812–91,602/year",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -3171,6 +3325,7 @@
       "languages": [
         "French"
       ],
+      "language_requirement": "French",
       "compensation": "EUR 2,808/month",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3194,6 +3349,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3217,6 +3373,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3240,6 +3397,7 @@
       "languages": [
         "French"
       ],
+      "language_requirement": "French",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -3261,6 +3419,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": true,
@@ -3282,8 +3441,10 @@
         "Full-time"
       ],
       "languages": [
-        "English or French"
+        "English",
+        "French"
       ],
+      "language_requirement": "English or French",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -3305,8 +3466,10 @@
         "Full-time"
       ],
       "languages": [
-        "English + Indonesian"
+        "English",
+        "Indonesian"
       ],
+      "language_requirement": "English + Indonesian",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -3329,8 +3492,10 @@
         "Contract"
       ],
       "languages": [
-        "English + Korean"
+        "English",
+        "Korean"
       ],
+      "language_requirement": "English + Korean",
       "compensation": "KRW 90,000,000–143,000,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3354,6 +3519,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": true,
@@ -3377,6 +3543,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3400,6 +3567,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3424,6 +3592,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -3447,6 +3616,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3470,6 +3640,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3493,6 +3664,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3516,6 +3688,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3538,8 +3711,10 @@
         "Independent consultant"
       ],
       "languages": [
-        "English + Chinese"
+        "English",
+        "Chinese"
       ],
+      "language_requirement": "English + Chinese",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3563,6 +3738,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -3586,6 +3762,7 @@
       "languages": [
         "Danish"
       ],
+      "language_requirement": "Danish",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3609,6 +3786,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 150,000–200,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3632,6 +3810,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3655,6 +3834,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3678,6 +3858,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -3701,6 +3882,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -3724,6 +3906,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -3747,6 +3930,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -3769,6 +3953,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -3792,6 +3977,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3815,6 +4001,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3838,6 +4025,7 @@
       "languages": [
         "French"
       ],
+      "language_requirement": "French",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3859,6 +4047,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3880,6 +4069,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3901,6 +4091,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3922,6 +4113,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3943,6 +4135,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3964,6 +4157,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -3987,6 +4181,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4008,6 +4203,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4031,6 +4227,7 @@
       "languages": [
         "French"
       ],
+      "language_requirement": "French",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4052,6 +4249,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4073,6 +4271,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4094,6 +4293,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4115,6 +4315,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4136,6 +4337,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4157,6 +4359,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4178,6 +4381,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4201,6 +4405,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4223,6 +4428,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -4246,6 +4452,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 50/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4268,6 +4475,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4291,6 +4499,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -4312,6 +4521,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4335,6 +4545,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4358,6 +4569,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4381,6 +4593,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4404,6 +4617,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4427,6 +4641,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4450,6 +4665,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4473,6 +4689,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4496,6 +4713,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4519,6 +4737,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4541,6 +4760,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 120,000–150,000/year · USD 130,000–160,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4563,6 +4783,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 86,000–105,000/year · USD 103,000–125,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4585,6 +4806,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 120,000–150,000/year · USD 130,000–160,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4607,6 +4829,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 62,500–72,500",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4630,6 +4853,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 175,000–185,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4651,8 +4875,10 @@
         "Part-time"
       ],
       "languages": [
-        "English + Spanish"
+        "English",
+        "Spanish"
       ],
+      "language_requirement": "English + Spanish",
       "compensation": "USD 20,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4674,6 +4900,7 @@
         "Part-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4694,6 +4921,7 @@
         "Remote"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -4716,6 +4944,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -4738,6 +4967,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -4758,6 +4988,7 @@
         "Remote"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -4778,6 +5009,7 @@
         "Remote"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -4801,6 +5033,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -4823,6 +5056,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -4845,6 +5079,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -4867,6 +5102,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "Unpaid",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -4887,6 +5123,7 @@
         "Remote"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -4909,6 +5146,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -4931,6 +5169,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -4951,6 +5190,7 @@
         "Remote"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -4973,6 +5213,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -4995,6 +5236,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -5018,6 +5260,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -5041,6 +5284,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -5063,6 +5307,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 130,000–140,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5084,6 +5329,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5104,6 +5350,7 @@
         "Remote"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -5127,6 +5374,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "EUR 90,661–108,793/year",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -5150,6 +5398,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 184,000–220,000/year",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -5173,6 +5422,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 235,401–294,252/year",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -5196,6 +5446,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "EUR 173,263–238,237/year · GBP 123,779–163,973/year",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -5217,6 +5468,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": "USD 104,000–139,000/year",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -5240,6 +5492,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -5263,6 +5516,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": true,
@@ -5286,6 +5540,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -5308,6 +5563,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5330,6 +5586,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5353,6 +5610,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 135,000–155,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5374,6 +5632,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5397,6 +5656,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5420,6 +5680,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5441,8 +5702,10 @@
         "Employee"
       ],
       "languages": [
-        "English + Portuguese"
+        "English",
+        "Portuguese"
       ],
+      "language_requirement": "English + Portuguese",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5466,6 +5729,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5487,8 +5751,10 @@
         "Contract"
       ],
       "languages": [
-        "English + Chinese"
+        "English",
+        "Chinese"
       ],
+      "language_requirement": "English + Chinese",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5510,8 +5776,10 @@
         "Part-time"
       ],
       "languages": [
-        "English + French"
+        "English",
+        "French"
       ],
+      "language_requirement": "English + French",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5535,6 +5803,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5558,6 +5827,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "EUR 4,009.33–5,883.36/month",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -5581,6 +5851,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "GBP 400/day",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5605,6 +5876,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 18.40/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5627,6 +5899,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 120,000–140,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5647,6 +5920,7 @@
         "Remote"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": "USD 120,000–140,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5670,8 +5944,10 @@
         "Open-ended"
       ],
       "languages": [
-        "English + Swahili"
+        "English",
+        "Swahili"
       ],
+      "language_requirement": "English + Swahili",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5695,6 +5971,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5717,6 +5994,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 200,000–240,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5740,6 +6018,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 142,600–164,000/year",
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -5762,6 +6041,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5784,6 +6064,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5809,6 +6090,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -5833,6 +6115,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5856,6 +6139,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5879,6 +6163,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5902,6 +6187,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5925,6 +6211,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5948,6 +6235,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5971,6 +6259,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -5994,6 +6283,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6017,6 +6307,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6040,6 +6331,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6063,6 +6355,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6086,6 +6379,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6109,8 +6403,10 @@
         "Short-term"
       ],
       "languages": [
-        "English + Indonesian"
+        "English",
+        "Indonesian"
       ],
+      "language_requirement": "English + Indonesian",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6134,6 +6430,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6156,6 +6453,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 138,000–161,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6180,6 +6478,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6202,6 +6501,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6225,6 +6525,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6247,6 +6548,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6271,6 +6573,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6295,6 +6598,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6319,6 +6623,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6343,6 +6648,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6366,6 +6672,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 75,000–112,000/year",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -6389,6 +6696,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "Unpaid",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6412,6 +6720,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6434,6 +6743,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 93,500–106,700/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6457,6 +6767,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6479,6 +6790,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 159,000–195,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6501,6 +6813,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 133,000–163,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6522,6 +6835,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": "USD 58,416–100,167/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6543,6 +6857,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -6564,6 +6879,7 @@
         "Contract"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6587,6 +6903,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6608,6 +6925,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": "USD 85,500–92,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6629,6 +6947,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": "USD 85,500–92,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6652,6 +6971,7 @@
       "languages": [
         "Spanish"
       ],
+      "language_requirement": "Spanish",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6675,6 +6995,7 @@
       "languages": [
         "Indonesian"
       ],
+      "language_requirement": "Indonesian",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6697,6 +7018,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 170,000–205,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6719,6 +7041,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6744,6 +7067,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 113,000–117,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6767,6 +7091,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 90,000–115,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6790,6 +7115,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6812,6 +7138,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 110,000–135,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6834,6 +7161,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 85,000–115,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6856,6 +7184,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 130,000–170,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6878,6 +7207,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6902,6 +7232,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -6923,8 +7254,10 @@
         "Internship"
       ],
       "languages": [
-        "English + Japanese"
+        "English",
+        "Japanese"
       ],
+      "language_requirement": "English + Japanese",
       "compensation": "JPY 15,000/month · JPY 2,000/day",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6947,6 +7280,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 80,000–105,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6971,6 +7305,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 75,000–95,000 · USD 95,000–140,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -6994,6 +7329,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "EUR 3,638.59–4,054.43",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7016,8 +7352,10 @@
         "Independent consultant"
       ],
       "languages": [
-        "English + Korean"
+        "English",
+        "Korean"
       ],
+      "language_requirement": "English + Korean",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -7041,6 +7379,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 29.55–32.64/hour",
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -7063,6 +7402,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 160,000–180,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7086,6 +7426,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7109,6 +7450,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7132,6 +7474,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7157,6 +7500,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 90,000–105,000/year · EUR 55,000–65,000/year · GBP 55,000–65,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7182,6 +7526,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 90,000–105,000/year · EUR 55,000–65,000/year · GBP 55,000–65,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7205,8 +7550,10 @@
         "Open-ended"
       ],
       "languages": [
-        "English or German"
+        "English",
+        "German"
       ],
+      "language_requirement": "English or German",
       "compensation": "EUR 35,000–40,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7230,6 +7577,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7251,8 +7599,10 @@
         "Internship"
       ],
       "languages": [
-        "English or Japanese"
+        "English",
+        "Japanese"
       ],
+      "language_requirement": "English or Japanese",
       "compensation": "JPY 1,500+/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7277,6 +7627,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7300,6 +7651,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "KES 200,000/month",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7324,6 +7676,7 @@
       "languages": [
         "German"
       ],
+      "language_requirement": "German",
       "compensation": "EUR 65–75/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7347,6 +7700,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7368,8 +7722,10 @@
         "Part-time"
       ],
       "languages": [
-        "English + Vietnamese"
+        "English",
+        "Vietnamese"
       ],
+      "language_requirement": "English + Vietnamese",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7393,6 +7749,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7416,6 +7773,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7439,6 +7797,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 48,900–52,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7461,6 +7820,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7484,6 +7844,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 77,100–86,799/year",
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -7507,6 +7868,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 100,000–120,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7530,6 +7892,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 52,000–68,100/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7552,6 +7915,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7574,8 +7938,10 @@
         "Internship"
       ],
       "languages": [
-        "English or French"
+        "English",
+        "French"
       ],
+      "language_requirement": "English or French",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7599,6 +7965,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7623,6 +7990,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 62,000–67,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7646,6 +8014,7 @@
       "languages": [
         "French"
       ],
+      "language_requirement": "French",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7668,6 +8037,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7692,6 +8062,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7714,6 +8085,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7736,6 +8108,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7759,6 +8132,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7782,6 +8156,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7805,6 +8180,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7828,6 +8204,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7851,6 +8228,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7872,8 +8250,10 @@
         "Full-time"
       ],
       "languages": [
-        "English + Chinese"
+        "English",
+        "Chinese"
       ],
+      "language_requirement": "English + Chinese",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -7897,6 +8277,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7919,6 +8300,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7942,6 +8324,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7963,8 +8346,10 @@
         "Full-time"
       ],
       "languages": [
-        "English + French"
+        "English",
+        "French"
       ],
+      "language_requirement": "English + French",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -7988,6 +8373,7 @@
       "languages": [
         "Spanish"
       ],
+      "language_requirement": "Spanish",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8011,6 +8397,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8034,6 +8421,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8058,6 +8446,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "Unpaid",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8078,6 +8467,7 @@
         "Remote"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": "Unpaid",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8102,6 +8492,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8126,6 +8517,7 @@
       "languages": [
         "French"
       ],
+      "language_requirement": "French",
       "compensation": "EUR 10,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8149,6 +8541,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8172,6 +8565,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8195,6 +8589,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8218,6 +8613,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8241,6 +8637,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8264,6 +8661,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8287,6 +8685,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 200,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8310,6 +8709,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 200,000–260,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8333,6 +8733,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 200,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8356,6 +8757,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8377,8 +8779,10 @@
         "Part-time"
       ],
       "languages": [
-        "English + French"
+        "English",
+        "French"
       ],
+      "language_requirement": "English + French",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8402,6 +8806,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 188,500–205,400",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8425,6 +8830,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 180,000–200,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8448,6 +8854,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 188,500–205,400",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8469,6 +8876,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": "USD 78,970–88,261/year · SGD 102,000–114,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8492,6 +8900,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 135,200–169,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8515,6 +8924,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8538,6 +8948,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "EUR 77 · EUR 110",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8561,6 +8972,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8584,6 +8996,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "EUR 40,000–55,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8607,6 +9020,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 110,000–156,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8629,6 +9043,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 71,000–92,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8651,6 +9066,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8676,6 +9092,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 800/month",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8699,6 +9116,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 170,000–185,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8720,8 +9138,10 @@
         "Full-time"
       ],
       "languages": [
-        "English + French"
+        "English",
+        "French"
       ],
+      "language_requirement": "English + French",
       "compensation": "USD 108,500–115,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8744,6 +9164,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 121,000–138,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8766,8 +9187,11 @@
         "Short-term"
       ],
       "languages": [
-        "English or French or Spanish"
+        "English",
+        "French",
+        "Spanish"
       ],
+      "language_requirement": "English or French or Spanish",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8790,6 +9214,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 150,000–175,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8813,6 +9238,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8836,6 +9262,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8859,6 +9286,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8881,6 +9309,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8904,6 +9333,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8928,6 +9358,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8951,6 +9382,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -8974,6 +9406,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -8997,6 +9430,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9020,6 +9454,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9044,6 +9479,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9067,6 +9503,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9090,6 +9527,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9113,6 +9551,7 @@
       "languages": [
         "German"
       ],
+      "language_requirement": "German",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9137,6 +9576,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -9160,6 +9600,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9183,6 +9624,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9204,8 +9646,13 @@
         "Independent consultant"
       ],
       "languages": [
-        "English + French + German + Portuguese + Spanish"
+        "English",
+        "French",
+        "German",
+        "Portuguese",
+        "Spanish"
       ],
+      "language_requirement": "English + French + German + Portuguese + Spanish",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9229,6 +9676,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9252,6 +9700,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9275,6 +9724,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9296,8 +9746,10 @@
         "Independent consultant"
       ],
       "languages": [
-        "English + Spanish"
+        "English",
+        "Spanish"
       ],
+      "language_requirement": "English + Spanish",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9321,6 +9773,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9344,6 +9797,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9366,6 +9820,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -9388,6 +9843,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -9411,6 +9867,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9432,8 +9889,10 @@
         "Full-time"
       ],
       "languages": [
-        "English + German"
+        "English",
+        "German"
       ],
+      "language_requirement": "English + German",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9457,6 +9916,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -9480,6 +9940,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9501,8 +9962,10 @@
         "Part-time"
       ],
       "languages": [
-        "English + Spanish"
+        "English",
+        "Spanish"
       ],
+      "language_requirement": "English + Spanish",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9526,6 +9989,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9548,8 +10012,11 @@
         "Contract"
       ],
       "languages": [
-        "English + Portuguese + Spanish"
+        "English",
+        "Portuguese",
+        "Spanish"
       ],
+      "language_requirement": "English + Portuguese + Spanish",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9572,6 +10039,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9595,6 +10063,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 98,125–111,875/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9618,6 +10087,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 135,000–159,063/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9642,6 +10112,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 12,250/month",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9665,6 +10136,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "GBP 40,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9688,6 +10160,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 150,000–175,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9710,6 +10183,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 132,700–178,600",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9733,6 +10207,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 55–65/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9755,6 +10230,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 100,000–156,750",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9777,6 +10253,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 133,000–168,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9799,6 +10276,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 133,000–163,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9823,6 +10301,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9845,6 +10324,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9867,6 +10347,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 130,000–170,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9888,8 +10369,10 @@
         "Full-time"
       ],
       "languages": [
-        "English or Portuguese"
+        "English",
+        "Portuguese"
       ],
+      "language_requirement": "English or Portuguese",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9913,6 +10396,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 127,000–191,000/year",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -9935,6 +10419,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 200,000–220,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9957,6 +10442,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 115,000–130,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -9980,6 +10466,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "AUD 46.70/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10003,6 +10490,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 73,800–82,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10026,6 +10514,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -10048,6 +10537,7 @@
       "languages": [
         "Japanese"
       ],
+      "language_requirement": "Japanese",
       "compensation": "JPY 20,000/month",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10069,8 +10559,10 @@
         "Part-time"
       ],
       "languages": [
-        "English or French"
+        "English",
+        "French"
       ],
+      "language_requirement": "English or French",
       "compensation": "Unpaid",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10095,6 +10587,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 26.49–30.57/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10119,6 +10612,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 54,500–60,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10144,6 +10638,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 55,700–87,100/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10167,6 +10662,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 105,000–138,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10187,8 +10683,11 @@
         "Remote"
       ],
       "languages": [
-        "English + Portuguese + Spanish"
+        "English",
+        "Portuguese",
+        "Spanish"
       ],
+      "language_requirement": "English + Portuguese + Spanish",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -10212,6 +10711,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 128,000–148,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10235,6 +10735,7 @@
       "languages": [
         "French"
       ],
+      "language_requirement": "French",
       "compensation": "USD 74,000–80,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10256,8 +10757,11 @@
         "Full-time"
       ],
       "languages": [
-        "English or Portuguese or Spanish"
+        "English",
+        "Portuguese",
+        "Spanish"
       ],
+      "language_requirement": "English or Portuguese or Spanish",
       "compensation": "USD 40,000–50,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10281,6 +10785,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 55,000–70,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10304,6 +10809,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 55,000–70,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10327,6 +10833,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 50,000–80,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10350,6 +10857,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 78,000–88,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10373,6 +10881,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 17.13/hour · USD 20.25/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10395,6 +10904,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10418,6 +10928,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 17.13/hour · USD 20.25/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10441,6 +10952,7 @@
       "languages": [
         "French"
       ],
+      "language_requirement": "French",
       "compensation": "Unpaid",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10464,6 +10976,7 @@
       "languages": [
         "French"
       ],
+      "language_requirement": "French",
       "compensation": "Unpaid",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10486,6 +10999,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10509,6 +11023,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 95,000–125,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10532,6 +11047,7 @@
       "languages": [
         "Japanese"
       ],
+      "language_requirement": "Japanese",
       "compensation": "JPY 350,000–480,000/month",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10555,6 +11071,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 65,000–68,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10578,6 +11095,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10601,6 +11119,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10624,6 +11143,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "GBP 16/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10647,6 +11167,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10671,6 +11192,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10695,6 +11217,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10719,6 +11242,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 36–39/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10743,6 +11267,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10764,6 +11289,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10787,6 +11313,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 126,000–154,000/year",
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -10810,6 +11337,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 80,000–88,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10832,6 +11360,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10856,6 +11385,7 @@
       "languages": [
         "French"
       ],
+      "language_requirement": "French",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10879,6 +11409,7 @@
       "languages": [
         "Japanese"
       ],
+      "language_requirement": "Japanese",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10902,6 +11433,7 @@
       "languages": [
         "Japanese"
       ],
+      "language_requirement": "Japanese",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10926,6 +11458,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10949,6 +11482,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 26.44–40.87/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10972,6 +11506,7 @@
       "languages": [
         "Czech"
       ],
+      "language_requirement": "Czech",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -10995,6 +11530,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11018,6 +11554,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11039,8 +11576,11 @@
         "Full-time"
       ],
       "languages": [
-        "English or Tamil or Telugu"
+        "English",
+        "Tamil",
+        "Telugu"
       ],
+      "language_requirement": "English or Tamil or Telugu",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -11063,6 +11603,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 70,000–85,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11086,6 +11627,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 79,000–92,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11108,6 +11650,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 79,000–92,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11130,6 +11673,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 105,000–130,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11153,6 +11697,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 90,000–110,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11176,6 +11721,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 150,000–180,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11199,6 +11745,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 85,000–100,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11220,8 +11767,10 @@
         "Full-time"
       ],
       "languages": [
-        "English + Korean"
+        "English",
+        "Korean"
       ],
+      "language_requirement": "English + Korean",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11243,8 +11792,10 @@
         "Full-time"
       ],
       "languages": [
-        "English + Indonesian"
+        "English",
+        "Indonesian"
       ],
+      "language_requirement": "English + Indonesian",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11266,8 +11817,10 @@
         "Full-time"
       ],
       "languages": [
-        "English + Tagalog"
+        "English",
+        "Tagalog"
       ],
+      "language_requirement": "English + Tagalog",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -11291,6 +11844,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11314,6 +11868,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -11337,6 +11892,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -11361,6 +11917,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11384,6 +11941,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -11407,6 +11965,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -11430,6 +11989,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11453,6 +12013,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11476,6 +12037,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11499,6 +12061,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11522,6 +12085,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11544,6 +12108,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -11567,6 +12132,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -11589,6 +12155,7 @@
         "Open-ended"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": "PLN 155,300–207,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11612,6 +12179,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -11635,6 +12203,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -11658,6 +12227,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -11681,6 +12251,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -11704,6 +12275,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11727,6 +12299,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -11750,6 +12323,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -11773,6 +12347,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -11793,6 +12368,7 @@
         "Remote"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11813,6 +12389,7 @@
         "Remote"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11836,6 +12413,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11858,6 +12436,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -11880,6 +12459,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -11902,6 +12482,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -11924,6 +12505,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -11947,6 +12529,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 225,000–250,000 · USD 450,000–500,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11970,6 +12553,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 180,000–200,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -11993,6 +12577,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 157,000–192,000 · USD 314,000–384,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12016,6 +12601,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 175,000–220,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12039,6 +12625,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 157,000–192,000 · USD 314,000–384,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12062,6 +12649,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 113,000–116,000",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12085,6 +12673,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 90,000–130,008/year",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12108,6 +12697,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 152,000–241,500",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12131,6 +12721,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 142,800–274,800/year · USD 188,000–304,200/year",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12154,6 +12745,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12178,6 +12770,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12202,6 +12795,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "AUD 120,000–135,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12225,6 +12819,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12248,6 +12843,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12271,6 +12867,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12294,6 +12891,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12317,6 +12915,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12340,6 +12939,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12363,6 +12963,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12386,6 +12987,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12409,6 +13011,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12432,6 +13035,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12454,6 +13058,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 145,000–170,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12477,6 +13082,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 94,000–114,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12500,6 +13106,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 55–60/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12522,6 +13129,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12545,6 +13153,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12568,6 +13177,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12590,8 +13200,10 @@
         "Contract"
       ],
       "languages": [
-        "English + Portuguese"
+        "English",
+        "Portuguese"
       ],
+      "language_requirement": "English + Portuguese",
       "compensation": "BRL 224,712.36/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12615,6 +13227,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 75,000–100,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12638,6 +13251,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 115,000–150,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12660,6 +13274,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12683,6 +13298,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12706,6 +13322,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12729,6 +13346,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12752,6 +13370,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 68,000–72,000",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12776,6 +13395,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12796,8 +13416,10 @@
         "Remote"
       ],
       "languages": [
-        "English + Japanese"
+        "English",
+        "Japanese"
       ],
+      "language_requirement": "English + Japanese",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12820,6 +13442,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12843,6 +13466,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 100,000–135,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12866,6 +13490,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -12889,6 +13514,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12911,8 +13537,11 @@
         "Employee"
       ],
       "languages": [
-        "English or Japanese or Korean"
+        "English",
+        "Japanese",
+        "Korean"
       ],
+      "language_requirement": "English or Japanese or Korean",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12936,6 +13565,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12959,6 +13589,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -12982,6 +13613,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 130,000–190,000/year",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13005,6 +13637,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 130,000–160,000/year",
       "visa_friendly": true,
       "open_to_career_changers": true,
@@ -13029,6 +13662,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -13049,8 +13683,13 @@
         "Remote"
       ],
       "languages": [
-        "English or French or Indonesian or Portuguese or Spanish"
+        "English",
+        "French",
+        "Indonesian",
+        "Portuguese",
+        "Spanish"
       ],
+      "language_requirement": "English or French or Indonesian or Portuguese or Spanish",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -13075,6 +13714,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -13098,6 +13738,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13121,6 +13762,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13144,6 +13786,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13168,6 +13811,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13190,8 +13834,10 @@
         "Employee"
       ],
       "languages": [
-        "English + French"
+        "English",
+        "French"
       ],
+      "language_requirement": "English + French",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13216,6 +13862,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13239,6 +13886,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13262,6 +13910,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13285,6 +13934,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13308,6 +13958,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13331,6 +13982,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13354,6 +14006,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13377,6 +14030,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13400,6 +14054,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13422,6 +14077,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -13444,8 +14100,10 @@
         "Contract"
       ],
       "languages": [
-        "English + Spanish"
+        "English",
+        "Spanish"
       ],
+      "language_requirement": "English + Spanish",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -13469,6 +14127,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 119,800–234,700/year",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13492,6 +14151,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 130,900–251,900/year · USD 155,800–277,200/year",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13515,6 +14175,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 119,800–234,700/year",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13538,6 +14199,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13560,6 +14222,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13583,6 +14246,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13605,6 +14269,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13625,6 +14290,7 @@
         "Remote"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13647,6 +14313,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13669,6 +14336,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13691,6 +14359,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13711,6 +14380,7 @@
         "Remote"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -13732,6 +14402,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -13752,6 +14423,7 @@
         "Remote"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -13774,6 +14446,7 @@
         "Internship"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -13795,6 +14468,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -13817,6 +14491,7 @@
         "Internship"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -13837,6 +14512,7 @@
         "Remote"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -13859,6 +14535,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 170,100–273,500",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13882,6 +14559,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -13905,6 +14583,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -13928,6 +14607,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 220,000–240,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -13951,6 +14631,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 240,000–270,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -13975,6 +14656,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -13997,6 +14679,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14020,6 +14703,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -14044,6 +14728,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "GBP 4,166/month",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14068,6 +14753,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "GBP 4,166/month",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14092,6 +14778,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "GBP 4,166/month",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14116,6 +14803,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "GBP 4,166/month",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14139,6 +14827,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14162,6 +14851,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "CAD 95–135 · USD 70–100/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14185,6 +14875,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 70–100/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14208,6 +14899,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "EUR 60–85 · USD 70–100/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14231,6 +14923,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 70–100/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14254,6 +14947,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "CAD 95–135 · USD 70–100/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14277,6 +14971,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "EUR 60–85 · USD 70–100/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14300,6 +14995,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14322,6 +15018,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14345,6 +15042,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -14368,6 +15066,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -14391,6 +15090,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 3,850 · GBP 2,310 · CAD 4,300/week",
       "visa_friendly": true,
       "open_to_career_changers": true,
@@ -14413,6 +15113,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14437,6 +15138,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "GBP 25/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14460,6 +15162,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "GBP 45,000–90,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14483,6 +15186,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "GBP 45,000–90,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14506,6 +15210,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "GBP 45,000–90,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14529,6 +15234,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "GBP 45,000–90,000",
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -14553,6 +15259,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14576,6 +15283,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 59,400–236,800",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -14599,6 +15307,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 18.50–19.00/hour",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -14621,6 +15330,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 125,000–150,000",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -14642,8 +15352,10 @@
         "Contract"
       ],
       "languages": [
-        "English or Spanish"
+        "English",
+        "Spanish"
       ],
+      "language_requirement": "English or Spanish",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -14665,8 +15377,10 @@
         "Contract"
       ],
       "languages": [
-        "English or Spanish"
+        "English",
+        "Spanish"
       ],
+      "language_requirement": "English or Spanish",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -14690,6 +15404,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 170,000–190,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14713,6 +15428,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 115,000–137,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14736,6 +15452,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -14759,6 +15476,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -14782,6 +15500,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -14805,6 +15524,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -14828,6 +15548,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -14851,6 +15572,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -14873,6 +15595,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -14896,6 +15619,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -14919,6 +15643,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": true,
@@ -14942,6 +15667,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -14965,6 +15691,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -14988,6 +15715,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -15011,6 +15739,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -15034,6 +15763,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -15057,6 +15787,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": true,
@@ -15080,6 +15811,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -15103,6 +15835,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": true,
@@ -15126,6 +15859,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -15149,6 +15883,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": true,
@@ -15172,6 +15907,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -15195,6 +15931,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -15218,6 +15955,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "GBP 70–90",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15241,6 +15979,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15264,6 +16003,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15286,6 +16026,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15307,6 +16048,7 @@
         "Independent consultant"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": null,
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15330,6 +16072,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 121,000–155,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15353,6 +16096,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "CAD 125,000–148,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15376,6 +16120,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 81,000–85,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15399,6 +16144,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 26.38–31.02/hour",
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -15422,6 +16168,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 41.60–48.93/hour",
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -15445,6 +16192,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 47.21–55.52/hour",
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -15468,6 +16216,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 102,866.40–108,280.42",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15489,6 +16238,7 @@
         "Full-time"
       ],
       "languages": [],
+      "language_requirement": null,
       "compensation": "USD 34.43–40.50/hour",
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -15512,6 +16262,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 56,095.20–59,047.58",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15535,6 +16286,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 25.26–29.71/hour",
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -15558,6 +16310,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 30.47–35.84/hour",
       "visa_friendly": false,
       "open_to_career_changers": true,
@@ -15581,6 +16334,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 135,000–165,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15604,6 +16358,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 70,000–80,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15627,6 +16382,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 110,000–140,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15649,6 +16405,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -15671,6 +16428,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -15694,6 +16452,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 81,000–85,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15717,6 +16476,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 83,000–87,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15740,6 +16500,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 95,000–110,000/year",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15763,6 +16524,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 38.09–51.54/hour",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15787,6 +16549,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "GBP 40,000–47,000",
       "visa_friendly": false,
       "open_to_career_changers": false,
@@ -15810,6 +16573,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 280–650/day",
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -15833,6 +16597,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": null,
       "visa_friendly": true,
       "open_to_career_changers": false,
@@ -15856,6 +16621,7 @@
       "languages": [
         "English"
       ],
+      "language_requirement": "English",
       "compensation": "USD 2,600/month",
       "visa_friendly": false,
       "open_to_career_changers": false,
