@@ -503,7 +503,7 @@ All **${llms.topics.length}** active topic collections on Flyway. Each collectio
 
 | Topic Collection | Live Flyway Link | Summary |
 | --- | --- | --- |
-${llms.topics.map(t => `| **${mdCell(t.label)}** | [View on Flyway](${t.url}) | ${mdCell(t.description)} |`).join('\n')}
+${llms.topics.map(t => `| **${mdCell(t.label)}** | [View](${t.url}) | ${mdCell(t.description)} |`).join('\n')}
 `;
   writeFile('topics/fields-and-formats.md', fieldsMd);
 
@@ -531,7 +531,7 @@ ${llms.cities.map(c => `- [**${c.label}**](${c.url})${c.description ? ` — ${c.
 
 | Country / Territory | Live Flyway Page | Details |
 | --- | --- | --- |
-${llms.countries.map(c => `| **${mdCell(c.label)}** | [View on Flyway](${c.url}) | ${mdCell(c.description)} |`).join('\n')}
+${llms.countries.map(c => `| **${mdCell(c.label)}** | [View](${c.url}) | ${mdCell(c.description)} |`).join('\n')}
 `;
   writeFile('topics/regions-languages-and-guides.md', regionsMd);
 
@@ -547,7 +547,7 @@ Expired roles are removed automatically every day. Every role links directly to 
 
 | Sector | Open Remote Jobs | Live on Flyway |
 | --- | ---: | --- |
-${SECTORS.map(s => `| [**${s.title}**](./${s.slug}.md) | ${jobsBySector[s.slug].length} | [View on Flyway](${s.topicUrl}) |`).join('\n')}
+${SECTORS.map(s => `| [**${s.title}**](./${s.slug}.md) | ${jobsBySector[s.slug].length} | [View](${s.topicUrl}) |`).join('\n')}
 
 *For AI agents: [\`data/remote-jobs.json\`](../data/remote-jobs.json) · [\`data/remote-jobs.csv\`](../data/remote-jobs.csv)*
 `;
@@ -568,7 +568,7 @@ ${SECTORS.map(s => `| [**${s.title}**](./${s.slug}.md) | ${jobsBySector[s.slug].
     const md = `# Remote Jobs — ${s.title}
 
 > Auto-updated daily · Last synced: **${today}** (UTC) · **${list.length}** open remote roles  
-> Full filters, search, and original employer links: **[View on Flyway](${s.topicUrl})**
+> Full filters, search, and original employer links: **[View](${s.topicUrl})**
 
 ${s.description}
 
@@ -676,9 +676,9 @@ This repository is automatically synced **every day** from [**Flyway**](${ORIGIN
 
 | Folder | What You'll Find | Current Snapshot (${today}) |
 | --- | --- | --- |
-| [**\`topics/\`**](./topics/README.md) | Curated topic hubs, world regions, 54+ countries, 12 working languages & 10 career guides | **${llms.topics.length}** topics · **${llms.organizations.length}** org pages |
+| [**\`topics/\`**](./topics/README.md) | Curated topic hubs, world regions, 54+ countries, 12 working languages & 10 career guides | **${llms.topics.length}** topics |
 | [**\`remote-jobs/\`**](./remote-jobs/README.md) | All currently open remote ESG, climate & impact roles organized by sector (links to live Flyway pages) | **${remoteJobs.length}** open remote jobs (${remoteVisaCount} visa-friendly) |
-| [**\`visa-sponsoring-organizations/\`**](./visa-sponsoring-organizations/README.md) | Verified ESG & impact employers offering visa sponsorship or work-permit assistance, with verbatim quotes | **${verifiedWithEvidence.length}** orgs with **${totalQuotes}** quotes · **${allVisaFriendly.length}** total |
+| [**\`visa-sponsoring-organizations/\`**](./visa-sponsoring-organizations/README.md) | Verified ESG & impact employers offering visa sponsorship or work-permit assistance, with verbatim quotes | **${allVisaFriendly.length}** visa-friendly orgs (${verifiedWithEvidence.length} with policy/job quotes) |
 | [**\`data/\`**](./data/README.md) | Clean JSON & CSV datasets + schema specifically structured for AI agents & scripts | \`remote-jobs.json\`, \`visa-organizations.json\`, \`topics.json\` |
 
 ---
@@ -757,3 +757,4 @@ main().catch(err => {
   console.error('[sync] Failed:', err);
   process.exit(1);
 });
+                                              

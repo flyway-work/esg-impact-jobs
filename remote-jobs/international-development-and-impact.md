@@ -1,7 +1,7 @@
 # Remote Jobs — International Development, Global Health & Social Impact
 
 > Auto-updated daily · Last synced: **2026-12-10** (UTC) · **105** open remote roles  
-> Full filters, search, and original employer links: **[View on Flyway](https://theflyway.work/topics/international-development)**
+> Full filters, search, and original employer links: **[View](https://theflyway.work/topics/international-development)**
 
 Remote roles across international development, humanitarian response, global health, human rights, education, and social-impact nonprofits.
 

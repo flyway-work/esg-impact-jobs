@@ -9,10 +9,10 @@ Expired roles are removed automatically every day. Every role links directly to 
 
 | Sector | Open Remote Jobs | Live on Flyway |
 | --- | ---: | --- |
-| [**Climate, Energy, Nature & Environment**](./climate-and-energy.md) | 264 | [View on Flyway](https://theflyway.work/topics/climate) |
-| [**ESG, Corporate Sustainability & Sustainable Finance**](./esg-sustainability-and-finance.md) | 191 | [View on Flyway](https://theflyway.work/topics/esg-sustainability) |
-| [**International Development, Global Health & Social Impact**](./international-development-and-impact.md) | 105 | [View on Flyway](https://theflyway.work/topics/international-development) |
-| [**Policy, Impact Research, Communications & Data**](./policy-research-and-comms.md) | 132 | [View on Flyway](https://theflyway.work/topics/remote-research) |
-| [**Operations, Program Delivery & Cross-Cutting Impact Roles**](./other-impact-roles.md) | 5 | [View on Flyway](https://theflyway.work/topics/remote-project-operations) |
+| [**Climate, Energy, Nature & Environment**](./climate-and-energy.md) | 264 | [View](https://theflyway.work/topics/climate) |
+| [**ESG, Corporate Sustainability & Sustainable Finance**](./esg-sustainability-and-finance.md) | 191 | [View](https://theflyway.work/topics/esg-sustainability) |
+| [**International Development, Global Health & Social Impact**](./international-development-and-impact.md) | 105 | [View](https://theflyway.work/topics/international-development) |
+| [**Policy, Impact Research, Communications & Data**](./policy-research-and-comms.md) | 132 | [View](https://theflyway.work/topics/remote-research) |
+| [**Operations, Program Delivery & Cross-Cutting Impact Roles**](./other-impact-roles.md) | 5 | [View](https://theflyway.work/topics/remote-project-operations) |
 
 *For AI agents: [`data/remote-jobs.json`](../data/remote-jobs.json) · [`data/remote-jobs.csv`](../data/remote-jobs.csv)*

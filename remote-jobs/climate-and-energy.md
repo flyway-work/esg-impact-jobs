@@ -1,7 +1,7 @@
 # Remote Jobs — Climate, Energy, Nature & Environment
 
 > Auto-updated daily · Last synced: **2026-12-10** (UTC) · **264** open remote roles  
-> Full filters, search, and original employer links: **[View on Flyway](https://theflyway.work/topics/climate)**
+> Full filters, search, and original employer links: **[View](https://theflyway.work/topics/climate)**
 
 Remote roles across climate science, clean energy, carbon markets, biodiversity, conservation, circular economy, sustainable agriculture, and water.
 
