@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-10T10:06:50Z",
+  "synced_at_utc": "2026-12-10T10:07:44Z",
   "source": "https://theflyway.work/topics/remote",
   "count": 697,
   "jobs": [
@@ -18,7 +18,7 @@
         "English"
       ],
       "compensation": "USD 104,170/year · USD 21,393/year",
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": true,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/f7d2ac0d-0f61-47f4-ae0d-9c938004b66f",
@@ -172,7 +172,7 @@
         "English"
       ],
       "compensation": "USD 99,440/year · USD 21,393/year",
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/c4297589-5b24-4d81-9d8e-f133f2422ac2",
@@ -240,7 +240,7 @@
         "English"
       ],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/f0e8fa16-f754-474c-b38d-268153897cdf",
@@ -538,7 +538,7 @@
         "English"
       ],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/5343bad2-05ea-4123-baf7-a778a0bd494a",
@@ -584,7 +584,7 @@
         "English"
       ],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/dbd95e45-8738-40e9-abd5-d71184ff6fb7",
@@ -629,7 +629,7 @@
         "English"
       ],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/0b7ddee5-0a2c-49f4-86aa-3acfca170dd3",
@@ -651,7 +651,7 @@
         "English"
       ],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/ffd5dca6-e4dd-45f0-9aef-5101de59031a",
@@ -995,7 +995,7 @@
         "English"
       ],
       "compensation": "USD 65,000–80,000/year",
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/60162310-3650-4c79-89ce-3f183137b592",
@@ -1156,7 +1156,7 @@
         "English"
       ],
       "compensation": "USD 98,000–120,000/year",
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/40153d20-18a2-4171-9d24-9b3003e21189",
@@ -1179,7 +1179,7 @@
         "English"
       ],
       "compensation": "USD 95,000–100,000/year",
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": true,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/9dfc6a54-7462-413c-ad1e-2c01c6447d8d",
@@ -2285,7 +2285,7 @@
         "English"
       ],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/690dbb35-3fc1-4ede-9d3e-0e194be0c20a",
@@ -4292,7 +4292,7 @@
         "English"
       ],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/c9c65840-364d-4ac1-ad87-1b6d3d018367",
@@ -4695,7 +4695,7 @@
       ],
       "languages": [],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/07687dc9-09fe-426e-8017-823a6426ace1",
@@ -4717,7 +4717,7 @@
         "English"
       ],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/0af812cb-761d-4b27-a658-2a2bfe24430e",
@@ -4739,7 +4739,7 @@
         "English"
       ],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/2f08c4eb-ccb0-4ef5-aff3-9bf2a6fd2923",
@@ -4759,7 +4759,7 @@
       ],
       "languages": [],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/3569758a-5ad1-4815-adde-e21531e13acb",
@@ -4779,7 +4779,7 @@
       ],
       "languages": [],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/5978b35f-f309-49a1-9614-5c07bdc89d85",
@@ -4802,7 +4802,7 @@
         "English"
       ],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/5bc55967-df6b-4654-9187-0526de3fc225",
@@ -4824,7 +4824,7 @@
         "English"
       ],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/ca449e4a-c12f-426e-912c-489d37405181",
@@ -4846,7 +4846,7 @@
         "English"
       ],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/dacf309e-f1d2-4fbe-9dd4-5cb0b824080a",
@@ -5105,7 +5105,7 @@
       ],
       "languages": [],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/ca688686-193c-4439-8926-ce3fc784c366",
@@ -7019,7 +7019,7 @@
         "English + Korean"
       ],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/9d730a75-1224-4473-a124-416157ddaadc",
@@ -13309,7 +13309,7 @@
         "English"
       ],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/01c1fa39-1606-4394-9c74-75443e967ed0",
@@ -13332,7 +13332,7 @@
         "English"
       ],
       "compensation": null,
-      "visa_friendly": true,
+      "visa_friendly": false,
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/54b6a1bc-df7f-4592-a581-5ab96f6f6119",

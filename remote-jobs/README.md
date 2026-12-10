@@ -1,7 +1,7 @@
 # Active Remote ESG, Climate & Impact Jobs
 
 > Auto-updated daily from [theflyway.work/topics/remote](https://theflyway.work/topics/remote) · Last synced: **2026-12-10** (UTC)  
-> **697** currently open remote roles · **193** visa-friendly · **39** open to career changers
+> **697** currently open remote roles · **169** visa-friendly · **39** open to career changers
 
 Expired roles are removed automatically every day. Every role links directly to its full posting on **[Flyway](https://theflyway.work)**, where you can read the full description, check language & eligibility details, save jobs, and jump straight to the official employer application.
 
