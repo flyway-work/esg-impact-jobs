@@ -5,6 +5,7 @@
  * and regenerates README.md, topics/, remote-jobs/, visa-sponsoring-organizations/, and data/.
  */
 import fs from 'node:fs';
+import { readPublicDetail, jobFacts } from './job-facts.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -54,10 +55,18 @@ function normKey(s = '') {
     .trim();
 }
 
-async function fetchText(url, retries = 3) {
+async function fetchText(url, retries = 5) {
   for (let i = 0; i < retries; i++) {
     try {
-      const res = await fetch(url, { headers: { 'User-Agent': UA } });
+      const res = await fetch(url, { signal: AbortSignal.timeout(45000), headers: { 'User-Agent': UA } });
+      if ((res.status === 429 || res.status === 503) && i < retries-1) {
+        const retryAfter = res.headers.get('retry-after');
+        const delay = retryAfter && /^\d+$/.test(retryAfter) ? Number(retryAfter)*1000 :
+          retryAfter && Number.isFinite(Date.parse(retryAfter)) ? Math.max(0,Date.parse(retryAfter)-Date.now()) : 60000*(i+1);
+        await res.body?.cancel();
+        await new Promise(resolve => setTimeout(resolve,delay));
+        continue;
+      }
       if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
       return await res.text();
     } catch (err) {
@@ -145,7 +154,7 @@ function parseCardsFromTopicHtml(html) {
         organization = stripTags(orgMatch[1]);
       }
     }
-    const category = stripTags((chunk.match(/class="[^"]*edition-cat-badge[^"]*"[^>]*>([\s\S]*?)<\/a>/i) || [])[1] || '') || 'Impact & ESG';
+    const category = stripTags((chunk.match(/class="[^"]*edition-cat-badge[^"]*"[^>]*>([\s\S]*?)<\/a>/i) || [])[1] || '') || 'Unclassified';
     const summary = stripTags((chunk.match(/<p[^>]*class="edition-desc"[^>]*>([\s\S]*?)<\/p>/i) || [])[1] || '');
 
     // Extract pills
@@ -158,7 +167,6 @@ function parseCardsFromTopicHtml(html) {
     const rawLanguages = [];
     let compensation = null;
     let location = null;
-    let visaFriendly = false;
     let careerChangers = false;
 
     for (const p of pills) {
@@ -171,7 +179,7 @@ function parseCardsFromTopicHtml(html) {
       } else if (/pill-language/.test(c)) {
         rawLanguages.push(t);
       } else if (/visa-friendly-tag/i.test(c) || /visa[- ]friendly|visa sponsor/i.test(t)) {
-        visaFriendly = true;
+        continue; // Employer history is not a job sponsorship decision.
       } else if (/pill-career-changers/i.test(c) || /career changer/i.test(t)) {
         careerChangers = true;
       } else if (!location && !/^Remote$/i.test(t)) {
@@ -187,11 +195,6 @@ function parseCardsFromTopicHtml(html) {
         .filter(Boolean)
     )];
 
-    // Extract deadline / posted meta if present in footer
-    const footer = chunk.slice(chunk.indexOf('edition-footer'));
-    const deadlineMatch = footer.match(/(?:Closes?|Deadline|Due)\s*[:·]?\s*([A-Z][a-z]{2}\s+\d{1,2}(?:,\s*\d{4})?|\d{4}-\d{2}-\d{2})/i);
-    const deadline = deadlineMatch ? deadlineMatch[1] : null;
-
     jobs.push({
       id,
       title,
@@ -204,9 +207,7 @@ function parseCardsFromTopicHtml(html) {
       languages,
       language_requirement: languageRequirement,
       compensation,
-      visa_friendly: visaFriendly,
       open_to_career_changers: careerChangers,
-      deadline,
       flyway_url: `${ORIGIN}${jobPath}`,
       source: 'Flyway (https://theflyway.work)',
     });
@@ -227,7 +228,10 @@ async function fetchAllTopicJobs(topicSlug, maxPagesCap = 50) {
     const url = page === 1 ? `${ORIGIN}/topics/${topicSlug}` : `${ORIGIN}/topics/${topicSlug}?page=${page}`;
     const html = await fetchText(url);
     const { jobs, hasNext, maxPageSeen } = parseCardsFromTopicHtml(html);
-    if (!jobs.length) break;
+    if (!jobs.length) {
+      if (page > 1) throw Error('Empty continuation page: ' + url);
+      break;
+    }
     let added = 0;
     for (const j of jobs) {
       if (!seen.has(j.id)) {
@@ -235,7 +239,8 @@ async function fetchAllTopicJobs(topicSlug, maxPagesCap = 50) {
         added++;
       }
     }
-    if (added === 0 || (!hasNext && page >= maxPageSeen)) break;
+    if (!hasNext && page >= maxPageSeen) break;
+    if (added === 0 || page >= maxPagesCap) throw Error('Incomplete pagination: ' + url);
     page++;
     await new Promise(r => setTimeout(r, 120));
   }
@@ -273,10 +278,17 @@ const SECTORS = [
     match: c => /policy|research|governance|communicat|fundrais|data|tech|engineering/i.test(c),
   },
   {
+    slug: 'unclassified',
+    title: 'Awaiting sector classification',
+    topicUrl: `${ORIGIN}/topics/remote`,
+    description: 'These open roles have no supported thematic classification yet.',
+    match: c => c === 'Unclassified',
+  },
+  {
     slug: 'other-impact-roles',
     title: 'Operations, Program Delivery & Cross-Cutting Impact Roles',
     topicUrl: `${ORIGIN}/topics/remote-project-operations`,
-    description: 'Remote operations, finance, program management, and cross-cutting roles inside climate, ESG, and social-impact organizations.',
+    description: 'Operations and other roles outside the named sectors. Unclassified records have no supported sector assignment.',
     match: () => true,
   },
 ];
@@ -305,20 +317,27 @@ async function main() {
   const today = syncedAt.slice(0, 10);
   console.log(`[sync] Starting Flyway public directory sync at ${syncedAt}...`);
 
-  const [llmsRaw, insights, remoteJobs, visaTopicJobs] = await Promise.all([
-    fetchText(`${ORIGIN}/llms-full.txt`),
-    fetchJson(`${ORIGIN}/insights/data.json`),
-    fetchAllTopicJobs('remote', 45),
-    fetchAllTopicJobs('visa-friendly', 25),
-  ]);
-
-  const llms = parseLlmsFull(llmsRaw);
-  const visaJobIds = new Set(visaTopicJobs.map(j => j.id));
-  for (const j of remoteJobs) {
-    if (visaJobIds.has(j.id)) j.visa_friendly = true;
+  const llmsRaw = await fetchText(`${ORIGIN}/llms-full.txt`);
+  const insights = await fetchJson(`${ORIGIN}/insights/data.json`);
+  const cards = await fetchAllTopicJobs('remote', 100);
+  const visaTopicJobs = await fetchAllTopicJobs('visa-friendly', 100);
+  if (!cards.length) throw Error('Remote topic returned no cards; keeping the previous export.');
+  const reviews = JSON.parse(fs.readFileSync(path.join(ROOT,'scripts','reviewed-job-clauses.json'),'utf8'));
+  // The maintainer can use a fresh projection of public notices from Flyway's own catalog.
+  // Private source inputs are never copied to the directory.
+  const catalogFile = process.env.FLYWAY_DIRECTORY_SOURCE_FILE;
+  const catalog = new Map((catalogFile ? JSON.parse(fs.readFileSync(catalogFile,'utf8')) : []).map(j => [j.id,j]));
+  const remoteJobs = [];
+  for (const card of cards) {
+    let source = catalog.get(card.id);
+    if (!source) {
+      source = readPublicDetail(await fetchText(card.flyway_url),card.id);
+      await new Promise(resolve => setTimeout(resolve,2500));
+    }
+    if (!source.closed) remoteJobs.push({ ...card, ...jobFacts(card,source,reviews[card.id]) });
   }
-
-  console.log(`[sync] Fetched: remoteJobs=${remoteJobs.length}, visaTopicJobs=${visaTopicJobs.length}, topics=${llms.topics.length}, orgs=${llms.organizations.length}`);
+  const llms = parseLlmsFull(llmsRaw);
+  console.log(`[sync] Hydrated ${remoteJobs.length} live remote listings`);
 
   // Build org live URL + active open-job lookup from llms-full.txt
   const liveOrgMap = new Map();
@@ -489,7 +508,7 @@ async function main() {
 
   writeFile('data/remote-jobs.csv', toCsv(
     remoteJobs.map(j => ({ ...j, sector: bucketSector(j.category) })),
-    ['id', 'title', 'organization', 'sector', 'category', 'location', 'work_formats', 'languages', 'language_requirement', 'compensation', 'visa_friendly', 'open_to_career_changers', 'deadline', 'flyway_url', 'organization_url'],
+    ['id', 'title', 'organization', 'sector', 'category', 'location', 'work_formats', 'languages', 'language_requirement', 'compensation', 'visa_friendly', 'visa_sponsorship', 'visa_evidence', 'open_to_career_changers', 'career_change_evidence', 'experience_min_years', 'remote_scope', 'allowed_work_locations', 'remote_scope_evidence', 'onsite_requirement', 'deadline', 'deadline_at', 'deadline_policy', 'flyway_url', 'organization_url'],
   ));
 
   writeFile('data/visa-organizations.json', JSON.stringify({
@@ -588,7 +607,7 @@ ${llms.countries.map(c => `| **${mdCell(c.label)}** | [View](${c.url}) | ${mdCel
   const remoteReadme = `# Active Remote ESG, Climate & Impact Jobs
 
 > Auto-updated daily from [theflyway.work/topics/remote](${ORIGIN}/topics/remote) · Last synced: **${today}** (UTC)  
-> **${remoteJobs.length}** currently open remote roles · **${remoteVisaCount}** visa-friendly · **${remoteCareerChangerCount}** open to career changers
+> **${remoteJobs.length}** currently open remote roles · **${remoteVisaCount}** explicitly offer sponsorship · **${remoteCareerChangerCount}** open to career changers
 
 Expired roles are removed automatically every day. Every role links directly to its full posting on **[Flyway](${ORIGIN})**, where you can read the full description, check language & eligibility details, save jobs, and jump straight to the official employer application.
 
@@ -607,7 +626,7 @@ ${SECTORS.map(s => `| [**${s.title}**](./${s.slug}.md) | ${jobsBySector[s.slug].
     const rows = list.map(j => {
       const tags = [
         ...j.work_formats.filter(f => !/^Remote$/i.test(f)),
-        j.visa_friendly ? 'Visa-friendly' : null,
+        j.visa_sponsorship === 'offered' ? 'Role offers sponsorship' : j.visa_sponsorship === 'conditional' ? 'Conditional sponsorship' : j.visa_sponsorship === 'not_offered' ? 'No sponsorship' : null,
         j.open_to_career_changers ? 'Career-changer friendly' : null,
       ].filter(Boolean).join(', ') || 'Remote';
       const langStr = j.languages.length ? j.languages.join(', ') : 'See listing';
@@ -621,7 +640,7 @@ ${SECTORS.map(s => `| [**${s.title}**](./${s.slug}.md) | ${jobsBySector[s.slug].
 
 ${s.description}
 
-| Role (Flyway Listing) | Organization | Category | Location / Eligibility | Tags | Compensation | Languages |
+| Role (Flyway Listing) | Organization | Category | Listed Location | Tags | Compensation | Languages |
 | --- | --- | --- | --- | --- | --- | --- |
 ${rows || '| _No active remote openings in this sector today._ | — | — | — | — | — | — |'}
 
@@ -727,7 +746,7 @@ This repository is automatically synced **every day** from [**Flyway**](${ORIGIN
 | Folder | What You'll Find | Current Snapshot (${today}) |
 | --- | --- | --- |
 | [**\`topics/\`**](./topics/README.md) | Curated topic hubs, world regions, 54+ countries, 12 working languages & 10 career guides | **${llms.topics.length}** topics |
-| [**\`remote-jobs/\`**](./remote-jobs/README.md) | All currently open remote ESG, climate & impact roles organized by sector (links to live Flyway pages) | **${remoteJobs.length}** open remote jobs (${remoteVisaCount} visa-friendly) |
+| [**\`remote-jobs/\`**](./remote-jobs/README.md) | All currently open remote ESG, climate & impact roles organized by sector (links to live Flyway pages) | **${remoteJobs.length}** open remote jobs (${remoteVisaCount} explicitly offer sponsorship) |
 | [**\`visa-sponsoring-organizations/\`**](./visa-sponsoring-organizations/README.md) | Verified ESG & impact employers offering visa sponsorship or work-permit assistance, with verbatim quotes | **${allVisaFriendly.length}** visa-friendly orgs (${verifiedWithEvidence.length} with policy/job quotes) |
 | [**\`data/\`**](./data/README.md) | Clean JSON & CSV datasets + schema specifically structured for AI agents & scripts | \`remote-jobs.json\`, \`visa-organizations.json\`, \`topics.json\` |
 
@@ -748,14 +767,14 @@ This repository is automatically synced **every day** from [**Flyway**](${ORIGIN
 ### Copy-Paste Prompts for Your AI Agent
 
 > **Find matching remote ESG/impact roles:**  
-> *"Read \`${REPO_RAW}/data/remote-jobs.json\` and find the top 10 currently open remote roles matching [climate finance / ESG reporting / research] that accept [English or French] and prefer visa-friendly or career-changer-friendly listings. Return each role with its organization, compensation, and Flyway link."*
+> *"Read \`${REPO_RAW}/data/remote-jobs.json\` and find the top 10 currently open remote roles matching [climate finance / ESG reporting / research] that accept [English or French] and require explicit role-level sponsorship or a source-backed career-change route. Preserve conditions and distinguish listed location from eligible residence. Return each role with its organization, compensation, and Flyway link."*
 
 > **Find visa-sponsoring organizations by country:**  
 > *"Read \`${REPO_RAW}/data/visa-organizations.json\` and list all ESG or social-impact organizations with verified visa sponsorship or work-permit support in [Germany / UK / US / Netherlands / Norway], including their verbatim evidence quotes and Flyway organization page links."*
 
 > **Quick local CLI search (jq):**
 > \`\`\`bash
-> curl -sL ${REPO_RAW}/data/remote-jobs.json | jq '.jobs[] | select(.visa_friendly == true) | {title, organization, compensation, flyway_url}'
+> curl -sL ${REPO_RAW}/data/remote-jobs.json | jq '.jobs[] | select(.visa_sponsorship == "offered") | {title, organization, compensation, flyway_url}'
 > \`\`\`
 
 ---
@@ -764,7 +783,7 @@ This repository is automatically synced **every day** from [**Flyway**](${ORIGIN
 
 Showing the latest **${featuredRemote.length}** of **${remoteJobs.length}** open remote roles. Browse all sectors in [**\`remote-jobs/\`**](./remote-jobs/README.md) or filter interactively on [**theflyway.work/topics/remote**](${ORIGIN}/topics/remote).
 
-| Role (Flyway Listing) | Organization | Category | Location / Eligibility | Compensation |
+| Role (Flyway Listing) | Organization | Category | Listed Location | Compensation |
 | --- | --- | --- | --- | --- |
 ${featuredRemote.map(j => `| [**${mdCell(j.title)}**](${j.flyway_url}) | [${mdCell(j.organization)}](${j.organization_url}) | ${mdCell(j.category)} | ${mdCell(j.location)} | ${mdCell(j.compensation || '—')} |`).join('\n')}
 

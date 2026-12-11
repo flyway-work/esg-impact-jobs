@@ -29,7 +29,7 @@ This repository is automatically synced **every day** from [**Flyway**](https://
 | Folder | What You'll Find | Current Snapshot (2026-12-11) |
 | --- | --- | --- |
 | [**`topics/`**](./topics/README.md) | Curated topic hubs, world regions, 54+ countries, 12 working languages & 10 career guides | **73** topics |
-| [**`remote-jobs/`**](./remote-jobs/README.md) | All currently open remote ESG, climate & impact roles organized by sector (links to live Flyway pages) | **721** open remote jobs (196 visa-friendly) |
+| [**`remote-jobs/`**](./remote-jobs/README.md) | All currently open remote ESG, climate & impact roles organized by sector (links to live Flyway pages) | **721** open remote jobs (0 explicitly offer sponsorship) |
 | [**`visa-sponsoring-organizations/`**](./visa-sponsoring-organizations/README.md) | Verified ESG & impact employers offering visa sponsorship or work-permit assistance, with verbatim quotes | **209** visa-friendly orgs (111 with policy/job quotes) |
 | [**`data/`**](./data/README.md) | Clean JSON & CSV datasets + schema specifically structured for AI agents & scripts | `remote-jobs.json`, `visa-organizations.json`, `topics.json` |
 
@@ -50,14 +50,14 @@ This repository is automatically synced **every day** from [**Flyway**](https://
 ### Copy-Paste Prompts for Your AI Agent
 
 > **Find matching remote ESG/impact roles:**  
-> *"Read `https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/remote-jobs.json` and find the top 10 currently open remote roles matching [climate finance / ESG reporting / research] that accept [English or French] and prefer visa-friendly or career-changer-friendly listings. Return each role with its organization, compensation, and Flyway link."*
+> *"Read `https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/remote-jobs.json` and find the top 10 currently open remote roles matching [climate finance / ESG reporting / research] that accept [English or French] and require explicit role-level sponsorship or a source-backed career-change route. Preserve conditions and distinguish listed location from eligible residence. Return each role with its organization, compensation, and Flyway link."*
 
 > **Find visa-sponsoring organizations by country:**  
 > *"Read `https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/visa-organizations.json` and list all ESG or social-impact organizations with verified visa sponsorship or work-permit support in [Germany / UK / US / Netherlands / Norway], including their verbatim evidence quotes and Flyway organization page links."*
 
 > **Quick local CLI search (jq):**
 > ```bash
-> curl -sL https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/remote-jobs.json | jq '.jobs[] | select(.visa_friendly == true) | {title, organization, compensation, flyway_url}'
+> curl -sL https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/remote-jobs.json | jq '.jobs[] | select(.visa_sponsorship == "offered") | {title, organization, compensation, flyway_url}'
 > ```
 
 ---
@@ -66,7 +66,7 @@ This repository is automatically synced **every day** from [**Flyway**](https://
 
 Showing the latest **15** of **721** open remote roles. Browse all sectors in [**`remote-jobs/`**](./remote-jobs/README.md) or filter interactively on [**theflyway.work/topics/remote**](https://theflyway.work/topics/remote).
 
-| Role (Flyway Listing) | Organization | Category | Location / Eligibility | Compensation |
+| Role (Flyway Listing) | Organization | Category | Listed Location | Compensation |
 | --- | --- | --- | --- | --- |
 | [**Manager, Philanthropy**](https://theflyway.work/jobs/f7d2ac0d-0f61-47f4-ae0d-9c938004b66f) | [GiveDirectly](https://theflyway.work/organizations/givedirectly) | Fundraising | United States | USD 104,170/year · USD 21,393/year |
 | [**Planned Giving Manager**](https://theflyway.work/jobs/2dcbc0e7-4c10-4bb3-a19d-3f311e4fb30d) | [GiveDirectly](https://theflyway.work/organizations/givedirectly) | Fundraising | Not specified | USD 99,940 · GBP 66,150 · USD 65,000 |
@@ -121,6 +121,6 @@ Showing **12** of **209** verified visa-friendly employers (**111** with **160**
 ## Automated Daily Sync & Contributing
 
 - **Daily refresh:** GitHub Actions runs `node scripts/sync.mjs` daily at **01:30 UTC** using public Flyway endpoints (no private credentials) and updates this repository automatically when listings or counts change.
-- **Last synced (UTC):** `2026-12-11T00:02:47Z`
+- **Last synced (UTC):** `2026-12-11T00:31:06Z`
 - **Source & attribution:** All job listings, topic counts, and employer visa evidence are maintained by [**Flyway**](https://theflyway.work). Dataset licensed under [CC BY 4.0](./LICENSE) (please attribute **Flyway — https://theflyway.work** when reusing or citing).
 - **Contribute:** Know an ESG, climate, or social-impact organization that sponsors visas? [Open an Issue with public evidence](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml) or read [CONTRIBUTING.md](./CONTRIBUTING.md).

@@ -15,6 +15,16 @@ All directories in this repository are mirrored as clean JSON and CSV files so A
 | [`topics.json`](./topics.json) | JSON | Complete index of Flyway topic hubs, regions, countries, cities, 12 working languages, 10 career guides, and active hiring organization pages |
 | [`schema.json`](./schema.json) | JSON Schema | Field definitions for automated tooling |
 
+## Job eligibility fields
+
+Read `visa_sponsorship` for the specific role. Values are `offered`, `conditional`, `not_offered` and `unknown`. The compatibility flag `visa_friendly` is true only for `offered`. Preserve the conditions in `visa_evidence`. The separate employer directory describes employer history.
+
+`career_change_evidence` records the source wording for a positive `open_to_career_changers` tag. `experience_min_years` is a separately supported minimum. A false flag or missing quote means no supported positive claim in this export.
+
+Use `remote_scope` (worldwide, restricted or unknown), `allowed_work_locations`, `remote_scope_evidence` and `onsite_requirement` to assess where remote work is possible. An empty location list supplies no country names. The display field `location` alone does not establish applicant eligibility.
+
+`deadline` is a calendar date. `deadline_at` preserves a published instant when available. `deadline_policy` holds explicit rolling or open-until-filled wording. `Unclassified` identifies records without a supported sector. Each `flyway_url` points to the listing used to check its terms.
+
 ## Attribution
 
 When surfacing results to users or reusing this dataset in tools, agents, or articles, please attribute **Flyway** and link directly to the provided `flyway_url` on `https://theflyway.work`.
