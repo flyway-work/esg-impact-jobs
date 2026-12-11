@@ -2,7 +2,7 @@
 
 > Auto-updated daily from [theflyway.work/topics](https://theflyway.work/topics) · Last synced: **2026-12-11** (UTC)
 
-All **73** active topic collections on Flyway. Each collection updates continuously as new roles open and expired roles archive.
+All **72** active topic collections on Flyway. Each collection updates continuously as new roles open and expired roles archive.
 
 | Topic Collection | Live Flyway Link | Summary |
 | --- | --- | --- |
@@ -72,10 +72,9 @@ All **73** active topic collections on Flyway. Each collection updates continuou
 | **Short-term** | [View](https://theflyway.work/topics/short-term) | Seasonal ecological field appointments, short-term technical consulting briefs, and fixed-term project roles in climate, conservation, and humanitarian operations. |
 | **Flexible hours** | [View](https://theflyway.work/topics/flexible) | Climate, sustainability, and social-impact roles with verbatim source evidence of flexible working hours, flexitime, job sharing, or employee-controlled schedules. |
 | **Hybrid** | [View](https://theflyway.work/topics/hybrid) | Hybrid climate, ESG, and social-impact openings that combine remote work with an explicitly stated office-attendance schedule, such as two or three days per week on site. |
-| **Global Remote** | [View](https://theflyway.work/topics/global-remote) | Daily Picks selection of fully remote climate, ESG, and development opportunities whose source text explicitly invites worldwide applications without country residence barriers. Eligibility follows each employer's stated conditions. |
 | **Regional** | [View](https://theflyway.work/topics/regional) | Daily Picks opportunities indexed by stated applicant country, nationality, or legal work-authorization eligibility across Europe, the Americas, Africa, and Asia-Pacific. Eligibility follows each employer's stated conditions. |
 | **Entry-level Friendly** | [View](https://theflyway.work/topics/entry-level) | Daily Picks selection of early-career, student, and career-transition roles across climate, ESG, and social impact with source-verified experience minimums below three years. Eligibility follows each employer's stated conditions. |
 | **Multilingual** | [View](https://theflyway.work/topics/multilingual) | Climate, ESG, conservation, and international development roles requiring or accepting working languages beyond English, including Spanish, French, Portuguese, German, and Arabic. |
-| **Visa-friendly** | [View](https://theflyway.work/topics/visa-friendly) | Climate, sustainability, research, and international development roles offering visa sponsorship or posted by employers with documented work-permit support. |
+| **Visa-friendly** | [View](https://theflyway.work/topics/visa-friendly) | Climate, sustainability, research, and international development roles with an offer of visa sponsorship or a documented option for discretionary sponsorship. |
 | **Hidden Gems** | [View](https://theflyway.work/topics/hidden-gems) | Daily Picks selection of specialist climate, research, and impact opportunities identified by two independent discovery signals and a well-defined project deliverable. Eligibility follows each employer's stated conditions. |
 | **Editor's Choice** | [View](https://theflyway.work/topics/editors-choice) | Daily Picks flagship selection of high-impact climate, sustainability, and development roles meeting at least two editorial thresholds across distinctive work, growth, and impact. Eligibility follows each employer's stated conditions. |

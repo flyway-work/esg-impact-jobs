@@ -1,6 +1,6 @@
 # Remote Jobs — ESG, Corporate Sustainability & Sustainable Finance
 
-> Auto-updated daily · Last synced: **2026-12-11** (UTC) · **62** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-11** (UTC) · **57** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/esg-sustainability)**
 
 Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, green investment, and corporate sustainability advisory.
@@ -10,7 +10,6 @@ Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, gre
 | [**Associate**](https://theflyway.work/jobs/575d1e12-aadd-4af4-ab17-fb566a709396) | [SNV](https://theflyway.work/organizations/snv) | Sustainable Finance | Not specified | Remote | — | English, French, Portuguese |
 | [**Senior Manager Impact and Intelligence**](https://theflyway.work/jobs/f4aada6b-c7eb-4ae2-95f2-62f5b899da84) | [SNV](https://theflyway.work/organizations/snv) | Sustainable Finance | Not specified | Remote | — | English, French, Portuguese |
 | [**Sustainability Reporting Specialist (Seasonal)**](https://theflyway.work/jobs/f4955220-a265-4251-abd8-b2ed25f33cd6) | [Measurabl](https://theflyway.work/explore?q=Measurabl) | ESG & Reporting | United States | Remote | USD 30–35/hour | English |
-| [**Project Manager, CSRD Reporting & Disclosure Readiness (Field Based)**](https://theflyway.work/jobs/327a0d1e-8812-4161-9fb0-834eaa7600da) | [ERM](https://theflyway.work/organizations/erm) | ESG & Reporting | United States | Part-time, Short-term | — | English |
 | [**Principal Process Safety Consultant**](https://theflyway.work/jobs/8a4a9392-58e7-480c-b12b-5690c4209a9a) | [SLR Consulting](https://theflyway.work/organizations/slr-consulting) | ESG & Reporting | United Kingdom | Full-time | — | English |
 | [**Principal Technical Consultant, Archaeologist**](https://theflyway.work/jobs/f566816b-8a40-4087-bf1f-0c0f3d1ca743) | [ERM](https://theflyway.work/organizations/erm) | ESG & Reporting | United States | Full-time | — | English |
 | [**Fachkraft für Arbeitssicherheit / Sicherheitsfachkraft**](https://theflyway.work/jobs/3d4309fe-5106-4be2-a8a4-c1324071fc64) | [ERM](https://theflyway.work/organizations/erm) | ESG & Reporting | Germany | Full-time, Open-ended | — | English, German |
@@ -18,7 +17,7 @@ Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, gre
 | [**Finance Accelerator for Solar + Storage (FASST) Consultant**](https://theflyway.work/jobs/e85977dd-34d4-4a5c-9971-4bd8a56618ce) | [Global Solar Council](https://theflyway.work/explore?q=Global%20Solar%20Council) | Sustainable Finance | Not specified | Independent consultant | — | English |
 | [**Account Executive**](https://theflyway.work/jobs/8b3d0fad-96f0-4d1c-9d9a-83057f30d333) | [McPherson Strategies](https://theflyway.work/explore?q=McPherson%20Strategies) | ESG & Social Impact | United States | Remote | USD 62,500–72,500 | English |
 | [**Senior Platform & Sustainability Expert - APAC**](https://theflyway.work/jobs/7cb836df-54ff-414e-86fe-1221eb40c4d1) | [Sweep](https://theflyway.work/explore?q=Sweep) | Sustainability | Hong Kong | Full-time | HKD 450000–600000/year | English, French |
-| [**Senior Director of Corporate Partnerships**](https://theflyway.work/jobs/4ea7043e-c0d2-49c6-87e1-c422f793a4dc) | [National Forest Foundation](https://theflyway.work/organizations/national-forest-foundation) | ESG & Sustainability | United States | Full-time, Open-ended | USD 140,000+ · USD 175,000+ | English |
+| [**Senior Director of Corporate Partnerships**](https://theflyway.work/jobs/4ea7043e-c0d2-49c6-87e1-c422f793a4dc) | [National Forest Foundation](https://theflyway.work/explore?q=National%20Forest%20Foundation) | ESG & Sustainability | United States | Full-time, Open-ended | USD 140,000+ · USD 175,000+ | English |
 | [**Senior Manager, Structuring (Tax/Preferred Equity)**](https://theflyway.work/jobs/1084af9f-efe9-424a-a416-0de067f7f49a) | [Crux](https://theflyway.work/organizations/crux) | Sustainable Finance | United States | Full-time | — | English |
 | [**Principal, Debt Capital Markets**](https://theflyway.work/jobs/1666edbd-1166-48ed-9f87-8b691faee228) | [Crux](https://theflyway.work/organizations/crux) | Sustainable Finance | United States | Full-time | — | English |
 | [**Principal, Tax Investor Coverage**](https://theflyway.work/jobs/833174df-7d53-404d-9b31-bf11ca80e0f4) | [Crux](https://theflyway.work/organizations/crux) | Sustainable Finance | United States | Full-time | — | English |
@@ -47,10 +46,6 @@ Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, gre
 | [**Senior Associate, Underwriting**](https://theflyway.work/jobs/8d003be1-b11f-4c10-8be1-bc8015ed47e4) | [Local Initiatives Support Corporation](https://theflyway.work/explore?q=Local%20Initiatives%20Support%20Corporation) | Finance & Investment | United States | Remote | USD 105,000–130,000 | English |
 | [**Asset Manager**](https://theflyway.work/jobs/3e3e16b6-908c-4c83-88c8-1a50c4d41971) | [ROC USA Capital](https://theflyway.work/explore?q=ROC%20USA%20Capital) | Finance | United States | Full-time | USD 90,000–110,000/year | English |
 | [**Vice President of Lending**](https://theflyway.work/jobs/72309b61-6243-4c59-9c38-13ccf2c69db4) | [ROC USA Capital](https://theflyway.work/explore?q=ROC%20USA%20Capital) | Finance | United States | Full-time | USD 150,000–180,000/year | English |
-| [**Senior Knowledge Graph Engineer**](https://theflyway.work/jobs/3b21ccde-8cc1-43b7-8b5f-6b54e84562a1) | [EcoVadis](https://theflyway.work/organizations/ecovadis) | ESG & Reporting | Spain | Full-time | — | English |
-| [**Senior Knowledge Graph Engineer**](https://theflyway.work/jobs/4e6dd0b5-0fb4-4a9a-b36a-c31fb9969479) | [EcoVadis](https://theflyway.work/organizations/ecovadis) | ESG & Reporting | Poland | Full-time | — | English |
-| [**Senior AI/ML Engineer**](https://theflyway.work/jobs/bf4dec7a-0ba4-49a3-bc28-ddd8a122fc43) | [EcoVadis](https://theflyway.work/organizations/ecovadis) | ESG & Reporting | Spain | Full-time | — | English |
-| [**Senior AI/ML Engineer**](https://theflyway.work/jobs/ea9f1893-be81-45f9-9341-7cba9536d5c4) | [EcoVadis](https://theflyway.work/organizations/ecovadis) | ESG & Reporting | Poland | Full-time | — | English |
 | [**Claims and Labeling Manager**](https://theflyway.work/jobs/0803892c-3c19-4fcd-8f61-54225cd2aaa6) | [Textile Exchange](https://theflyway.work/explore?q=Textile%20Exchange) | ESG & Sustainability | United States | Full-time | USD 75,000–100,000/year | English |
 | [**Assurance Integrity Senior Manager**](https://theflyway.work/jobs/764d5b19-c693-412e-90b4-485e96c63c13) | [Textile Exchange](https://theflyway.work/explore?q=Textile%20Exchange) | ESG & Sustainability | Worldwide | Full-time | USD 115,000–150,000/year | English |
 | [**Staff Product Designer**](https://theflyway.work/jobs/9a23dddf-68e9-44f7-a4b4-d17186fc1b27) | [Taptap Send](https://theflyway.work/explore?q=Taptap%20Send) | Sustainable Finance | United Kingdom | Full-time | — | English |

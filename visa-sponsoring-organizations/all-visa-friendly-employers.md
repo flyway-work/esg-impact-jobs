@@ -18,11 +18,9 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **NVIDIA** | 12 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=NVIDIA) |
 | **Teach For All** | 11 | 11 | Employer registry | [View on Flyway](https://theflyway.work/organizations/teach-for-all) |
 | **PATH** | 10 | 7 | Employer registry | [View on Flyway](https://theflyway.work/organizations/path) |
-| **Harvard University** | 9 | 5 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/harvard-university) |
+| **Harvard University** | 9 | 5 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Harvard%20University) |
 | **Johns Hopkins University** | 9 | 8 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/johns-hopkins-university) |
-| **International Rescue Committee** | 8 | 2 | Employer registry | [View on Flyway](https://theflyway.work/organizations/international-rescue-committee) |
 | **Ocean Conservancy** | 8 | 8 | Employer registry | [View on Flyway](https://theflyway.work/organizations/ocean-conservancy) |
-| **Rutgers, The State University of New Jersey** | 8 | 0 | Employer registry | [View on Flyway](https://theflyway.work/organizations/rutgers-the-state-university-of-new-jersey) |
 | **Prosper Global** | 7 | 3 | Employer registry | [View on Flyway](https://theflyway.work/organizations/prosper-global) |
 | **Trajectory Labs** | 7 | 7 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/trajectory-labs) |
 | **University of Washington** | 7 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Washington) |
@@ -33,10 +31,11 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **IDinsight** | 5 | 4 | Yes (IN) | [View on Flyway](https://theflyway.work/organizations/idinsight) |
 | **Lawrence Livermore National Laboratory** | 5 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Lawrence%20Livermore%20National%20Laboratory) |
 | **One Acre Fund** | 5 | 2 | Yes (BI, CD, KE, MW, ZM) | [View on Flyway](https://theflyway.work/organizations/one-acre-fund) |
+| **Rutgers, The State University of New Jersey** | 5 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Rutgers%2C%20The%20State%20University%20of%20New%20Jersey) |
 | **The University of Hong Kong** | 5 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=The%20University%20of%20Hong%20Kong) |
 | **Clinton Health Access Initiative (CHAI)** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Clinton%20Health%20Access%20Initiative%20(CHAI)) |
 | **Cohere** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Cohere) |
-| **EcoVadis** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/organizations/ecovadis) |
+| **EcoVadis** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=EcoVadis) |
 | **International Food Policy Research Institute (IFPRI)** | 4 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Food%20Policy%20Research%20Institute%20(IFPRI)) |
 | **Interpol** | 4 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Interpol) |
 | **Last Mile Health** | 4 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Last%20Mile%20Health) |
@@ -44,7 +43,7 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **ŌURA** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=%C5%8CURA) |
 | **People in Need** | 4 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=People%20in%20Need) |
 | **Rutgers University–New Brunswick** | 4 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Rutgers%20University%E2%80%93New%20Brunswick) |
-| **University of Michigan** | 4 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/university-of-michigan) |
+| **University of Michigan** | 4 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Michigan) |
 | **Voltus** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/organizations/voltus) |
 | **Aspen Institute** | 3 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Aspen%20Institute) |
 | **Atlassian** | 3 | 3 | Yes (AU) | [View on Flyway](https://theflyway.work/explore?q=Atlassian) |
@@ -68,6 +67,7 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Educate!** | 2 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Educate!) |
 | **Environmental Defense Fund** | 2 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Environmental%20Defense%20Fund) |
 | **Experian** | 2 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Experian) |
+| **International Rescue Committee** | 2 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Rescue%20Committee) |
 | **LMU Munich** | 2 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=LMU%20Munich) |
 | **Rare** | 2 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Rare) |
 | **Swedish University of Agricultural Sciences** | 2 | 0 | Yes (SE) | [View on Flyway](https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences) |

@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-11T00:31:06Z",
+  "synced_at_utc": "2026-12-11T08:12:01Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 111,
@@ -73,34 +73,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "INRAE",
-      "countries": [
-        "FR"
-      ],
-      "support_types": [
-        "Employer handles work-permit processing"
-      ],
-      "latest_checked_at": "2026-11-25",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 26,
-      "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": true,
-      "flyway_url": "https://theflyway.work/organizations/inrae",
-      "evidence": [
-        {
-          "country": "FR",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "employer_policy",
-          "role": "Qualifying France student internships hosted by an INRAE centre",
-          "quote": "le centre INRAE qui vous accueille doit effectuer une « Demande d’avis sur convention de stage »",
-          "checked_at": "2026-11-25",
-          "source_url": "https://guide-accueils-internationaux.inrae.fr/venir-a-inrae/etudiant-stagiaire-a-inrae/avant-le-demarrage-de-votre-stage/"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "University of Georgia",
       "countries": [
         "US"
@@ -140,8 +112,8 @@
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 9,
       "active_remote_jobs_on_flyway": 5,
-      "has_dedicated_flyway_page": true,
-      "flyway_url": "https://theflyway.work/organizations/harvard-university",
+      "has_dedicated_flyway_page": false,
+      "flyway_url": "https://theflyway.work/explore?q=Harvard%20University",
       "evidence": [
         {
           "country": "US",
@@ -456,8 +428,8 @@
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 4,
       "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": true,
-      "flyway_url": "https://theflyway.work/organizations/university-of-michigan",
+      "has_dedicated_flyway_page": false,
+      "flyway_url": "https://theflyway.work/explore?q=University%20of%20Michigan",
       "evidence": [
         {
           "country": "US",
@@ -1889,6 +1861,34 @@
           "quote": "Visa sponsorship: Great work knows no borders. We’ll help with the paperwork.",
           "checked_at": "2026-11-26",
           "source_url": "https://www.grayswan.ai/careers"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "INRAE",
+      "countries": [
+        "FR"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "currently_hiring": false,
+      "active_open_jobs_on_flyway": 0,
+      "active_remote_jobs_on_flyway": 0,
+      "has_dedicated_flyway_page": false,
+      "flyway_url": "https://theflyway.work/topics/visa-friendly",
+      "evidence": [
+        {
+          "country": "FR",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Qualifying France student internships hosted by an INRAE centre",
+          "quote": "le centre INRAE qui vous accueille doit effectuer une « Demande d’avis sur convention de stage »",
+          "checked_at": "2026-11-25",
+          "source_url": "https://guide-accueils-internationaux.inrae.fr/venir-a-inrae/etudiant-stagiaire-a-inrae/avant-le-demarrage-de-votre-stage/"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -3851,7 +3851,7 @@
       "categories": [
         "Other"
       ],
-      "flyway_url": "https://theflyway.work/organizations/harvard-university",
+      "flyway_url": "https://theflyway.work/explore?q=Harvard%20University",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -3872,19 +3872,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "International Rescue Committee",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 8,
-      "active_remote_jobs_on_flyway": 2,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Program Management"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/international-rescue-committee",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Ocean Conservancy",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 8,
@@ -3899,19 +3886,6 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/organizations/ocean-conservancy",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Rutgers, The State University of New Jersey",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 8,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Other"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/rutgers-the-state-university-of-new-jersey",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4070,6 +4044,19 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Rutgers, The State University of New Jersey",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 5,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Rutgers%2C%20The%20State%20University%20of%20New%20Jersey",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "The University of Hong Kong",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 5,
@@ -4120,7 +4107,7 @@
       "categories": [
         "Other"
       ],
-      "flyway_url": "https://theflyway.work/organizations/ecovadis",
+      "flyway_url": "https://theflyway.work/explore?q=EcoVadis",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4231,7 +4218,7 @@
       "categories": [
         "Other"
       ],
-      "flyway_url": "https://theflyway.work/organizations/university-of-michigan",
+      "flyway_url": "https://theflyway.work/explore?q=University%20of%20Michigan",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4555,6 +4542,19 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Experian",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "International Rescue Committee",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 2,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Program Management"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=International%20Rescue%20Committee",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {

@@ -28,8 +28,8 @@ This repository is automatically synced **every day** from [**Flyway**](https://
 
 | Folder | What You'll Find | Current Snapshot (2026-12-11) |
 | --- | --- | --- |
-| [**`topics/`**](./topics/README.md) | Curated topic hubs, world regions, 54+ countries, 12 working languages & 10 career guides | **73** topics |
-| [**`remote-jobs/`**](./remote-jobs/README.md) | All currently open remote ESG, climate & impact roles organized by sector (links to live Flyway pages) | **721** open remote jobs (0 explicitly offer sponsorship) |
+| [**`topics/`**](./topics/README.md) | Curated topic hubs, world regions, 54+ countries, 12 working languages & 10 career guides | **72** topics |
+| [**`remote-jobs/`**](./remote-jobs/README.md) | All currently open remote ESG, climate & impact roles organized by sector (links to live Flyway pages) | **721** open remote jobs · 29 visa-friendly (1 offered, 28 conditional) |
 | [**`visa-sponsoring-organizations/`**](./visa-sponsoring-organizations/README.md) | Verified ESG & impact employers offering visa sponsorship or work-permit assistance, with verbatim quotes | **209** visa-friendly orgs (111 with policy/job quotes) |
 | [**`data/`**](./data/README.md) | Clean JSON & CSV datasets + schema specifically structured for AI agents & scripts | `remote-jobs.json`, `visa-organizations.json`, `topics.json` |
 
@@ -57,7 +57,7 @@ This repository is automatically synced **every day** from [**Flyway**](https://
 
 > **Quick local CLI search (jq):**
 > ```bash
-> curl -sL https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/remote-jobs.json | jq '.jobs[] | select(.visa_sponsorship == "offered") | {title, organization, compensation, flyway_url}'
+> curl -sL https://raw.githubusercontent.com/flyway-work/esg-impact-jobs/main/data/remote-jobs.json | jq '.jobs[] | select(.visa_friendly) | {title, organization, visa_sponsorship, visa_evidence, flyway_url}'
 > ```
 
 ---
@@ -110,7 +110,7 @@ Showing **12** of **209** verified visa-friendly employers (**111** with **160**
 ## Popular Flyway Collections
 
 - [**All Open Jobs Explorer**](https://theflyway.work/explore) — Search and filter by remote, part-time, contract, visa sponsorship, career changers, compensation, and 12 working languages.
-- [**Visa-Friendly Climate & Impact Jobs**](https://theflyway.work/topics/visa-friendly) — Roles with explicit visa sponsorship or verified visa-friendly employers.
+- [**Visa-Friendly Climate & Impact Jobs**](https://theflyway.work/topics/visa-friendly) — Roles with explicit or conditional visa sponsorship.
 - [**Entry-Level & Career-Changer Friendly**](https://theflyway.work/topics/entry-level) — Roles welcoming under 3 years of experience or transferable skills.
 - [**Global Remote (Worldwide)**](https://theflyway.work/topics/global-remote) — Roles explicitly open to applicants worldwide without country residence restrictions.
 - [**ESG & Sustainability**](https://theflyway.work/topics/esg-sustainability) · [**Climate & Environment**](https://theflyway.work/topics/climate) · [**International Development**](https://theflyway.work/topics/international-development) · [**Contract & Consultancies**](https://theflyway.work/topics/contract) · [**Part-Time**](https://theflyway.work/topics/part-time)
@@ -121,6 +121,6 @@ Showing **12** of **209** verified visa-friendly employers (**111** with **160**
 ## Automated Daily Sync & Contributing
 
 - **Daily refresh:** GitHub Actions runs `node scripts/sync.mjs` daily at **01:30 UTC** using public Flyway endpoints (no private credentials) and updates this repository automatically when listings or counts change.
-- **Last synced (UTC):** `2026-12-11T00:31:06Z`
+- **Last synced (UTC):** `2026-12-11T08:12:01Z`
 - **Source & attribution:** All job listings, topic counts, and employer visa evidence are maintained by [**Flyway**](https://theflyway.work). Dataset licensed under [CC BY 4.0](./LICENSE) (please attribute **Flyway — https://theflyway.work** when reusing or citing).
 - **Contribute:** Know an ESG, climate, or social-impact organization that sponsors visas? [Open an Issue with public evidence](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml) or read [CONTRIBUTING.md](./CONTRIBUTING.md).

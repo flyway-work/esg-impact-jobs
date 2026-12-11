@@ -31,13 +31,13 @@ Finding climate, ESG, sustainability, research, and international development em
 | **NVIDIA** | 12 | 2 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=NVIDIA) |
 | **Teach For All** | 11 | 11 | Verified employer | [View on Flyway](https://theflyway.work/organizations/teach-for-all) |
 | **PATH** | 10 | 7 | Verified employer | [View on Flyway](https://theflyway.work/organizations/path) |
-| **Harvard University** | 9 | 5 | US | [View on Flyway](https://theflyway.work/organizations/harvard-university) |
+| **Harvard University** | 9 | 5 | US | [View on Flyway](https://theflyway.work/explore?q=Harvard%20University) |
 | **Johns Hopkins University** | 9 | 8 | US | [View on Flyway](https://theflyway.work/organizations/johns-hopkins-university) |
-| **International Rescue Committee** | 8 | 2 | Verified employer | [View on Flyway](https://theflyway.work/organizations/international-rescue-committee) |
 | **Ocean Conservancy** | 8 | 8 | Verified employer | [View on Flyway](https://theflyway.work/organizations/ocean-conservancy) |
-| **Rutgers, The State University of New Jersey** | 8 | 0 | Verified employer | [View on Flyway](https://theflyway.work/organizations/rutgers-the-state-university-of-new-jersey) |
 | **Prosper Global** | 7 | 3 | Verified employer | [View on Flyway](https://theflyway.work/organizations/prosper-global) |
 | **Trajectory Labs** | 7 | 7 | US | [View on Flyway](https://theflyway.work/organizations/trajectory-labs) |
 | **University of Washington** | 7 | 1 | US | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Washington) |
+| **Clean Air Task Force** | 6 | 6 | Verified employer | [View on Flyway](https://theflyway.work/organizations/clean-air-task-force) |
+| **ICRISAT - The International Crops Research Institute for the Semi-Arid Tropics** | 6 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=ICRISAT%20-%20The%20International%20Crops%20Research%20Institute%20for%20the%20Semi-Arid%20Tropics) |
 
 Know an ESG, climate, or social-impact organization with public visa-sponsorship evidence? [Submit an organization via Issue](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml).

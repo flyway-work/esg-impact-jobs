@@ -406,6 +406,9 @@ async function main() {
 
   const totalQuotes = verifiedWithEvidence.reduce((s, o) => s + o.evidence.length, 0);
   const remoteVisaCount = remoteJobs.filter(j => j.visa_friendly).length;
+  const offeredCount = remoteJobs.filter(j => j.visa_sponsorship === 'offered').length;
+  const conditionalCount = remoteJobs.filter(j => j.visa_sponsorship === 'conditional').length;
+  const sponsorshipSummary = `${remoteVisaCount} visa-friendly (${offeredCount} offered, ${conditionalCount} conditional)`;
   const remoteCareerChangerCount = remoteJobs.filter(j => j.open_to_career_changers).length;
   const snapshotDate = insights.snapshotDate || today;
   const totalOpenCatalog = insights?.metrics?.headlineOpenListings || insights?.headline?.openListings || null;
@@ -588,7 +591,7 @@ ${llms.countries.map(c => `| **${mdCell(c.label)}** | [View](${c.url}) | ${mdCel
   const remoteReadme = `# Active Remote ESG, Climate & Impact Jobs
 
 > Auto-updated daily from [theflyway.work/topics/remote](${ORIGIN}/topics/remote) · Last synced: **${today}** (UTC)  
-> **${remoteJobs.length}** currently open remote roles · **${remoteVisaCount}** explicitly offer sponsorship · **${remoteCareerChangerCount}** open to career changers
+> **${remoteJobs.length}** currently open remote roles · **${sponsorshipSummary}** · **${remoteCareerChangerCount}** open to career changers
 
 Expired roles are removed automatically every day. Every role links directly to its full posting on **[Flyway](${ORIGIN})**, where you can read the full description, check language & eligibility details, save jobs, and jump straight to the official employer application.
 
@@ -729,7 +732,7 @@ This repository is automatically synced **every day** from [**Flyway**](${ORIGIN
 | Folder | What You'll Find | Current Snapshot (${today}) |
 | --- | --- | --- |
 | [**\`topics/\`**](./topics/README.md) | Curated topic hubs, world regions, 54+ countries, 12 working languages & 10 career guides | **${llms.topics.length}** topics |
-| [**\`remote-jobs/\`**](./remote-jobs/README.md) | All currently open remote ESG, climate & impact roles organized by sector (links to live Flyway pages) | **${remoteJobs.length}** open remote jobs (${remoteVisaCount} explicitly offer sponsorship) |
+| [**\`remote-jobs/\`**](./remote-jobs/README.md) | All currently open remote ESG, climate & impact roles organized by sector (links to live Flyway pages) | **${remoteJobs.length}** open remote jobs · ${sponsorshipSummary} |
 | [**\`visa-sponsoring-organizations/\`**](./visa-sponsoring-organizations/README.md) | Verified ESG & impact employers offering visa sponsorship or work-permit assistance, with verbatim quotes | **${allVisaFriendly.length}** visa-friendly orgs (${verifiedWithEvidence.length} with policy/job quotes) |
 | [**\`data/\`**](./data/README.md) | Clean JSON & CSV datasets + schema specifically structured for AI agents & scripts | \`remote-jobs.json\`, \`visa-organizations.json\`, \`topics.json\` |
 
