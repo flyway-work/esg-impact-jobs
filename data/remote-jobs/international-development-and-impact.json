@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-10T10:44:47Z",
+  "synced_at_utc": "2026-12-11T00:02:47Z",
   "sector": "international-development-and-impact",
   "title": "International Development, Global Health & Social Impact",
   "source": "https://theflyway.work/topics/international-development",
-  "count": 105,
+  "count": 111,
   "jobs": [
     {
       "id": "2ecb0685-e033-4f7a-b7f6-0b90c3c8ef61",
@@ -885,6 +885,170 @@
       "sector": "international-development-and-impact"
     },
     {
+      "id": "672a768a-e35e-47df-a998-b03a97d01dde",
+      "title": "Head of Brand & Communications",
+      "organization": "Profit for Good",
+      "organization_url": "https://theflyway.work/explore?q=Profit%20for%20Good",
+      "category": "Social Impact",
+      "summary": "Lead the launch of consumer-facing giving labels and communicate how participating companies fund effective charities.",
+      "location": "Not specified",
+      "work_formats": [
+        "Remote"
+      ],
+      "languages": [],
+      "language_requirement": null,
+      "compensation": "EUR 65,000–82,000/year",
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/672a768a-e35e-47df-a998-b03a97d01dde",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "international-development-and-impact"
+    },
+    {
+      "id": "e052bd7f-a8a6-4919-93f9-f587883dbe37",
+      "title": "Director of Strategy and Growth",
+      "organization": "Semilla Nueva",
+      "organization_url": "https://theflyway.work/explore?q=Semilla%20Nueva",
+      "category": "International Development",
+      "summary": "Lead strategy, partnerships and fundraising to expand nutrition programs in Central America and Africa.",
+      "location": "Guatemala",
+      "work_formats": [
+        "Remote"
+      ],
+      "languages": [],
+      "language_requirement": null,
+      "compensation": null,
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/e052bd7f-a8a6-4919-93f9-f587883dbe37",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "international-development-and-impact"
+    },
+    {
+      "id": "2de2e49b-ea1b-48d4-8609-8115267dc97c",
+      "title": "Consultancy Opportunity – Development of the Cook Islands Investment Bill",
+      "organization": "PACER Plus Implementation Unit",
+      "organization_url": "https://theflyway.work/explore?q=PACER%20Plus%20Implementation%20Unit",
+      "category": "International Development",
+      "summary": "Draft the Cook Islands Investment Bill, consult stakeholders and advise government officials on investment reform and safeguards for land, resources and local communities.",
+      "location": "Cook Islands",
+      "work_formats": [
+        "Remote",
+        "Independent consultant",
+        "Short-term"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": null,
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/2de2e49b-ea1b-48d4-8609-8115267dc97c",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "international-development-and-impact"
+    },
+    {
+      "id": "528dc32d-9522-402f-a109-0b2e05bcb59f",
+      "title": "Social Media Manager to Promote Sustainability and Animal Welfare (India)",
+      "organization": "Lever Foundation",
+      "organization_url": "https://theflyway.work/organizations/lever-foundation",
+      "category": "Animal Welfare",
+      "summary": "Create social content and outreach campaigns about animal welfare and sustainability in food supply chains.",
+      "location": "India",
+      "work_formats": [
+        "Remote",
+        "Part-time"
+      ],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "language_requirement": "English + Hindi",
+      "compensation": null,
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/528dc32d-9522-402f-a109-0b2e05bcb59f",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "international-development-and-impact"
+    },
+    {
+      "id": "08b7c4f7-3525-4943-99f6-ce3b739d150d",
+      "title": "U.S. Operations Associate",
+      "organization": "Kiva",
+      "organization_url": "https://theflyway.work/explore?q=Kiva",
+      "category": "Social Impact",
+      "summary": "Process and underwrite zero-interest loans for underserved U.S. entrepreneurs, and support borrowers during repayments.",
+      "location": "United States",
+      "work_formats": [
+        "Remote",
+        "Employee"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": null,
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/08b7c4f7-3525-4943-99f6-ce3b739d150d",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "international-development-and-impact"
+    },
+    {
+      "id": "28d753c0-95aa-49fb-90b6-e561ed72de01",
+      "title": "こども食堂を支えるNPOで、企業協働のアカウントプランナー募集",
+      "organization": "全国こども食堂支援センター・むすびえ",
+      "organization_url": "https://theflyway.work/explore?q=%E5%85%A8%E5%9B%BD%E3%81%93%E3%81%A9%E3%82%82%E9%A3%9F%E5%A0%82%E6%94%AF%E6%8F%B4%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%80%E3%81%99%E3%81%B3%E3%81%88",
+      "category": "Social Impact & Development",
+      "summary": "Design and implement partnerships that deliver corporate and institutional support to Japan’s community children’s cafeterias (kodomo shokudō).",
+      "location": "Not specified",
+      "work_formats": [
+        "Remote",
+        "Employee"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "language_requirement": "Japanese",
+      "compensation": "JPY 300,000–480,000/month · JPY 2,500–3,000/month",
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/28d753c0-95aa-49fb-90b6-e561ed72de01",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "international-development-and-impact"
+    },
+    {
+      "id": "c2bba646-e5c4-4081-ab18-968038d1f761",
+      "title": "地域の居場所づくりを支える、中間支援団体・行政等の伴走支援担当",
+      "organization": "全国こども食堂支援センター・むすびえ",
+      "organization_url": "https://theflyway.work/explore?q=%E5%85%A8%E5%9B%BD%E3%81%93%E3%81%A9%E3%82%82%E9%A3%9F%E5%A0%82%E6%94%AF%E6%8F%B4%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%80%E3%81%99%E3%81%B3%E3%81%88",
+      "category": "Social Impact & Development",
+      "summary": "Help municipalities and intermediary organizations develop sustainable community spaces, including children’s cafeterias, through program design and implementation support.",
+      "location": "Not specified",
+      "work_formats": [
+        "Remote",
+        "Employee"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "language_requirement": "Japanese",
+      "compensation": "JPY 240,000–480,000/month · JPY 2,000–3,000/month",
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/c2bba646-e5c4-4081-ab18-968038d1f761",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "international-development-and-impact"
+    },
+    {
       "id": "8444b890-9afb-46d0-bba4-7eaaf729a081",
       "title": "Strategy & Programme Lead- India",
       "organization": "Systemiq",
@@ -1080,7 +1244,7 @@
       "id": "4601a089-f878-42b3-b5cc-441fbd9bec40",
       "title": "Social Media Manager to Promote Sustainability and Animal Welfare (Vietnam)",
       "organization": "Lever Foundation",
-      "organization_url": "https://theflyway.work/explore?q=Lever%20Foundation",
+      "organization_url": "https://theflyway.work/organizations/lever-foundation",
       "category": "Animal Welfare",
       "summary": "Manage social media content focused on improving animal welfare and sustainability in food supply chains.",
       "location": "Vietnam",
@@ -1551,31 +1715,6 @@
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/818459c2-a48f-4696-b3f3-b632fbb55321",
-      "source": "Flyway (https://theflyway.work)",
-      "sector": "international-development-and-impact"
-    },
-    {
-      "id": "52748e0e-8948-4238-8132-54fff5fa6847",
-      "title": "Technical Assessor, Education in Crisis Proposals",
-      "organization": "Expertise France",
-      "organization_url": "https://theflyway.work/organizations/expertise-france",
-      "category": "Education",
-      "summary": "Assess education-in-crisis proposals and interview shortlisted applicants for the Regional Teachers Initiative for Africa. The English terms of reference govern.",
-      "location": "France",
-      "work_formats": [
-        "Remote",
-        "Independent consultant",
-        "Short-term"
-      ],
-      "languages": [
-        "French"
-      ],
-      "language_requirement": "French",
-      "compensation": null,
-      "visa_friendly": false,
-      "open_to_career_changers": false,
-      "deadline": null,
-      "flyway_url": "https://theflyway.work/jobs/52748e0e-8948-4238-8132-54fff5fa6847",
       "source": "Flyway (https://theflyway.work)",
       "sector": "international-development-and-impact"
     },

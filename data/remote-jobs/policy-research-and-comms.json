@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-10T10:44:47Z",
+  "synced_at_utc": "2026-12-11T00:02:47Z",
   "sector": "policy-research-and-comms",
   "title": "Policy, Impact Research, Communications & Data",
   "source": "https://theflyway.work/topics/remote-research",
-  "count": 132,
+  "count": 137,
   "jobs": [
     {
       "id": "f7d2ac0d-0f61-47f4-ae0d-9c938004b66f",
@@ -1188,6 +1188,129 @@
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/f04033b4-d7d2-4d0e-a245-711f913144d5",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "policy-research-and-comms"
+    },
+    {
+      "id": "8af8e01a-e411-4c38-87de-87956617c6d8",
+      "title": "こども食堂の全国調査を担う、調査・研究プロジェクトリーダー候補",
+      "organization": "全国こども食堂支援センター・むすびえ",
+      "organization_url": "https://theflyway.work/explore?q=%E5%85%A8%E5%9B%BD%E3%81%93%E3%81%A9%E3%82%82%E9%A3%9F%E5%A0%82%E6%94%AF%E6%8F%B4%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%80%E3%81%99%E3%81%B3%E3%81%88",
+      "category": "Impact Research",
+      "summary": "Lead nationwide research on community children’s cafeterias, coordinating survey design, stakeholder participation, data analysis and publication.",
+      "location": "Not specified",
+      "work_formats": [
+        "Remote",
+        "Employee"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "language_requirement": "Japanese",
+      "compensation": "JPY 300,000–480,000/month · JPY 2,500–3,000/month",
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/8af8e01a-e411-4c38-87de-87956617c6d8",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "policy-research-and-comms"
+    },
+    {
+      "id": "d1e2365e-cf7e-4499-9be9-ae32fa624f4f",
+      "title": "Project Manager, Data to Advocacy",
+      "organization": "Together for Girls",
+      "organization_url": "https://theflyway.work/explore?q=Together%20for%20Girls",
+      "category": "Impact Research",
+      "summary": "Manage data and research projects to help survivor advocates turn evidence into policy and action to prevent violence against children.",
+      "location": "Kenya",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": "USD 72,000–84,000/year · GBP 55,800–63,350/year · GBP 45,400–52,275/year · KES 5,571,000–6,477,500/year",
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/d1e2365e-cf7e-4499-9be9-ae32fa624f4f",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "policy-research-and-comms"
+    },
+    {
+      "id": "c138ed1e-a1a0-4bb1-bd2b-b0f3b775ffab",
+      "title": "Director of Impact and Learning",
+      "organization": "Meliore Foundation",
+      "organization_url": "https://theflyway.work/organizations/meliore-foundation",
+      "category": "Impact Research",
+      "summary": "Lead measurement, evaluation and learning for Nura’s climate communications and public-interest information investments.",
+      "location": "Worldwide",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": null,
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/c138ed1e-a1a0-4bb1-bd2b-b0f3b775ffab",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "policy-research-and-comms"
+    },
+    {
+      "id": "94eb5dd0-5ca9-49cf-af71-be350a4c3e35",
+      "title": "Consultancy – Endline Study",
+      "organization": "Dr. Denis Mukwege Foundation",
+      "organization_url": "https://theflyway.work/explore?q=Dr.%20Denis%20Mukwege%20Foundation",
+      "category": "Impact Research",
+      "summary": "Conduct the final external evaluation of a programme supporting survivor-led networks in Central African Republic and South Sudan.",
+      "location": "Not specified",
+      "work_formats": [
+        "Remote",
+        "Independent consultant",
+        "Short-term"
+      ],
+      "languages": [
+        "English",
+        "French"
+      ],
+      "language_requirement": "English + French",
+      "compensation": "USD 22,000",
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/94eb5dd0-5ca9-49cf-af71-be350a4c3e35",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "policy-research-and-comms"
+    },
+    {
+      "id": "11448573-7793-4972-a038-6f18c9e08408",
+      "title": "Consultant – Innovative Finance, South America Fire Fund (SAFF)",
+      "organization": "Rare",
+      "organization_url": "https://theflyway.work/explore?q=Rare",
+      "category": "Policy & Programs",
+      "summary": "Lead a feasibility assessment of innovative and blended finance for wildfire resilience in Brazil and Bolivia, coordinating with Conservation X Labs and Climate Policy Initiative.",
+      "location": "Not specified",
+      "work_formats": [
+        "Remote",
+        "Full-time",
+        "Independent consultant"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": null,
+      "visa_friendly": true,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/11448573-7793-4972-a038-6f18c9e08408",
       "source": "Flyway (https://theflyway.work)",
       "sector": "policy-research-and-comms"
     },
@@ -2581,7 +2704,7 @@
       "id": "6b319dbd-a4f3-46e4-84c7-137878ddd408",
       "title": "Sustainable Poultry Farming/Agriculture Sales Engagement Manager (India)",
       "organization": "Lever Foundation",
-      "organization_url": "https://theflyway.work/explore?q=Lever%20Foundation",
+      "organization_url": "https://theflyway.work/organizations/lever-foundation",
       "category": "Policy & Programs",
       "summary": "Help medium and large egg producers in India transition to cage-free production through outreach, producer relationships and sector resources. This full-time position is home-based in India with some travel.",
       "location": "India",

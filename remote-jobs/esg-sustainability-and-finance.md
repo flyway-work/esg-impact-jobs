@@ -1,6 +1,6 @@
 # Remote Jobs — ESG, Corporate Sustainability & Sustainable Finance
 
-> Auto-updated daily · Last synced: **2026-12-10** (UTC) · **191** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-11** (UTC) · **193** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/esg-sustainability)**
 
 Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, green investment, and corporate sustainability advisory.
@@ -72,6 +72,8 @@ Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, gre
 | [**Director, Science Policy and Advocacy**](https://theflyway.work/jobs/c63d23c3-e345-4976-af91-ae73799b2865) | [1Day Sooner](https://theflyway.work/explore?q=1Day%20Sooner) | Impact & ESG | United States | Career-changer friendly | — | English |
 | [**Staff Accountant**](https://theflyway.work/jobs/a2d6d79b-f284-4445-ab93-461abc543184) | [International Civil Society Action Network](https://theflyway.work/explore?q=International%20Civil%20Society%20Action%20Network) | Impact & ESG | United States | Part-time | USD 50/hour | English |
 | [**Account Executive**](https://theflyway.work/jobs/8b3d0fad-96f0-4d1c-9d9a-83057f30d333) | [McPherson Strategies](https://theflyway.work/explore?q=McPherson%20Strategies) | ESG & Social Impact | United States | Remote | USD 62,500–72,500 | English |
+| [**Senior Platform & Sustainability Expert - APAC**](https://theflyway.work/jobs/7cb836df-54ff-414e-86fe-1221eb40c4d1) | [Sweep](https://theflyway.work/explore?q=Sweep) | Sustainability | Hong Kong | Full-time | HKD 450000–600000/year | English, French |
+| [**Senior Director of Corporate Partnerships**](https://theflyway.work/jobs/4ea7043e-c0d2-49c6-87e1-c422f793a4dc) | [National Forest Foundation](https://theflyway.work/organizations/national-forest-foundation) | ESG & Sustainability | United States | Full-time, Open-ended | USD 140,000+ · USD 175,000+ | English |
 | [**Senior Manager, Structuring (Tax/Preferred Equity)**](https://theflyway.work/jobs/1084af9f-efe9-424a-a416-0de067f7f49a) | [Crux](https://theflyway.work/organizations/crux) | Sustainable Finance | United States | Full-time | — | English |
 | [**Principal, Debt Capital Markets**](https://theflyway.work/jobs/1666edbd-1166-48ed-9f87-8b691faee228) | [Crux](https://theflyway.work/organizations/crux) | Sustainable Finance | United States | Full-time | — | English |
 | [**Principal, Tax Investor Coverage**](https://theflyway.work/jobs/833174df-7d53-404d-9b31-bf11ca80e0f4) | [Crux](https://theflyway.work/organizations/crux) | Sustainable Finance | United States | Full-time | — | English |
@@ -117,8 +119,8 @@ Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, gre
 | [**Senior Member of Technical Staff, Safety and Security for Agents**](https://theflyway.work/jobs/53bfadf9-4b30-49a7-8a9f-10f791f97837) | [Cohere](https://theflyway.work/explore?q=Cohere) | Impact & ESG | Worldwide | Full-time, Visa-friendly | — | English |
 | [**Product Security Engineer, North Security**](https://theflyway.work/jobs/f9bca3e6-72fa-4054-911b-1a18a58de6ff) | [Cohere](https://theflyway.work/explore?q=Cohere) | Impact & ESG | Canada | Full-time, Visa-friendly | — | English |
 | [**Research Scientist or Director**](https://theflyway.work/jobs/85683805-64d5-4d21-a4dd-755b9f3c2920) | [AI Verification and Evaluation Research Institute](https://theflyway.work/explore?q=AI%20Verification%20and%20Evaluation%20Research%20Institute) | Impact & ESG | Worldwide | Full-time | — | English |
-| [**Research Scientist/Engineer (Fundamental Science)**](https://theflyway.work/jobs/51d3b5de-2f9d-494b-bc4e-4203fe453315) | [Apollo Research](https://theflyway.work/explore?q=Apollo%20Research) | Impact & ESG | United Kingdom | Full-time, Career-changer friendly | — | English |
-| [**Lead Research Scientist/Engineer (Embedded Evaluations)**](https://theflyway.work/jobs/912e2b89-7e08-4625-bf75-aca10cfe4078) | [Apollo Research](https://theflyway.work/explore?q=Apollo%20Research) | Impact & ESG | United Kingdom | Full-time, Career-changer friendly | — | English |
+| [**Research Scientist/Engineer (Fundamental Science)**](https://theflyway.work/jobs/51d3b5de-2f9d-494b-bc4e-4203fe453315) | [Apollo Research](https://theflyway.work/explore?q=Apollo%20Research) | Impact & ESG | United Kingdom | Full-time, Visa-friendly, Career-changer friendly | — | English |
+| [**Lead Research Scientist/Engineer (Embedded Evaluations)**](https://theflyway.work/jobs/912e2b89-7e08-4625-bf75-aca10cfe4078) | [Apollo Research](https://theflyway.work/explore?q=Apollo%20Research) | Impact & ESG | United Kingdom | Full-time, Visa-friendly, Career-changer friendly | — | English |
 | [**Technical Grant Writer**](https://theflyway.work/jobs/94820b1d-4e87-48a3-a8e2-125b22428261) | [AI Alignment Foundation](https://theflyway.work/explore?q=AI%20Alignment%20Foundation) | Impact & ESG | United States | Part-time, Career-changer friendly | — | English |
 | [**Junior Cyber Investigator**](https://theflyway.work/jobs/16b85af6-4613-4370-b5a0-d1cc7fa25eae) | [10a Labs](https://theflyway.work/explore?q=10a%20Labs) | Impact & ESG | United States | Remote | — | See listing |
 | [**Senior Cyber Investigator**](https://theflyway.work/jobs/2400a962-9280-4d1f-8d41-93b1191bd433) | [10a Labs](https://theflyway.work/explore?q=10a%20Labs) | Impact & ESG | United States | Remote | — | See listing |

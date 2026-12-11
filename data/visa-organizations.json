@@ -1,10 +1,10 @@
 {
-  "synced_at_utc": "2026-12-10T10:44:47Z",
+  "synced_at_utc": "2026-12-11T00:02:47Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
-  "all_visa_friendly_employers_count": 207,
+  "all_visa_friendly_employers_count": 209,
   "verified_with_evidence": [
     {
       "organization": "Penn State",
@@ -68,6 +68,34 @@
           "quote": "hiring, onboarding, and retaining international faculty and staff for work sponsorship in accordance with U.S. law and university policy",
           "checked_at": "2026-11-24",
           "source_url": "https://generalcounsel.northeastern.edu/immigration/"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "INRAE",
+      "countries": [
+        "FR"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 26,
+      "active_remote_jobs_on_flyway": 0,
+      "has_dedicated_flyway_page": true,
+      "flyway_url": "https://theflyway.work/organizations/inrae",
+      "evidence": [
+        {
+          "country": "FR",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Qualifying France student internships hosted by an INRAE centre",
+          "quote": "le centre INRAE qui vous accueille doit effectuer une « Demande d’avis sur convention de stage »",
+          "checked_at": "2026-11-25",
+          "source_url": "https://guide-accueils-internationaux.inrae.fr/venir-a-inrae/etudiant-stagiaire-a-inrae/avant-le-demarrage-de-votre-stage/"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -152,34 +180,6 @@
           "quote": "JHU limits H-1B sponsorship to full-time positions only.",
           "checked_at": "2026-11-25",
           "source_url": "https://ois.jhu.edu/department-administrators/h-1b-employees/h-1b-process-and-obligations-of-sponsorship/"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "INRAE",
-      "countries": [
-        "FR"
-      ],
-      "support_types": [
-        "Employer handles work-permit processing"
-      ],
-      "latest_checked_at": "2026-11-25",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 7,
-      "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": true,
-      "flyway_url": "https://theflyway.work/organizations/inrae",
-      "evidence": [
-        {
-          "country": "FR",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "employer_policy",
-          "role": "Qualifying France student internships hosted by an INRAE centre",
-          "quote": "le centre INRAE qui vous accueille doit effectuer une « Demande d’avis sur convention de stage »",
-          "checked_at": "2026-11-25",
-          "source_url": "https://guide-accueils-internationaux.inrae.fr/venir-a-inrae/etudiant-stagiaire-a-inrae/avant-le-demarrage-de-votre-stage/"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -916,65 +916,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Médecins Sans Frontières",
-      "countries": [
-        "CD",
-        "NG"
-      ],
-      "support_types": [
-        "Employer handles work-permit processing"
-      ],
-      "latest_checked_at": "2026-11-25",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 1,
-      "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": false,
-      "flyway_url": "https://theflyway.work/explore?q=M%C3%A9decins%20Sans%20Fronti%C3%A8res",
-      "evidence": [
-        {
-          "country": "CD",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "employer_policy",
-          "role": "Operational Centre Brussels international mobility, page 2; documentation explicitly includes visas and work permits",
-          "quote": "Their core responsibilities include ensuring that international mobile staff (IMS) have the necessary documentation",
-          "checked_at": "2026-11-25",
-          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
-        },
-        {
-          "country": "CD",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "employer_policy",
-          "role": "Nigeria and DRC operating model, page 2",
-          "quote": "In two countries, Nigeria and the DRC, mobility functions are delegated to locally hired mobility officers",
-          "checked_at": "2026-11-25",
-          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
-        },
-        {
-          "country": "NG",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "employer_policy",
-          "role": "Nigeria and DRC operating model, page 2",
-          "quote": "In two countries, Nigeria and the DRC, mobility functions are delegated to locally hired mobility officers",
-          "checked_at": "2026-11-25",
-          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
-        },
-        {
-          "country": "NG",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "employer_policy",
-          "role": "Operational Centre Brussels international mobility, page 2; documentation explicitly includes visas and work permits",
-          "quote": "Their core responsibilities include ensuring that international mobile staff (IMS) have the necessary documentation",
-          "checked_at": "2026-11-25",
-          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "MIT",
       "countries": [
         "US"
@@ -998,6 +939,34 @@
           "quote": "MIT employment-based sponsorship for H-1B status may be available for salaried positions",
           "checked_at": "2026-11-25",
           "source_url": "https://ischo.mit.edu/mit-administrators/mit-visa-sponsorship-policies-mit-policies-and-procedures-section-711/71131-1"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Stanford Woods Institute for the Environment",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 1,
+      "has_dedicated_flyway_page": false,
+      "flyway_url": "https://theflyway.work/explore?q=Stanford%20Woods%20Institute%20for%20the%20Environment",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": "Eligible Stanford University departmental appointments",
+          "quote": "Only the Bechtel International Center can submit H-1B visa applications on behalf of Stanford University",
+          "checked_at": "2026-11-26",
+          "source_url": "https://bechtel.stanford.edu/departments/employment-visas/h-1b-employment-visa/h-1b-employment-visa-departments"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -2113,6 +2082,65 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Médecins Sans Frontières",
+      "countries": [
+        "CD",
+        "NG"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "currently_hiring": false,
+      "active_open_jobs_on_flyway": 0,
+      "active_remote_jobs_on_flyway": 0,
+      "has_dedicated_flyway_page": false,
+      "flyway_url": "https://theflyway.work/topics/visa-friendly",
+      "evidence": [
+        {
+          "country": "CD",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Operational Centre Brussels international mobility, page 2; documentation explicitly includes visas and work permits",
+          "quote": "Their core responsibilities include ensuring that international mobile staff (IMS) have the necessary documentation",
+          "checked_at": "2026-11-25",
+          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
+        },
+        {
+          "country": "CD",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Nigeria and DRC operating model, page 2",
+          "quote": "In two countries, Nigeria and the DRC, mobility functions are delegated to locally hired mobility officers",
+          "checked_at": "2026-11-25",
+          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
+        },
+        {
+          "country": "NG",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Nigeria and DRC operating model, page 2",
+          "quote": "In two countries, Nigeria and the DRC, mobility functions are delegated to locally hired mobility officers",
+          "checked_at": "2026-11-25",
+          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
+        },
+        {
+          "country": "NG",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Operational Centre Brussels international mobility, page 2; documentation explicitly includes visas and work permits",
+          "quote": "Their core responsibilities include ensuring that international mobile staff (IMS) have the necessary documentation",
+          "checked_at": "2026-11-25",
+          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Meridian Cambridge",
       "countries": [
         "GB"
@@ -2696,34 +2724,6 @@
           "quote": "International postdocs are sponsored on J-1 Research Scholar visas.",
           "checked_at": "2026-11-26",
           "source_url": "https://postdocs.stanford.edu/postdoc-admins/how-quick-links/request-visas-postdoctoral-scholars"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Stanford Woods Institute for the Environment",
-      "countries": [
-        "US"
-      ],
-      "support_types": [
-        "Work visa sponsorship available"
-      ],
-      "latest_checked_at": "2026-11-26",
-      "currently_hiring": false,
-      "active_open_jobs_on_flyway": 0,
-      "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": false,
-      "flyway_url": "https://theflyway.work/topics/visa-friendly",
-      "evidence": [
-        {
-          "country": "US",
-          "outcome": "sponsor_available",
-          "support_type": "Work visa sponsorship available",
-          "evidence_type": "employer_policy",
-          "role": "Eligible Stanford University departmental appointments",
-          "quote": "Only the Bechtel International Center can submit H-1B visa applications on behalf of Stanford University",
-          "checked_at": "2026-11-26",
-          "source_url": "https://bechtel.stanford.edu/departments/employment-visas/h-1b-employment-visa/h-1b-employment-visa-departments"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -3660,7 +3660,7 @@
     {
       "organization": "ERM",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 97,
+      "active_open_jobs_on_flyway": 96,
       "active_remote_jobs_on_flyway": 4,
       "has_verbatim_evidence_record": false,
       "countries_with_evidence": [],
@@ -3915,6 +3915,21 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Prosper Global",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 7,
+      "active_remote_jobs_on_flyway": 3,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Energy Transition",
+        "Impact Research",
+        "International Development"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/prosper-global",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Trajectory Labs",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 7,
@@ -4055,21 +4070,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Prosper Global",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 5,
-      "active_remote_jobs_on_flyway": 3,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Energy Transition",
-        "Impact Research",
-        "International Development"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/prosper-global",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "The University of Hong Kong",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 5,
@@ -4189,6 +4189,19 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/explore?q=%C5%8CURA",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "People in Need",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 4,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "International Development"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=People%20in%20Need",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4450,6 +4463,19 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Apollo Research",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 2,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Apollo%20Research",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Baker Tilly (US)",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 2,
@@ -4548,7 +4574,7 @@
       "organization": "Rare",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 2,
-      "active_remote_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 2,
       "has_verbatim_evidence_record": false,
       "countries_with_evidence": [],
       "categories": [
@@ -4895,22 +4921,6 @@
         "Policy & Programs"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Medair",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Médecins Sans Frontières",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 1,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": true,
-      "countries_with_evidence": [
-        "CD",
-        "NG"
-      ],
-      "categories": [
-        "ESG & Sustainability"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=M%C3%A9decins%20Sans%20Fronti%C3%A8res",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -5756,6 +5766,20 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Médecins Sans Frontières",
+      "currently_hiring": false,
+      "active_open_jobs_on_flyway": 0,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": true,
+      "countries_with_evidence": [
+        "CD",
+        "NG"
+      ],
+      "categories": [],
+      "flyway_url": "https://theflyway.work/topics/visa-friendly",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Médecins Sans Frontières en Suisse",
       "currently_hiring": false,
       "active_open_jobs_on_flyway": 0,
@@ -5870,17 +5894,6 @@
     },
     {
       "organization": "Partnership on AI",
-      "currently_hiring": false,
-      "active_open_jobs_on_flyway": 0,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [],
-      "flyway_url": "https://theflyway.work/topics/visa-friendly",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "People in Need",
       "currently_hiring": false,
       "active_open_jobs_on_flyway": 0,
       "active_remote_jobs_on_flyway": 0,
@@ -6085,6 +6098,17 @@
     },
     {
       "organization": "United Nations Development Programme",
+      "currently_hiring": false,
+      "active_open_jobs_on_flyway": 0,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [],
+      "flyway_url": "https://theflyway.work/topics/visa-friendly",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "United Nations Environment Programme",
       "currently_hiring": false,
       "active_open_jobs_on_flyway": 0,
       "active_remote_jobs_on_flyway": 0,

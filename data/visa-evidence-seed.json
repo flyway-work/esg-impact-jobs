@@ -1,9 +1,9 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-10",
+  "seed_updated_at": "2026-12-11",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
-  "all_visa_friendly_employers_count": 207,
+  "all_visa_friendly_employers_count": 209,
   "verified_with_evidence": [
     {
       "organization": "80,000 Hours",
@@ -2985,7 +2985,7 @@
     },
     {
       "organization": "ERM",
-      "open_jobs_seed": 97,
+      "open_jobs_seed": 96,
       "open_remote_jobs_seed": 4,
       "categories": [
         "Circular Economy",
@@ -3172,6 +3172,16 @@
       ]
     },
     {
+      "organization": "Human Rights Watch",
+      "open_jobs_seed": 6,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Human Rights",
+        "Impact Research",
+        "Policy & Programs"
+      ]
+    },
+    {
       "organization": "ICRISAT - The International Crops Research Institute for the Semi-Arid Tropics",
       "open_jobs_seed": 6,
       "open_remote_jobs_seed": 0,
@@ -3204,16 +3214,6 @@
       "open_remote_jobs_seed": 2,
       "categories": [
         "其他"
-      ]
-    },
-    {
-      "organization": "Human Rights Watch",
-      "open_jobs_seed": 5,
-      "open_remote_jobs_seed": 1,
-      "categories": [
-        "Human Rights",
-        "Impact Research",
-        "Policy & Programs"
       ]
     },
     {
@@ -3322,6 +3322,14 @@
       ]
     },
     {
+      "organization": "People in Need",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "International Development"
+      ]
+    },
+    {
       "organization": "Rutgers University–New Brunswick",
       "open_jobs_seed": 4,
       "open_remote_jobs_seed": 0,
@@ -3345,6 +3353,15 @@
         "Carbon & Energy",
         "Energy",
         "Energy & Clean Tech"
+      ]
+    },
+    {
+      "organization": "Aspen Institute",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "其他",
+        "Impact Research"
       ]
     },
     {
@@ -3461,12 +3478,11 @@
       ]
     },
     {
-      "organization": "Aspen Institute",
-      "open_jobs_seed": 3,
+      "organization": "Apollo Research",
+      "open_jobs_seed": 2,
       "open_remote_jobs_seed": 2,
       "categories": [
-        "其他",
-        "Impact Research"
+        "其他"
       ]
     },
     {
@@ -3867,14 +3883,6 @@
       ]
     },
     {
-      "organization": "Médecins Sans Frontières",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "ESG & Sustainability"
-      ]
-    },
-    {
       "organization": "Action contre la Faim France",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4217,6 +4225,12 @@
       "categories": []
     },
     {
+      "organization": "Médecins Sans Frontières",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "Médecins Sans Frontières en Suisse",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4278,12 +4292,6 @@
     },
     {
       "organization": "Partnership on AI",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
-      "organization": "People in Need",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4392,6 +4400,12 @@
     },
     {
       "organization": "United Nations Development Programme",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "United Nations Environment Programme",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []

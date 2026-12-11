@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-10T10:44:47Z",
+  "synced_at_utc": "2026-12-11T00:02:47Z",
   "sector": "climate-and-energy",
   "title": "Climate, Energy, Nature & Environment",
   "source": "https://theflyway.work/topics/climate",
-  "count": 264,
+  "count": 274,
   "jobs": [
     {
       "id": "5c5ddb9e-ecc7-4c55-9ff0-bc1b3b53e222",
@@ -2243,6 +2243,292 @@
       "sector": "climate-and-energy"
     },
     {
+      "id": "9e3b1ffb-077c-49dd-8770-1af6b584a623",
+      "title": "Electrification for Health (E4H) Student Research Assistant, Center for Human and Planetary Health",
+      "organization": "Stanford Woods Institute for the Environment",
+      "organization_url": "https://theflyway.work/explore?q=Stanford%20Woods%20Institute%20for%20the%20Environment",
+      "category": "Climate and Health",
+      "summary": "Support research and communications on the health impacts of gas in buildings and the transition to clean electricity.",
+      "location": "United States",
+      "work_formats": [
+        "Remote",
+        "Part-time"
+      ],
+      "languages": [],
+      "language_requirement": null,
+      "compensation": null,
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/9e3b1ffb-077c-49dd-8770-1af6b584a623",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "climate-and-energy"
+    },
+    {
+      "id": "74cb6066-fa1c-4a41-bceb-3f932bd715e1",
+      "title": "Head of Field Data Quality",
+      "organization": "Pula",
+      "organization_url": "https://theflyway.work/organizations/pula",
+      "category": "Sustainable Agriculture",
+      "summary": "Lead data quality for farmer registries and agricultural field surveys. The employer requires overlap with East African working hours and approximately 25% travel.",
+      "location": "Not specified",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": null,
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/74cb6066-fa1c-4a41-bceb-3f932bd715e1",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "climate-and-energy"
+    },
+    {
+      "id": "30aeb01c-15d9-46d1-aef7-a71d4a4263fb",
+      "title": "Campaign Manager – Inclusion and Climate Justice",
+      "organization": "Students Organising for Sustainability (SOS UK)",
+      "organization_url": "https://theflyway.work/explore?q=Students%20Organising%20for%20Sustainability%20(SOS%20UK)",
+      "category": "Climate & Energy",
+      "summary": "Lead inclusion and climate justice projects and campaigns, including The RACE Report, and help sustainability and education organisations embed equitable practices.",
+      "location": "United Kingdom",
+      "work_formats": [
+        "Remote",
+        "Part-time"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": "GBP 30,343.20–33,614.40/year · GBP 37,929–42,018/year · GBP 2,924/year · GBP 3,655/year",
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/30aeb01c-15d9-46d1-aef7-a71d4a4263fb",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "climate-and-energy"
+    },
+    {
+      "id": "aced5353-6f22-4f8d-92b8-5e36f55ad745",
+      "title": "Power Developer",
+      "organization": "Intersect",
+      "organization_url": "https://theflyway.work/organizations/intersect",
+      "category": "Climate & Energy",
+      "summary": "Evaluate and advance utility-scale solar, wind and battery storage projects from early market strategy to construction start.",
+      "location": "United States",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": null,
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/aced5353-6f22-4f8d-92b8-5e36f55ad745",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "climate-and-energy"
+    },
+    {
+      "id": "cf00f7a1-e79b-4f42-ac71-6f0b397b32d4",
+      "title": "Campus Project Director",
+      "organization": "Intersect",
+      "organization_url": "https://theflyway.work/organizations/intersect",
+      "category": "Climate & Energy",
+      "summary": "Oversee construction and delivery of utility-scale solar, wind, storage and high-voltage transmission assets for colocated campuses.",
+      "location": "United States",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": null,
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/cf00f7a1-e79b-4f42-ac71-6f0b397b32d4",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "climate-and-energy"
+    },
+    {
+      "id": "950b6715-5a58-4976-9807-b590834134c1",
+      "title": "Partnerships Director, North America",
+      "organization": "Kraken Technologies",
+      "organization_url": "https://theflyway.work/organizations/kraken-technologies",
+      "category": "Climate & Energy",
+      "summary": "Build partnerships that enable direct integration with distributed energy resource manufacturers, and shape the technical integration roadmap and rollout in North America.",
+      "location": "United States",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": "USD 165,000–200,000/year",
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/950b6715-5a58-4976-9807-b590834134c1",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "climate-and-energy"
+    },
+    {
+      "id": "a09c2bc1-5111-44fe-b495-bbdb0b759d4e",
+      "title": "Senior Client Delivery Lead - GenerationFlex (w/f/d)",
+      "organization": "Kraken Technologies",
+      "organization_url": "https://theflyway.work/organizations/kraken-technologies",
+      "category": "Climate & Energy",
+      "summary": "Lead deployments of grid-scale flexibility and asset-management technology for German GenerationFlex customers.",
+      "location": "Germany",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": null,
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/a09c2bc1-5111-44fe-b495-bbdb0b759d4e",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "climate-and-energy"
+    },
+    {
+      "id": "ccc59ef2-f5b0-436a-88f3-e799ed48d94d",
+      "title": "SCADA Field Engineer",
+      "organization": "Intersect",
+      "organization_url": "https://theflyway.work/organizations/intersect",
+      "category": "Climate & Energy",
+      "summary": "Represent the engineering team at utility-scale clean energy project sites, overseeing field testing and commissioning of controls and automation.",
+      "location": "United States",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": null,
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/ccc59ef2-f5b0-436a-88f3-e799ed48d94d",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "climate-and-energy"
+    },
+    {
+      "id": "09d7018e-f3ce-4e0c-9c07-4d87af9b0f7a",
+      "title": "High Voltage Power Engineering Lead",
+      "organization": "Intersect",
+      "organization_url": "https://theflyway.work/organizations/intersect",
+      "category": "Climate & Energy",
+      "summary": "Lead high-voltage engineering for a mixed portfolio including solar, wind and storage, alongside data centers and natural gas.",
+      "location": "Canada",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": null,
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/09d7018e-f3ce-4e0c-9c07-4d87af9b0f7a",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "climate-and-energy"
+    },
+    {
+      "id": "4e7c37dc-3049-4290-bbc7-4a6cec0b9be9",
+      "title": "BESS Operations Engineer",
+      "organization": "Intersect",
+      "organization_url": "https://theflyway.work/organizations/intersect",
+      "category": "Climate & Energy",
+      "summary": "Support utility-scale battery storage operations and improve fleet technical performance, safety and reliability.",
+      "location": "Canada",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": null,
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/4e7c37dc-3049-4290-bbc7-4a6cec0b9be9",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "climate-and-energy"
+    },
+    {
+      "id": "8da9651d-896d-4989-90c9-23f2193d90ba",
+      "title": "High Voltage Power Engineer",
+      "organization": "Intersect",
+      "organization_url": "https://theflyway.work/organizations/intersect",
+      "category": "Climate & Energy",
+      "summary": "Design and deliver high-voltage systems and utility interconnections for solar, wind and battery storage projects.",
+      "location": "Canada",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": null,
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/8da9651d-896d-4989-90c9-23f2193d90ba",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "climate-and-energy"
+    },
+    {
+      "id": "9d90857c-9497-4c5a-9b00-85a4598c3a63",
+      "title": "Head of Environmental & Permitting",
+      "organization": "Intersect",
+      "organization_url": "https://theflyway.work/organizations/intersect",
+      "category": "Climate & Energy",
+      "summary": "Lead environmental strategy and permitting for a utility-scale wind, solar and storage portfolio that also includes on-site gas.",
+      "location": "United States",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": null,
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/9d90857c-9497-4c5a-9b00-85a4598c3a63",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "climate-and-energy"
+    },
+    {
       "id": "1cec0807-f8b8-42c0-92b7-f7f21de75d31",
       "title": "Communications Intern",
       "organization": "Red Clover Collaborative",
@@ -3606,7 +3892,7 @@
       "id": "2bb9294f-f6e5-46fc-9002-081b4200c5b3",
       "title": "Program Director - Grid Flexibility",
       "organization": "Kraken Technologies",
-      "organization_url": "https://theflyway.work/explore?q=Kraken%20Technologies",
+      "organization_url": "https://theflyway.work/organizations/kraken-technologies",
       "category": "Climate & Energy",
       "summary": "Lead delivery of a US utility grid-flexibility program that coordinates flexible supply and demand. Manage the implementation, commercial case and utility relationship.",
       "location": "United States",
@@ -3987,30 +4273,6 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "0877bade-a885-499d-9b60-9f7306bc0851",
-      "title": "Media Intelligence Analyst",
-      "organization": "Meliore Foundation",
-      "organization_url": "https://theflyway.work/organizations/meliore-foundation",
-      "category": "Climate & Environment",
-      "summary": "Interpret media coverage and emerging narratives to inform climate communications strategies and campaign decisions.",
-      "location": "Not specified",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "visa_friendly": false,
-      "open_to_career_changers": true,
-      "deadline": null,
-      "flyway_url": "https://theflyway.work/jobs/0877bade-a885-499d-9b60-9f7306bc0851",
-      "source": "Flyway (https://theflyway.work)",
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "698b3c39-c5df-41de-a39c-eb131563094d",
       "title": "GSCC | Senior Communications Associate (South East Asia)",
       "organization": "Meliore Foundation",
@@ -4128,30 +4390,6 @@
       "open_to_career_changers": true,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/ccd2ba94-1ff0-408a-b142-726282841dd1",
-      "source": "Flyway (https://theflyway.work)",
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "09449dd6-1546-4209-bc5a-24f9bcab19f5",
-      "title": "Conservation Scientist",
-      "organization": "Royal Society for the Protection of Birds",
-      "organization_url": "https://theflyway.work/organizations/royal-society-for-the-protection-of-birds",
-      "category": "Climate & Environment",
-      "summary": "Lead research on breeding wader productivity, manage reserve field teams, and analyse tracking data to assess conservation interventions.",
-      "location": "United Kingdom",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "visa_friendly": false,
-      "open_to_career_changers": false,
-      "deadline": null,
-      "flyway_url": "https://theflyway.work/jobs/09449dd6-1546-4209-bc5a-24f9bcab19f5",
       "source": "Flyway (https://theflyway.work)",
       "sector": "climate-and-energy"
     },

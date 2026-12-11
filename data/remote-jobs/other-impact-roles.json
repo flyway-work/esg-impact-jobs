@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-10T10:44:47Z",
+  "synced_at_utc": "2026-12-11T00:02:47Z",
   "sector": "other-impact-roles",
   "title": "Operations, Program Delivery & Cross-Cutting Impact Roles",
   "source": "https://theflyway.work/topics/remote-project-operations",
-  "count": 5,
+  "count": 6,
   "jobs": [
     {
       "id": "1e3c7ece-6d5b-47ac-b840-243b4d1c4d41",
@@ -25,6 +25,28 @@
       "open_to_career_changers": false,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/1e3c7ece-6d5b-47ac-b840-243b4d1c4d41",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "other-impact-roles"
+    },
+    {
+      "id": "21c601c1-4e3f-4924-9f11-07627fe858e2",
+      "title": "Corporate Account Manager",
+      "organization": "Biffa",
+      "organization_url": "https://theflyway.work/explore?q=Biffa",
+      "category": "Waste Management",
+      "summary": "Support customers across Scotland with waste management and sustainability objectives.",
+      "location": "United Kingdom",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [],
+      "language_requirement": null,
+      "compensation": null,
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/21c601c1-4e3f-4924-9f11-07627fe858e2",
       "source": "Flyway (https://theflyway.work)",
       "sector": "other-impact-roles"
     },

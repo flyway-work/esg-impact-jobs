@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-10T10:44:47Z",
+  "synced_at_utc": "2026-12-11T00:02:47Z",
   "sector": "esg-sustainability-and-finance",
   "title": "ESG, Corporate Sustainability & Sustainable Finance",
   "source": "https://theflyway.work/topics/esg-sustainability",
-  "count": 191,
+  "count": 193,
   "jobs": [
     {
       "id": "575d1e12-aadd-4af4-ab17-fb566a709396",
@@ -1538,6 +1538,56 @@
       "sector": "esg-sustainability-and-finance"
     },
     {
+      "id": "7cb836df-54ff-414e-86fe-1221eb40c4d1",
+      "title": "Senior Platform & Sustainability Expert - APAC",
+      "organization": "Sweep",
+      "organization_url": "https://theflyway.work/explore?q=Sweep",
+      "category": "Sustainability",
+      "summary": "Advise APAC clients on carbon accounting and sustainability platform implementation.",
+      "location": "Hong Kong",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [
+        "English",
+        "French"
+      ],
+      "language_requirement": "English + French",
+      "compensation": "HKD 450000–600000/year",
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/7cb836df-54ff-414e-86fe-1221eb40c4d1",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "esg-sustainability-and-finance"
+    },
+    {
+      "id": "4ea7043e-c0d2-49c6-87e1-c422f793a4dc",
+      "title": "Senior Director of Corporate Partnerships",
+      "organization": "National Forest Foundation",
+      "organization_url": "https://theflyway.work/organizations/national-forest-foundation",
+      "category": "ESG & Sustainability",
+      "summary": "Build corporate ESG, sustainability and funding partnerships that advance watershed health, wildfire resilience and recreation across U.S. national forests.",
+      "location": "United States",
+      "work_formats": [
+        "Remote",
+        "Full-time",
+        "Open-ended"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": "USD 140,000+ · USD 175,000+",
+      "visa_friendly": false,
+      "open_to_career_changers": false,
+      "deadline": null,
+      "flyway_url": "https://theflyway.work/jobs/4ea7043e-c0d2-49c6-87e1-c422f793a4dc",
+      "source": "Flyway (https://theflyway.work)",
+      "sector": "esg-sustainability-and-finance"
+    },
+    {
       "id": "1084af9f-efe9-424a-a416-0de067f7f49a",
       "title": "Senior Manager, Structuring (Tax/Preferred Equity)",
       "organization": "Crux",
@@ -2629,7 +2679,7 @@
       ],
       "language_requirement": "English",
       "compensation": null,
-      "visa_friendly": false,
+      "visa_friendly": true,
       "open_to_career_changers": true,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/51d3b5de-2f9d-494b-bc4e-4203fe453315",
@@ -2653,7 +2703,7 @@
       ],
       "language_requirement": "English",
       "compensation": null,
-      "visa_friendly": false,
+      "visa_friendly": true,
       "open_to_career_changers": true,
       "deadline": null,
       "flyway_url": "https://theflyway.work/jobs/912e2b89-7e08-4625-bf75-aca10cfe4078",
