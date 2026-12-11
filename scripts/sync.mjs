@@ -5,7 +5,7 @@
  * and regenerates README.md, topics/, remote-jobs/, visa-sponsoring-organizations/, and data/.
  */
 import fs from 'node:fs';
-import { readPublicDetail, jobFacts } from './job-facts.mjs';
+import { joinDirectoryFacts } from './job-facts.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -154,7 +154,6 @@ function parseCardsFromTopicHtml(html) {
         organization = stripTags(orgMatch[1]);
       }
     }
-    const category = stripTags((chunk.match(/class="[^"]*edition-cat-badge[^"]*"[^>]*>([\s\S]*?)<\/a>/i) || [])[1] || '') || 'Unclassified';
     const summary = stripTags((chunk.match(/<p[^>]*class="edition-desc"[^>]*>([\s\S]*?)<\/p>/i) || [])[1] || '');
 
     // Extract pills
@@ -167,7 +166,6 @@ function parseCardsFromTopicHtml(html) {
     const rawLanguages = [];
     let compensation = null;
     let location = null;
-    let careerChangers = false;
 
     for (const p of pills) {
       const c = p.cls;
@@ -178,10 +176,8 @@ function parseCardsFromTopicHtml(html) {
         compensation = t.replace(/[,;:\s]+$/, '').trim() || null;
       } else if (/pill-language/.test(c)) {
         rawLanguages.push(t);
-      } else if (/visa-friendly-tag/i.test(c) || /visa[- ]friendly|visa sponsor/i.test(t)) {
-        continue; // Employer history is not a job sponsorship decision.
-      } else if (/pill-career-changers/i.test(c) || /career changer/i.test(t)) {
-        careerChangers = true;
+      } else if (/visa|career-changers/i.test(c) || /\bvisa\b|career changer/i.test(t)) {
+        continue; // Only presentation fields are read from cards.
       } else if (!location && !/^Remote$/i.test(t)) {
         location = t;
       }
@@ -200,14 +196,12 @@ function parseCardsFromTopicHtml(html) {
       title,
       organization,
       organization_url: orgPath ? `${ORIGIN}${orgPath}` : `${ORIGIN}/explore?q=${encodeURIComponent(organization)}`,
-      category: category === '其他' ? 'Other' : category,
       summary,
       location: location || 'See Flyway listing',
       work_formats: formats.length ? formats : ['Remote'],
       languages,
       language_requirement: languageRequirement,
       compensation,
-      open_to_career_changers: careerChangers,
       flyway_url: `${ORIGIN}${jobPath}`,
       source: 'Flyway (https://theflyway.work)',
     });
@@ -320,22 +314,9 @@ async function main() {
   const llmsRaw = await fetchText(`${ORIGIN}/llms-full.txt`);
   const insights = await fetchJson(`${ORIGIN}/insights/data.json`);
   const cards = await fetchAllTopicJobs('remote', 100);
+  const facts = await fetchJson(`${ORIGIN}/api/public/directory/job-facts`);
+  const remoteJobs = joinDirectoryFacts(cards, facts);
   const visaTopicJobs = await fetchAllTopicJobs('visa-friendly', 100);
-  if (!cards.length) throw Error('Remote topic returned no cards; keeping the previous export.');
-  const reviews = JSON.parse(fs.readFileSync(path.join(ROOT,'scripts','reviewed-job-clauses.json'),'utf8'));
-  // The maintainer can use a fresh projection of public notices from Flyway's own catalog.
-  // Private source inputs are never copied to the directory.
-  const catalogFile = process.env.FLYWAY_DIRECTORY_SOURCE_FILE;
-  const catalog = new Map((catalogFile ? JSON.parse(fs.readFileSync(catalogFile,'utf8')) : []).map(j => [j.id,j]));
-  const remoteJobs = [];
-  for (const card of cards) {
-    let source = catalog.get(card.id);
-    if (!source) {
-      source = readPublicDetail(await fetchText(card.flyway_url),card.id);
-      await new Promise(resolve => setTimeout(resolve,2500));
-    }
-    if (!source.closed) remoteJobs.push({ ...card, ...jobFacts(card,source,reviews[card.id]) });
-  }
   const llms = parseLlmsFull(llmsRaw);
   console.log(`[sync] Hydrated ${remoteJobs.length} live remote listings`);
 
@@ -508,7 +489,7 @@ async function main() {
 
   writeFile('data/remote-jobs.csv', toCsv(
     remoteJobs.map(j => ({ ...j, sector: bucketSector(j.category) })),
-    ['id', 'title', 'organization', 'sector', 'category', 'location', 'work_formats', 'languages', 'language_requirement', 'compensation', 'visa_friendly', 'visa_sponsorship', 'visa_evidence', 'open_to_career_changers', 'career_change_evidence', 'experience_min_years', 'remote_scope', 'allowed_work_locations', 'remote_scope_evidence', 'onsite_requirement', 'deadline', 'deadline_at', 'deadline_policy', 'flyway_url', 'organization_url'],
+    ['id', 'title', 'organization', 'sector', 'category', 'location', 'work_formats', 'languages', 'language_requirement', 'compensation', 'visa_friendly', 'visa_sponsorship', 'visa_evidence', 'visa_basis', 'visa_policy_url', 'open_to_career_changers', 'career_change_evidence', 'experience_min_years', 'remote_scope', 'allowed_work_locations', 'remote_scope_evidence', 'onsite_requirement', 'deadline', 'deadline_at', 'deadline_policy', 'flyway_url', 'organization_url'],
   ));
 
   writeFile('data/visa-organizations.json', JSON.stringify({
@@ -626,7 +607,9 @@ ${SECTORS.map(s => `| [**${s.title}**](./${s.slug}.md) | ${jobsBySector[s.slug].
     const rows = list.map(j => {
       const tags = [
         ...j.work_formats.filter(f => !/^Remote$/i.test(f)),
-        j.visa_sponsorship === 'offered' ? 'Role offers sponsorship' : j.visa_sponsorship === 'conditional' ? 'Conditional sponsorship' : j.visa_sponsorship === 'not_offered' ? 'No sponsorship' : null,
+        ({offered: 'Sponsorship offered', conditional: 'Conditional sponsorship', not_offered: 'No sponsorship',
+          local_auth_required: 'Existing work authorization required', not_required: 'Work permit not required'})[j.visa_sponsorship],
+        j.visa_friendly && j.visa_basis === 'employer_policy' ? 'Employer policy' : null,
         j.open_to_career_changers ? 'Career-changer friendly' : null,
       ].filter(Boolean).join(', ') || 'Remote';
       const langStr = j.languages.length ? j.languages.join(', ') : 'See listing';
@@ -774,7 +757,7 @@ This repository is automatically synced **every day** from [**Flyway**](${ORIGIN
 
 > **Quick local CLI search (jq):**
 > \`\`\`bash
-> curl -sL ${REPO_RAW}/data/remote-jobs.json | jq '.jobs[] | select(.visa_sponsorship == "offered") | {title, organization, compensation, flyway_url}'
+> curl -sL ${REPO_RAW}/data/remote-jobs.json | jq '.jobs[] | select(.visa_friendly) | {title, organization, visa_sponsorship, visa_evidence, flyway_url}'
 > \`\`\`
 
 ---
@@ -802,7 +785,7 @@ ${topVisaActive.map(o => `| **${mdCell(o.organization)}** | ${o.active_open_jobs
 ## Popular Flyway Collections
 
 - [**All Open Jobs Explorer**](${ORIGIN}/explore) — Search and filter by remote, part-time, contract, visa sponsorship, career changers, compensation, and 12 working languages.
-- [**Visa-Friendly Climate & Impact Jobs**](${ORIGIN}/topics/visa-friendly) — Roles with explicit visa sponsorship or verified visa-friendly employers.
+- [**Visa-Friendly Climate & Impact Jobs**](${ORIGIN}/topics/visa-friendly) — Roles with explicit or conditional visa sponsorship.
 - [**Entry-Level & Career-Changer Friendly**](${ORIGIN}/topics/entry-level) — Roles welcoming under 3 years of experience or transferable skills.
 - [**Global Remote (Worldwide)**](${ORIGIN}/topics/global-remote) — Roles explicitly open to applicants worldwide without country residence restrictions.
 - [**ESG & Sustainability**](${ORIGIN}/topics/esg-sustainability) · [**Climate & Environment**](${ORIGIN}/topics/climate) · [**International Development**](${ORIGIN}/topics/international-development) · [**Contract & Consultancies**](${ORIGIN}/topics/contract) · [**Part-Time**](${ORIGIN}/topics/part-time)

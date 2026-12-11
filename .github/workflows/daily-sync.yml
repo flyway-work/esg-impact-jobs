@@ -25,10 +25,7 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Install locked parser
-        run: npm ci --ignore-scripts --no-audit --no-fund
-
-      - name: Check job eligibility and dates
+      - name: Check website job facts contract
         run: node --test scripts/job-facts.test.mjs
 
       - name: Sync live public directory from Flyway

@@ -17,7 +17,11 @@ All directories in this repository are mirrored as clean JSON and CSV files so A
 
 ## Job eligibility fields
 
-Read `visa_sponsorship` for the specific role. Values are `offered`, `conditional`, `not_offered` and `unknown`. The compatibility flag `visa_friendly` is true only for `offered`. Preserve the conditions in `visa_evidence`. The separate employer directory describes employer history.
+The directory copies job facts by ID from [Flyway's public job facts feed](https://theflyway.work/api/public/directory/job-facts). The daily update requires one website record for each open remote job.
+
+Read `visa_sponsorship` for the specific role. Values are `offered`, `conditional`, `not_offered`, `local_auth_required` (existing work authorization required), `not_required` (the posting says a permit is unnecessary) and `unknown`. The flag `visa_friendly` includes `offered` and `conditional`. Conditional sponsorship requires an affirmative statement applicable to the role, such as case-by-case support or sponsorship for eligible hires in a named country. Preserve those terms in `visa_evidence`. The separate employer directory describes employer history.
+
+`visa_basis` identifies the job notice or an applicable employer policy. `visa_policy_url` links to the official policy source when available. The specific notice's explicit refusal or requirement for existing work authorization takes priority.
 
 `career_change_evidence` records the source wording for a positive `open_to_career_changers` tag. `experience_min_years` is a separately supported minimum. A false flag or missing quote means no supported positive claim in this export.
 
