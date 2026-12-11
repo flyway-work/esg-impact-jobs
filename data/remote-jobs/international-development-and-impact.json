@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-11T08:12:01Z",
+  "synced_at_utc": "2026-12-11T16:53:00Z",
   "sector": "international-development-and-impact",
   "title": "International Development, Global Health & Social Impact",
   "source": "https://theflyway.work/topics/international-development",
-  "count": 111,
+  "count": 110,
   "jobs": [
     {
       "id": "2ecb0685-e033-4f7a-b7f6-0b90c3c8ef61",
@@ -2449,41 +2449,6 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "international-development-and-impact"
-    },
-    {
-      "id": "1e987b98-9433-4c2a-aa09-724f39937fe9",
-      "title": "Board Director, Kenya Smallholder Support (Volunteer)",
-      "organization": "Canopyon Initiative",
-      "organization_url": "https://theflyway.work/explore?q=Canopyon%20Initiative",
-      "summary": "Help a Japanese nonprofit support smallholder farmers and youth employment in Kenya through fundraising, communications, financial administration and grant development.",
-      "location": "Japan",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "Japanese"
-      ],
-      "language_requirement": "Japanese",
-      "compensation": "JPY 20,000/month",
-      "flyway_url": "https://theflyway.work/jobs/1e987b98-9433-4c2a-aa09-724f39937fe9",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "International Development",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-10",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "international-development-and-impact"

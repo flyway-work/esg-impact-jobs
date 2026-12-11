@@ -38,6 +38,6 @@ Finding climate, ESG, sustainability, research, and international development em
 | **Trajectory Labs** | 7 | 7 | US | [View on Flyway](https://theflyway.work/organizations/trajectory-labs) |
 | **University of Washington** | 7 | 1 | US | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Washington) |
 | **Clean Air Task Force** | 6 | 6 | Verified employer | [View on Flyway](https://theflyway.work/organizations/clean-air-task-force) |
-| **ICRISAT - The International Crops Research Institute for the Semi-Arid Tropics** | 6 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=ICRISAT%20-%20The%20International%20Crops%20Research%20Institute%20for%20the%20Semi-Arid%20Tropics) |
+| **Human Rights Watch** | 6 | 1 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Human%20Rights%20Watch) |
 
 Know an ESG, climate, or social-impact organization with public visa-sponsorship evidence? [Submit an organization via Issue](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml).

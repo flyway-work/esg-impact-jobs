@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-11T08:12:01Z",
+  "synced_at_utc": "2026-12-11T16:53:00Z",
   "sector": "climate-and-energy",
   "title": "Climate, Energy, Nature & Environment",
   "source": "https://theflyway.work/topics/climate",
-  "count": 274,
+  "count": 271,
   "jobs": [
     {
       "id": "5c5ddb9e-ecc7-4c55-9ff0-bc1b3b53e222",
@@ -409,43 +409,6 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "649f104f-737f-4443-84f0-dace4a1ee6fd",
-      "title": "Executive Director, ProVeg Spain",
-      "organization": "ProVeg International",
-      "organization_url": "https://theflyway.work/explore?q=ProVeg%20International",
-      "summary": "Lead ProVeg Spain’s strategy and team, build partnerships and sustainable funding, and help shift Spain’s food system toward plant-rich diets.",
-      "location": "Spain",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English",
-        "Spanish"
-      ],
-      "language_requirement": "English + Spanish",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/649f104f-737f-4443-84f0-dace4a1ee6fd",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Food Systems & Agriculture",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 5,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-10",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "climate-and-energy"
@@ -5614,42 +5577,6 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "2e8ad361-ede4-4ad7-bb13-283f76f705bb",
-      "title": "EV Deployment Local Coordinator – Mactan Economic Zone",
-      "organization": "Clean Air Asia",
-      "organization_url": "https://theflyway.work/explore?q=Clean%20Air%20Asia",
-      "summary": "Coordinate charging station deployment in the Mactan Economic Zone, including permits, stakeholder liaison and on-site readiness.",
-      "location": "Philippines",
-      "work_formats": [
-        "Remote",
-        "Independent consultant"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/2e8ad361-ede4-4ad7-bb13-283f76f705bb",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-10",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "92d07b81-b738-47df-97f7-a9b5669079d0",
       "title": "Envirothon Coordinator Position",
       "organization": "Michigan Association of Conservation Districts",
@@ -6301,7 +6228,7 @@
       "id": "1d1e4eba-c39b-4327-a27c-b93ef469906e",
       "title": "Persuasion UK | Senior Analyst (Part time)",
       "organization": "Meliore Foundation",
-      "organization_url": "https://theflyway.work/organizations/meliore-foundation",
+      "organization_url": "https://theflyway.work/explore?q=Meliore%20Foundation",
       "summary": "Design and analyse public-opinion polling for Persuasion UK, draft reports and data visualisations, and moderate occasional focus groups. The programme’s wider policy portfolio includes a recurring climate and Net Zero polling stream.",
       "location": "United Kingdom",
       "work_formats": [
@@ -6475,42 +6402,6 @@
       "onsite_requirement": null,
       "deadline": "2026-12-13",
       "deadline_at": "2026-12-13T23:59:00+00:00",
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "698b3c39-c5df-41de-a39c-eb131563094d",
-      "title": "GSCC | Senior Communications Associate (South East Asia)",
-      "organization": "Meliore Foundation",
-      "organization_url": "https://theflyway.work/organizations/meliore-foundation",
-      "summary": "Lead regional communications on renewable energy and electrification, coordinating campaigns, media engagement and partner networks across Southeast Asia.",
-      "location": "Asia",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/698b3c39-c5df-41de-a39c-eb131563094d",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": "Only candidates with the right to work in their location will be considered.",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": "Location: South East Asia (remote)",
-      "onsite_requirement": null,
-      "deadline": "2026-12-10",
-      "deadline_at": null,
       "deadline_policy": null,
       "sector": "climate-and-energy"
     },

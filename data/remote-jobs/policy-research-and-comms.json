@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-11T08:12:01Z",
+  "synced_at_utc": "2026-12-11T16:53:00Z",
   "sector": "policy-research-and-comms",
   "title": "Policy, Impact Research, Communications & Data",
   "source": "https://theflyway.work/topics/remote-research",
-  "count": 137,
+  "count": 135,
   "jobs": [
     {
       "id": "f7d2ac0d-0f61-47f4-ae0d-9c938004b66f",
@@ -1950,7 +1950,7 @@
       "id": "c138ed1e-a1a0-4bb1-bd2b-b0f3b775ffab",
       "title": "Director of Impact and Learning",
       "organization": "Meliore Foundation",
-      "organization_url": "https://theflyway.work/organizations/meliore-foundation",
+      "organization_url": "https://theflyway.work/explore?q=Meliore%20Foundation",
       "summary": "Lead measurement, evaluation and learning for Nura’s climate communications and public-interest information investments.",
       "location": "Worldwide",
       "work_formats": [
@@ -2278,7 +2278,7 @@
       "id": "9d730a75-1224-4473-a124-416157ddaadc",
       "title": "Researcher, Koreas",
       "organization": "Human Rights Watch",
-      "organization_url": "https://theflyway.work/organizations/human-rights-watch",
+      "organization_url": "https://theflyway.work/explore?q=Human%20Rights%20Watch",
       "summary": "Research and document rights abuses in North Korea and advance human rights in South Korean foreign policy.",
       "location": "South Korea",
       "work_formats": [
@@ -3040,78 +3040,6 @@
       "onsite_requirement": null,
       "deadline": "2026-12-31",
       "deadline_at": "2026-12-31T17:00:00+00:00",
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
-    },
-    {
-      "id": "49e93587-719a-4e40-a55e-076d3f58a4c4",
-      "title": "Senior Executive Assistant to Chief of Staff, CEO Office",
-      "organization": "Meliore Foundation",
-      "organization_url": "https://theflyway.work/organizations/meliore-foundation",
-      "summary": "Support the Chief of Staff of a climate foundation with diary, inbox, travel and meeting coordination. Fully remote within CET ±2 hours; a 12-month position with possible renewal.",
-      "location": "Not specified",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/49e93587-719a-4e40-a55e-076d3f58a4c4",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Policy & Programs",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": "Only candidates with the right to work in their location will be considered.",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-10",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
-    },
-    {
-      "id": "fdf7cbc7-cd77-4d3a-96dd-3c8efc92576e",
-      "title": "Tech and Society | Senior Executive Assistant & Team Coordinator",
-      "organization": "Meliore Foundation",
-      "organization_url": "https://theflyway.work/organizations/meliore-foundation",
-      "summary": "Coordinate executive operations and stakeholder engagement for two European public-interest technology policy programs.",
-      "location": "Europe",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/fdf7cbc7-cd77-4d3a-96dd-3c8efc92576e",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Policy & Programs",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": "Only candidates with the right to work in their location will be considered.",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-10",
-      "deadline_at": null,
       "deadline_policy": null,
       "sector": "policy-research-and-comms"
     },
@@ -4960,7 +4888,7 @@
       "id": "dc6b2202-9531-42a7-8869-d55c6f1e1464",
       "title": "Roster: Internal AI and Automation Consultant",
       "organization": "International Telecommunication Union",
-      "organization_url": "https://theflyway.work/organizations/international-telecommunication-union",
+      "organization_url": "https://theflyway.work/explore?q=International%20Telecommunication%20Union",
       "summary": "Home-based three-month consultancy building internal AI agents, workflow automation and enterprise AI capabilities; possible three-month extension. USD 280–650/day.",
       "location": "Not specified",
       "work_formats": [

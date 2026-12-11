@@ -25,6 +25,7 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Trajectory Labs** | 7 | 7 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/trajectory-labs) |
 | **University of Washington** | 7 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Washington) |
 | **Clean Air Task Force** | 6 | 6 | Employer registry | [View on Flyway](https://theflyway.work/organizations/clean-air-task-force) |
+| **Human Rights Watch** | 6 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Human%20Rights%20Watch) |
 | **ICRISAT - The International Crops Research Institute for the Semi-Arid Tropics** | 6 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=ICRISAT%20-%20The%20International%20Crops%20Research%20Institute%20for%20the%20Semi-Arid%20Tropics) |
 | **IRC - International Rescue Committee** | 6 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=IRC%20-%20International%20Rescue%20Committee) |
 | **Emory University** | 5 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Emory%20University) |
@@ -49,7 +50,6 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Atlassian** | 3 | 3 | Yes (AU) | [View on Flyway](https://theflyway.work/explore?q=Atlassian) |
 | **Conservation X Labs** | 3 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Conservation%20X%20Labs) |
 | **e.l.f. Beauty** | 3 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=e.l.f.%20Beauty) |
-| **Human Rights Watch** | 3 | 1 | Employer registry | [View on Flyway](https://theflyway.work/organizations/human-rights-watch) |
 | **International Telecommunication Union (ITU)** | 3 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Telecommunication%20Union%20(ITU)) |
 | **Jhpiego** | 3 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Jhpiego) |
 | **LMH - Last Mile Health** | 3 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=LMH%20-%20Last%20Mile%20Health) |

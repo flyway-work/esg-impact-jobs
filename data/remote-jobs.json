@@ -1,7 +1,7 @@
 {
-  "synced_at_utc": "2026-12-11T08:12:01Z",
+  "synced_at_utc": "2026-12-11T16:53:00Z",
   "source": "https://theflyway.work/topics/remote",
-  "count": 721,
+  "count": 715,
   "jobs": [
     {
       "id": "f7d2ac0d-0f61-47f4-ae0d-9c938004b66f",
@@ -1383,43 +1383,6 @@
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "international-development-and-impact"
-    },
-    {
-      "id": "649f104f-737f-4443-84f0-dace4a1ee6fd",
-      "title": "Executive Director, ProVeg Spain",
-      "organization": "ProVeg International",
-      "organization_url": "https://theflyway.work/explore?q=ProVeg%20International",
-      "summary": "Lead ProVeg Spain’s strategy and team, build partnerships and sustainable funding, and help shift Spain’s food system toward plant-rich diets.",
-      "location": "Spain",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English",
-        "Spanish"
-      ],
-      "language_requirement": "English + Spanish",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/649f104f-737f-4443-84f0-dace4a1ee6fd",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Food Systems & Agriculture",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 5,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-10",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
     },
     {
       "id": "b04c7d1e-5868-44cb-9821-5c63463c54f1",
@@ -9829,7 +9792,7 @@
       "id": "c138ed1e-a1a0-4bb1-bd2b-b0f3b775ffab",
       "title": "Director of Impact and Learning",
       "organization": "Meliore Foundation",
-      "organization_url": "https://theflyway.work/organizations/meliore-foundation",
+      "organization_url": "https://theflyway.work/explore?q=Meliore%20Foundation",
       "summary": "Lead measurement, evaluation and learning for Nura’s climate communications and public-interest information investments.",
       "location": "Worldwide",
       "work_formats": [
@@ -12192,7 +12155,7 @@
       "id": "9d730a75-1224-4473-a124-416157ddaadc",
       "title": "Researcher, Koreas",
       "organization": "Human Rights Watch",
-      "organization_url": "https://theflyway.work/organizations/human-rights-watch",
+      "organization_url": "https://theflyway.work/explore?q=Human%20Rights%20Watch",
       "summary": "Research and document rights abuses in North Korea and advance human rights in South Korean foreign policy.",
       "location": "South Korea",
       "work_formats": [
@@ -13103,42 +13066,6 @@
       "sector": "policy-research-and-comms"
     },
     {
-      "id": "2e8ad361-ede4-4ad7-bb13-283f76f705bb",
-      "title": "EV Deployment Local Coordinator – Mactan Economic Zone",
-      "organization": "Clean Air Asia",
-      "organization_url": "https://theflyway.work/explore?q=Clean%20Air%20Asia",
-      "summary": "Coordinate charging station deployment in the Mactan Economic Zone, including permits, stakeholder liaison and on-site readiness.",
-      "location": "Philippines",
-      "work_formats": [
-        "Remote",
-        "Independent consultant"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/2e8ad361-ede4-4ad7-bb13-283f76f705bb",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-10",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "92d07b81-b738-47df-97f7-a9b5669079d0",
       "title": "Envirothon Coordinator Position",
       "organization": "Michigan Association of Conservation Districts",
@@ -13967,42 +13894,6 @@
       "sector": "policy-research-and-comms"
     },
     {
-      "id": "49e93587-719a-4e40-a55e-076d3f58a4c4",
-      "title": "Senior Executive Assistant to Chief of Staff, CEO Office",
-      "organization": "Meliore Foundation",
-      "organization_url": "https://theflyway.work/organizations/meliore-foundation",
-      "summary": "Support the Chief of Staff of a climate foundation with diary, inbox, travel and meeting coordination. Fully remote within CET ±2 hours; a 12-month position with possible renewal.",
-      "location": "Not specified",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/49e93587-719a-4e40-a55e-076d3f58a4c4",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Policy & Programs",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": "Only candidates with the right to work in their location will be considered.",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-10",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
-    },
-    {
       "id": "576d95d2-c767-496d-81f3-71ac81efda05",
       "title": "Operations Associate",
       "organization": "Outcapped",
@@ -14145,42 +14036,6 @@
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "international-development-and-impact"
-    },
-    {
-      "id": "fdf7cbc7-cd77-4d3a-96dd-3c8efc92576e",
-      "title": "Tech and Society | Senior Executive Assistant & Team Coordinator",
-      "organization": "Meliore Foundation",
-      "organization_url": "https://theflyway.work/organizations/meliore-foundation",
-      "summary": "Coordinate executive operations and stakeholder engagement for two European public-interest technology policy programs.",
-      "location": "Europe",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/fdf7cbc7-cd77-4d3a-96dd-3c8efc92576e",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Policy & Programs",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": "Only candidates with the right to work in their location will be considered.",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-10",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
     },
     {
       "id": "51b386f7-c303-4c29-bec1-59e995710e54",
@@ -14617,7 +14472,7 @@
       "id": "1d1e4eba-c39b-4327-a27c-b93ef469906e",
       "title": "Persuasion UK | Senior Analyst (Part time)",
       "organization": "Meliore Foundation",
-      "organization_url": "https://theflyway.work/organizations/meliore-foundation",
+      "organization_url": "https://theflyway.work/explore?q=Meliore%20Foundation",
       "summary": "Design and analyse public-opinion polling for Persuasion UK, draft reports and data visualisations, and moderate occasional focus groups. The programme’s wider policy portfolio includes a recurring climate and Net Zero polling stream.",
       "location": "United Kingdom",
       "work_formats": [
@@ -15262,42 +15117,6 @@
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "policy-research-and-comms"
-    },
-    {
-      "id": "698b3c39-c5df-41de-a39c-eb131563094d",
-      "title": "GSCC | Senior Communications Associate (South East Asia)",
-      "organization": "Meliore Foundation",
-      "organization_url": "https://theflyway.work/organizations/meliore-foundation",
-      "summary": "Lead regional communications on renewable energy and electrification, coordinating campaigns, media engagement and partner networks across Southeast Asia.",
-      "location": "Asia",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/698b3c39-c5df-41de-a39c-eb131563094d",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": "Only candidates with the right to work in their location will be considered.",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": "Location: South East Asia (remote)",
-      "onsite_requirement": null,
-      "deadline": "2026-12-10",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
     },
     {
       "id": "24ab8a2a-1217-4ebd-ae18-5eb12ce4ab3b",
@@ -16850,41 +16669,6 @@
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "climate-and-energy"
-    },
-    {
-      "id": "1e987b98-9433-4c2a-aa09-724f39937fe9",
-      "title": "Board Director, Kenya Smallholder Support (Volunteer)",
-      "organization": "Canopyon Initiative",
-      "organization_url": "https://theflyway.work/explore?q=Canopyon%20Initiative",
-      "summary": "Help a Japanese nonprofit support smallholder farmers and youth employment in Kenya through fundraising, communications, financial administration and grant development.",
-      "location": "Japan",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "Japanese"
-      ],
-      "language_requirement": "Japanese",
-      "compensation": "JPY 20,000/month",
-      "flyway_url": "https://theflyway.work/jobs/1e987b98-9433-4c2a-aa09-724f39937fe9",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "International Development",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-10",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "international-development-and-impact"
     },
     {
       "id": "fc0292fd-7c21-4821-b7fc-3f56b50c8d3b",
@@ -25877,7 +25661,7 @@
       "id": "dc6b2202-9531-42a7-8869-d55c6f1e1464",
       "title": "Roster: Internal AI and Automation Consultant",
       "organization": "International Telecommunication Union",
-      "organization_url": "https://theflyway.work/organizations/international-telecommunication-union",
+      "organization_url": "https://theflyway.work/explore?q=International%20Telecommunication%20Union",
       "summary": "Home-based three-month consultancy building internal AI agents, workflow automation and enterprise AI capabilities; possible three-month extension. USD 280–650/day.",
       "location": "Not specified",
       "work_formats": [

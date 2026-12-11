@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-11T08:12:01Z",
+  "synced_at_utc": "2026-12-11T16:53:00Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 111,
@@ -473,44 +473,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "International Telecommunication Union",
-      "countries": [
-        "CH"
-      ],
-      "support_types": [
-        "Employer handles work-permit processing"
-      ],
-      "latest_checked_at": "2026-11-25",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 3,
-      "active_remote_jobs_on_flyway": 1,
-      "has_dedicated_flyway_page": true,
-      "flyway_url": "https://theflyway.work/organizations/international-telecommunication-union",
-      "evidence": [
-        {
-          "country": "CH",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "employer_policy",
-          "role": "ITU onboarding guidance: attestation/permit; HR support by contract type",
-          "quote": "A legitimation card is issued to ITU staff members by the Swiss authorities.",
-          "checked_at": "2026-11-25",
-          "source_url": "https://www.itu.int/itudoc/gs/promo/gs/admin/81023.pdf"
-        },
-        {
-          "country": "CH",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "government_policy",
-          "role": "Swiss Mission sections 1, 2 and 9: ITU is named and formal institutional filing is required",
-          "quote": "the international organisation must register them with the Swiss Mission",
-          "checked_at": "2026-11-25",
-          "source_url": "https://www.eda.admin.ch/dam/mission-onu-omc-aele-geneve/en/documents/Lignes-directrices-Organisations-internationales_EN.pdf"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Michigan State University",
       "countries": [
         "US"
@@ -855,6 +817,44 @@
           "quote": "It is the university’s responsibility as an employer to apply for the authorisations you need",
           "checked_at": "2026-11-25",
           "source_url": "https://www.ugent.be/plone_portal/en/work/talent/next-steps"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "International Telecommunication Union",
+      "countries": [
+        "CH"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 1,
+      "has_dedicated_flyway_page": false,
+      "flyway_url": "https://theflyway.work/explore?q=International%20Telecommunication%20Union",
+      "evidence": [
+        {
+          "country": "CH",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "ITU onboarding guidance: attestation/permit; HR support by contract type",
+          "quote": "A legitimation card is issued to ITU staff members by the Swiss authorities.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.itu.int/itudoc/gs/promo/gs/admin/81023.pdf"
+        },
+        {
+          "country": "CH",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "government_policy",
+          "role": "Swiss Mission sections 1, 2 and 9: ITU is named and formal institutional filing is required",
+          "quote": "the international organisation must register them with the Swiss Mission",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.eda.admin.ch/dam/mission-onu-omc-aele-geneve/en/documents/Lignes-directrices-Organisations-internationales_EN.pdf"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -3947,6 +3947,21 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Human Rights Watch",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 6,
+      "active_remote_jobs_on_flyway": 1,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Human Rights",
+        "Impact Research",
+        "Policy & Programs"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Human%20Rights%20Watch",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "ICRISAT - The International Crops Research Institute for the Semi-Arid Tropics",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 6,
@@ -4292,21 +4307,6 @@
         "ESG & Sustainability"
       ],
       "flyway_url": "https://theflyway.work/explore?q=e.l.f.%20Beauty",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Human Rights Watch",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 3,
-      "active_remote_jobs_on_flyway": 1,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Human Rights",
-        "Impact Research",
-        "Policy & Programs"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/human-rights-watch",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
