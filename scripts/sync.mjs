@@ -352,11 +352,31 @@ async function main() {
     seedOrgMap.set(normKey(s.organization), s);
   }
   const cleanCategoryList = (arr = []) => [...new Set(arr.map(c => (c === '其他' ? 'Other' : String(c || '').trim())).filter(Boolean))];
+  const isOffTopicVisaQuote = (e) => {
+    const q = String(e.quote || '');
+    const u = String(e.source_url || '');
+    return /bundestag|list of officials/i.test(`${q} ${u}`) && !/\b(visa|work permit|residence permit|sponsorship|sponsor)\b/i.test(q);
+  };
+  const normalizeVisaEvidence = (e) => {
+    const q = String(e.quote || '');
+    if (e.outcome === 'sponsor_available' && /(not always|not guaranteed|may be possible|case[- ]by[- ]case|subject to|rarely|limited)/i.test(q)) {
+      return {
+        ...e,
+        outcome: 'case_by_case',
+        support_type: 'Case-by-case / limited visa sponsorship (not guaranteed)',
+      };
+    }
+    return e;
+  };
 
   const verifiedWithEvidence = visaSeed.verified_with_evidence.map(item => {
     const k = normKey(item.organization);
     const live = liveOrgMap.get(k);
     const seedOrg = seedOrgMap.get(k);
+    const cleanedEvidence = (item.evidence || []).filter(e => !isOffTopicVisaQuote(e)).map(normalizeVisaEvidence);
+    if (!cleanedEvidence.length) return null;
+    const countries = [...new Set(cleanedEvidence.map(e => e.country).filter(Boolean))].sort();
+    const supportTypes = [...new Set(cleanedEvidence.map(e => e.support_type).filter(Boolean))].sort();
     const activeRemote = remoteCountByOrg.get(k) || 0;
     const activeOpen = live?.open_jobs ?? Math.max(visaTopicCountByOrg.get(k) || 0, activeRemote, seedOrg?.open_jobs_seed ?? 0);
     const currentlyHiring = activeOpen > 0;
@@ -367,18 +387,18 @@ async function main() {
         : `${ORIGIN}/topics/visa-friendly`;
     return {
       organization: item.organization,
-      countries: item.countries,
-      support_types: item.support_types,
+      countries,
+      support_types: supportTypes,
       latest_checked_at: item.latest_checked_at,
       currently_hiring: currentlyHiring,
       active_open_jobs_on_flyway: activeOpen,
       active_remote_jobs_on_flyway: activeRemote,
       has_dedicated_flyway_page: Boolean(live),
       flyway_url: flywayOrgUrl,
-      evidence: item.evidence,
+      evidence: cleanedEvidence,
       source: 'Flyway (https://theflyway.work/topics/visa-friendly)',
     };
-  }).sort((a, b) => b.active_open_jobs_on_flyway - a.active_open_jobs_on_flyway || a.organization.localeCompare(b.organization));
+  }).filter(Boolean).sort((a, b) => b.active_open_jobs_on_flyway - a.active_open_jobs_on_flyway || a.organization.localeCompare(b.organization));
 
   const allVisaFriendly = visaSeed.all_visa_friendly_employers.map(item => {
     const k = normKey(item.organization);

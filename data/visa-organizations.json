@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-12T00:07:01Z",
+  "synced_at_utc": "2026-12-12T07:47:15Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
-  "verified_with_evidence_count": 111,
-  "total_evidence_quotes": 160,
+  "verified_with_evidence_count": 110,
+  "total_evidence_quotes": 159,
   "all_visa_friendly_employers_count": 214,
   "verified_with_evidence": [
     {
@@ -422,7 +422,7 @@
         "US"
       ],
       "support_types": [
-        "Work visa sponsorship available"
+        "Case-by-case / limited visa sponsorship (not guaranteed)"
       ],
       "latest_checked_at": "2026-11-24",
       "currently_hiring": true,
@@ -433,8 +433,8 @@
       "evidence": [
         {
           "country": "US",
-          "outcome": "sponsor_available",
-          "support_type": "Work visa sponsorship available",
+          "outcome": "case_by_case",
+          "support_type": "Case-by-case / limited visa sponsorship (not guaranteed)",
           "evidence_type": "employer_policy",
           "role": null,
           "quote": "the International Center will make a determination, on a case-by-case basis, whether H-1B sponsorship may be appropriate for a given position",
@@ -1421,34 +1421,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Crop Trust",
-      "countries": [
-        "DE"
-      ],
-      "support_types": [
-        "Employer handles work-permit processing"
-      ],
-      "latest_checked_at": "2026-11-25",
-      "currently_hiring": false,
-      "active_open_jobs_on_flyway": 0,
-      "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": false,
-      "flyway_url": "https://theflyway.work/topics/visa-friendly",
-      "evidence": [
-        {
-          "country": "DE",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "government_policy",
-          "role": "Bonn headquarters officials, Article 12 §§1(c), 3–4 and Article 13",
-          "quote": "The Trust shall communicate annually to the Government a list of officials of the Trust.",
-          "checked_at": "2026-11-25",
-          "source_url": "https://dserver.bundestag.de/btd/17/107/1710756.pdf"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Development Innovation Lab (DIL)",
       "countries": [
         "US"
@@ -2262,7 +2234,7 @@
         "US"
       ],
       "support_types": [
-        "Work visa sponsorship available"
+        "Case-by-case / limited visa sponsorship (not guaranteed)"
       ],
       "latest_checked_at": "2026-11-26",
       "currently_hiring": false,
@@ -2273,8 +2245,8 @@
       "evidence": [
         {
           "country": "GB",
-          "outcome": "sponsor_available",
-          "support_type": "Work visa sponsorship available",
+          "outcome": "case_by_case",
+          "support_type": "Case-by-case / limited visa sponsorship (not guaranteed)",
           "evidence_type": "exact_vacancy",
           "role": "Research Manager, London option",
           "quote": "Visa sponsorship may be possible but is not guaranteed",
@@ -2283,8 +2255,8 @@
         },
         {
           "country": "US",
-          "outcome": "sponsor_available",
-          "support_type": "Work visa sponsorship available",
+          "outcome": "case_by_case",
+          "support_type": "Case-by-case / limited visa sponsorship (not guaranteed)",
           "evidence_type": "exact_vacancy",
           "role": "Research Manager, Berkeley option",
           "quote": "Visa sponsorship may be possible but is not guaranteed",
@@ -2293,8 +2265,8 @@
         },
         {
           "country": "US",
-          "outcome": "sponsor_available",
-          "support_type": "Work visa sponsorship available",
+          "outcome": "case_by_case",
+          "support_type": "Case-by-case / limited visa sponsorship (not guaranteed)",
           "evidence_type": "exact_vacancy",
           "role": "Community Manager, Berkeley",
           "quote": "Visa sponsorship may be possible but is not guaranteed",
@@ -3483,7 +3455,7 @@
         "GB"
       ],
       "support_types": [
-        "Work visa sponsorship available"
+        "Case-by-case / limited visa sponsorship (not guaranteed)"
       ],
       "latest_checked_at": "2026-11-25",
       "currently_hiring": false,
@@ -3494,8 +3466,8 @@
       "evidence": [
         {
           "country": "GB",
-          "outcome": "sponsor_available",
-          "support_type": "Work visa sponsorship available",
+          "outcome": "case_by_case",
+          "support_type": "Case-by-case / limited visa sponsorship (not guaranteed)",
           "evidence_type": "employer_hr_policy",
           "role": "Successful direct Wellcome Trust applicants when sponsorship can be offered",
           "quote": "However, Wellcome is not always able to offer visa sponsorship.",
@@ -3813,20 +3785,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Teach For All",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 11,
-      "active_remote_jobs_on_flyway": 11,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "International Development",
-        "Policy & Programs"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/teach-for-all",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "PATH",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 10,
@@ -3869,6 +3827,34 @@
         "policy"
       ],
       "flyway_url": "https://theflyway.work/organizations/johns-hopkins-university",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Teach For All",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 9,
+      "active_remote_jobs_on_flyway": 9,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "International Development",
+        "Policy & Programs"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/teach-for-all",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Clean Air Task Force",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 8,
+      "active_remote_jobs_on_flyway": 8,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Climate & Environment",
+        "Climate & Energy"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/clean-air-task-force",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -3931,20 +3917,6 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/explore?q=University%20of%20Washington",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Clean Air Task Force",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 6,
-      "active_remote_jobs_on_flyway": 6,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Climate & Environment",
-        "Climate & Energy"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/clean-air-task-force",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {

@@ -1,12 +1,14 @@
 # Remote Jobs — Climate, Energy, Nature & Environment
 
-> Auto-updated daily · Last synced: **2026-12-12** (UTC) · **270** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-12** (UTC) · **277** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/climate)**
 
 Remote roles across climate science, clean energy, carbon markets, biodiversity, conservation, circular economy, sustainable agriculture, and water.
 
 | Role (Flyway Listing) | Organization | Category | Listed Location | Tags | Compensation | Languages |
 | --- | --- | --- | --- | --- | --- | --- |
+| [**Associate Director, Communications and Marketing, Europe**](https://theflyway.work/jobs/2ad1a1ed-9a8d-45d6-b82a-4ddaaa3c255b) | [Clean Air Task Force](https://theflyway.work/organizations/clean-air-task-force) | Climate & Energy | Europe | Full-time, Existing work authorization required | EUR 108,793+ | English |
+| [**Program Associate, Superhot Rock Geothermal**](https://theflyway.work/jobs/df97d05c-21f2-4b53-aa81-3fcc7bc9e49f) | [Clean Air Task Force](https://theflyway.work/organizations/clean-air-task-force) | Climate & Energy | United States | Full-time | USD 87,000–100,000/year | English |
 | [**Institutional Giving Manager or Senior Institutional Giving Manager**](https://theflyway.work/jobs/5c5ddb9e-ecc7-4c55-9ff0-bc1b3b53e222) | [Greenlight America](https://theflyway.work/organizations/greenlight-america) | Carbon & Energy | United States | Full-time | USD 75,000–100,000/year · USD 90,000–120,000/year | English |
 | [**Regional Community Partnership Manager**](https://theflyway.work/jobs/e06d8268-cde9-43ff-9689-b70bf0293038) | [Greenlight America](https://theflyway.work/organizations/greenlight-america) | Carbon & Energy | United States | Full-time | USD 75,000–100,000/year | English |
 | [**Regional Campaign Manager, MI**](https://theflyway.work/jobs/066875cb-7510-49f8-8522-c9d6462115d3) | [Greenlight America](https://theflyway.work/organizations/greenlight-america) | Carbon & Energy | United States | Full-time | USD 75,000–100,000/year | English |
@@ -99,6 +101,11 @@ Remote roles across climate science, clean energy, carbon markets, biodiversity,
 | [**Research Manager, Electricity Policy**](https://theflyway.work/jobs/fe2ba696-0e2f-4f44-8d06-fb494fcf65a4) | [Clean Prosperity](https://theflyway.work/explore?q=Clean%20Prosperity) | Carbon & Energy | Canada | Full-time | — | English |
 | [**Senior Climate and Nature Associate**](https://theflyway.work/jobs/d701ed9b-3bfc-4277-b694-9084001c1e70) | [Mighty Earth](https://theflyway.work/explore?q=Mighty%20Earth) | Climate & Environment | Asia | Contract | — | English, Chinese |
 | [**Senior Researcher, Arctic Transitions**](https://theflyway.work/jobs/70d6ff17-dd53-4357-ae40-5539aeb2c420) | [University of Lapland](https://theflyway.work/explore?q=University%20of%20Lapland) | Climate Change | Finland | Contract | EUR 4,009.33–5,883.36/month | English |
+| [**Human Dimensions Research Manager (SME II) - Temp**](https://theflyway.work/jobs/94ca72a4-5692-4ace-a7de-84235f55ad94) | [FedWriters, Inc.](https://theflyway.work/explore?q=FedWriters%2C%20Inc.) | Conservation | United States | Full-time | USD 102,000–108,000 | See listing |
+| [**NOAA WPO Precipitation Prediction Grand Challenge (PPGC) Senior Science Advisor (Chief Scientist)**](https://theflyway.work/jobs/ae2115ec-20d2-44bb-a929-2e10af81cde1) | [FedWriters, Inc.](https://theflyway.work/explore?q=FedWriters%2C%20Inc.) | Climate & Energy | United States | Full-time | USD 106,918.86–121,929.60 | See listing |
+| [**Associate Public Funding Officer, Pacific**](https://theflyway.work/jobs/d5a8d8fd-35e9-4a29-89a4-602e8fc5453d) | [National Forest Foundation](https://theflyway.work/explore?q=National%20Forest%20Foundation) | Conservation | United States | Full-time | USD 75,000 · USD 97,500 | English |
+| [**Senior Program Manager (Anglophone Africa)**](https://theflyway.work/jobs/cedc4304-c2ca-44c8-a516-478260613d3d) | [Lead Exposure Elimination Project](https://theflyway.work/explore?q=Lead%20Exposure%20Elimination%20Project) | Environmental Health | Not specified | Full-time | GBP 58,820 · EUR 60,962 | English |
+| [**Alumni and Careers — “Manager” or “Head of”**](https://theflyway.work/jobs/cf7124a3-bb79-42a0-a31c-8adefb32a3a1) | [New Roots Institute](https://theflyway.work/explore?q=New%20Roots%20Institute) | Sustainable Food Systems | North America | Full-time | — | See listing |
 | [**Director of Foundation Relations**](https://theflyway.work/jobs/cf6c316c-2093-4e2a-bbbf-9f5b217e1e57) | [Food & Water Watch](https://theflyway.work/organizations/food-and-water-watch) | Environmental Advocacy | United States | Full-time, Employee, Existing work authorization required | — | See listing |
 | [**Conservation Practices Producer**](https://theflyway.work/jobs/44bb593f-c337-4979-bdd4-d8efafb4ed2b) | [American Bird Conservancy](https://theflyway.work/explore?q=American%20Bird%20Conservancy) | Biodiversity Conservation | United States | Full-time, Existing work authorization required | — | See listing |
 | [**Electrification for Health (E4H) Student Research Assistant, Center for Human and Planetary Health**](https://theflyway.work/jobs/9e3b1ffb-077c-49dd-8770-1af6b584a623) | [Stanford Woods Institute for the Environment](https://theflyway.work/explore?q=Stanford%20Woods%20Institute%20for%20the%20Environment) | Climate and Health | United States | Part-time | — | See listing |

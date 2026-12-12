@@ -18,6 +18,7 @@
         "location": { "type": "string" },
         "work_formats": { "type": "array", "items": { "type": "string" } },
         "languages": { "type": "array", "items": { "type": "string" } },
+        "language_requirement": { "type": ["string", "null"] },
         "compensation": { "type": ["string", "null"] },
         "visa_friendly": { "type": "boolean", "description": "True when sponsorship is offered or the employer explicitly considers sponsorship under conditions applicable to this role." },
         "visa_sponsorship": { "enum": ["offered", "conditional", "not_offered", "local_auth_required", "not_required", "unknown"] },
@@ -46,9 +47,12 @@
         "countries": { "type": "array", "items": { "type": "string" } },
         "support_types": { "type": "array", "items": { "type": "string" } },
         "latest_checked_at": { "type": ["string", "null"] },
+        "currently_hiring": { "type": "boolean" },
         "active_open_jobs_on_flyway": { "type": ["integer", "null"] },
         "active_remote_jobs_on_flyway": { "type": "integer" },
+        "has_dedicated_flyway_page": { "type": "boolean" },
         "flyway_url": { "type": "string", "format": "uri" },
+        "source": { "type": "string" },
         "evidence": {
           "type": "array",
           "items": {

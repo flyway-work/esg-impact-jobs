@@ -11,7 +11,7 @@
 
 [![Website](https://img.shields.io/badge/Website-theflyway.work-159F5B?style=flat-square)](https://theflyway.work)
 [![Last Updated](https://img.shields.io/badge/Last_Updated-2026--12--12-2b60c7?style=flat-square)](https://theflyway.work/explore)
-[![Open Remote Jobs](https://img.shields.io/badge/Open_Remote_Jobs-714-159F5B?style=flat-square)](./remote-jobs/README.md)
+[![Open Remote Jobs](https://img.shields.io/badge/Open_Remote_Jobs-721-159F5B?style=flat-square)](./remote-jobs/README.md)
 [![Visa-Sponsoring Orgs](https://img.shields.io/badge/Visa_Friendly_Orgs-214-6b45a0?style=flat-square)](./visa-sponsoring-organizations/README.md)
 [![Languages](https://img.shields.io/badge/Working_Languages-12-48627f?style=flat-square)](./topics/regions-languages-and-guides.md)
 [![License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-555555?style=flat-square)](./LICENSE)
@@ -29,8 +29,8 @@ This repository is automatically synced **every day** from [**Flyway**](https://
 | Folder | What You'll Find | Current Snapshot (2026-12-12) |
 | --- | --- | --- |
 | [**`topics/`**](./topics/README.md) | Curated topic hubs, world regions, 54+ countries, 12 working languages & 10 career guides | **72** topics |
-| [**`remote-jobs/`**](./remote-jobs/README.md) | All currently open remote ESG, climate & impact roles organized by sector (links to live Flyway pages) | **714** open remote jobs · 29 visa-friendly (1 offered, 28 conditional) |
-| [**`visa-sponsoring-organizations/`**](./visa-sponsoring-organizations/README.md) | Verified ESG & impact employers offering visa sponsorship or work-permit assistance, with verbatim quotes | **214** visa-friendly orgs (111 with policy/job quotes) |
+| [**`remote-jobs/`**](./remote-jobs/README.md) | All currently open remote ESG, climate & impact roles organized by sector (links to live Flyway pages) | **721** open remote jobs · 29 visa-friendly (1 offered, 28 conditional) |
+| [**`visa-sponsoring-organizations/`**](./visa-sponsoring-organizations/README.md) | Verified ESG & impact employers offering visa sponsorship or work-permit assistance, with verbatim quotes | **214** visa-friendly orgs (110 with policy/job quotes) |
 | [**`data/`**](./data/README.md) | Clean JSON & CSV datasets + schema specifically structured for AI agents & scripts | `remote-jobs.json`, `visa-organizations.json`, `topics.json` |
 
 ---
@@ -64,10 +64,12 @@ This repository is automatically synced **every day** from [**Flyway**](https://
 
 ## Latest Remote ESG & Impact Openings (Preview)
 
-Showing the latest **15** of **714** open remote roles. Browse all sectors in [**`remote-jobs/`**](./remote-jobs/README.md) or filter interactively on [**theflyway.work/topics/remote**](https://theflyway.work/topics/remote).
+Showing the latest **15** of **721** open remote roles. Browse all sectors in [**`remote-jobs/`**](./remote-jobs/README.md) or filter interactively on [**theflyway.work/topics/remote**](https://theflyway.work/topics/remote).
 
 | Role (Flyway Listing) | Organization | Category | Listed Location | Compensation |
 | --- | --- | --- | --- | --- |
+| [**Associate Director, Communications and Marketing, Europe**](https://theflyway.work/jobs/2ad1a1ed-9a8d-45d6-b82a-4ddaaa3c255b) | [Clean Air Task Force](https://theflyway.work/organizations/clean-air-task-force) | Climate & Energy | Europe | EUR 108,793+ |
+| [**Program Associate, Superhot Rock Geothermal**](https://theflyway.work/jobs/df97d05c-21f2-4b53-aa81-3fcc7bc9e49f) | [Clean Air Task Force](https://theflyway.work/organizations/clean-air-task-force) | Climate & Energy | United States | USD 87,000–100,000/year |
 | [**Manager, Philanthropy**](https://theflyway.work/jobs/f7d2ac0d-0f61-47f4-ae0d-9c938004b66f) | [GiveDirectly](https://theflyway.work/organizations/givedirectly) | Fundraising | United States | USD 104,170/year · USD 21,393/year |
 | [**Planned Giving Manager**](https://theflyway.work/jobs/2dcbc0e7-4c10-4bb3-a19d-3f311e4fb30d) | [GiveDirectly](https://theflyway.work/organizations/givedirectly) | Fundraising | Not specified | USD 99,940 · GBP 66,150 · USD 65,000 |
 | [**Flex Senior Manager, Global Programs**](https://theflyway.work/jobs/2ecb0685-e033-4f7a-b7f6-0b90c3c8ef61) | [GiveDirectly](https://theflyway.work/organizations/givedirectly) | International Development | Not specified | — |
@@ -81,14 +83,12 @@ Showing the latest **15** of **714** open remote roles. Browse all sectors in [*
 | [**Director, Projects & Programmes - Technology & Innovation**](https://theflyway.work/jobs/f0e8fa16-f754-474c-b38d-268153897cdf) | [Teach For All](https://theflyway.work/organizations/teach-for-all) | Policy & Programs | Not specified | — |
 | [**Senior Forward Deployed Engineer**](https://theflyway.work/jobs/52746640-fb10-4436-9414-0accb252999a) | [The Agency Fund](https://theflyway.work/organizations/the-agency-fund) | Policy & Programs | Worldwide | — |
 | [**Forward Deployed Engineer Lead**](https://theflyway.work/jobs/97ecad46-ff3d-4276-ad68-1ce46baa5e1a) | [The Agency Fund](https://theflyway.work/organizations/the-agency-fund) | Policy & Programs | Worldwide | — |
-| [**Forward Deployed Engineer (India-based)**](https://theflyway.work/jobs/fb3f4058-5069-420b-8747-a1b5a2730736) | [The Agency Fund](https://theflyway.work/organizations/the-agency-fund) | Policy & Programs | India | — |
-| [**Senior Associate, Grant Proposals & Fund Development**](https://theflyway.work/jobs/2ff1b6d9-da1d-42e3-9c18-1b3a9b420b28) | [Global Impact](https://theflyway.work/organizations/global-impact) | Policy & Programs | United States | USD 62,000–72,000 |
 
 ---
 
 ## Verified Visa-Sponsoring Organizations Hiring Now (Preview)
 
-Showing **12** of **214** verified visa-friendly employers (**111** with **160** verbatim policy/posting quotes). See full evidence in [**`visa-sponsoring-organizations/`**](./visa-sponsoring-organizations/README.md) or browse live openings at [**theflyway.work/topics/visa-friendly**](https://theflyway.work/topics/visa-friendly).
+Showing **12** of **214** verified visa-friendly employers (**110** with **159** verbatim policy/posting quotes). See full evidence in [**`visa-sponsoring-organizations/`**](./visa-sponsoring-organizations/README.md) or browse live openings at [**theflyway.work/topics/visa-friendly**](https://theflyway.work/topics/visa-friendly).
 
 | Organization | Open Jobs on Flyway | Remote Jobs | Evidence Countries | Live Flyway Page |
 | --- | ---: | ---: | --- | --- |
@@ -102,8 +102,8 @@ Showing **12** of **214** verified visa-friendly employers (**111** with **160**
 | **University of Georgia** | 14 | 1 | US | [View on Flyway](https://theflyway.work/organizations/university-of-georgia) |
 | **GiveWell** | 13 | 13 | Verified employer | [View on Flyway](https://theflyway.work/organizations/givewell) |
 | **NVIDIA** | 12 | 2 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=NVIDIA) |
-| **Teach For All** | 11 | 11 | Verified employer | [View on Flyway](https://theflyway.work/organizations/teach-for-all) |
 | **PATH** | 10 | 7 | Verified employer | [View on Flyway](https://theflyway.work/organizations/path) |
+| **Harvard University** | 9 | 5 | US | [View on Flyway](https://theflyway.work/explore?q=Harvard%20University) |
 
 ---
 
@@ -121,6 +121,6 @@ Showing **12** of **214** verified visa-friendly employers (**111** with **160**
 ## Automated Daily Sync & Contributing
 
 - **Daily refresh:** GitHub Actions runs `node scripts/sync.mjs` daily at **01:30 UTC** using public Flyway endpoints (no private credentials) and updates this repository automatically when listings or counts change.
-- **Last synced (UTC):** `2026-12-12T00:07:01Z`
+- **Last synced (UTC):** `2026-12-12T07:47:15Z`
 - **Source & attribution:** All job listings, topic counts, and employer visa evidence are maintained by [**Flyway**](https://theflyway.work). Dataset licensed under [CC BY 4.0](./LICENSE) (please attribute **Flyway — https://theflyway.work** when reusing or citing).
 - **Contribute:** Know an ESG, climate, or social-impact organization that sponsors visas? [Open an Issue with public evidence](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml) or read [CONTRIBUTING.md](./CONTRIBUTING.md).

@@ -1,7 +1,7 @@
 # Verified Visa-Sponsoring ESG & Impact Organizations
 
 > Curated & verified by [Flyway](https://theflyway.work/topics/visa-friendly) · Last synced: **2026-12-12** (UTC)  
-> **111** organizations with **160** verbatim policy/vacancy quotes · **214** total verified visa-friendly employers on Flyway
+> **110** organizations with **159** verbatim policy/vacancy quotes · **214** total verified visa-friendly employers on Flyway
 
 Finding climate, ESG, sustainability, research, and international development employers that genuinely sponsor work visas or assist with work permits is notoriously hard. This directory compiles **source-backed evidence** collected by [Flyway](https://theflyway.work) from official employer policies and reviewed job postings.
 
@@ -11,7 +11,7 @@ Finding climate, ESG, sustainability, research, and international development em
 
 | File | Description | Coverage |
 | --- | --- | --- |
-| [**Verified Organizations with Verbatim Evidence**](./verified-with-evidence.md) | Country-by-country table with exact policy/posting quotes, support type, verification date & Flyway jobs link | **111** orgs · **160** quotes |
+| [**Verified Organizations with Verbatim Evidence**](./verified-with-evidence.md) | Country-by-country table with exact policy/posting quotes, support type, verification date & Flyway jobs link | **110** orgs · **159** quotes |
 | [**All Visa-Friendly ESG & Impact Employers (A–Z)**](./all-visa-friendly-employers.md) | Complete Flyway index of verified visa-friendly employers with live open-job counts | **214** employers |
 | [**Structured JSON / CSV for AI Agents**](../data/visa-organizations.json) | Filter by country code, sponsorship type, or open-job count programmatically | JSON + CSV |
 
@@ -29,15 +29,15 @@ Finding climate, ESG, sustainability, research, and international development em
 | **University of Georgia** | 14 | 1 | US | [View on Flyway](https://theflyway.work/organizations/university-of-georgia) |
 | **GiveWell** | 13 | 13 | Verified employer | [View on Flyway](https://theflyway.work/organizations/givewell) |
 | **NVIDIA** | 12 | 2 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=NVIDIA) |
-| **Teach For All** | 11 | 11 | Verified employer | [View on Flyway](https://theflyway.work/organizations/teach-for-all) |
 | **PATH** | 10 | 7 | Verified employer | [View on Flyway](https://theflyway.work/organizations/path) |
 | **Harvard University** | 9 | 5 | US | [View on Flyway](https://theflyway.work/explore?q=Harvard%20University) |
 | **Johns Hopkins University** | 9 | 8 | US | [View on Flyway](https://theflyway.work/organizations/johns-hopkins-university) |
+| **Teach For All** | 9 | 9 | Verified employer | [View on Flyway](https://theflyway.work/organizations/teach-for-all) |
+| **Clean Air Task Force** | 8 | 8 | Verified employer | [View on Flyway](https://theflyway.work/organizations/clean-air-task-force) |
 | **Ocean Conservancy** | 8 | 8 | Verified employer | [View on Flyway](https://theflyway.work/organizations/ocean-conservancy) |
 | **Prosper Global** | 7 | 3 | Verified employer | [View on Flyway](https://theflyway.work/organizations/prosper-global) |
 | **Trajectory Labs** | 7 | 7 | US | [View on Flyway](https://theflyway.work/organizations/trajectory-labs) |
 | **University of Washington** | 7 | 1 | US | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Washington) |
-| **Clean Air Task Force** | 6 | 6 | Verified employer | [View on Flyway](https://theflyway.work/organizations/clean-air-task-force) |
 | **Gray Swan AI** | 6 | 5 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Gray%20Swan%20AI) |
 
 Know an ESG, climate, or social-impact organization with public visa-sponsorship evidence? [Submit an organization via Issue](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml).

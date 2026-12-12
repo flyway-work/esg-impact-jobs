@@ -16,15 +16,15 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **University of Georgia** | 14 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/university-of-georgia) |
 | **GiveWell** | 13 | 13 | Employer registry | [View on Flyway](https://theflyway.work/organizations/givewell) |
 | **NVIDIA** | 12 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=NVIDIA) |
-| **Teach For All** | 11 | 11 | Employer registry | [View on Flyway](https://theflyway.work/organizations/teach-for-all) |
 | **PATH** | 10 | 7 | Employer registry | [View on Flyway](https://theflyway.work/organizations/path) |
 | **Harvard University** | 9 | 5 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Harvard%20University) |
 | **Johns Hopkins University** | 9 | 8 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/johns-hopkins-university) |
+| **Teach For All** | 9 | 9 | Employer registry | [View on Flyway](https://theflyway.work/organizations/teach-for-all) |
+| **Clean Air Task Force** | 8 | 8 | Employer registry | [View on Flyway](https://theflyway.work/organizations/clean-air-task-force) |
 | **Ocean Conservancy** | 8 | 8 | Employer registry | [View on Flyway](https://theflyway.work/organizations/ocean-conservancy) |
 | **Prosper Global** | 7 | 3 | Employer registry | [View on Flyway](https://theflyway.work/organizations/prosper-global) |
 | **Trajectory Labs** | 7 | 7 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/trajectory-labs) |
 | **University of Washington** | 7 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Washington) |
-| **Clean Air Task Force** | 6 | 6 | Employer registry | [View on Flyway](https://theflyway.work/organizations/clean-air-task-force) |
 | **Gray Swan AI** | 6 | 5 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Gray%20Swan%20AI) |
 | **ICRISAT - The International Crops Research Institute for the Semi-Arid Tropics** | 6 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=ICRISAT%20-%20The%20International%20Crops%20Research%20Institute%20for%20the%20Semi-Arid%20Tropics) |
 | **IRC - International Rescue Committee** | 6 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=IRC%20-%20International%20Rescue%20Committee) |

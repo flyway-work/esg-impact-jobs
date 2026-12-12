@@ -33,14 +33,14 @@ Browse Flyway's curated, live-filtered topic collections, applicant regions, wor
 
 ## Live Catalog Snapshot
 
-- Open topic-eligible jobs: 1611
-- Fully remote share: 44.3% (714 remote; 5 explicitly worldwide)
-- Contract & fixed-term share: 36.3% (584); part-time share: 35.6% (574)
-- Non-English working-language share: 22.3% (359 notices across 12 active language hubs)
+- Open topic-eligible jobs: 1616
+- Fully remote share: 44.6% (721 remote; 5 explicitly worldwide)
+- Contract & fixed-term share: 36% (581); part-time share: 35.4% (572)
+- Non-English working-language share: 22.2% (359 notices across 12 active language hubs)
 - Active location pages: 6 world regions, 24 countries and territories, 0 major hiring cities
 - Active working-language pages: 12
 - Active hiring organization pages: 103
 - Active topic collections: 72
 - Regional & format career guides: 10
-- Median annualized pay (disclosed convertible roles): US$87,500 (n = 193)
-- Catalog snapshot refreshed (UTC): 2026-12-11T19:00:21.927519+00:00
+- Median annualized pay (disclosed convertible roles): US$87,500 (n = 192)
+- Catalog snapshot refreshed (UTC): 2026-12-12T07:00:21.385015+00:00
