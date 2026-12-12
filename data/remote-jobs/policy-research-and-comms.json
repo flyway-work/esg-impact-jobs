@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-12T07:47:15Z",
+  "synced_at_utc": "2026-12-12T15:53:53Z",
   "sector": "policy-research-and-comms",
   "title": "Policy, Impact Research, Communications & Data",
   "source": "https://theflyway.work/topics/remote-research",
-  "count": 135,
+  "count": 134,
   "jobs": [
     {
       "id": "f7d2ac0d-0f61-47f4-ae0d-9c938004b66f",
@@ -2316,7 +2316,7 @@
       "id": "a63fbc96-ae05-46f1-84db-b05463d945ec",
       "title": "Fundraising Manager - Marine Conservation Programs",
       "organization": "Global Fishing Watch",
-      "organization_url": "https://theflyway.work/organizations/global-fishing-watch",
+      "organization_url": "https://theflyway.work/explore?q=Global%20Fishing%20Watch",
       "summary": "Develop proposals, steward donors and manage grant reporting for marine protection and sustainable fisheries programs.",
       "location": "Not specified",
       "work_formats": [
@@ -2354,7 +2354,7 @@
       "id": "cd421d36-8f52-48a5-8d02-901335597cd0",
       "title": "Fundraising Manager - Science & Tech Innovation",
       "organization": "Global Fishing Watch",
-      "organization_url": "https://theflyway.work/organizations/global-fishing-watch",
+      "organization_url": "https://theflyway.work/explore?q=Global%20Fishing%20Watch",
       "summary": "Develop proposals, steward donors and manage grant reporting for ocean science and technology projects.",
       "location": "Not specified",
       "work_formats": [
@@ -2459,43 +2459,6 @@
       "onsite_requirement": null,
       "deadline": "2026-12-18",
       "deadline_at": "2026-12-18T17:00:00+00:00",
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
-    },
-    {
-      "id": "c898cfad-e8b9-49ad-bec9-a1c0999c0796",
-      "title": "(Freelance) Online Workshop Facilitator for the MoQiTa Program",
-      "organization": "Kiron Education gGmbH",
-      "organization_url": "https://theflyway.work/explore?q=Kiron%20Education%20gGmbH",
-      "summary": "Facilitate live online workshops for the MoQiTa programme, supporting early childhood education professionals with migration experience and diverse German childcare teams. Freelance, part-time, with German at C1 or above.",
-      "location": "Germany",
-      "work_formats": [
-        "Remote",
-        "Part-time",
-        "Independent consultant"
-      ],
-      "languages": [
-        "German"
-      ],
-      "language_requirement": "German",
-      "compensation": "EUR 65–75/hour",
-      "flyway_url": "https://theflyway.work/jobs/c898cfad-e8b9-49ad-bec9-a1c0999c0796",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Policy & Programs",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-11",
-      "deadline_at": null,
       "deadline_policy": null,
       "sector": "policy-research-and-comms"
     },

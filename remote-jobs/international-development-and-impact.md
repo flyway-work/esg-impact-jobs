@@ -1,6 +1,6 @@
 # Remote Jobs — International Development, Global Health & Social Impact
 
-> Auto-updated daily · Last synced: **2026-12-12** (UTC) · **110** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-12** (UTC) · **109** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/international-development)**
 
 Remote roles across international development, humanitarian response, global health, human rights, education, and social-impact nonprofits.
@@ -61,7 +61,6 @@ Remote roles across international development, humanitarian response, global hea
 | [**Consultancy: Developing a guide for Informed Decisions and Guided Setting Up of Social Enterprise for CSOs**](https://theflyway.work/jobs/c3a3df50-6c94-46a5-9eaf-c00779d10342) | [HelpAge International](https://theflyway.work/explore?q=HelpAge%20International) | International Development | Not specified | Independent consultant | — | English |
 | [**Research Coordinator**](https://theflyway.work/jobs/0e1b1c28-23cc-4440-b763-f78c73bd00db) | [Bodhi Global Analysis](https://theflyway.work/explore?q=Bodhi%20Global%20Analysis) | International Development | Kenya | Full-time, Existing work authorization required | KES 200,000/month | English |
 | [**Social Media Manager to Promote Sustainability and Animal Welfare (Vietnam)**](https://theflyway.work/jobs/4601a089-f878-42b3-b5cc-441fbd9bec40) | [Lever Foundation](https://theflyway.work/explore?q=Lever%20Foundation) | Animal Welfare | Vietnam | Part-time | — | English, Vietnamese |
-| [**Communications Officer**](https://theflyway.work/jobs/453da8ed-ec3e-4f6e-b74a-83b0d8f8cb58) | [Masakhane Research Foundation](https://theflyway.work/explore?q=Masakhane%20Research%20Foundation) | International Development | Africa | Full-time | — | English |
 | [**Empowering Youth & Women Through Vocational and Employability Skills Development**](https://theflyway.work/jobs/112bbcd0-d45b-4155-86ab-8bcf786afeb1) | [Purewish Foundation Uganda](https://theflyway.work/explore?q=Purewish%20Foundation%20Uganda) | International Development | Uganda | Remote | Unpaid | See listing |
 | [**External Researcher: Researching the HDP Nexus Through the Lens of Locally Led Peacebuilding**](https://theflyway.work/jobs/f6ae2280-37f6-41de-a9c2-ea3d5f957f7e) | [Peace Direct](https://theflyway.work/explore?q=Peace%20Direct) | International Development | Not specified | Independent consultant | — | English |
 | [**Manager, Strategic Partnerships**](https://theflyway.work/jobs/78b5482c-9bd1-4eef-ae79-a0f0f472b359) | [Kiva.org](https://theflyway.work/explore?q=Kiva.org) | Development & Humanitarian | United States | Existing work authorization required | USD 71,000–92,000/year | English |

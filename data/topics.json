@@ -1,17 +1,17 @@
 {
-  "synced_at_utc": "2026-12-12T07:47:15Z",
+  "synced_at_utc": "2026-12-12T15:53:53Z",
   "source": "https://theflyway.work/llms-full.txt",
   "snapshot_summary": [
-    "Open topic-eligible jobs: 1616",
-    "Fully remote share: 44.6% (721 remote; 5 explicitly worldwide)",
-    "Contract & fixed-term share: 36% (581); part-time share: 35.4% (572)",
-    "Non-English working-language share: 22.2% (359 notices across 12 active language hubs)",
+    "Open topic-eligible jobs: 1590",
+    "Fully remote share: 45% (715 remote; 4 explicitly worldwide)",
+    "Contract & fixed-term share: 35.3% (562); part-time share: 35.4% (563)",
+    "Non-English working-language share: 21.6% (344 notices across 12 active language hubs)",
     "Active location pages: 6 world regions, 24 countries and territories, 0 major hiring cities",
     "Active working-language pages: 12",
-    "Active hiring organization pages: 103",
+    "Active hiring organization pages: 100",
     "Active topic collections: 72",
     "Regional & format career guides: 10",
-    "Median annualized pay (disclosed convertible roles): US$87,500 (n = 192)",
+    "Median annualized pay (disclosed convertible roles): US$87,500 (n = 191)",
     "Catalog snapshot refreshed (UTC): 2026-12-12T07:00:21.385015+00:00"
   ],
   "start_here": [
@@ -66,7 +66,7 @@
     {
       "label": "Hiring organizations",
       "url": "https://theflyway.work/organizations",
-      "description": "103 recurring NGOs, UN agencies, climate institutes and ESG consultancies.",
+      "description": "100 recurring NGOs, UN agencies, climate institutes and ESG consultancies.",
       "open_jobs": null
     },
     {
@@ -117,13 +117,13 @@
       "label": "Remote clean energy",
       "url": "https://theflyway.work/topics/remote-clean-energy",
       "description": "Fully remote clean-energy and grid-transition roles spanning substation and power-systems engineering, renewable project finance, decarbonization policy, and energy-efficiency programs.",
-      "open_jobs": 59
+      "open_jobs": 58
     },
     {
       "label": "Part-time nature & conservation",
       "url": "https://theflyway.work/topics/part-time-biodiversity-conservation",
       "description": "Part-time biodiversity, wildlife-recovery, and ecological restoration openings across research institutes, wildlife trusts, aquariums, and habitat-conservation programs.",
-      "open_jobs": 125
+      "open_jobs": 120
     },
     {
       "label": "Climate adaptation contracts & consultancies",
@@ -147,7 +147,7 @@
       "label": "Climate project & operations",
       "url": "https://theflyway.work/topics/climate-project-operations",
       "description": "Program coordination, grant-implementation, and operational management roles supporting clean-energy deployment, landscape restoration, and municipal or multilateral climate initiatives.",
-      "open_jobs": 29
+      "open_jobs": 28
     },
     {
       "label": "ESG project & operations",
@@ -207,7 +207,7 @@
       "label": "Writing & communications",
       "url": "https://theflyway.work/topics/communications-jobs",
       "description": "Writing, editorial, media-relations, digital-campaign, and proposal-writing roles translating climate science, sustainability, and international development for public and policy audiences.",
-      "open_jobs": 59
+      "open_jobs": 58
     },
     {
       "label": "Part-time writing & communications",
@@ -225,13 +225,13 @@
       "label": "Project & operations",
       "url": "https://theflyway.work/topics/project-jobs",
       "description": "Project management, program coordination, grant-compliance, and organizational operations roles across climate initiatives, ESG workstreams, and humanitarian programs.",
-      "open_jobs": 92
+      "open_jobs": 89
     },
     {
       "label": "Project & operations contracts",
       "url": "https://theflyway.work/topics/contract-project",
       "description": "Fixed-term program-management contracts and operational consultancies covering grant implementation, multi-partner coordination, procurement, and monitoring workflows.",
-      "open_jobs": 21
+      "open_jobs": 20
     },
     {
       "label": "Short-term project & operations",
@@ -243,25 +243,25 @@
       "label": "Remote climate & environment",
       "url": "https://theflyway.work/topics/remote-climate",
       "description": "Fully remote climate and environmental roles spanning power-systems engineering, biodiversity and carbon-market research, forest policy, and greenhouse-gas impact consulting.",
-      "open_jobs": 238
+      "open_jobs": 234
     },
     {
       "label": "Part-time climate & environment",
       "url": "https://theflyway.work/topics/part-time-climate",
       "description": "Part-time climate, clean-energy, and conservation roles with stated weekly hours or fractional FTE schedules across wildlife trusts, universities, and environmental consultancies.",
-      "open_jobs": 221
+      "open_jobs": 217
     },
     {
       "label": "Climate contracts & consultancies",
       "url": "https://theflyway.work/topics/contract-climate",
       "description": "Independent climate consultancies and fixed-term environmental contracts covering carbon-market research, adaptation planning, forest policy, and ecological restoration.",
-      "open_jobs": 229
+      "open_jobs": 217
     },
     {
       "label": "Short-term climate & environment",
       "url": "https://theflyway.work/topics/short-term-climate",
       "description": "Seasonal conservation fieldwork, summer ecology fellowships, and time-bounded climate research or consulting assignments lasting from several weeks to fixed multi-month terms.",
-      "open_jobs": 170
+      "open_jobs": 159
     },
     {
       "label": "Entry-level climate & environment",
@@ -291,7 +291,7 @@
       "label": "Remote international development",
       "url": "https://theflyway.work/topics/remote-international-development",
       "description": "Fully remote international development, humanitarian, and global-health jobs and consultancies supporting country programs, policy research, and technical operations.",
-      "open_jobs": 80
+      "open_jobs": 79
     },
     {
       "label": "Part-time international development",
@@ -351,7 +351,7 @@
       "label": "Biodiversity & conservation",
       "url": "https://theflyway.work/topics/biodiversity-conservation",
       "description": "Biodiversity, wildlife recovery, forest genetics, marine ecology, and habitat-restoration jobs and internships across wildlife trusts, aquariums, universities, and NGOs.",
-      "open_jobs": 238
+      "open_jobs": 222
     },
     {
       "label": "Sustainable agriculture & food systems",
@@ -363,19 +363,19 @@
       "label": "Grants, fundraising & proposals",
       "url": "https://theflyway.work/topics/grants-fundraising",
       "description": "Institutional grants management, bilateral and philanthropic proposal writing, and donor-stewardship roles supporting climate, conservation, and humanitarian programs.",
-      "open_jobs": 111
+      "open_jobs": 109
     },
     {
       "label": "Climate policy & advocacy",
       "url": "https://theflyway.work/topics/climate-policy",
       "description": "Climate-policy analysis, EU and national regulatory advocacy, forest and energy governance, and multilateral diplomacy roles across think tanks and environmental coalitions.",
-      "open_jobs": 47
+      "open_jobs": 46
     },
     {
       "label": "Clean energy & energy transition",
       "url": "https://theflyway.work/topics/clean-energy",
       "description": "Clean-energy and grid-transition openings spanning electrical and substation engineering, solar and wind deployment, energy-efficiency education, and decarbonization policy.",
-      "open_jobs": 83
+      "open_jobs": 82
     },
     {
       "label": "ESG reporting & disclosure",
@@ -399,7 +399,7 @@
       "label": "Environmental education & outreach",
       "url": "https://theflyway.work/topics/environmental-education",
       "description": "Environmental education, school energy-efficiency outreach, public conservation workshops, and campus sustainability instruction roles at universities, museums, and NGOs.",
-      "open_jobs": 80
+      "open_jobs": 79
     },
     {
       "label": "United States",
@@ -429,13 +429,13 @@
       "label": "Remote writing & communications",
       "url": "https://theflyway.work/topics/remote-communications",
       "description": "Fully remote writing, editorial, digital-content, and communications roles with climate coalitions, research institutes, and international development organizations.",
-      "open_jobs": 32
+      "open_jobs": 31
     },
     {
       "label": "Remote project & operations",
       "url": "https://theflyway.work/topics/remote-project-operations",
       "description": "Explore remote project management, program coordination and operational roles across climate, development and social impact, including distributed grant delivery and partner workflows.",
-      "open_jobs": 69
+      "open_jobs": 68
     },
     {
       "label": "Africa",
@@ -453,13 +453,13 @@
       "label": "Global South",
       "url": "https://theflyway.work/topics/global-south",
       "description": "Climate, ESG, and international development jobs and consultancies naming eligible applicant countries in Africa, Latin America, Asia, or Oceania within Flyway's 186-country Global South scope. Eligibility follows each employer's stated conditions.",
-      "open_jobs": 44
+      "open_jobs": 43
     },
     {
       "label": "Climate & environment",
       "url": "https://theflyway.work/topics/climate",
       "description": "Climate science, clean energy, biodiversity conservation, climate adaptation, and sustainable-agriculture jobs, fellowships, and consulting contracts across NGOs, utilities, and research institutes.",
-      "open_jobs": 565
+      "open_jobs": 550
     },
     {
       "label": "ESG & sustainability",
@@ -471,31 +471,31 @@
       "label": "International development",
       "url": "https://theflyway.work/topics/international-development",
       "description": "International development cooperation, humanitarian response, global-health, food-security, and refugee-support jobs and individual consultancies across UN agencies, development banks, and NGOs.",
-      "open_jobs": 152
+      "open_jobs": 151
     },
     {
       "label": "Fully remote",
       "url": "https://theflyway.work/topics/remote",
       "description": "Fully remote jobs and independent consultancies across climate science, ESG reporting, data engineering, policy research, and international development, indexed with hiring-country and language rules.",
-      "open_jobs": 721
+      "open_jobs": 715
     },
     {
       "label": "Part-time",
       "url": "https://theflyway.work/topics/part-time",
       "description": "Part-time jobs, fractional FTE appointments, and reduced-hour research, conservation, and communications roles across climate, ESG, and social-impact organizations.",
-      "open_jobs": 572
+      "open_jobs": 563
     },
     {
       "label": "Contract & consultancy",
       "url": "https://theflyway.work/topics/contract",
       "description": "Independent consulting Terms of Reference, individual contractor assignments, retainers, and fixed-term employment contracts across climate, ESG advisory, and international development.",
-      "open_jobs": 581
+      "open_jobs": 562
     },
     {
       "label": "Short-term",
       "url": "https://theflyway.work/topics/short-term",
       "description": "Seasonal ecological field appointments, short-term technical consulting briefs, and fixed-term project roles in climate, conservation, and humanitarian operations.",
-      "open_jobs": 478
+      "open_jobs": 461
     },
     {
       "label": "Flexible hours",
@@ -525,7 +525,7 @@
       "label": "Multilingual",
       "url": "https://theflyway.work/topics/multilingual",
       "description": "Climate, ESG, conservation, and international development roles requiring or accepting working languages beyond English, including Spanish, French, Portuguese, German, and Arabic.",
-      "open_jobs": 359
+      "open_jobs": 344
     },
     {
       "label": "Visa-friendly",
@@ -556,26 +556,26 @@
     {
       "label": "Europe",
       "url": "https://theflyway.work/locations/europe",
-      "description": "Browse 256 open climate, ESG and impact jobs across Europe, including 3 fully remote openings across Nature & Biodiversity, Climate & Environment, Policy & Programs.",
-      "open_jobs": 256
+      "description": "Browse 242 open climate, ESG and impact jobs across Europe, including 3 fully remote openings across Nature & Biodiversity, Climate & Environment, Policy & Programs.",
+      "open_jobs": 242
     },
     {
       "label": "Asia-Pacific",
       "url": "https://theflyway.work/locations/asia-pacific",
-      "description": "Browse 130 open climate, ESG and impact jobs across Asia-Pacific, including 2 fully remote openings across Policy & Programs, Climate & Environment, International Development.",
-      "open_jobs": 130
+      "description": "Browse 127 open climate, ESG and impact jobs across Asia-Pacific, including 2 fully remote openings across Policy & Programs, Climate & Environment, International Development.",
+      "open_jobs": 127
     },
     {
       "label": "Africa",
       "url": "https://theflyway.work/locations/africa",
-      "description": "Browse 71 open climate, ESG and impact jobs across Africa, including 2 fully remote openings across Policy & Programs, International Development, Water & Sanitation.",
-      "open_jobs": 71
+      "description": "Browse 68 open climate, ESG and impact jobs across Africa, including 2 fully remote openings across Policy & Programs, International Development, Water & Sanitation.",
+      "open_jobs": 68
     },
     {
       "label": "Latin America & Caribbean",
       "url": "https://theflyway.work/locations/latin-america",
-      "description": "Browse 20 open climate, ESG and impact jobs across Latin America & Caribbean, including 2 fully remote openings across Policy & Programs, Environment, Nature & Biodiversity.",
-      "open_jobs": 20
+      "description": "Browse 19 open climate, ESG and impact jobs across Latin America & Caribbean, including 2 fully remote openings across Policy & Programs, Environment, Sustainable Finance.",
+      "open_jobs": 19
     },
     {
       "label": "Middle East",
@@ -595,8 +595,8 @@
     {
       "label": "France",
       "url": "https://theflyway.work/locations/france",
-      "description": "Browse 89 open climate, ESG and impact jobs in France, including flexible, contract and part-time openings across Nature & Biodiversity, Food Systems & Agriculture, Policy & Programs.",
-      "open_jobs": 89
+      "description": "Browse 79 open climate, ESG and impact jobs in France, including flexible, contract and part-time openings across Nature & Biodiversity, Food Systems & Agriculture, Policy & Programs.",
+      "open_jobs": 79
     },
     {
       "label": "Germany",
@@ -607,20 +607,20 @@
     {
       "label": "Japan",
       "url": "https://theflyway.work/locations/japan",
-      "description": "Browse 42 open climate, ESG and impact jobs in Japan, including flexible, contract and part-time openings across International Development, Nature & Biodiversity, Policy & Programs.",
-      "open_jobs": 42
+      "description": "Browse 40 open climate, ESG and impact jobs in Japan, including flexible, contract and part-time openings across International Development, Nature & Biodiversity, Policy & Programs.",
+      "open_jobs": 40
     },
     {
       "label": "Singapore",
       "url": "https://theflyway.work/locations/singapore",
-      "description": "Browse 31 open climate, ESG and impact jobs in Singapore, including 2 fully remote openings across Policy & Programs, Sustainability, Carbon & Energy.",
-      "open_jobs": 31
+      "description": "Browse 30 open climate, ESG and impact jobs in Singapore, including 2 fully remote openings across Policy & Programs, Sustainability, Carbon & Energy.",
+      "open_jobs": 30
     },
     {
       "label": "United Kingdom",
       "url": "https://theflyway.work/locations/united-kingdom",
-      "description": "Browse 29 open climate, ESG and impact jobs in United Kingdom, including 1 fully remote opening across Nature & Biodiversity, Climate & Environment, Environmental Communications.",
-      "open_jobs": 29
+      "description": "Browse 26 open climate, ESG and impact jobs in United Kingdom, including 1 fully remote opening across Nature & Biodiversity, Climate & Environment, Environmental Communications.",
+      "open_jobs": 26
     },
     {
       "label": "India",
@@ -677,12 +677,6 @@
       "open_jobs": 8
     },
     {
-      "label": "Nigeria",
-      "url": "https://theflyway.work/locations/nigeria",
-      "description": "Browse 8 open climate, ESG and impact jobs in Nigeria, including 2 fully remote openings across Policy & Programs, Carbon & Energy.",
-      "open_jobs": 8
-    },
-    {
       "label": "Spain",
       "url": "https://theflyway.work/locations/spain",
       "description": "Browse 8 open climate, ESG and impact jobs in Spain, including 3 fully remote openings across Policy & Programs, Social Impact, Sustainability.",
@@ -692,6 +686,12 @@
       "label": "Czechia",
       "url": "https://theflyway.work/locations/czechia",
       "description": "Browse 7 open climate, ESG and impact jobs in Czechia, including flexible, contract and part-time openings across Policy & Programs, Animal Welfare, Climate & Energy.",
+      "open_jobs": 7
+    },
+    {
+      "label": "Nigeria",
+      "url": "https://theflyway.work/locations/nigeria",
+      "description": "Browse 7 open climate, ESG and impact jobs in Nigeria, including 2 fully remote openings across Carbon & Energy, Policy & Programs.",
       "open_jobs": 7
     },
     {
@@ -713,12 +713,6 @@
       "open_jobs": 6
     },
     {
-      "label": "Uganda",
-      "url": "https://theflyway.work/locations/uganda",
-      "description": "Browse 6 open climate, ESG and impact jobs in Uganda, including 2 fully remote openings across Policy & Programs, Climate Finance, Food Systems & Agriculture.",
-      "open_jobs": 6
-    },
-    {
       "label": "Mexico",
       "url": "https://theflyway.work/locations/mexico",
       "description": "Browse 5 open climate, ESG and impact jobs in Mexico, including 2 fully remote openings across Policy & Programs, Climate & Energy, Climate Mitigation.",
@@ -729,32 +723,38 @@
       "url": "https://theflyway.work/locations/south-sudan",
       "description": "Browse 5 open climate, ESG and impact jobs in South Sudan, including flexible, contract and part-time openings across Policy & Programs, International Development, Water & Sanitation.",
       "open_jobs": 5
+    },
+    {
+      "label": "Uganda",
+      "url": "https://theflyway.work/locations/uganda",
+      "description": "Browse 5 open climate, ESG and impact jobs in Uganda, including 2 fully remote openings across Policy & Programs, Climate Finance, Food Systems & Agriculture.",
+      "open_jobs": 5
     }
   ],
   "languages": [
     {
       "label": "English",
       "url": "https://theflyway.work/languages/english",
-      "description": "Browse 1238 open English-language climate, ESG and impact jobs, including 631 fully remote openings across Policy & Programs, Climate & Environment, Nature & Biodiversity.",
-      "open_jobs": 1238
+      "description": "Browse 1227 open English-language climate, ESG and impact jobs, including 626 fully remote openings across Policy & Programs, Climate & Environment, Nature & Biodiversity.",
+      "open_jobs": 1227
     },
     {
       "label": "French",
       "url": "https://theflyway.work/languages/french",
-      "description": "Browse 135 open French-language climate, ESG and impact jobs, including 25 fully remote openings across Nature & Biodiversity, Policy & Programs, Food Systems & Agriculture.",
-      "open_jobs": 135
+      "description": "Browse 125 open French-language climate, ESG and impact jobs, including 25 fully remote openings across Nature & Biodiversity, Policy & Programs, Food Systems & Agriculture.",
+      "open_jobs": 125
     },
     {
       "label": "German",
       "url": "https://theflyway.work/languages/german",
-      "description": "Browse 76 open German-language climate, ESG and impact jobs, including 10 fully remote openings across Nature & Biodiversity, Climate & Environment, Policy & Programs.",
-      "open_jobs": 76
+      "description": "Browse 75 open German-language climate, ESG and impact jobs, including 9 fully remote openings across Nature & Biodiversity, Climate & Environment, Climate & Energy.",
+      "open_jobs": 75
     },
     {
       "label": "Japanese",
       "url": "https://theflyway.work/languages/japanese",
-      "description": "Browse 54 open Japanese-language climate, ESG and impact jobs, including 11 fully remote openings across Policy & Programs, International Development, Nature & Biodiversity.",
-      "open_jobs": 54
+      "description": "Browse 52 open Japanese-language climate, ESG and impact jobs, including 11 fully remote openings across Policy & Programs, International Development, Nature & Biodiversity.",
+      "open_jobs": 52
     },
     {
       "label": "Spanish",
@@ -810,19 +810,19 @@
       "label": "How to find remote climate, ESG & development jobs from the Global South",
       "url": "https://theflyway.work/guides/global-south-remote-climate-esg-jobs",
       "description": "Practical guide to finding remote climate, ESG and international development jobs and individual consultancies open to applicants across Africa, Latin America and Asia.",
-      "open_jobs": 15
+      "open_jobs": 14
     },
     {
       "label": "How to find remote international development & climate consultancies in Africa",
       "url": "https://theflyway.work/guides/africa-remote-development-climate-consultancies",
       "description": "Where to find remote and home-based international development, humanitarian, MEAL and climate-adaptation jobs and consultancies open to applicants in Africa.",
-      "open_jobs": 46
+      "open_jobs": 44
     },
     {
       "label": "How to find part-time ESG, CSRD & sustainability jobs in the UK & Europe",
       "url": "https://theflyway.work/guides/europe-uk-part-time-esg-sustainability-jobs",
       "description": "Guide to finding part-time, fractional and fixed-term ESG reporting, CSRD disclosure, carbon-accounting and sustainability jobs across the UK and Europe.",
-      "open_jobs": 132
+      "open_jobs": 128
     },
     {
       "label": "How to find remote climate, conservation & development jobs in Latin America & the Caribbean",
@@ -840,31 +840,31 @@
       "label": "How to find worldwide remote climate, ESG & development consultancies",
       "url": "https://theflyway.work/guides/worldwide-remote-climate-impact-consultancies",
       "description": "How to identify genuinely location-independent remote jobs and individual consultancies in climate, ESG and international development without single-country payroll locks.",
-      "open_jobs": 2
+      "open_jobs": 1
     },
     {
       "label": "How to apply for UN, multilateral & NGO individual consultancies (IC & TOR)",
       "url": "https://theflyway.work/guides/un-ngo-individual-consultancies-tor-guide",
       "description": "Practical guide to navigating Terms of Reference (TOR), Individual Contractor (IC) notices, deliverable pricing and technical proposals across UN agencies, development banks and NGOs.",
-      "open_jobs": 92
+      "open_jobs": 88
     },
     {
       "label": "How to find climate, ESG & sustainability internships, fellowships & entry-level roles",
       "url": "https://theflyway.work/guides/climate-esg-internships-fellowships-entry-level",
       "description": "Guide to finding paid and unpaid internships, fellowships, part-time student assistantships and early-career flexible jobs in climate, ESG and international development.",
-      "open_jobs": 163
+      "open_jobs": 153
     },
     {
       "label": "How to find multilingual climate, ESG & development jobs (French, German, Spanish & more)",
       "url": "https://theflyway.work/guides/multilingual-climate-esg-jobs-french-german-spanish",
       "description": "Guide to finding remote, part-time and contract climate, ESG and international development jobs requiring French, German, Spanish, Japanese, Portuguese or bilingual working languages.",
-      "open_jobs": 321
+      "open_jobs": 306
     },
     {
       "label": "Climate, ESG & impact remote pay: salary bands, day rates & unpaid roles",
       "url": "https://theflyway.work/guides/climate-esg-remote-pay-salary-guide",
       "description": "How flexible climate, ESG and international development jobs state salaries, pro-rata part-time pay, consulting day rates and unpaid terms—paired with live pay-disclosed listings.",
-      "open_jobs": 535
+      "open_jobs": 525
     }
   ],
   "organizations": [
@@ -1151,12 +1151,6 @@
       "open_jobs": 4
     },
     {
-      "label": "Conservatoire d’espaces naturels de Nouvelle-Aquitaine",
-      "url": "https://theflyway.work/organizations/conservatoire-d-espaces-naturels-de-nouvelle-aquitaine",
-      "description": "4 current nature & biodiversity openings at Conservatoire d’espaces naturels de Nouvelle-Aquitaine, spanning on-site roles in France.",
-      "open_jobs": 4
-    },
-    {
       "label": "Deep Science Ventures",
       "url": "https://theflyway.work/organizations/deep-science-ventures",
       "description": "4 current sustainable agriculture openings at Deep Science Ventures, spanning fully remote roles.",
@@ -1229,12 +1223,6 @@
       "open_jobs": 4
     },
     {
-      "label": "National Institute for Environmental Studies",
-      "url": "https://theflyway.work/organizations/national-institute-for-environmental-studies",
-      "description": "4 current circular economy openings at National Institute for Environmental Studies, spanning on-site roles in Japan.",
-      "open_jobs": 4
-    },
-    {
       "label": "New York State Office of the Attorney General",
       "url": "https://theflyway.work/organizations/new-york-state-office-of-the-attorney-general",
       "description": "4 current climate & environment openings at New York State Office of the Attorney General, spanning fully remote, hybrid roles in United States.",
@@ -1289,6 +1277,12 @@
       "open_jobs": 3
     },
     {
+      "label": "Conservatoire d’espaces naturels de Nouvelle-Aquitaine",
+      "url": "https://theflyway.work/organizations/conservatoire-d-espaces-naturels-de-nouvelle-aquitaine",
+      "description": "3 current nature & biodiversity openings at Conservatoire d’espaces naturels de Nouvelle-Aquitaine, spanning on-site roles in France.",
+      "open_jobs": 3
+    },
+    {
       "label": "Current Energy Group",
       "url": "https://theflyway.work/organizations/current-energy-group",
       "description": "3 current climate & energy openings at Current Energy Group, spanning fully remote roles.",
@@ -1304,12 +1298,6 @@
       "label": "exnaton AG",
       "url": "https://theflyway.work/organizations/exnaton-ag",
       "description": "3 current carbon & energy openings at exnaton AG, spanning fully remote roles.",
-      "open_jobs": 3
-    },
-    {
-      "label": "Global Fishing Watch",
-      "url": "https://theflyway.work/organizations/global-fishing-watch",
-      "description": "3 current policy & programs openings at Global Fishing Watch, spanning fully remote roles.",
       "open_jobs": 3
     },
     {
@@ -1349,27 +1337,21 @@
       "open_jobs": 3
     },
     {
+      "label": "National Institute for Environmental Studies",
+      "url": "https://theflyway.work/organizations/national-institute-for-environmental-studies",
+      "description": "3 current circular economy openings at National Institute for Environmental Studies, spanning on-site roles in Japan.",
+      "open_jobs": 3
+    },
+    {
       "label": "National University of Singapore",
       "url": "https://theflyway.work/organizations/national-university-of-singapore",
       "description": "3 current impact research openings at National University of Singapore in Singapore.",
       "open_jobs": 3
     },
     {
-      "label": "Parc national de la Vanoise",
-      "url": "https://theflyway.work/organizations/parc-national-de-la-vanoise",
-      "description": "3 current biodiversity conservation openings at Parc national de la Vanoise, spanning hybrid roles in France.",
-      "open_jobs": 3
-    },
-    {
       "label": "Parc naturel régional de la Forêt d’Orient",
       "url": "https://theflyway.work/organizations/parc-naturel-regional-de-la-foret-d-orient",
       "description": "3 current nature & biodiversity openings at Parc naturel régional de la Forêt d’Orient in France.",
-      "open_jobs": 3
-    },
-    {
-      "label": "Parc naturel régional des Boucles de la Seine Normande",
-      "url": "https://theflyway.work/organizations/parc-naturel-regional-des-boucles-de-la-seine-normande",
-      "description": "3 current nature & biodiversity openings at Parc naturel régional des Boucles de la Seine Normande, spanning on-site roles in France.",
       "open_jobs": 3
     },
     {

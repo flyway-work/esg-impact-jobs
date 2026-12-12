@@ -1,7 +1,7 @@
 {
-  "synced_at_utc": "2026-12-12T07:47:15Z",
+  "synced_at_utc": "2026-12-12T15:53:53Z",
   "source": "https://theflyway.work/topics/remote",
-  "count": 721,
+  "count": 715,
   "jobs": [
     {
       "id": "2ad1a1ed-9a8d-45d6-b82a-4ddaaa3c255b",
@@ -1892,43 +1892,6 @@
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "international-development-and-impact"
-    },
-    {
-      "id": "d75b2b79-29cb-4f36-acc8-25ff0847ab53",
-      "title": "China Manager",
-      "organization": "Global Solar Council",
-      "organization_url": "https://theflyway.work/explore?q=Global%20Solar%20Council",
-      "summary": "Lead the council’s engagement with China’s solar and battery storage sectors, connecting Chinese market intelligence and policy developments with global advocacy and member work.",
-      "location": "China",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English",
-        "Mandarin Chinese"
-      ],
-      "language_requirement": "English + Mandarin Chinese",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/d75b2b79-29cb-4f36-acc8-25ff0847ab53",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 5,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-11",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
     },
     {
       "id": "40153d20-18a2-4171-9d24-9b3003e21189",
@@ -12618,7 +12581,7 @@
       "id": "a63fbc96-ae05-46f1-84db-b05463d945ec",
       "title": "Fundraising Manager - Marine Conservation Programs",
       "organization": "Global Fishing Watch",
-      "organization_url": "https://theflyway.work/organizations/global-fishing-watch",
+      "organization_url": "https://theflyway.work/explore?q=Global%20Fishing%20Watch",
       "summary": "Develop proposals, steward donors and manage grant reporting for marine protection and sustainable fisheries programs.",
       "location": "Not specified",
       "work_formats": [
@@ -12656,7 +12619,7 @@
       "id": "cd421d36-8f52-48a5-8d02-901335597cd0",
       "title": "Fundraising Manager - Science & Tech Innovation",
       "organization": "Global Fishing Watch",
-      "organization_url": "https://theflyway.work/organizations/global-fishing-watch",
+      "organization_url": "https://theflyway.work/explore?q=Global%20Fishing%20Watch",
       "summary": "Develop proposals, steward donors and manage grant reporting for ocean science and technology projects.",
       "location": "Not specified",
       "work_formats": [
@@ -12874,43 +12837,6 @@
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "international-development-and-impact"
-    },
-    {
-      "id": "c898cfad-e8b9-49ad-bec9-a1c0999c0796",
-      "title": "(Freelance) Online Workshop Facilitator for the MoQiTa Program",
-      "organization": "Kiron Education gGmbH",
-      "organization_url": "https://theflyway.work/explore?q=Kiron%20Education%20gGmbH",
-      "summary": "Facilitate live online workshops for the MoQiTa programme, supporting early childhood education professionals with migration experience and diverse German childcare teams. Freelance, part-time, with German at C1 or above.",
-      "location": "Germany",
-      "work_formats": [
-        "Remote",
-        "Part-time",
-        "Independent consultant"
-      ],
-      "languages": [
-        "German"
-      ],
-      "language_requirement": "German",
-      "compensation": "EUR 65–75/hour",
-      "flyway_url": "https://theflyway.work/jobs/c898cfad-e8b9-49ad-bec9-a1c0999c0796",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Policy & Programs",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-11",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
     },
     {
       "id": "55463331-ab1d-4f8b-bdb2-f3197fbe6059",
@@ -13958,42 +13884,6 @@
       "sector": "policy-research-and-comms"
     },
     {
-      "id": "453da8ed-ec3e-4f6e-b74a-83b0d8f8cb58",
-      "title": "Communications Officer",
-      "organization": "Masakhane Research Foundation",
-      "organization_url": "https://theflyway.work/explore?q=Masakhane%20Research%20Foundation",
-      "summary": "Masakhane seeks a full-time, Africa-based remote Communications Officer to develop stories and communications about community-led African language research, grantmaking and digital inclusion.",
-      "location": "Africa",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/453da8ed-ec3e-4f6e-b74a-83b0d8f8cb58",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "International Development",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-11",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "international-development-and-impact"
-    },
-    {
       "id": "e33c33df-3126-46a5-8b84-7b8a3823839a",
       "title": "Mitigation Data Services Intern",
       "organization": "UNFCCC",
@@ -14385,42 +14275,6 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "0ecd0a67-2695-4d67-a8b1-25f39b05018c",
-      "title": "Technical Project Manager",
-      "organization": "Global Fishing Watch",
-      "organization_url": "https://theflyway.work/organizations/global-fishing-watch",
-      "summary": "Manage technical projects that make fishing activity at sea more transparent. Coordinate software, data and research teams, track delivery, and improve how the teams plan and report their work.",
-      "location": "Worldwide",
-      "work_formats": [
-        "Remote",
-        "Independent consultant"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/0ecd0a67-2695-4d67-a8b1-25f39b05018c",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Nature & Biodiversity",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "worldwide",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": "REMOTE, GLOBAL, application closes December 11 2026",
-      "onsite_requirement": null,
-      "deadline": "2026-12-11",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "climate-and-energy"
@@ -15502,43 +15356,6 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": "2026-12-31",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "ccd2ba94-1ff0-408a-b142-726282841dd1",
-      "title": "Nature Finance & Corporate Partnerships Lead",
-      "organization": "Cuan Beo Environmental CLG",
-      "organization_url": "https://theflyway.work/explore?q=Cuan%20Beo%20Environmental%20CLG",
-      "summary": "Develop a fundraising strategy for native oyster restoration, structure outcomes-linked offers, build corporate partnerships, and translate ecological findings into credible reporting.",
-      "location": "Ireland",
-      "work_formats": [
-        "Remote",
-        "Part-time",
-        "Employee"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/ccd2ba94-1ff0-408a-b142-726282841dd1",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": true,
-      "career_change_evidence": "Candidates with a strong track record in an adjacent field and a clear understanding of nature finance challenges are encouraged to apply",
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-11",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "climate-and-energy"
@@ -17743,42 +17560,6 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "eb8387fc-46f0-44cf-bf42-d2dc4b61ddf3",
-      "title": "Business Coordinator - Wildlife Trusts Consultancies",
-      "organization": "Surrey Wildlife Trust",
-      "organization_url": "https://theflyway.work/explore?q=Surrey%20Wildlife%20Trust",
-      "summary": "Coordinate strategic work, member collaboration and business support for a network of Wildlife Trust ecological consultancies. The role is 14 hours per week with a fully remote option.",
-      "location": "United Kingdom",
-      "work_formats": [
-        "Remote",
-        "Part-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": "GBP 16/hour",
-      "flyway_url": "https://theflyway.work/jobs/eb8387fc-46f0-44cf-bf42-d2dc4b61ddf3",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Nature & Biodiversity",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-11",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "climate-and-energy"

@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-12T07:47:15Z",
+  "synced_at_utc": "2026-12-12T15:53:53Z",
   "sector": "international-development-and-impact",
   "title": "International Development, Global Health & Social Impact",
   "source": "https://theflyway.work/topics/international-development",
-  "count": 110,
+  "count": 109,
   "jobs": [
     {
       "id": "2ecb0685-e033-4f7a-b7f6-0b90c3c8ef61",
@@ -1910,42 +1910,6 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "international-development-and-impact"
-    },
-    {
-      "id": "453da8ed-ec3e-4f6e-b74a-83b0d8f8cb58",
-      "title": "Communications Officer",
-      "organization": "Masakhane Research Foundation",
-      "organization_url": "https://theflyway.work/explore?q=Masakhane%20Research%20Foundation",
-      "summary": "Masakhane seeks a full-time, Africa-based remote Communications Officer to develop stories and communications about community-led African language research, grantmaking and digital inclusion.",
-      "location": "Africa",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/453da8ed-ec3e-4f6e-b74a-83b0d8f8cb58",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "International Development",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-11",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "international-development-and-impact"
