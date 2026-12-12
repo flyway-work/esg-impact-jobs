@@ -1,6 +1,6 @@
 # Remote Jobs — Awaiting sector classification
 
-> Auto-updated daily · Last synced: **2026-12-11** (UTC) · **136** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-12** (UTC) · **136** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/remote)**
 
 These open roles have no supported thematic classification yet.

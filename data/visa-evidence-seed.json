@@ -1,9 +1,9 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-11",
+  "seed_updated_at": "2026-12-12",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
-  "all_visa_friendly_employers_count": 209,
+  "all_visa_friendly_employers_count": 214,
   "verified_with_evidence": [
     {
       "organization": "80,000 Hours",
@@ -3136,6 +3136,15 @@
       ]
     },
     {
+      "organization": "Clean Air Task Force",
+      "open_jobs_seed": 8,
+      "open_remote_jobs_seed": 8,
+      "categories": [
+        "Climate & Environment",
+        "Climate & Energy"
+      ]
+    },
+    {
       "organization": "Ocean Conservancy",
       "open_jobs_seed": 8,
       "open_remote_jobs_seed": 8,
@@ -3164,21 +3173,11 @@
       ]
     },
     {
-      "organization": "Clean Air Task Force",
+      "organization": "Gray Swan AI",
       "open_jobs_seed": 6,
       "open_remote_jobs_seed": 6,
       "categories": [
-        "Climate & Environment"
-      ]
-    },
-    {
-      "organization": "Human Rights Watch",
-      "open_jobs_seed": 6,
-      "open_remote_jobs_seed": 1,
-      "categories": [
-        "Human Rights",
-        "Impact Research",
-        "Policy & Programs"
+        "其他"
       ]
     },
     {
@@ -3209,11 +3208,30 @@
       ]
     },
     {
+      "organization": "Jhpiego",
+      "open_jobs_seed": 6,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "Policy & Programs",
+        "Public Health",
+        "Global Health"
+      ]
+    },
+    {
       "organization": "Emory University",
       "open_jobs_seed": 5,
       "open_remote_jobs_seed": 2,
       "categories": [
         "其他"
+      ]
+    },
+    {
+      "organization": "Human Rights Watch",
+      "open_jobs_seed": 5,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Impact Research",
+        "Policy & Programs"
       ]
     },
     {
@@ -3392,23 +3410,6 @@
       ]
     },
     {
-      "organization": "International Telecommunication Union (ITU)",
-      "open_jobs_seed": 3,
-      "open_remote_jobs_seed": 1,
-      "categories": [
-        "Impact Research"
-      ]
-    },
-    {
-      "organization": "Jhpiego",
-      "open_jobs_seed": 3,
-      "open_remote_jobs_seed": 2,
-      "categories": [
-        "Policy & Programs",
-        "Public Health"
-      ]
-    },
-    {
       "organization": "LMH - Last Mile Health",
       "open_jobs_seed": 3,
       "open_remote_jobs_seed": 0,
@@ -3432,15 +3433,6 @@
       "categories": [
         "Impact Research",
         "其他"
-      ]
-    },
-    {
-      "organization": "Precision Development",
-      "open_jobs_seed": 3,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "International Development",
-        "Policy & Programs"
       ]
     },
     {
@@ -3478,6 +3470,16 @@
       ]
     },
     {
+      "organization": "University of Twente",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate & Energy",
+        "Sustainable Technology",
+        "Sustainable Transport"
+      ]
+    },
+    {
       "organization": "Apollo Research",
       "open_jobs_seed": 2,
       "open_remote_jobs_seed": 2,
@@ -3508,6 +3510,15 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "其他"
+      ]
+    },
+    {
+      "organization": "Climeworks",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Carbon & Energy",
+        "Climate and Energy"
       ]
     },
     {
@@ -3544,11 +3555,35 @@
       ]
     },
     {
+      "organization": "International Telecommunication Union (ITU)",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Impact Research"
+      ]
+    },
+    {
+      "organization": "Kairos",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "policy"
+      ]
+    },
+    {
       "organization": "LMU Munich",
       "open_jobs_seed": 2,
       "open_remote_jobs_seed": 0,
       "categories": [
         "其他"
+      ]
+    },
+    {
+      "organization": "Pacific Community (SPC)",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Fisheries"
       ]
     },
     {
@@ -3558,14 +3593,6 @@
       "categories": [
         "Nature & Biodiversity",
         "Policy & Programs"
-      ]
-    },
-    {
-      "organization": "Swedish University of Agricultural Sciences",
-      "open_jobs_seed": 2,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Climate & Environment"
       ]
     },
     {
@@ -3635,14 +3662,6 @@
       ]
     },
     {
-      "organization": "Climeworks",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Carbon & Energy"
-      ]
-    },
-    {
       "organization": "Convergent Research",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 1,
@@ -3668,6 +3687,14 @@
     },
     {
       "organization": "Evidence Action",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "Fairer Fields",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 1,
       "categories": [
@@ -3731,11 +3758,27 @@
       ]
     },
     {
+      "organization": "Kraft Heinz",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "ESG & Reporting"
+      ]
+    },
+    {
       "organization": "Landell Mills",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 0,
       "categories": [
         "Impact Research"
+      ]
+    },
+    {
+      "organization": "Lead Exposure Elimination Project",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Environmental Health"
       ]
     },
     {
@@ -3803,6 +3846,22 @@
       ]
     },
     {
+      "organization": "Precision Development",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "International Development"
+      ]
+    },
+    {
+      "organization": "Prevail Fund",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
       "organization": "Sesame Workshop",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 0,
@@ -3816,6 +3875,14 @@
       "open_remote_jobs_seed": 1,
       "categories": [
         "Environmental Communications"
+      ]
+    },
+    {
+      "organization": "Swedish University of Agricultural Sciences",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate & Environment"
       ]
     },
     {
@@ -3864,14 +3931,6 @@
       "open_remote_jobs_seed": 1,
       "categories": [
         "Climate Change"
-      ]
-    },
-    {
-      "organization": "University of Twente",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Climate & Energy"
       ]
     },
     {
@@ -4165,19 +4224,7 @@
       "categories": []
     },
     {
-      "organization": "Kraft Heinz",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
       "organization": "L’Oréal",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
-      "organization": "Lead Exposure Elimination Project",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4280,12 +4327,6 @@
     },
     {
       "organization": "Oxfam GB",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
-      "organization": "Pacific Community (SPC)",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4508,6 +4549,12 @@
     },
     {
       "organization": "World Meteorological Organization",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "World Vision",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []

@@ -1,6 +1,6 @@
 # Remote Jobs — Operations, Program Delivery & Cross-Cutting Impact Roles
 
-> Auto-updated daily · Last synced: **2026-12-11** (UTC) · **6** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-12** (UTC) · **6** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/remote-project-operations)**
 
 Operations and other roles outside the named sectors. Unclassified records have no supported sector assignment.
