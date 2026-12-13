@@ -1,8 +1,8 @@
 # ESG, Climate & Impact Topic Collections
 
-> Auto-updated daily from [theflyway.work/topics](https://theflyway.work/topics) · Last synced: **2026-12-12** (UTC)
+> Auto-updated daily from [theflyway.work/topics](https://theflyway.work/topics) · Last synced: **2026-12-13** (UTC)
 
-All **72** active topic collections on Flyway. Each collection updates continuously as new roles open and expired roles archive.
+All **73** active topic collections on Flyway. Each collection updates continuously as new roles open and expired roles archive.
 
 | Topic Collection | Live Flyway Link | Summary |
 | --- | --- | --- |
@@ -75,6 +75,7 @@ All **72** active topic collections on Flyway. Each collection updates continuou
 | **Regional** | [View](https://theflyway.work/topics/regional) | Daily Picks opportunities indexed by stated applicant country, nationality, or legal work-authorization eligibility across Europe, the Americas, Africa, and Asia-Pacific. Eligibility follows each employer's stated conditions. |
 | **Entry-level Friendly** | [View](https://theflyway.work/topics/entry-level) | Daily Picks selection of early-career, student, and career-transition roles across climate, ESG, and social impact with source-verified experience minimums below three years. Eligibility follows each employer's stated conditions. |
 | **Multilingual** | [View](https://theflyway.work/topics/multilingual) | Climate, ESG, conservation, and international development roles requiring or accepting working languages beyond English, including Spanish, French, Portuguese, German, and Arabic. |
-| **Visa-friendly** | [View](https://theflyway.work/topics/visa-friendly) | Climate, sustainability, research, and international development roles with an offer of visa sponsorship or a documented option for discretionary sponsorship. |
+| **Visa sponsored** | [View](https://theflyway.work/topics/visa-sponsored) | Climate, sustainability, research, and international development roles with an explicit offer of visa sponsorship or a documented option for discretionary sponsorship. |
+| **Visa-friendly** | [View](https://theflyway.work/topics/visa-friendly) | Climate, sustainability, research, and international development roles offering visa sponsorship or posted by employers with a documented history of supporting work visa applications. |
 | **Hidden Gems** | [View](https://theflyway.work/topics/hidden-gems) | Daily Picks selection of specialist climate, research, and impact opportunities identified by two independent discovery signals and a well-defined project deliverable. Eligibility follows each employer's stated conditions. |
 | **Editor's Choice** | [View](https://theflyway.work/topics/editors-choice) | Daily Picks flagship selection of high-impact climate, sustainability, and development roles meeting at least two editorial thresholds across distinctive work, growth, and impact. Eligibility follows each employer's stated conditions. |

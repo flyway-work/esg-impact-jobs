@@ -1,16 +1,16 @@
 {
-  "synced_at_utc": "2026-12-12T15:53:53Z",
+  "synced_at_utc": "2026-12-13T00:01:10Z",
   "sector": "unclassified",
   "title": "Awaiting sector classification",
   "source": "https://theflyway.work/topics/remote",
-  "count": 136,
+  "count": 127,
   "jobs": [
     {
       "id": "c2bff586-97d5-498e-bc8f-1d34c51d14f8",
       "title": "Senior Design Engineer",
       "organization": "Enode",
       "organization_url": "https://theflyway.work/organizations/enode",
-      "summary": "Build production interfaces, prototypes and a design system for software connecting homes, electric devices and the power grid. Full-time and remote-first in Europe, with an optional Oslo office. Requires 5+ years building interfaces and strong React, TypeScript and accessibility skills.",
+      "summary": "Enode connects devices such as electric vehicles and home batteries to a grid with variable renewable power. This role helps people use the interfaces that make those connections possible.",
       "location": "Europe",
       "work_formats": [
         "Remote",
@@ -46,7 +46,7 @@
       "title": "Events and Community Manager, Center for Civic Futures",
       "organization": "Renaissance Philanthropy",
       "organization_url": "https://theflyway.work/organizations/renaissance-philanthropy",
-      "summary": "Deliver Center for Civic Futures convenings and community engagement connecting government, Tribal leaders and technology partners around responsible AI.",
+      "summary": "The Center for Civic Futures brings government officials, technology builders and funders together around responsible uses of artificial intelligence and other emerging technologies in public service.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -81,7 +81,7 @@
       "title": "Senior Privacy Counsel - Cybersecurity & Trust",
       "organization": "Atlassian",
       "organization_url": "https://theflyway.work/explore?q=Atlassian",
-      "summary": "Advise on privacy incidents, cybersecurity and eSafety controls, regulatory compliance and customer privacy needs.",
+      "summary": "Join Atlassian’s global Privacy team, working at the intersection of privacy, cybersecurity, and trust. The role includes helping meet customers’ distinct privacy needs across EMEA.",
       "location": "United Kingdom",
       "work_formats": [
         "Remote"
@@ -116,7 +116,7 @@
       "title": "Principal Technical Program Manager- Agent Quality and API Governance",
       "organization": "Atlassian",
       "organization_url": "https://theflyway.work/explore?q=Atlassian",
-      "summary": "Lead agent-quality evaluation, safeguards and API governance alongside integration and monetization programmes.",
+      "summary": "Atlassian’s platform needs a reliable way for AI agents to work with tools built both internally and by outside partners. This role spans several platform teams.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -151,7 +151,7 @@
       "title": "Project Manager, CSRD Reporting & Disclosure Readiness (Field Based)",
       "organization": "ERM",
       "organization_url": "https://theflyway.work/organizations/erm",
-      "summary": "Project manager supporting CSRD readiness and reporting remotely in the Eastern time zone. Anticipated part-time, 16 hours per week, limited-term assignment, with flexibility during peak reporting and assurance periods.",
+      "summary": "ERM is helping a multinational company meet the EU Corporate Sustainability Reporting Directive. The assignment supports the company’s corporate sustainability team during its readiness and reporting work.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -188,7 +188,7 @@
       "title": "Senior Manager, Marketing Strategy & Operations",
       "organization": "GiveDirectly",
       "organization_url": "https://theflyway.work/organizations/givedirectly",
-      "summary": "Design and run the marketing operating system, lead strategic marketing projects and support the VP of Marketing as GiveDirectly scales direct cash transfers to people living in poverty and crisis. Remote recruitment prioritizes 20 named countries; travel around 2–5 times per year is required.",
+      "summary": "GiveDirectly delivers cash directly to people experiencing poverty or crisis. This role supports the marketing team as the organization expands its reach and changes how it operates.",
       "location": "Multiple countries",
       "work_formats": [
         "Remote"
@@ -223,7 +223,7 @@
       "title": "Monitoring, Evaluation, and Learning (MEL) Manager",
       "organization": "Pure Earth",
       "organization_url": "https://theflyway.work/organizations/pure-earth",
-      "summary": "Support and strengthen MEL systems, management information systems, evaluation practices and cross-country learning for toxic-pollution and lead-exposure prevention programs. US-based remote candidates may be considered, with travel to New York City quarterly or more frequently.",
+      "summary": "Pure Earth works to reduce exposure to toxic pollution worldwide. Its programs need credible evidence that can inform decisions about where to focus their efforts.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -257,7 +257,7 @@
       "title": "Data Scientist",
       "organization": "Pure Earth",
       "organization_url": "https://theflyway.work/organizations/pure-earth",
-      "summary": "Design implementation research, analyze public-health program data, build statistical models and strengthen MEL systems for toxic-pollution and lead-exposure prevention. Remote work is restricted to the United States; approximately 10% international travel is required.",
+      "summary": "Pure Earth works with governments to reduce lead and other toxic exposures in low- and middle-income countries. This role helps build the evidence behind those public health programs.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -291,7 +291,7 @@
       "title": "Sr. Program Manager, Center for Civic Futures",
       "organization": "Renaissance Philanthropy",
       "organization_url": "https://theflyway.work/organizations/renaissance-philanthropy",
-      "summary": "Lead health and human services initiatives that modernize public benefits delivery with state agencies. Fully remote within the United States, with occasional travel for convenings and partner meetings.",
+      "summary": "The Center for Civic Futures connects public agencies, nonprofits and technology builders to address service delivery problems. This program role focuses on state health and human services.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -326,7 +326,7 @@
       "title": "Philanthropy Lead (Fixed-Term)",
       "organization": "One Acre Fund",
       "organization_url": "https://theflyway.work/organizations/one-acre-fund",
-      "summary": "Lead Swiss philanthropy and donor relationships supporting smallholder farmers. Remote role restricted to Swiss citizens or permanent residents, with 40–60 travel nights annually. Requires English and German and/or French according to market base. Contract: 1 year and 5 months. Rolling applications.",
+      "summary": "Help One Acre Fund expand its philanthropic reach. The organization supports smallholder farmers with supplies, credit, training, and other services that make farms more productive.",
       "location": "Switzerland",
       "work_formats": [
         "Remote"
@@ -363,7 +363,7 @@
       "title": "Partnerships Director",
       "organization": "National Fund for Women",
       "organization_url": "https://theflyway.work/explore?q=National%20Fund%20for%20Women",
-      "summary": "Build corporate social-impact partnerships supporting women's economic empowerment, microgrants and direct assistance across the United States.",
+      "summary": "The National Fund for Women is expanding a membership-supported organization that offers women everyday benefits and aims to build long-term support for advocacy on their behalf.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -399,7 +399,7 @@
       "title": "Fundraising Lead",
       "organization": "Uninhibited",
       "organization_url": "https://theflyway.work/explore?q=Uninhibited",
-      "summary": "Lead fundraising strategy, institutional grants, donor relationships and CSR funding at Uninhibited. The notice requires 4–6 years of relevant experience and Bangalore-based applicants or willingness to work from Bangalore, alongside an explicitly flexible remote working culture.",
+      "summary": "Donor funding supports this team-led organization’s work in India. The role works with colleagues across programmes and communications and reports directly to the board.",
       "location": "India",
       "work_formats": [
         "Remote"
@@ -435,7 +435,7 @@
       "title": "Philanthropy Manager, Effective Giving",
       "organization": "New Seed (Semilla Nueva)",
       "organization_url": "https://theflyway.work/explore?q=New%20Seed%20(Semilla%20Nueva)",
-      "summary": "Cultivate effective-giving donors and communicate rigorous impact models for nutrition and climate-resilient maize. Remote in the United States; major EA funding hubs preferred, with 10–30% travel.",
+      "summary": "Help New Seed connect with funders who assess charitable work through evidence and cost-effectiveness. The organization develops maize varieties to reduce malnutrition and withstand climate shocks.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -470,7 +470,7 @@
       "title": "Clinical AI Mental Health Researcher & Product Owner",
       "organization": "Rethink Wellbeing",
       "organization_url": "https://theflyway.work/explore?q=Rethink%20Wellbeing",
-      "summary": "Own the Philippines randomized trial, clinical safety and AI-enhanced CBT product research for low-cost mental health access. Fully remote, 0.75–1 FTE, 12-month contract; ideal start mid-October or November 2026.",
+      "summary": "Rethink Wellbeing is testing whether digital tools can make effective group mental health support more accessible. The role links clinical judgment with research and product decisions for its CBT program.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -506,7 +506,7 @@
       "title": "Deputy Director, Aggregate",
       "organization": "Renaissance Philanthropy",
       "organization_url": "https://theflyway.work/organizations/renaissance-philanthropy",
-      "summary": "Technical and operational leadership of low-carbon cement and concrete regional accelerators, codes and standards, and market adoption. Remote in the United States with up to30% travel.",
+      "summary": "Renaissance Philanthropy wants lower-carbon concrete to be easier to adopt across markets. The initiative addresses barriers such as differences in standards, fragmented demand and limited financing.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -541,7 +541,7 @@
       "title": "Fundraising Lead (Kickstarting For Good)",
       "organization": "ProVeg International",
       "organization_url": "https://theflyway.work/explore?q=ProVeg%20International",
-      "summary": "Fundraising leadership for a sustainable plant-based food-system incubator. Full-time with explicit full-remote option; Berlin preferred.",
+      "summary": "Kickstarting For Good helps launch initiatives working toward a healthier and more plant-based food system. This role supports the incubator’s financial stability and the growth of its participants and alumni.",
       "location": "Germany",
       "work_formats": [
         "Remote",
@@ -577,7 +577,7 @@
       "title": "Recruiter, Hiring & Talent Operations",
       "organization": "Outcapped",
       "organization_url": "https://theflyway.work/explore?q=Outcapped",
-      "summary": "Remote full-time recruiter running end-to-end hiring and talent operations for mission-driven clients, including global development, biosecurity and AI safety. Requires 2+ years of full-cycle recruiting and stated CEST/Pacific-time overlap; salaried or contractor arrangements are available. A one-month paid work trial precedes a possible permanent-role offer.",
+      "summary": "Help founders and small teams at mission-driven organizations make thoughtful hires. Outcapped provides operations support so those clients can spend more time on their work.",
       "location": "Worldwide",
       "work_formats": [
         "Remote",
@@ -614,7 +614,7 @@
       "title": "Funding & Impact",
       "organization": "Norn Group",
       "organization_url": "https://theflyway.work/explore?q=Norn%20Group",
-      "summary": "Build and run fundraising operations, donor research and patron relationships supporting longevity research and medicines that extend healthy life. Full-time; remote work possible, with events in San Francisco and elsewhere. Pay varies by location.",
+      "summary": "Help a nonprofit advance research into treatments that extend healthy life. Norn Group backs underfunded longevity research and supports programs to develop talent and coordinate the field.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -650,7 +650,7 @@
       "title": "Chief Technology Officer",
       "organization": "Noora Health",
       "organization_url": "https://theflyway.work/explore?q=Noora%20Health",
-      "summary": "Lead technology strategy, engineering, responsible AI, security and government-system integration for digital products supporting family caregivers at scale. Full-time; Bangalore, India preferred, with a remote option.",
+      "summary": "Noora Health wants families caring for loved ones to have reliable guidance, including when literacy or internet access is limited. It works alongside public health systems across countries.",
       "location": "India",
       "work_formats": [
         "Remote",
@@ -686,7 +686,7 @@
       "title": "Research Fellows",
       "organization": "Non-Trivial",
       "organization_url": "https://theflyway.work/explore?q=Non-Trivial",
-      "summary": "Part-time, fully online research fellowship for pre-university applicants aged 14–20. Develop individual or team projects, including climate and global-health research. The 2027 application pipeline begins with Foundations; grants are competitive, not guaranteed.",
+      "summary": "Non-Trivial's research fellowship gives young people a chance to explore a problem they care about, with support from a facilitator and a community of peers.",
       "location": "Worldwide",
       "work_formats": [
         "Remote",
@@ -722,7 +722,7 @@
       "title": "Tule meie vabatahtlikuks!",
       "organization": "Nähtamatud Loomad",
       "organization_url": "https://theflyway.work/explore?q=N%C3%A4htamatud%20Loomad",
-      "summary": "Volunteer in farm-animal welfare campaigns through communications, design, corporate outreach, fundraising, education, events or IT support. The linked volunteer guide describes online collaboration enabling participation worldwide, alongside team and local gatherings. Weekly contribution is expected; tasks can be completed at agreed times. No deadline, fixed hours or remuneration is stated.",
+      "summary": "Nähtamatud Loomad invites people to help improve conditions for farmed animals. Its campaigns focus on changing how animals are treated in industrial agriculture.",
       "location": "Worldwide",
       "work_formats": [
         "Remote"
@@ -757,7 +757,7 @@
       "title": "Vice President, Global Corporate Impact",
       "organization": "Mercy For Animals",
       "organization_url": "https://theflyway.work/explore?q=Mercy%20For%20Animals",
-      "summary": "Lead global corporate campaigns and accountability efforts to improve farmed-animal welfare, coordinating corporate commitments and implementation across regions. Remote in the United States, Canada, Mexico, or Brazil; international travel is required. The stated USD range applies to US candidates; salary elsewhere is discussed during interviews.",
+      "summary": "This Mercy For Animals role aims to improve the lives of farmed animals and advance a more sustainable food system through work with businesses.",
       "location": "Multiple countries",
       "work_formats": [
         "Remote",
@@ -793,7 +793,7 @@
       "title": "Employer Engagement & Partnerships Manager",
       "organization": "Malengo",
       "organization_url": "https://theflyway.work/explore?q=Malengo",
-      "summary": "Develop employer partnerships and apprenticeship pathways for Malengo’s low-income scholars and refugees entering the German labour market. Full-time, home-office based with residence in Germany and regular travel, approximately monthly. Initial one-year contract; rolling recruitment. EUR 55,000–65,000/year.",
+      "summary": "Malengo supports young people from lower-income backgrounds in East Africa to pursue education in Germany. This role connects program participants with German employers, particularly in healthcare.",
       "location": "Germany",
       "work_formats": [
         "Remote",
@@ -830,7 +830,7 @@
       "title": "Finance Specialist / Accountant / Finanzbuchhalter:in - Schwerpunkt Buchhaltung",
       "organization": "Malengo",
       "organization_url": "https://theflyway.work/explore?q=Malengo",
-      "summary": "Accounting and programme-specific financial tracking of Malengo’s income-share education financing for low-income scholars. Remote within Germany; full-time or part-time from 60%. German C1 and good English required. Two official salary ranges conflict, so no single pay label is selected.",
+      "summary": "This finance role supports the organization’s German entities and its income share agreement portfolio. The post reports to the finance director and serves as the team’s accounting contact.",
       "location": "Germany",
       "work_formats": [
         "Remote",
@@ -867,7 +867,7 @@
       "title": "Founding Head of Biosecurity",
       "organization": "Lyptus Research",
       "organization_url": "https://theflyway.work/explore?q=Lyptus%20Research",
-      "summary": "Build and lead a biosecurity research team assessing biological risks from emerging AI capabilities. Initially fractional, one or two days weekly, with an aim to transition to full-time. Remote-friendly in or near Australian time zones; Sydney optional. Rolling applications; salary amount not stated.",
+      "summary": "Lyptus Research, an Australian nonprofit, is starting a biosecurity team to assess risks from advances in AI. The scientific lead will also contribute to the organization’s executive leadership.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -903,7 +903,7 @@
       "title": "Manager, Partnerships & Development",
       "organization": "Last Mile Health",
       "organization_url": "https://theflyway.work/explore?q=Last%20Mile%20Health",
-      "summary": "Manage fundraising projects, donor research, proposals, due diligence and stewardship supporting Last Mile Health’s community-health programs, including DEI integration in business development. Full-time and remote for candidates on the US Eastern Seaboard with US work authorization.",
+      "summary": "This Last Mile Health role helps build the funding relationships that sustain its work with governments to integrate community health workers into national health systems.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -940,7 +940,7 @@
       "title": "Community Manager X",
       "organization": "L214",
       "organization_url": "https://theflyway.work/explore?q=L214",
-      "summary": "Animate L214’s X and Bluesky accounts for animal-advocacy campaigns, including Le Sauvetage du siècle, with real-time content and news coverage. Full-time (35 hours), one-year CDD; 100% remote in France with 3–4 weeks of travel per year.",
+      "summary": "French animal advocacy group L214 is campaigning to halve the number of animals killed by 2030. Its proposals are aimed at policymakers and businesses.",
       "location": "France",
       "work_formats": [
         "Remote",
@@ -977,7 +977,7 @@
       "title": "Policy Specialist (Senior to Principal level)",
       "organization": "The Good Food Institute APAC",
       "organization_url": "https://theflyway.work/explore?q=The%20Good%20Food%20Institute%20APAC",
-      "summary": "Lead Korean alternative-protein policy, regulatory pathways and public R&D investment to advance a sustainable, resilient food system. Full-time contract, remote within Korea, with in-person team meetings about twice yearly and occasional global meeting hours. Requires Korean and English; the application also specifies South Korean nationality. KRW 90–143 million annually. Rolling review; anticipated start November/December 2026.",
+      "summary": "Help Good Food Institute APAC advance alternative proteins through public policy. The work seeks to support a food system with environmental, public health, and animal welfare benefits.",
       "location": "South Korea",
       "work_formats": [
         "Remote",
@@ -1015,7 +1015,7 @@
       "title": "Founders Fellowship",
       "organization": "Forethought",
       "organization_url": "https://theflyway.work/explore?q=Forethought",
-      "summary": "Paid Founder-in-Residence programme to develop a prototype and implementation plan. Project options include fair, inclusive space-resource governance; other options focus on AI. Initial three-month contract and two-month exit grant. Remote is an option; at least half-time in Oxford or Berkeley is preferred, with stronger office conditions possible for visas. Rolling expressions of interest.",
+      "summary": "Forethought’s fellowship supports new projects addressing problems raised by increasingly capable AI. The initiative can lead to an independent organization, policy effort, or work inside an existing institution.",
       "location": "United Kingdom",
       "work_formats": [
         "Remote",
@@ -1051,7 +1051,7 @@
       "title": "Executive Administrator",
       "organization": "Fika",
       "organization_url": "https://theflyway.work/explore?q=Fika",
-      "summary": "Coordinate Fika’s development-organisation leadership, country check-ins, travel and events. Four full-time appointments share one role across the United States, Kenya and Rwanda. Remote or hybrid depends on the assigned region; regular local in-person availability is required. Applicants need the right to work in their chosen region. English is required.",
+      "summary": "Help Fika’s senior leaders work effectively across regions. The organization partners with governments and donors on rural infrastructure that improves access for geographically isolated communities.",
       "location": "Kenya",
       "work_formats": [
         "Remote",
@@ -1087,7 +1087,7 @@
       "title": "Sage Intacct Implementation Lead",
       "organization": "Fika",
       "organization_url": "https://theflyway.work/explore?q=Fika",
-      "summary": "Deliver financial-system integrations and grants reporting for Fika’s rural-access development programmes. Full-time remote role on a 12-month fixed-term contract, without expected extension or conversion. Hybrid is available near a programme office. Requires cross-time-zone overlap and under 5% travel. Applications are reviewed on a rolling basis.",
+      "summary": "Fika uses research and technical assistance to improve access for isolated rural communities. Its finance team already uses Sage Intacct for core accounting, and this role extends it across departments.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -1123,7 +1123,7 @@
       "title": "Chief of Staff",
       "organization": "Fairer Fields",
       "organization_url": "https://theflyway.work/explore?q=Fairer%20Fields",
-      "summary": "Enable humane-agriculture research through programme events, recruitment and operating systems. Full-time permanent role, remote anywhere in the US; strong preference for Washington, DC. Frequent travel: 6–10 own-event trips annually plus external events. Rolling applications. Visa sponsorship may be possible for exceptional candidates.",
+      "summary": "Work with Fairer Fields’ CEO as the organization expands its programs on animal and human welfare in plant agriculture. Its current focus includes more humane insecticide practices.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -1160,7 +1160,7 @@
       "title": "SEO and GEO Consultant",
       "organization": "Effective Altruism Hong Kong",
       "organization_url": "https://theflyway.work/explore?q=Effective%20Altruism%20Hong%20Kong",
-      "summary": "Provide SEO and generative-engine optimisation for EAHK and GiveWise, including audits, content strategy, technical improvements and reporting to reach donors and volunteers. GiveWise supports evidence-backed poverty charities. Remote, with GMT+8 preferred; explicitly part-time, approximately 5–10 hours weekly for an initial 3–6 months. Strong written English and Cantonese/Chinese required. Submit an emailed proposal on a rolling basis; fees are not specified.",
+      "summary": "Effective Altruism Hong Kong seeks to make its work and GiveWise’s tax-efficient giving platform easier for local donors to discover through conventional and AI-powered search.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -1198,7 +1198,7 @@
       "title": "Head of West Coast Philanthropy",
       "organization": "Educate!",
       "organization_url": "https://theflyway.work/explore?q=Educate!",
-      "summary": "Build and manage West Coast philanthropic partnerships supporting Educate!’s youth employment and livelihoods programs in East Africa. Full-time remote role based on the US West Coast, with the San Francisco Bay Area strongly preferred and cross-time-zone coordination with East Africa. A minimum two-year commitment is requested; salary is not specified.",
+      "summary": "The organization helps young people in East Africa build skills for employment through school programs and livelihood boot camps. This role opens a new source of philanthropic support.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -1234,7 +1234,7 @@
       "title": "SoMe praktikant til VeganerUdfordringen",
       "organization": "Dyrenes Alliance",
       "organization_url": "https://theflyway.work/explore?q=Dyrenes%20Alliance",
-      "summary": "Social media internship supporting the VeganerUdfordringen plant-based campaign and animal advocacy. Create content for Facebook, Instagram and TikTok. Based with the Copenhagen N team, with remote work possible depending on where in Denmark you live. Hours are agreed to fit study requirements; start as soon as possible.",
+      "summary": "Join the Danish youth association Dyrenes Alliance and its Vegan Challenge campaign. The initiative encourages people to explore vegan eating and supports the organization’s work for animals.",
       "location": "Denmark",
       "work_formats": [
         "Remote",
@@ -1270,7 +1270,7 @@
       "title": "Legal Fellow, Legal Advocacy Team",
       "organization": "Animal Outlook",
       "organization_url": "https://theflyway.work/explore?q=Animal%20Outlook",
-      "summary": "Protect farmed animals through investigations support and animal-law litigation. Full-time legal fellowship for 1–2 years, remote and restricted to U.S. applicants. Requires a JD and active U.S. state-bar admission. Applications are by email; no closing date is stated.",
+      "summary": "Start or transition into animal law with Animal Outlook, a national nonprofit focused on changing how animals are treated in industrial agriculture.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -1306,7 +1306,7 @@
       "title": "Head of Francophone Africa Export Manufacturing & Venture Builder",
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
-      "summary": "Build and support companies that increase African workers’ incomes through export manufacturing. Full-time remote role, with Africa-based candidates preferred and travel required. Senior founder/operator background and Africa experience. Open to exceptional candidates; not an urgent hire. Fluent French required.",
+      "summary": "Africa Jobs Fund wants export manufacturers in Francophone Africa to create more jobs. The work spans light manufacturing and agricultural processing for buyers in Europe and beyond.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -1342,7 +1342,7 @@
       "title": "Head of Central & Eastern Europe Labour Mobility & Venture Builder",
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
-      "summary": "Build and support companies that increase African workers’ incomes through international labour mobility. Full-time remote role, with Africa-based candidates preferred and travel required. Senior founder/operator background and Africa experience. Open to exceptional candidates; not an urgent hire.",
+      "summary": "Africa Jobs Fund backs businesses that connect African workers with employers in Central and Eastern Europe. Demand spans sectors including transport, construction, manufacturing and hospitality.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -1376,7 +1376,7 @@
       "title": "Head of DACH Labour Mobility & Venture Builder",
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
-      "summary": "Build and support companies that increase African workers’ incomes through international labour mobility. Full-time remote role, with Africa-based candidates preferred and travel required. Senior founder/operator background and Africa experience. Open to exceptional candidates; not an urgent hire.",
+      "summary": "This Africa Jobs Fund role focuses on meeting workforce shortages in Germany, Austria, and Switzerland by supporting businesses that connect African workers with employers.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -1410,7 +1410,7 @@
       "title": "Head of Manufacturing Relocation",
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
-      "summary": "Attract established overseas manufacturers to set up export production in Africa and support their market entry. Full-time remote role, Africa-based candidates preferred, with travel across Africa and source markets. Open to exceptional candidates; not an urgent hire.",
+      "summary": "This Africa Jobs Fund role aims to expand export manufacturing in Africa by attracting producers from Asia, Turkey, and elsewhere to establish local operations.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -1444,7 +1444,7 @@
       "title": "Head of Iberia & LatAm Labour Mobility & Venture Builder",
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
-      "summary": "Build and support companies that increase African workers’ incomes through international labour mobility. Full-time remote role, with Africa-based candidates preferred and travel required. Senior founder/operator background and Africa experience. Open to exceptional candidates; not an urgent hire.",
+      "summary": "Africa Jobs Fund wants to help more African workers access jobs abroad. This role builds on existing work in Portugal and Brazil and explores opportunities across Iberia and Latin America.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -1478,7 +1478,7 @@
       "title": "Head of Maritime Mobility & Venture Builder",
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
-      "summary": "Build and support companies that increase African workers’ incomes through international labour mobility. Full-time remote role, with Africa-based candidates preferred and travel required. Senior founder/operator background and Africa experience. Open to exceptional candidates; not an urgent hire.",
+      "summary": "Africa Jobs Fund wants more African workers to access international maritime careers. Its starting point is the cruise sector, where companies hire worldwide for shipboard hospitality and other roles.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -1512,7 +1512,7 @@
       "title": "Labour Mobility Venture Builder",
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
-      "summary": "Build and support companies that increase African workers’ incomes through international labour mobility. Full-time remote role, with Africa-based candidates preferred and travel required. Senior founder/operator background and Africa experience. Actively hiring.",
+      "summary": "Africa Jobs Fund supports ventures that help African workers find higher-productivity jobs abroad. This role develops corridors across origin and destination countries rather than concentrating on one region.",
       "location": "Africa",
       "work_formats": [
         "Remote",
@@ -1546,7 +1546,7 @@
       "title": "Head of UK, Ireland & ANZ Labour Mobility & Venture Builder",
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
-      "summary": "Build and support companies that increase African workers’ incomes through international labour mobility. Full-time remote role, with Africa-based candidates preferred and travel required. Senior founder/operator background and Africa experience. Open to exceptional candidates; not an urgent hire.",
+      "summary": "Africa Jobs Fund focuses on skilled-worker routes from Africa to the United Kingdom, Ireland, Australia, and New Zealand. This role emphasizes jobs in health, care, and the trades.",
       "location": "Africa",
       "work_formats": [
         "Remote",
@@ -1582,7 +1582,7 @@
       "title": "Head of Italy & Southern Europe Labour Mobility & Venture Builder",
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
-      "summary": "Build and support companies that increase African workers’ incomes through international labour mobility. Full-time remote role, with Africa-based candidates preferred and travel required. Senior founder/operator background and Africa experience. Open to exceptional candidates; not an urgent hire.",
+      "summary": "Help the Africa Jobs Fund expand employment routes for African workers in Southern Europe. The role builds on its existing work in Italy and explores neighboring markets.",
       "location": "Africa",
       "work_formats": [
         "Remote",
@@ -1616,7 +1616,7 @@
       "title": "Head of Francophone Africa Labour Mobility & Venture Builder",
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
-      "summary": "Build and support companies that increase African workers’ incomes through international labour mobility. Full-time remote role, with Africa-based candidates preferred and travel required. Senior founder/operator background and Africa experience. Actively hiring. Fluent French required.",
+      "summary": "Africa Jobs Fund aims to expand employment pathways from Francophone Africa to Canada, France, and Belgium. The role centers on the African labor markets these pathways draw from.",
       "location": "Africa",
       "work_formats": [
         "Remote",
@@ -1652,7 +1652,7 @@
       "title": "Head of North America Labour Mobility & Venture Builder",
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
-      "summary": "Build and support companies that increase African workers’ incomes through international labour mobility. Full-time remote role, with Africa-based candidates preferred and travel required. Senior founder/operator background and Africa experience. Open to exceptional candidates; not an urgent hire.",
+      "summary": "This Africa Jobs Fund role focuses on helping African workers access employer-led job opportunities in North America, starting with Canada and then expanding into the United States.",
       "location": "Africa",
       "work_formats": [
         "Remote",
@@ -1686,7 +1686,7 @@
       "title": "Head of Light Manufacturing Export & Venture Builder",
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
-      "summary": "Build and support companies that increase African workers’ incomes through export manufacturing. Full-time remote role, with Africa-based candidates preferred and travel required. Senior founder/operator background and Africa experience. Actively hiring.",
+      "summary": "Africa Jobs Fund sees light manufacturing exports as a way to create formal jobs on the continent. The portfolio covers products such as apparel, footwear, leather goods, and furniture.",
       "location": "Africa",
       "work_formats": [
         "Remote",
@@ -1720,7 +1720,7 @@
       "title": "Head of Agri-Processed Export & Venture Builder",
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
-      "summary": "Build and support companies that increase African workers’ incomes through export manufacturing. Full-time remote role, with Africa-based candidates preferred and travel required. Senior founder/operator background and Africa experience. Actively hiring.",
+      "summary": "This Africa Jobs Fund role focuses on processed agricultural exports that create formal jobs and retain more value in Africa than exporting raw crops.",
       "location": "Africa",
       "work_formats": [
         "Remote",
@@ -1754,7 +1754,7 @@
       "title": "Head of GCC Labour Mobility & Venture Builder",
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
-      "summary": "Build and support companies that increase African workers’ incomes through international labour mobility. Full-time remote role, with Africa-based candidates preferred and travel required. Senior founder/operator background and Africa experience. Open to exceptional candidates; not an urgent hire.",
+      "summary": "Help the Africa Jobs Fund improve employment pathways to the Gulf for African workers. The work focuses on fair recruitment models that raise standards and avoid worker-paid fees.",
       "location": "Africa",
       "work_formats": [
         "Remote",
@@ -1788,7 +1788,7 @@
       "title": "Head of Horticulture Export & Venture Builder",
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
-      "summary": "Build and support companies that increase African workers’ incomes through export manufacturing. Full-time remote role, with Africa-based candidates preferred and travel required. Senior founder/operator background and Africa experience. Open to exceptional candidates; not an urgent hire.",
+      "summary": "This Africa Jobs Fund role supports horticultural exports such as fresh produce and cut flowers, linking African growers with buyers in Europe, the Gulf, and Asia.",
       "location": "Africa",
       "work_formats": [
         "Remote",
@@ -1822,7 +1822,7 @@
       "title": "Head of Nordics & Benelux Labour Mobility & Venture Builder",
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
-      "summary": "Build and support companies that increase African workers’ incomes through international labour mobility. Full-time remote role, with Africa-based candidates preferred and travel required. Senior founder/operator background and Africa experience. Open to exceptional candidates; not an urgent hire.",
+      "summary": "Africa Jobs Fund wants African workers to reach higher-wage jobs in the Nordics and Benelux. The focus is on markets with shortages in care, transport and technical roles.",
       "location": "Africa",
       "work_formats": [
         "Remote",
@@ -1856,7 +1856,7 @@
       "title": "Head of East Asia Labour Mobility & Venture Builder",
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
-      "summary": "Build and support companies that increase African workers’ incomes through international labour mobility. Full-time remote role, with Africa-based candidates preferred and travel required. Senior founder/operator background and Africa experience. Open to exceptional candidates; not an urgent hire.",
+      "summary": "Help the Africa Jobs Fund open East Asian routes to skilled employment for African workers. The work centers on markets where migration often runs through formal government schemes.",
       "location": "Africa",
       "work_formats": [
         "Remote",
@@ -1890,7 +1890,7 @@
       "title": "Project Lead, CTD Commons",
       "organization": "1Day Sooner",
       "organization_url": "https://theflyway.work/explore?q=1Day%20Sooner",
-      "summary": "Lead the launch of an open-access public-interest archive of drug-development regulatory dossiers. Full-time remote, US-based with unrestricted US work eligibility, generally overlapping 10 a.m.–4 p.m. Eastern; travel up to 10%.",
+      "summary": "CTD Commons aims to make regulatory dossiers from failed drug development efforts openly available, preserving information that can inform future pharmaceutical research and development.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -1926,7 +1926,7 @@
       "title": "Director, Science Policy and Advocacy",
       "organization": "1Day Sooner",
       "organization_url": "https://theflyway.work/explore?q=1Day%20Sooner",
-      "summary": "Lead the Clinical Trial Abundance public-health policy program, working to reduce barriers to lifesaving vaccines and infectious-disease treatments. Remote organization; this role requires residence in the Washington, DC area and regular local presence.",
+      "summary": "1Day Sooner’s Clinical Trial Abundance campaign wants to make human health evidence less costly to generate and more useful for the development of vaccines and treatments.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -1961,7 +1961,7 @@
       "title": "Staff Accountant",
       "organization": "International Civil Society Action Network",
       "organization_url": "https://theflyway.work/explore?q=International%20Civil%20Society%20Action%20Network",
-      "summary": "Provide accounting and administrative support for women's rights and peacebuilding. Remote within the US, part-time25 hours/week; temporary role ending November30,2026.",
+      "summary": "The International Civil Society Action Network supports women’s rights, peace, and human security in countries affected by conflict or transition. This position supports the finance director and wider nonprofit team.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -1997,7 +1997,7 @@
       "title": "Senior Knowledge Graph Engineer",
       "organization": "EcoVadis",
       "organization_url": "https://theflyway.work/explore?q=EcoVadis",
-      "summary": "Build knowledge graphs and data pipelines for ESG disclosures, decarbonisation and sustainable procurement. Full-time, with full remote work from Spain or hybrid work in Barcelona. Candidates must be eligible to live and work in Spain. An English CV is requested; salary amount is not stated.",
+      "summary": "EcoVadis rates companies on environmental, social and ethical risks. This role builds the graph infrastructure that lets its AI tools use information from different sources for sustainability analysis.",
       "location": "Spain",
       "work_formats": [
         "Remote",
@@ -2033,7 +2033,7 @@
       "title": "Senior Knowledge Graph Engineer",
       "organization": "EcoVadis",
       "organization_url": "https://theflyway.work/explore?q=EcoVadis",
-      "summary": "Build knowledge graphs and data pipelines for ESG disclosures, decarbonisation and sustainable procurement. Full-time, with full remote work from Poland or hybrid work in Warsaw. Candidates must be eligible to live and work in Poland. An English CV is requested; salary amount is not stated.",
+      "summary": "EcoVadis uses sustainability data to help businesses assess procurement, decarbonisation and other risks. This engineer supports the knowledge systems that bring that information into its AI products.",
       "location": "Poland",
       "work_formats": [
         "Remote",
@@ -2069,7 +2069,7 @@
       "title": "Business Development / Sales Advisor, Nature Based Solutions",
       "organization": "Emergent",
       "organization_url": "https://theflyway.work/explore?q=Emergent",
-      "summary": "Develop corporate buyers and partnerships for jurisdictional forest-carbon credits and the LEAF Coalition, focused on Europe and Asia. Remote, part-time flexible consultancy with periodic approved travel. Proximity to Barcelona, London or New York is preferred; other locations are considered. Requires 8+ years of B2B sales experience.",
+      "summary": "Emergent buys verified forest carbon credits from national or subnational conservation programmes. This position expands the corporate demand that can direct investment toward protecting and restoring forests.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -2106,7 +2106,7 @@
       "title": "Senior AI/ML Engineer",
       "organization": "EcoVadis",
       "organization_url": "https://theflyway.work/explore?q=EcoVadis",
-      "summary": "Build production AI/ML systems and pipelines supporting EcoVadis sustainability-rating services. Full-time, with full remote work from Spain or hybrid work in Barcelona. Candidates must be eligible to live and work in Spain. An English CV is requested; salary amount is not stated.",
+      "summary": "EcoVadis provides sustainability ratings for businesses and their supply chains. Its AI Center of Excellence builds reusable capability so different units can apply their data to operational problems.",
       "location": "Spain",
       "work_formats": [
         "Remote",
@@ -2142,7 +2142,7 @@
       "title": "Senior AI/ML Engineer",
       "organization": "EcoVadis",
       "organization_url": "https://theflyway.work/explore?q=EcoVadis",
-      "summary": "Build production AI/ML systems and pipelines supporting EcoVadis sustainability-rating services. Full-time, with full remote work from Poland or hybrid work in Warsaw. Candidates must be eligible to live and work in Poland. An English CV is requested; salary amount is not stated.",
+      "summary": "EcoVadis’s AI team builds tools for a business sustainability ratings platform. The role helps the company bring machine learning into applications used to assess environmental, social and ethical risks.",
       "location": "Poland",
       "work_formats": [
         "Remote",
@@ -2178,7 +2178,7 @@
       "title": "Data Center Security Architect",
       "organization": "Lucid Computing",
       "organization_url": "https://theflyway.work/explore?q=Lucid%20Computing",
-      "summary": "Design and test physical and operational security for an adversarial AI-compute verification testbed with RISE. Develop inspection, installation and chain-of-custody protocols and publish reference architectures to support verifiable AI governance.",
+      "summary": "Lucid Computing and the Research Institutes of Sweden study how claims about AI computing can be verified. This role focuses on the physical security and operational assurance underpinning that research.",
       "location": "United Kingdom",
       "work_formats": [
         "Remote",
@@ -2214,7 +2214,7 @@
       "title": "Member of Technical Staff",
       "organization": "Lucid Computing",
       "organization_url": "https://theflyway.work/explore?q=Lucid%20Computing",
-      "summary": "Build security-critical AI-compute verification infrastructure across cryptography, hardware security, GPU/ML systems, distributed systems, networking or trusted environments. Produce independently checkable evidence about AI hardware and claimed computation.",
+      "summary": "Lucid Computing builds systems that make claims about AI computation independently verifiable. It is hiring engineers across cryptography, hardware security and distributed infrastructure to support trustworthy deployment.",
       "location": "United Kingdom",
       "work_formats": [
         "Remote",
@@ -2250,7 +2250,7 @@
       "title": "Member of Technical Staff — Network Engineer (Software)",
       "organization": "Lucid Computing",
       "organization_url": "https://theflyway.work/explore?q=Lucid%20Computing",
-      "summary": "Build and secure network devices, telemetry and verifiable receipt infrastructure for an adversarial AI-compute testbed with RISE. Develop open reference architectures intended for frontier labs, governments and future compute agreements.",
+      "summary": "Lucid Computing and the Research Institutes of Sweden are studying how to verify AI computation under challenging conditions. This software role focuses on the reliability of network evidence.",
       "location": "United Kingdom",
       "work_formats": [
         "Remote",
@@ -2286,7 +2286,7 @@
       "title": "VP of Research",
       "organization": "Lucid Computing",
       "organization_url": "https://theflyway.work/explore?q=Lucid%20Computing",
-      "summary": "Lead the AI-compute verification research agenda, research team and RISE adversarial testbed programme. Turn policy and customer requirements into testable claims and publish research, including negative results.",
+      "summary": "Set Lucid’s research direction in a field where much of the underlying science is unsettled: how to verify claims about AI hardware and the work it performs.",
       "location": "United Kingdom",
       "work_formats": [
         "Remote",
@@ -2322,7 +2322,7 @@
       "title": "Director, Center for Advancing Cybersecurity",
       "organization": "Institute for Security and Technology",
       "organization_url": "https://theflyway.work/explore?q=Institute%20for%20Security%20and%20Technology",
-      "summary": "Advance public cybersecurity governance and cyber-threat disruption through applied policy research, cross-sector coordination and success metrics. Convene law enforcement, security researchers and industry, and develop policy proposals that support scalable disruption of malicious cyber actors.",
+      "summary": "The Institute for Security and Technology brings technical and policy communities together around security problems. This director works on ways institutions can respond more effectively to cyber threats.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -2358,7 +2358,7 @@
       "title": "Researcher / Senior Researcher",
       "organization": "Epoch AI",
       "organization_url": "https://theflyway.work/explore?q=Epoch%20AI",
-      "summary": "Remote researcher/senior researcher opening including an active Impacts team investigating societal impacts, AI usage, uplift and the strategic landscape of AI. The omnibus notice also covers other teams; Benchmarking hiring is paused through EOY 2026.",
+      "summary": "Epoch AI studies what drives advances in artificial intelligence and how those advances could affect society. This recruitment covers several teams working on different aspects of AI progress.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -2394,7 +2394,7 @@
       "title": "Senior Communications Manager",
       "organization": "EIT Food",
       "organization_url": "https://theflyway.work/explore?q=EIT%20Food",
-      "summary": "Deliver funded food-system project communications, media relations and dissemination. Full-time permanent; remote/hybrid options in Poland subject to local policy, residence and work authorization.",
+      "summary": "EIT Food brings researchers, businesses and policymakers together to improve Europe’s food system. This role helps the organization communicate its work and meet the commitments it makes to funding partners.",
       "location": "Poland",
       "work_formats": [
         "Remote",
@@ -2429,7 +2429,7 @@
       "title": "Senior Research Engineer - Safety Tooling and Data",
       "organization": "Cohere",
       "organization_url": "https://theflyway.work/explore?q=Cohere",
-      "summary": "As a Senior Research Engineer in our Safety team, you will play a key role in helping develop safer, more secure, and more reliable models.",
+      "summary": "Cohere’s Modelling Safety and Trust team works to make enterprise AI models safer and more reliable. This engineering role supports the research infrastructure behind that work.",
       "location": "Worldwide",
       "work_formats": [
         "Remote",
@@ -2465,7 +2465,7 @@
       "title": "Software Engineer, Security Agents",
       "organization": "Cohere",
       "organization_url": "https://theflyway.work/explore?q=Cohere",
-      "summary": "Design and implement agent security controls to ensure our AI agents can safely interact with sensitive enterprise data",
+      "summary": "Cohere builds enterprise AI systems that need to operate safely around sensitive information. This role focuses on helping internal security teams manage routine defensive work in those environments.",
       "location": "Canada",
       "work_formats": [
         "Remote",
@@ -2501,7 +2501,7 @@
       "title": "Senior Member of Technical Staff, Safety and Security for Agents",
       "organization": "Cohere",
       "organization_url": "https://theflyway.work/explore?q=Cohere",
-      "summary": "Your primary focus will be on data generation, post-training algorithms, and evaluation methods to ensure Safety in the next generation of models that can access external resources and take actions in the world.",
+      "summary": "Join Cohere’s Safety for Agents team to help make the next generation of enterprise language models fairer, more trustworthy, and more secure.",
       "location": "Worldwide",
       "work_formats": [
         "Remote",
@@ -2537,7 +2537,7 @@
       "title": "Product Security Engineer, North Security",
       "organization": "Cohere",
       "organization_url": "https://theflyway.work/explore?q=Cohere",
-      "summary": "Secure AI-powered products. Evaluate risks such as prompt injection, unsafe tool use, identity and delegation failures, excessive agency, data exposure, tenant isolation, and sandbox escapes.",
+      "summary": "Help protect sensitive enterprise data as Cohere’s customers put AI models into critical workflows. This is a hands-on role alongside the engineers building those products.",
       "location": "Canada",
       "work_formats": [
         "Remote",
@@ -2573,7 +2573,7 @@
       "title": "Research Scientist or Director",
       "organization": "AI Verification and Evaluation Research Institute",
       "organization_url": "https://theflyway.work/explore?q=AI%20Verification%20and%20Evaluation%20Research%20Institute",
-      "summary": "Develop audit methods and evaluation protocols for model behavior, capabilities, safety properties, robustness, deployment risks, or compliance with stated policies.",
+      "summary": "AVERI studies independent ways to assess advanced AI systems. Its research is intended to help developers and standards bodies understand how external audits can support responsible oversight.",
       "location": "Worldwide",
       "work_formats": [
         "Remote",
@@ -2609,7 +2609,7 @@
       "title": "Research Scientist/Engineer (Fundamental Science)",
       "organization": "Apollo Research",
       "organization_url": "https://theflyway.work/explore?q=Apollo%20Research",
-      "summary": "We are also developing a “Science of Scheming”. Develop novel and ambitious evaluation techniques that have a chance of scaling to highly evaluation aware models.",
+      "summary": "Apollo Research studies whether advanced AI models might conceal objectives or behave differently from what their developers intend. This position focuses on empirical evidence about those risks as models improve.",
       "location": "United Kingdom",
       "work_formats": [
         "Remote",
@@ -2645,7 +2645,7 @@
       "title": "Lead Research Scientist/Engineer (Embedded Evaluations)",
       "organization": "Apollo Research",
       "organization_url": "https://theflyway.work/explore?q=Apollo%20Research",
-      "summary": "Apollo has taken steps toward becoming an embedded evaluator at frontier labs. You will do the conceptual work to determine what evidence would support a safety case, and you will write the playbook for on-site evaluators to optimize how fast they can gather evidence.",
+      "summary": "Join Apollo Research to assess whether advanced AI systems are aligned. This role supports independent work with frontier labs where researchers may gain direct access.",
       "location": "United Kingdom",
       "work_formats": [
         "Remote",
@@ -2681,7 +2681,7 @@
       "title": "Technical Grant Writer",
       "organization": "AI Alignment Foundation",
       "organization_url": "https://theflyway.work/explore?q=AI%20Alignment%20Foundation",
-      "summary": "We are looking for an exceptional writer to help turn promising AI alignment research ideas into compelling, fundable proposals.",
+      "summary": "The AI Alignment Foundation conducts technical alignment research and funds approaches that larger institutions overlook. This role helps potential funders understand projects still at an early stage.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -2717,7 +2717,7 @@
       "title": "Junior Cyber Investigator",
       "organization": "10a Labs",
       "organization_url": "https://theflyway.work/explore?q=10a%20Labs",
-      "summary": "Review and label AI-generated exchanges to assess whether content provides meaningful offensive cyber uplift, distinguishing it from legitimate security research",
+      "summary": "10a Labs helps organizations assess risks posed by AI-generated technical content. Its investigations support decisions about where benign security research ends and potentially harmful assistance begins.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -2750,7 +2750,7 @@
       "title": "Senior Cyber Investigator",
       "organization": "10a Labs",
       "organization_url": "https://theflyway.work/explore?q=10a%20Labs",
-      "summary": "Review and label AI-generated exchanges, and support label quality across the team to help tune cyber detection performance",
+      "summary": "10a Labs evaluates AI safety and provides threat intelligence to technology companies. This role sits within investigations and focuses on understanding the potential real-world impact of suspected cyber abuse.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -2783,7 +2783,7 @@
       "title": "Biosecurity & AI Safety Investigator",
       "organization": "10a Labs",
       "organization_url": "https://theflyway.work/explore?q=10a%20Labs",
-      "summary": "The work supports both automated monitoring systems and human review processes designed to identify potentially harmful biological content while preserving legitimate scientific and research use cases.",
+      "summary": "10a Labs is evaluating AI systems for biological safety risks. This role brings scientific judgement to a project that checks whether interactions comply with established safety policies.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -2819,7 +2819,7 @@
       "title": "Senior Product Manager, Women’s Health",
       "organization": "ŌURA",
       "organization_url": "https://theflyway.work/explore?q=%C5%8CURA",
-      "summary": "Co-create a long term vision that helps those going through pregnancy and postpartum understand their bodies, manage their symptoms, detect risk and take action to improve their health and wellbeing.",
+      "summary": "Oura wants its wearable and app to help people understand changes in their bodies during pregnancy and postpartum. The role brings consumer product development together with science and clinical expertise.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -2854,7 +2854,7 @@
       "title": "Senior Product Manager, Heart Health",
       "organization": "ŌURA",
       "organization_url": "https://theflyway.work/explore?q=%C5%8CURA",
-      "summary": "This is a high-impact opportunity to help shape how millions of people understand and care for their cardiovascular health through wearable technology.",
+      "summary": "Oura uses wearable sensing to help members understand their health. This product role focuses on turning findings about heart function into experiences that are useful and understandable.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -2889,7 +2889,7 @@
       "title": "Senior Director of Engineering",
       "organization": "ŌURA",
       "organization_url": "https://theflyway.work/explore?q=%C5%8CURA",
-      "summary": "Women’s Health is one of Oura’s most important opportunities to help members understand, navigate, and act on their health across meaningful life stages and conditions.",
+      "summary": "Oura wants to improve how its consumer products support women’s health. This role leads the engineering organization behind that work alongside clinical, design and science teams.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -2924,7 +2924,7 @@
       "title": "Senior ML Data Scientist - Women’s Health",
       "organization": "ŌURA",
       "organization_url": "https://theflyway.work/explore?q=%C5%8CURA",
-      "summary": "You will play a pivotal role in developing and commercializing cutting-edge machine learning models and algorithms, leveraging wearable health data to improve women's health outcomes.",
+      "summary": "ŌURA’s Women’s Health team uses data from wearable devices to develop new health sensing features. The role helps move promising ideas from early research into products.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -2959,7 +2959,7 @@
       "title": "VP of Sales",
       "organization": "Gray Swan AI",
       "organization_url": "https://theflyway.work/explore?q=Gray%20Swan%20AI",
-      "summary": "Lead enterprise sales, pipeline and team development for AI safety and security software.",
+      "summary": "Gray Swan helps organizations assess whether AI systems can be used safely. Its commercial team wants a sales leader who can turn growing enterprise interest into a predictable business.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -2995,7 +2995,7 @@
       "title": "Director of Technology Alliances",
       "organization": "Gray Swan AI",
       "organization_url": "https://theflyway.work/explore?q=Gray%20Swan%20AI",
-      "summary": "Develop OEM, embedded-product and cloud partnerships for AI red-teaming and runtime protection.",
+      "summary": "Help Gray Swan bring its AI security technology into other companies’ products and platforms. The role sits on a growing commercial team responsible for bringing that technology to market.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3031,7 +3031,7 @@
       "title": "Strategic Account Executive – Frontier Labs",
       "organization": "Gray Swan AI",
       "organization_url": "https://theflyway.work/explore?q=Gray%20Swan%20AI",
-      "summary": "Lead commercial relationships with frontier AI labs for model evaluation programmes.",
+      "summary": "Gray Swan evaluates AI models for frontier laboratories before release. The account role works with a small group of buyers whose decisions involve research, safety and procurement teams.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3067,7 +3067,7 @@
       "title": "Senior Forward Deployed Engineer – Enterprise",
       "organization": "Gray Swan AI",
       "organization_url": "https://theflyway.work/explore?q=Gray%20Swan%20AI",
-      "summary": "Integrate and deploy an AI security platform in enterprise customer environments.",
+      "summary": "Gray Swan helps organisations use AI safely and securely. This engineering role works directly with enterprise customers to bring reliable software into environments that have different operating requirements.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3103,7 +3103,7 @@
       "title": "Senior Account Executive – AI Security",
       "organization": "Gray Swan AI",
       "organization_url": "https://theflyway.work/explore?q=Gray%20Swan%20AI",
-      "summary": "Manage enterprise sales and deployment relationships for an AI safety and security platform.",
+      "summary": "Gray Swan sells a platform to help businesses deploy AI safely. This sales role works with prospective enterprise customers considering technical software in a fast-changing market.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3135,47 +3135,11 @@
       "sector": "unclassified"
     },
     {
-      "id": "b20e4b3a-68af-4e87-9d67-03ab7d53b8f6",
-      "title": "Communications and Digital Director",
-      "organization": "Harvard University",
-      "organization_url": "https://theflyway.work/explore?q=Harvard%20University",
-      "summary": "Lead communications and digital engagement translating research into support for young people and educators in a technology-filled world.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": "USD 113,000–116,000",
-      "flyway_url": "https://theflyway.work/jobs/b20e4b3a-68af-4e87-9d67-03ab7d53b8f6",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Unclassified",
-      "visa_sponsorship": "not_offered",
-      "visa_friendly": false,
-      "visa_evidence": "Harvard University is unable to provide visa sponsorship for this position",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "unclassified"
-    },
-    {
       "id": "b2001b69-23fe-4c73-9d21-268531b85cd1",
       "title": "Rural Digital Health Outreach Coordinator",
       "organization": "University of Washington",
       "organization_url": "https://theflyway.work/explore?q=University%20of%20Washington",
-      "summary": "Support digital health outreach and specialty-care access for rural and underserved communities.",
+      "summary": "UW Medicine is extending digital health education and specialist support to rural and underserved communities. This outreach position connects local clinicians with services such as ECHO and eConsult.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3207,47 +3171,11 @@
       "sector": "unclassified"
     },
     {
-      "id": "d0dc8463-2448-4701-9d10-4500bd087a33",
-      "title": "Principal Software Engineer - AI Safety and Security",
-      "organization": "Microsoft",
-      "organization_url": "https://theflyway.work/organizations/microsoft",
-      "summary": "Build Microsoft’s AI Safety Platform for observability, threat detection, investigation and safer implementation of increasingly autonomous AI systems. Full-time remote role listed in Redmond, Washington, United States, with less than25% travel and required security/background screening.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": "USD 142,800–274,800/year · USD 188,000–304,200/year",
-      "flyway_url": "https://theflyway.work/jobs/d0dc8463-2448-4701-9d10-4500bd087a33",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Unclassified",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "unclassified"
-    },
-    {
       "id": "10b56d52-1957-44fd-a0a3-c06ffaa8017b",
       "title": "Farmed Animal Law and Policy Interns",
       "organization": "Animal Welfare Institute",
       "organization_url": "https://theflyway.work/explore?q=Animal%20Welfare%20Institute",
-      "summary": "Support Animal Welfare Institute’s farmed-animal advocacy through legal research, writing, tracking legislation and drafting policy comments. Remote until further notice; current or recent law students with US work authorization. Apply by email. Summer/fall deadlines are stated without a year; confirm the current intake.",
+      "summary": "The Animal Welfare Institute works to improve conditions for animals raised for food. This internship supports advocacy on issues such as farm practices, transport and how welfare claims are explained to consumers.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -3283,7 +3211,7 @@
       "title": "Manager of Human Resources",
       "organization": "Animal Welfare Institute",
       "organization_url": "https://theflyway.work/explore?q=Animal%20Welfare%20Institute",
-      "summary": "Support Animal Welfare Institute’s animal-protection mission through HR compliance, hiring, staff development, payroll and benefits. Permanent full-time. Washington, DC preferred; remote considered with several initial weeks and recurring trips to headquarters. $80,000–$95,000 per year; applications continue after the first-round date.",
+      "summary": "Help the Animal Welfare Institute support and retain the staff behind its national advocacy work, which aims to reduce the suffering people cause animals.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3316,84 +3244,11 @@
       "sector": "unclassified"
     },
     {
-      "id": "05bb8595-4ab2-4ffe-b914-551fd492e948",
-      "title": "Giving & Partnerships Manager",
-      "organization": "Effective Altruism Australia",
-      "organization_url": "https://theflyway.work/explore?q=Effective%20Altruism%20Australia",
-      "summary": "Grow fundraising and partnerships supporting rigorously vetted poverty-alleviation and climate-action charities. Remote within Australia, with domestic travel; Melbourne or Sydney preferred. Full-time ongoing, with a 0.8 FTE option. Australian work rights required. Application entry pending verification.",
-      "location": "Australia",
-      "work_formats": [
-        "Remote",
-        "Full-time",
-        "Open-ended"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": "AUD 120,000–135,000",
-      "flyway_url": "https://theflyway.work/jobs/05bb8595-4ab2-4ffe-b914-551fd492e948",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Unclassified",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "unclassified"
-    },
-    {
-      "id": "2d0edc07-b0a0-4f5c-8236-271fbc11d431",
-      "title": "Director of Financial Planning and Analysis",
-      "organization": "Harvard University",
-      "organization_url": "https://theflyway.work/explore?q=Harvard%20University",
-      "summary": "Primarily remote financial planning and analysis supporting the Harvard T.H. Chan School of Public Health research and teaching mission. Harvard-registered US state required; occasional office meetings and events.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/2d0edc07-b0a0-4f5c-8236-271fbc11d431",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Unclassified",
-      "visa_sponsorship": "not_offered",
-      "visa_friendly": false,
-      "visa_evidence": "Harvard University is unable to provide visa sponsorship for this position",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "unclassified"
-    },
-    {
       "id": "69720dd3-441a-49c8-92af-50a22d9e9ce6",
       "title": "Senior Grants and Contracts Manager",
       "organization": "Harvard University",
       "organization_url": "https://theflyway.work/explore?q=Harvard%20University",
-      "summary": "Remote grants and contracts support for public-health research across Environmental Health, Global Health & Population and other departments. Work must be in a Harvard-registered US state.",
+      "summary": "Work with faculty at Harvard’s public health school to support a research portfolio that spans fields including epidemiology, environmental health, and global health.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3429,7 +3284,7 @@
       "title": "Senior Analytics Engineer",
       "organization": "Imagine Worldwide",
       "organization_url": "https://theflyway.work/explore?q=Imagine%20Worldwide",
-      "summary": "Build analytics infrastructure and data pipelines supporting foundational learning in African schools. Full-time remote from Africa, with time-zone alignment and occasional international travel.",
+      "summary": "Imagine Worldwide provides tablet-based learning in partnership with communities and governments. Activity from devices in more than 1,500 schools supplies much of the data behind its reporting and analysis.",
       "location": "Africa",
       "work_formats": [
         "Remote",
@@ -3465,7 +3320,7 @@
       "title": "Campaign Director, Asia-Pacific",
       "organization": "Only One",
       "organization_url": "https://theflyway.work/explore?q=Only%20One",
-      "summary": "Lead ocean and climate policy campaigns, regional partnerships and fundraising across Asia-Pacific. Fully remote, based in Asia-Pacific with travel and cross-time-zone work. Requires 7+ years of relevant experience and excellent English. Salary USD 145,000–170,000; payment period is not stated. Verify details on the original page.",
+      "summary": "Only One is building on early partnerships to shape a regional ocean protection program. Its broader work links healthy oceans with climate policy and supports local groups.",
       "location": "Asia-Pacific",
       "work_formats": [
         "Remote"
@@ -3500,7 +3355,7 @@
       "title": "Project Administration/Analyst",
       "organization": "FedWriters",
       "organization_url": "https://theflyway.work/organizations/fedwriters",
-      "summary": "Data analysis and performance evaluation supporting US veterans employment and training programmes.",
+      "summary": "FWI is helping the US Veterans’ Employment and Training Service understand how its programs are performing. The analyst connects policy questions with reliable information from program data systems.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3536,7 +3391,7 @@
       "title": "USERRA Subject Matter Expert",
       "organization": "FedWriters",
       "organization_url": "https://theflyway.work/organizations/fedwriters",
-      "summary": "Policy research and guidance supporting veterans employment and reemployment rights under USERRA.",
+      "summary": "Federal employment and reemployment protections for service members and veterans rely on consistent policy guidance. This role helps make those requirements usable for veterans’ offices at different levels.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3572,7 +3427,7 @@
       "title": "Manager, Executive Office Projects & Operations",
       "organization": "Ocean Conservancy",
       "organization_url": "https://theflyway.work/organizations/ocean-conservancy",
-      "summary": "Manage executive-office projects, board workflows, written communications and meeting logistics for ocean conservation. U.S. state-limited remote listing; hybrid-office policy and travel several times yearly also apply. Application entry pending verification.",
+      "summary": "This role supports the leadership of Ocean Conservancy, a nonprofit that brings science and policy together to address ocean challenges including climate change, plastic pollution and biodiversity loss.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3646,7 +3501,7 @@
       "title": "Workforce Development & Education Manager",
       "organization": "OpenAI",
       "organization_url": "https://theflyway.work/explore?q=OpenAI",
-      "summary": "Develop community education, apprenticeships and workforce partnerships that connect local residents with infrastructure careers and track participation, credentials, placement and retention.",
+      "summary": "OpenAI wants residents near its data centers to have pathways into construction, commissioning and operations jobs. The role links local education providers and employers with emerging workforce needs.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -3681,7 +3536,7 @@
       "title": "Reference Scenario Lead",
       "organization": "Reflective",
       "organization_url": "https://theflyway.work/explore?q=Reflective",
-      "summary": "Lead synthesis and delivery of a public reference scenario for assessing stratospheric aerosol injection feasibility, costs and consequences. Fully remote worldwide with 9am–1pm PST overlap; Bay Area office preferred and regular co-working gatherings. Salary subject to geographic adjustment.",
+      "summary": "Reflective's program addresses what a hypothetical early use of stratospheric aerosol injection would entail. It gives decision-makers a common basis for evaluating this form of sunlight reflection.",
       "location": "Worldwide",
       "work_formats": [
         "Remote",
@@ -3717,7 +3572,7 @@
       "title": "Scientist, Plume Modeling and Forecasting",
       "organization": "Reflective",
       "organization_url": "https://theflyway.work/explore?q=Reflective",
-      "summary": "Lead plume-scale simulations and forecasting for sunlight-reflection research, including tracer campaigns and potential field-study mission science. Fully remote worldwide with 9am–1pm PST overlap; Bay Area office preferred and regular co-working gatherings. Salary subject to geographic adjustment.",
+      "summary": "Reflective studies the science behind potential sunlight reflection and the uncertainties that would matter for public decisions. This research role focuses on understanding how atmospheric tracer plumes move.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3753,7 +3608,7 @@
       "title": "Director of Special Projects",
       "organization": "Raising The Village",
       "organization_url": "https://theflyway.work/explore?q=Raising%20The%20Village",
-      "summary": "Remote full-time permanent special-projects leadership to develop major funding and partnerships supporting ultra-poverty reduction. Toronto or New York preferred; travel 3–4 times per year.",
+      "summary": "Raising The Village works with communities to build lasting ways out of extreme poverty. This role develops promising ideas that could expand the organization’s reach or strengthen its impact.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -3786,50 +3641,11 @@
       "sector": "unclassified"
     },
     {
-      "id": "adf4181e-ca66-4c50-b8d9-a48f19193813",
-      "title": "Program Coordinator, AI Initiative",
-      "organization": "Pulitzer Center",
-      "organization_url": "https://theflyway.work/explore?q=Pulitzer%20Center",
-      "summary": "Globally remote programme coordination for the AI Accountability Network, supporting reporting grants, fellows, training and communications. The programme includes environmental impacts of data centres, worker rights and public accountability; this is a mixed-topic programme support role.",
-      "location": "Worldwide",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English",
-        "French",
-        "Indonesian",
-        "Portuguese",
-        "Spanish"
-      ],
-      "language_requirement": "English or French or Indonesian or Portuguese or Spanish",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/adf4181e-ca66-4c50-b8d9-a48f19193813",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Unclassified",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "unclassified"
-    },
-    {
       "id": "78ad286d-7c94-4f8c-b13d-8e2fa19c8613",
       "title": "Philanthropy Team Captain",
       "organization": "Prevail Fund",
       "organization_url": "https://theflyway.work/explore?q=Prevail%20Fund",
-      "summary": "Fully remote, full-time permanent leadership role coordinating Prevail Fund’s philanthropy team and supporting major global-development funds. Requires 10+ years of relevant experience, including management or leadership. Location flexible, ideally US Eastern Time through GMT+1; periodic travel expected.",
+      "summary": "Prevail pools funding from a small group of philanthropists around specific social goals. This leadership role supports the foundation's growing philanthropy team as it develops new funds.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -3866,7 +3682,7 @@
       "title": "Solution Architect, Local Government AI",
       "organization": "NVIDIA",
       "organization_url": "https://theflyway.work/explore?q=NVIDIA",
-      "summary": "Advise public-sector clients on designing and deploying AI workflows that improve local government services, community health, and public safety.",
+      "summary": "NVIDIA’s solutions architect helps local governments identify where AI can improve public services, with an emphasis on residents’ health, safety and well-being.",
       "location": "Multiple countries",
       "work_formats": [
         "Remote",
@@ -3902,7 +3718,7 @@
       "title": "Dompé US - Global Medical Affairs - Real-World Evidence & Health Economics and Outcomes Research Postdoctoral Research Fellow",
       "organization": "Northeastern University",
       "organization_url": "https://theflyway.work/organizations/northeastern-university",
-      "summary": "Remote, full-time two-year fellowship designing and supporting epidemiologic, real-world evidence and health-economics research at Dompé with Northeastern University. Requires a PharmD or relevant life-science PhD; PharmD candidates must be eligible for Massachusetts pharmacist licensure. Valid U.S. work authorization without university visa sponsorship is required.",
+      "summary": "This Northeastern University and Dompé fellowship builds industry experience in using real-world evidence and health economics to understand treatment outcomes across therapeutic areas.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3938,7 +3754,7 @@
       "title": "Abbott Diabetes Care – Medical Affairs Postdoctoral Research Fellow",
       "organization": "Northeastern University",
       "organization_url": "https://theflyway.work/organizations/northeastern-university",
-      "summary": "Remote, full-time two-year fellowship with Abbott Diabetes Care and Northeastern University, supporting diabetes clinical studies, medical information, professional education and glucose-monitoring product development. Requires a PharmD, eligibility for Massachusetts pharmacist licensure and valid U.S. work authorization without university visa sponsorship.",
+      "summary": "Join a collaboration between Abbott Diabetes Care and Northeastern University that introduces pharmacy graduates to industry medical affairs. The role centers on glucose monitoring products.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3974,7 +3790,7 @@
       "title": "Postdoctoral Research Associate",
       "organization": "Northeastern University",
       "organization_url": "https://theflyway.work/organizations/northeastern-university",
-      "summary": "Investigate social determinants of cognitive decline and dementia using epidemiologic and econometric methods, with attention to gender, racial/ethnic and socioeconomic disparities. Full-time and fully remote, with an initial one-year appointment and possible renewal.",
+      "summary": "Join an interdisciplinary Northeastern team studying how social conditions shape cognitive decline and dementia. The work examines disparities linked to gender, race, ethnicity, and socioeconomic status.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -4010,7 +3826,7 @@
       "title": "Open Rank Clinical Professor, Department of Medical Sciences",
       "organization": "Northeastern University",
       "organization_url": "https://theflyway.work/organizations/northeastern-university",
-      "summary": "Teach healthcare leadership, policy and management, develop curriculum, mentor students and conduct scholarship. Full-time clinical faculty role described as primarily remote with some on-ground requirements.",
+      "summary": "Join Northeastern’s Doctor of Medical Science program, which prepares students for leadership in healthcare. This open-rank clinical faculty role spans academic instruction, research, and institutional service.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -4046,7 +3862,7 @@
       "title": "Dompe- Global Regulatory Affairs Postdoctoral Research Fellow",
       "organization": "Northeastern University",
       "organization_url": "https://theflyway.work/organizations/northeastern-university",
-      "summary": "Remote, full-time two-year fellowship at Dompé with Northeastern University, supporting drug-development regulatory strategy, submissions, labeling and health-authority interactions. Requires a PharmD, eligibility for Massachusetts pharmacist licensure and valid U.S. work authorization without university visa sponsorship.",
+      "summary": "Dompé and Northeastern University offer this fellowship to introduce pharmacy graduates to global drug development. Fellows learn from industry teams and participate in academic activities.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -4082,7 +3898,7 @@
       "title": "Program Grants Officer",
       "organization": "MiracleFeet",
       "organization_url": "https://theflyway.work/explore?q=MiracleFeet",
-      "summary": "Manage partner grants, budgets, compliance, risk reviews, audit support and capacity building for global health programs. Remote, full-time 40 hours/week on a contract basis; applicants must already live in Latin America in a MiracleFeet operating country and hold a local work permit. Fluent Spanish and English required; Portuguese is an advantage. International travel at least four times yearly. No US-based employment contract or visa sponsorship. Open until filled.",
+      "summary": "MiracleFeet works with partner organizations to improve access to treatment for children born with clubfoot. This role supports the global nonprofit's international health grant portfolio.",
       "location": "Latin America",
       "work_formats": [
         "Remote",
@@ -4116,47 +3932,11 @@
       "sector": "unclassified"
     },
     {
-      "id": "6662eed3-f8ee-420b-84f1-95471a6ee45d",
-      "title": "Health Strategy & Commercialization",
-      "organization": "Microsoft",
-      "organization_url": "https://theflyway.work/organizations/microsoft",
-      "summary": "Shape early-stage AI healthcare products, translate healthcare needs into product strategy, and develop partnerships and reimbursement pathways across providers, payers and health systems. U.S. remote, full-time; travel below 25%. Requires substantial relevant healthcare experience. IC5 and IC6 pay ranges are advertised. Applications remain open until filled.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": "USD 130,900–251,900/year · USD 155,800–277,200/year",
-      "flyway_url": "https://theflyway.work/jobs/6662eed3-f8ee-420b-84f1-95471a6ee45d",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Unclassified",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "unclassified"
-    },
-    {
       "id": "047aa1b1-d8a5-4584-b7a4-00cc5af82d29",
       "title": "Reserve Responder (On Call)",
       "organization": "Humane World for Animals",
       "organization_url": "https://theflyway.work/organizations/humane-world-for-animals",
-      "summary": "On-call animal-rescue response pool open year-round with rolling hiring. Employer labels the role remote, but physical rescue and shelter deployments across the United States and travel of five or more days are required. Maryland care-center rotation precedes field response. Third-party employment; no guaranteed hours or deployment.",
+      "summary": "Humane World for Animals supports large-scale rescues after disasters or cases of animal cruelty. For its national reserve team, shelter operations account for the greatest need.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -4189,7 +3969,7 @@
       "title": "Managing Director, Global Web Marketing",
       "organization": "Humane World for Animals",
       "organization_url": "https://theflyway.work/organizations/humane-world-for-animals",
-      "summary": "Lead global web strategy and platforms supporting animal-protection education, fundraising and advocacy. Full-time remote within the United States, with Eastern Time hours, other time-zone flexibility and occasional work outside standard hours.",
+      "summary": "This Humane World for Animals role shapes how people discover and understand the organization online, including through AI-enabled platforms and across different languages and markets.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -4223,7 +4003,7 @@
       "title": "Policy Volunteer",
       "organization": "Humane World for Animals",
       "organization_url": "https://theflyway.work/organizations/humane-world-for-animals",
-      "summary": "Remote U.S. legislative-advocacy volunteer role advancing animal-protection laws and policies; no hands-on animal care. Minimum one-year commitment, typically 2–4 hours/month. Some activities take place at local events, meetings and hearings. Applicants must be 18 or older, participate in elections if eligible and complete onboarding/background checks. Compensation is not explicitly stated.",
+      "summary": "Humane World for Animals' volunteer program seeks to strengthen animal protection through public policy. It covers federal advocacy and supports state and local efforts as needed.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -4256,7 +4036,7 @@
       "title": "Intern, Law Clerk, Animal Protection Law",
       "organization": "Humane World for Animals",
       "organization_url": "https://theflyway.work/organizations/humane-world-for-animals",
-      "summary": "Remote, full-time animal-protection law clerk internship for 2L/3L JD students. Research litigation, rulemaking and legislation. Summer 2027 cohort starts in June for about 12 weeks; minimum 35 hours/week and 10-week commitment. Four openings in this requisition.",
+      "summary": "Humane World for Animals uses litigation and regulatory work to protect animals. Its legal groups cover farms, companion animals, wildlife and animal research, and legislative review.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -4291,7 +4071,7 @@
       "title": "Senior Managing Director, Global Performance Marketing and Media",
       "organization": "Humane World for Animals",
       "organization_url": "https://theflyway.work/organizations/humane-world-for-animals",
-      "summary": "Lead paid-media, supporter-acquisition and global social campaigns for animal-protection advocacy and fundraising. Full-time remote within the United States; accommodate Eastern Time as needed.",
+      "summary": "Help Humane World for Animals reach more people and keep supporters engaged. The role oversees an international marketing program that advances the organization’s animal advocacy work.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -4325,7 +4105,7 @@
       "title": "Intern, Law Clerk, Animal Protection Law",
       "organization": "Humane World for Animals",
       "organization_url": "https://theflyway.work/organizations/humane-world-for-animals",
-      "summary": "Remote, full-time animal-protection law clerk internship for 2L/3L JD students. Research litigation, rulemaking and legislation. Spring 2027 cohort starts in January for about 12 weeks; minimum 35 hours/week and 10-week commitment. Four openings in this requisition.",
+      "summary": "This Humane World for Animals clerkship gives law students practical experience in animal protection law, across areas including farm animals, pets, wildlife, and animals used in research.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -4360,7 +4140,7 @@
       "title": "Trainer, Law Enforcement (On Call)",
       "organization": "Humane World for Animals",
       "organization_url": "https://theflyway.work/organizations/humane-world-for-animals",
-      "summary": "Train law-enforcement officers in animal-cruelty and animal-fighting investigations. On-call role based from a home office in the continental United States with required travel. Employed through a third party, not directly by Humane World for Animals. On-call does not establish part-time hours.",
+      "summary": "Help Humane World for Animals equip law enforcement professionals to respond to animal cruelty. The outreach program addresses animal protection as well as its links to interpersonal harm.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -4393,7 +4173,7 @@
       "title": "Director, Government Partnership Development",
       "organization": "Ginkgo Bioworks",
       "organization_url": "https://theflyway.work/explore?q=Ginkgo%20Bioworks",
-      "summary": "Develop US government partnerships and scope projects for laboratory automation, medical countermeasures and pharmaceutical supply-chain resilience, including OneHealth and public-health emergency capabilities. Listed as Remote, US; Boston, Washington DC or Emeryville preferred. May require quarterly Boston travel and eligibility for a Secret-level US security clearance.",
+      "summary": "Ginkgo Bioworks works with US government agencies and public laboratories on health innovation. The partnership role supports programs in areas including diagnostics and pharmaceutical supply chains.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -4427,8 +4207,8 @@
       "id": "0291b33a-b115-4bdd-9d36-f17d43ba2121",
       "title": "Senior Manager, Program Finance",
       "organization": "Evidence Action",
-      "organization_url": "https://theflyway.work/explore?q=Evidence%20Action",
-      "summary": "Lead financial modelling, country-entry planning, proposal budgets and grant management for the Syphilis-Free Start maternal-health programme. Full-time; U.S.-remote candidates accepted, Washington, DC preferred. Expected start January 2027, travel up to 10%. Requires a relevant degree and at least six years of related experience. U.S. work authorization required; sponsorship unavailable.",
+      "organization_url": "https://theflyway.work/organizations/evidence-action",
+      "summary": "Evidence Action’s Syphilis-Free Start program is preparing to expand across countries while maintaining its existing work. This role helps leaders weigh the financial implications of that growth.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -4464,7 +4244,7 @@
       "title": "Chief People Officer",
       "organization": "The AI Access Initiative",
       "organization_url": "https://theflyway.work/organizations/the-ai-access-initiative",
-      "summary": "Build global people systems and recruit teams delivering AI-enabled agriculture and health programmes for people in poverty. Full-time, fully remote within the United States. Requires senior people leadership and experience across low- and middle-income countries. New employees will be hired directly by 2AI; the announced spinout from Evidence Action is November 1, 2026. U.S. work authorization is required; sponsorship unavailable.",
+      "summary": "The AI Access Initiative is growing a distributed team to help bring AI-enabled services to people living in poverty in low- and middle-income countries.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -4500,7 +4280,7 @@
       "title": "Chief Financial Officer",
       "organization": "The AI Access Initiative",
       "organization_url": "https://theflyway.work/organizations/the-ai-access-initiative",
-      "summary": "Build the finance, grant and compliance systems supporting AI-enabled health and agriculture programmes for people in poverty. Full-time, fully remote within the United States. Requires 12+ years in finance and senior finance-function leadership. The initiative is incubated at Evidence Action and plans an independent spinout on November 1, 2026. U.S. work authorization required; sponsorship unavailable.",
+      "summary": "This AI Access Initiative role supports a growing organization that aims to bring AI-enabled services to people in poverty and is preparing to become an independent nonprofit.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -4532,47 +4312,11 @@
       "sector": "unclassified"
     },
     {
-      "id": "39a01ddc-d536-41e7-a56e-fe9d55d5f28a",
-      "title": "Assistant Professor - CRT",
-      "organization": "Emory University",
-      "organization_url": "https://theflyway.work/explore?q=Emory%20University",
-      "summary": "Conduct human-genetics research, publish findings, teach and provide genetics patient care. Full-time; regular home working with as-needed, sometimes short-notice commuting to Emory in Atlanta. Local inpatient/outpatient services and call coverage remain required. Relevant medical/terminal degree, ABMGG certification or eligibility, and strong research experience required. Pay and deadline unspecified.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/39a01ddc-d536-41e7-a56e-fe9d55d5f28a",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Unclassified",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "unclassified"
-    },
-    {
       "id": "467e0a52-68b6-40c9-a1a8-116231c4b530",
       "title": "Product Manager, Knowledge Graph, Education",
       "organization": "Learning Commons",
       "organization_url": "https://theflyway.work/explore?q=Learning%20Commons",
-      "summary": "Build public-purpose education data infrastructure connecting curricula, learning materials and learning-science research. Own datasets, developer needs and product delivery for the Knowledge Graph team. Remote role listed in Redwood City, California; fixed-term position for 12 months.",
+      "summary": "Learning Commons’ Knowledge Graph gives developers a shared source linking academic standards, learning materials, and education research so they can build better tools for classrooms.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -4603,83 +4347,11 @@
       "sector": "unclassified"
     },
     {
-      "id": "268e2741-498e-4d9e-ad71-ff444b972b4e",
-      "title": "Data Scientist, M-Powering Teacher Coaching",
-      "organization": "Harvard University",
-      "organization_url": "https://theflyway.work/explore?q=Harvard%20University",
-      "summary": "Develop data science and research tools to improve mathematics teaching and instructional coaching for children. Full-time, one-year appointment with possible continuation. Remote within a Harvard-registered state; occasional travel and on-site attendance may be required. No visa sponsorship.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/268e2741-498e-4d9e-ad71-ff444b972b4e",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Unclassified",
-      "visa_sponsorship": "not_offered",
-      "visa_friendly": false,
-      "visa_evidence": "Harvard University is unable to provide visa sponsorship for this position",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "unclassified"
-    },
-    {
-      "id": "ce34f84b-66e1-4084-9bd1-8a4486be78f9",
-      "title": "Associate Director of Finance",
-      "organization": "Harvard University",
-      "organization_url": "https://theflyway.work/explore?q=Harvard%20University",
-      "summary": "Manage the sponsored research portfolio for Environmental Health and the Center for Population and Development Studies, supporting research on harmful exposures and global population health. Full-time remote role within a Harvard-registered state; occasional on-site attendance may be required. No visa sponsorship.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/ce34f84b-66e1-4084-9bd1-8a4486be78f9",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Unclassified",
-      "visa_sponsorship": "not_offered",
-      "visa_friendly": false,
-      "visa_evidence": "Harvard University is unable to provide visa sponsorship for this position",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "unclassified"
-    },
-    {
       "id": "6fb4dca9-20f1-473b-9021-38c146e8f667",
       "title": "Volunteer Mentor",
       "organization": "Animals Now",
       "organization_url": "https://theflyway.work/explore?q=Animals%20Now",
-      "summary": "Mentor people trying a plant-based diet through Challenge 22’s Facebook and WhatsApp groups. Fully online, with a goal of about one hour daily, spread across the day. Applicants should have been vegan for over six months, be patient and empathetic, and complete the required Mentor School training. The source does not state compensation or a closing date.",
+      "summary": "Challenge 22 seeks mentors to help people who are new to veganism find encouragement and a supportive community as they change their daily habits.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -4714,7 +4386,7 @@
       "title": "Senior Research Manager, Animal Welfare",
       "organization": "Ambitious Impact",
       "organization_url": "https://theflyway.work/organizations/ambitious-impact",
-      "summary": "Lead animal-welfare research, evidence reviews and cost-effectiveness modelling to identify and support new charities. Full-time, based in London; remote-friendly for the right candidate. Salary GBP 45,000–90,000, based on needs and location. Rolling applications begin with an expression of interest.",
+      "summary": "AIM is expanding its incubator for animal welfare charities, starting with a dedicated cohort. Research informs which ideas reach founders and get developed into possible interventions.",
       "location": "United Kingdom",
       "work_formats": [
         "Remote",
@@ -4750,7 +4422,7 @@
       "title": "Marketing & Content Associate",
       "organization": "Ambitious Impact",
       "organization_url": "https://theflyway.work/organizations/ambitious-impact",
-      "summary": "Produce content and campaigns to recruit founders and funders for charities improving human and animal lives. Full-time and remote-friendly, with a preference for significant overlap with London working hours. Salary GBP 45,000–90,000, based on needs and location. Rolling applications start with an expression of interest.",
+      "summary": "Ambitious Impact helps launch new charities. This marketing role makes that work more visible to potential founders and to people who could support future organizations.",
       "location": "United Kingdom",
       "work_formats": [
         "Remote",
@@ -4786,7 +4458,7 @@
       "title": "Talent Associate, Founder Selection",
       "organization": "Ambitious Impact",
       "organization_url": "https://theflyway.work/organizations/ambitious-impact",
-      "summary": "Assess and improve founder selection for AIM’s charity incubation programme through applications, test tasks and interviews. Full-time and remote-friendly, with significant working-hours overlap with the London team. Salary GBP 45,000–90,000, based on needs and location. Rolling applications begin with an expression of interest.",
+      "summary": "Ambitious Impact relies on the people who start its charities to put evidence-based ideas into practice. This role helps identify candidates with the potential to build effective organizations.",
       "location": "United Kingdom",
       "work_formats": [
         "Remote",
@@ -4822,7 +4494,7 @@
       "title": "Vice President of Philanthropy and Communications",
       "organization": "Girl Rising",
       "organization_url": "https://theflyway.work/explore?q=Girl%20Rising",
-      "summary": "Lead fundraising, communications and a global team supporting girls’ education and rights. Full-time remote within the US, with domestic and international travel.",
+      "summary": "Girl Rising works with partners to help girls learn and lead across Africa, Asia, and Latin America. Its next stage calls for more reliable multi-year funding and a clearer case for support.",
       "location": "United States",
       "work_formats": [
         "Remote",

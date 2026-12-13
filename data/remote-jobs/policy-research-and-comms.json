@@ -1,16 +1,16 @@
 {
-  "synced_at_utc": "2026-12-12T15:53:53Z",
+  "synced_at_utc": "2026-12-13T00:01:10Z",
   "sector": "policy-research-and-comms",
   "title": "Policy, Impact Research, Communications & Data",
   "source": "https://theflyway.work/topics/remote-research",
-  "count": 134,
+  "count": 137,
   "jobs": [
     {
       "id": "f7d2ac0d-0f61-47f4-ae0d-9c938004b66f",
       "title": "Manager, Philanthropy",
       "organization": "GiveDirectly",
       "organization_url": "https://theflyway.work/organizations/givedirectly",
-      "summary": "Raise funds from individual donors for direct cash transfers to people living in poverty.",
+      "summary": "GiveDirectly sends cash directly to people experiencing poverty and crisis. Its philanthropy team works with individual donors, whose contributions are the largest source of funding for transfers.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -47,7 +47,7 @@
       "title": "Planned Giving Manager",
       "organization": "GiveDirectly",
       "organization_url": "https://theflyway.work/organizations/givedirectly",
-      "summary": "Build a bequest fundraising program for cash transfers to people living in extreme poverty.",
+      "summary": "GiveDirectly is building a planned giving program so donors can leave a legacy that funds direct cash transfers to people living in extreme poverty.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -82,7 +82,7 @@
       "title": "Operations Associate (Research)",
       "organization": "GiveDirectly",
       "organization_url": "https://theflyway.work/organizations/givedirectly",
-      "summary": "Support the operation of the Research, Monitoring & Evaluation team.",
+      "summary": "GiveDirectly’s Research, Measurement and Evaluation team builds evidence on direct cash transfers. This role provides operational support so a distributed research team can work reliably.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -117,7 +117,7 @@
       "title": "M&E Associate - Rapid Experimentation (Remote)",
       "organization": "GiveDirectly",
       "organization_url": "https://theflyway.work/organizations/givedirectly",
-      "summary": "Support the execution and analysis of rapid experiments in direct cash transfer programs.",
+      "summary": "GiveDirectly sends cash to people living in poverty or affected by crises. This role helps the organisation learn which changes to its programmes improve the way recipients are served.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -152,7 +152,7 @@
       "title": "Director, Projects & Programmes - Technology & Innovation",
       "organization": "Teach For All",
       "organization_url": "https://theflyway.work/organizations/teach-for-all",
-      "summary": "Lead cross-border learning technology projects for Teach For All, including tools that help teachers apply its collective leadership framework.",
+      "summary": "Teach For All supports a global network of locally led education organizations. This role helps the network use technology and AI across teams with different operational needs.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -224,7 +224,7 @@
       "title": "Senior Forward Deployed Engineer",
       "organization": "The Agency Fund",
       "organization_url": "https://theflyway.work/organizations/the-agency-fund",
-      "summary": "Set the technical direction for complex deployments in partner NGOs and help partners improve their data systems.",
+      "summary": "The Agency Fund embeds technical teams inside nonprofit partners across Africa, South Asia and elsewhere. This senior role helps those organizations use technology suited to their operating conditions.",
       "location": "Worldwide",
       "work_formats": [
         "Remote",
@@ -260,7 +260,7 @@
       "title": "Forward Deployed Engineer Lead",
       "organization": "The Agency Fund",
       "organization_url": "https://theflyway.work/organizations/the-agency-fund",
-      "summary": "Lead engineers embedded with evidence-based nonprofits, shaping data and software deployments for frontline programmes.",
+      "summary": "The Agency Fund places technical teams inside nonprofits to improve how programmes reach people. This leadership role supports deployments in resource-constrained settings across Africa and South Asia.",
       "location": "Worldwide",
       "work_formats": [
         "Remote",
@@ -296,7 +296,7 @@
       "title": "Forward Deployed Engineer (India-based)",
       "organization": "The Agency Fund",
       "organization_url": "https://theflyway.work/organizations/the-agency-fund",
-      "summary": "Build and adapt data-driven tools at partner NGOs in India, working with field teams and engineers.",
+      "summary": "The Agency Fund embeds technical specialists in nonprofits working across East Africa and South Asia. This role brings hands-on engineering close to the teams using the software.",
       "location": "India",
       "work_formats": [
         "Remote",
@@ -332,7 +332,7 @@
       "title": "Senior Associate, Grant Proposals & Fund Development",
       "organization": "Global Impact",
       "organization_url": "https://theflyway.work/organizations/global-impact",
-      "summary": "Manage grant proposals and post-award reporting for fiscally sponsored projects, working with nonprofit clients and funders throughout the grant lifecycle.",
+      "summary": "Global Impact Ventures provides a home for fiscally sponsored projects. This role helps those projects navigate funding from different grantmakers while working with internal and external stakeholders.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -368,7 +368,7 @@
       "title": "Senior Research Manager, Emergency Cash (Remote)",
       "organization": "GiveDirectly",
       "organization_url": "https://theflyway.work/organizations/givedirectly",
-      "summary": "Lead emergency cash research, including randomized trials and coverage studies, to improve humanitarian cash delivery and communicate findings to partners and policymakers.",
+      "summary": "GiveDirectly uses cash transfers to support people affected by crises. This research role helps the organisation understand how best to reach recipients and improve the value of that aid.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -403,7 +403,7 @@
       "title": "Data, Systems & Operations Associate",
       "organization": "Youth Impact",
       "organization_url": "https://theflyway.work/explore?q=Youth%20Impact",
-      "summary": "Build data tools, automate workflows and improve reporting for Youth Impact’s teams, including education and health programmes in low-resource settings.",
+      "summary": "Youth Impact works with governments to expand evidence-based education and health programmes for young people. This role supports the internal systems that help teams do that across countries.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -439,7 +439,7 @@
       "title": "End-of-project evaluation: Strengthening EU Collaboration to Uncover and Resist Emerging Corruption (SECURE) project",
       "organization": "Transparency International",
       "organization_url": "https://theflyway.work/explore?q=Transparency%20International",
-      "summary": "Independently evaluate the results and impact of a European multi-country anti-corruption project and develop recommendations to sustain and scale its work.",
+      "summary": "Transparency International’s SECURE project brings European organisations together to detect and resist emerging corruption. This independent evaluation examines whether that cooperation has achieved its intended outcomes.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -475,7 +475,7 @@
       "title": "Senior Development Manager",
       "organization": "Educate!",
       "organization_url": "https://theflyway.work/explore?q=Educate!",
-      "summary": "Lead funding proposals and donor partnerships for education and youth employment programmes in East Africa, and support on-the-ground engagement with programme teams.",
+      "summary": "The organisation develops youth employment programs in East Africa and wants to reach more young people. This role supports the funding needed for that growth.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -511,7 +511,7 @@
       "title": "Product Manager Fellow (1 year contract)",
       "organization": "The Agency Fund",
       "organization_url": "https://theflyway.work/organizations/the-agency-fund",
-      "summary": "Spend a year embedded with two evidence-based nonprofits, shaping digital products, using evidence to improve delivery and sharing lessons across partner organisations.",
+      "summary": "The Agency Fund places product specialists inside nonprofits to help them improve services using technology and evidence. This fellowship gives partner organizations day-to-day support through an embedded product manager.",
       "location": "Africa",
       "work_formats": [
         "Remote",
@@ -547,7 +547,7 @@
       "title": "Senior Director - Partner Engagement & Institutional Relationships (Europe)",
       "organization": "Teach For All",
       "organization_url": "https://theflyway.work/organizations/teach-for-all",
-      "summary": "Advise European education partners and develop public-sector relationships to expand educational equity.",
+      "summary": "Teach For All supports organisations working toward educational equity in Europe. This senior role works with existing and prospective partners as the network strengthens ties with public institutions.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -588,7 +588,7 @@
       "title": "Product Manager, Global Learning & Knowledge Platforms",
       "organization": "Teach For All",
       "organization_url": "https://theflyway.work/organizations/teach-for-all",
-      "summary": "Lead the digital learning and knowledge platform used by Teach For All’s network of educational-equity partners.",
+      "summary": "Teach For All’s learning platforms help educators and partner organisations share knowledge across countries. This product role focuses on the network’s portal and the other tools it connects to.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -661,7 +661,7 @@
       "title": "Consultancy - A cross-country assessment of the implementation of health and vulnerability screening",
       "organization": "Médecins du Monde Belgium",
       "organization_url": "https://theflyway.work/explore?q=M%C3%A9decins%20du%20Monde%20Belgium",
-      "summary": "Assess health and vulnerability screening under the EU Pact on Migration and Asylum in five countries, including monitoring and access to healthcare.",
+      "summary": "Médecins du Monde wants to understand how new European border screening rules affect people seeking protection. The pilot study will inform its advocacy on access to healthcare.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -697,7 +697,7 @@
       "title": "Junior Data Analyst – Latin America",
       "organization": "Enveritas",
       "organization_url": "https://theflyway.work/organizations/enveritas",
-      "summary": "Analyze survey and program data, improve monitoring and data quality, and help evaluate the sustainability of coffee supply chains and interventions for smallholder farmers in Latin America.",
+      "summary": "Enveritas works to make smallholder coffee farmers more visible in supply chains. Its Latin America teams verify sustainability practices and run initiatives supporting farmers and their communities.",
       "location": "Brazil",
       "work_formats": [
         "Remote"
@@ -733,7 +733,7 @@
       "title": "Marketing Manager",
       "organization": "Aquaculture Stewardship Council",
       "organization_url": "https://theflyway.work/explore?q=Aquaculture%20Stewardship%20Council",
-      "summary": "Lead UK consumer campaigns and work with retailers, brands and NGOs to increase awareness of responsibly farmed seafood and the ASC certification label. This UK-based role is full-time and remote, with occasional travel.",
+      "summary": "The Aquaculture Stewardship Council promotes better environmental and social practices in farmed seafood. This role helps UK consumers understand what the council’s certification label means.",
       "location": "United Kingdom",
       "work_formats": [
         "Remote",
@@ -769,7 +769,7 @@
       "title": "(Senior) Program Manager - Virginia and Carolinas",
       "organization": "Southeastern Wind Coalition",
       "organization_url": "https://theflyway.work/explore?q=Southeastern%20Wind%20Coalition",
-      "summary": "Full-time wind-energy policy and outreach role with a remote work setup. Applicants must be based in Virginia or North Carolina, with in-person meetings and travel up to 15%. Apply by email as specified in the announcement.",
+      "summary": "The Southeastern Wind Coalition works with industry, government, academia, and nonprofits to advance wind power. This role covers land-based and offshore wind across Virginia and the Carolinas.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -805,7 +805,7 @@
       "title": "Proposal Development Manager (f/m/d)",
       "organization": "Climate Analytics",
       "organization_url": "https://theflyway.work/explore?q=Climate%20Analytics",
-      "summary": "Short fixed-term role supporting Horizon Europe proposal development. Berlin-based with remote work possible in a reasonable time zone and hours overlapping Central European Time. Full-time or part-time; open until filled.",
+      "summary": "Climate Analytics is responding to open Horizon Europe funding calls with international consortium partners. This role supports joint bids that must meet the programme’s submission rules.",
       "location": "Germany",
       "work_formats": [
         "Remote",
@@ -842,7 +842,7 @@
       "title": "Technical Manager (Concrete)",
       "organization": "CarbonCure Technologies",
       "organization_url": "https://theflyway.work/explore?q=CarbonCure%20Technologies",
-      "summary": "Lead APAC technical installation, service, concrete validation and regional teams for carbon-mineralization technology reducing embodied carbon. Full-time remote role, with preference for Japan, South Korea or Taiwan; up to 50% APAC travel and Japanese plus English required.",
+      "summary": "CarbonCure’s technology reduces embodied carbon in new concrete. This role supports its Asia-Pacific business where equipment performance, concrete quality and local approval requirements shape customer delivery.",
       "location": "Japan",
       "work_formats": [
         "Remote",
@@ -879,7 +879,7 @@
       "title": "Member of Technical Staff, AI Safety",
       "organization": "Trajectory Labs",
       "organization_url": "https://theflyway.work/organizations/trajectory-labs",
-      "summary": "Build, test and maintain AI safety evaluation infrastructure, research environments and training-data pipelines.",
+      "summary": "Trajectory Labs is an early-stage company focused on making frontier AI systems safer. This engineering position supports its work with labs on safety and alignment research.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -915,7 +915,7 @@
       "title": "Member of Technical Staff, AI Red Teaming",
       "organization": "Trajectory Labs",
       "organization_url": "https://theflyway.work/organizations/trajectory-labs",
-      "summary": "Develop evaluation and research infrastructure supporting authorized AI red-teaming and robust model development.",
+      "summary": "Trajectory Labs works with frontier AI labs to understand where advanced models fail. This engineering position sits within the early-stage company’s program for assessing model reliability.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -951,7 +951,7 @@
       "title": "Head of Evals",
       "organization": "Trajectory Labs",
       "organization_url": "https://theflyway.work/organizations/trajectory-labs",
-      "summary": "Own AI safety evaluation strategy, assess research data quality, develop evaluation tooling and communicate findings to frontier labs.",
+      "summary": "Trajectory Labs supplies AI safety data to organizations developing frontier models. This role sets the quality bar for evidence used to understand where those models succeed or fail.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -987,7 +987,7 @@
       "title": "Evals Lead, AI Red Teaming",
       "organization": "Trajectory Labs",
       "organization_url": "https://theflyway.work/organizations/trajectory-labs",
-      "summary": "Build and maintain evaluation pipelines for AI red-teaming data; review submissions, automate quality checks and assess robustness.",
+      "summary": "Trajectory develops evaluations that help AI laboratories assess the safety of their models. This position focuses on the reliability of evidence used to inform safeguards before deployment.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -1023,7 +1023,7 @@
       "title": "AI Red Teamer",
       "organization": "Trajectory Labs",
       "organization_url": "https://theflyway.work/organizations/trajectory-labs",
-      "summary": "Conduct authorized evaluations of frontier AI systems, document vulnerabilities and support safety evaluation infrastructure.",
+      "summary": "Trajectory Labs develops tests for frontier AI systems as part of its work to make safety evaluation more automated for AI developers.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -1058,7 +1058,7 @@
       "title": "Tech Lead, AI Safety",
       "organization": "Trajectory Labs",
       "organization_url": "https://theflyway.work/organizations/trajectory-labs",
-      "summary": "Lead technical projects producing AI safety datasets, evaluation environments and reliable research tools with frontier AI researchers.",
+      "summary": "Trajectory helps frontier AI labs assess safety and alignment as models become more capable. This engineering lead works with researchers to turn difficult safety questions into concrete evaluations.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -1094,7 +1094,7 @@
       "title": "AI Cyber Red Teamer",
       "organization": "Trajectory Labs",
       "organization_url": "https://theflyway.work/organizations/trajectory-labs",
-      "summary": "Conduct authorized assessments of frontier model cyber safeguards and document findings to improve model safety.",
+      "summary": "Trajectory Labs evaluates whether frontier AI systems maintain their cybersecurity safeguards under pressure. The findings inform how AI developers decide when to deploy models.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -1129,7 +1129,7 @@
       "title": "Research Affiliate",
       "organization": "The Unjournal",
       "organization_url": "https://theflyway.work/explore?q=The%20Unjournal",
-      "summary": "Source, curate and prioritize globally consequential economics and quantitative social science research; recommend papers, provide second opinions, vote on research priorities and support open evaluation.",
+      "summary": "This role supports The Unjournal's open evaluation of economics and quantitative social science, an effort to make critical feedback more transparent and accessible than conventional journal review.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -1164,7 +1164,7 @@
       "title": "Graphic Designer",
       "organization": "The Midas Project",
       "organization_url": "https://theflyway.work/explore?q=The%20Midas%20Project",
-      "summary": "Create editorial graphics, data visualizations, reports, social assets and thumbnails communicating AI company accountability research; maintain visual standards and collaborate on time-sensitive publications.",
+      "summary": "The Midas Project is a nonprofit watchdog focused on companies developing advanced AI. Its research and reporting span an editorial publication, a policy tracker and public media channels.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -1200,7 +1200,7 @@
       "title": "EIR: Insightful Campaigns",
       "organization": "The Good Growth Co",
       "organization_url": "https://theflyway.work/organizations/the-good-growth-co",
-      "summary": "Translate humane-food research into evidence-based digital campaigns; coordinate pilot A/B tests, evaluate outcomes and design a repeatable service or training model.",
+      "summary": "This initiative addresses the shortage of local consumer data behind digital advocacy in Asia. The pilot connects audience insight with campaign design.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -1235,7 +1235,7 @@
       "title": "EIR: Immersion Tours",
       "organization": "The Good Growth Co",
       "organization_url": "https://theflyway.work/organizations/the-good-growth-co",
-      "summary": "Design and pilot an experiential-philanthropy model for Indian animal protection; manage donor experiences, local partners, field logistics, safety and fundraising.",
+      "summary": "Good Growth seeks to diversify funding for animal protection in India by connecting prospective donors with the problem and its solutions through firsthand field experiences.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -1270,7 +1270,7 @@
       "title": "EIR: Research-to-Action Evaluation Tool",
       "organization": "The Good Growth Co",
       "organization_url": "https://theflyway.work/organizations/the-good-growth-co",
-      "summary": "Lead market validation and adoption of an animal-advocacy research evaluation tool; interview users, coordinate prototypes, manage pilot integration and define research-utility metrics.",
+      "summary": "Good Growth is applying its Research-to-Action framework to animal advocacy, where findings can be difficult to use in decisions about funding and priorities.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -1305,7 +1305,7 @@
       "title": "EIR: Strategy Recommendation Engine",
       "organization": "The Good Growth Co",
       "organization_url": "https://theflyway.work/organizations/the-good-growth-co",
-      "summary": "Own the product and data strategy for an AI-assisted animal-advocacy recommendation engine; gather unbiased campaign case studies, manage prototype validation, and build the long-term roadmap.",
+      "summary": "This role develops a tool to help animal advocates assess which campaign strategies fit different political and cultural settings, drawing on research about past campaigns.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -1340,7 +1340,7 @@
       "title": "EIR: Animal Accelerator",
       "organization": "The Good Growth Co",
       "organization_url": "https://theflyway.work/organizations/the-good-growth-co",
-      "summary": "Design and operate an Asian animal-advocacy accelerator, assess founder capacity gaps, coordinate specialist support and track portfolio sustainability.",
+      "summary": "The initiative addresses an early-stage gap in animal advocacy infrastructure in Asia, using a shared-services model rather than a standard accelerator curriculum.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -1375,7 +1375,7 @@
       "title": "Technical Talent Partner",
       "organization": "The Agency Fund",
       "organization_url": "https://theflyway.work/organizations/the-agency-fund",
-      "summary": "Recruit experienced technical professionals for the Agency Fund and its evidence-based nonprofit partners; build sourcing, screening, referral and hiring processes across social-sector organizations.",
+      "summary": "The Agency Fund helps nonprofits bring experienced technical staff into organizations working on health, education, livelihoods and public services. This hire supports both the fund and its partners.",
       "location": "India",
       "work_formats": [
         "Remote",
@@ -1411,7 +1411,7 @@
       "title": "Forward Deployed Engineer",
       "organization": "The Agency Fund",
       "organization_url": "https://theflyway.work/organizations/the-agency-fund",
-      "summary": "Implement and adapt technology and data platforms with NGO partners, diagnose field-side challenges, train partner teams and translate operational feedback into product improvements.",
+      "summary": "Work with The Agency Fund’s nonprofit partners to make technology more useful in day-to-day service delivery, including in settings where internet access is limited.",
       "location": "Africa",
       "work_formats": [
         "Remote",
@@ -1447,7 +1447,7 @@
       "title": "GCP Program Manager",
       "organization": "Kairos",
       "organization_url": "https://theflyway.work/explore?q=Kairos",
-      "summary": "Lead at least two GCP workshop programs spanning AI safety, biosecurity and policy, with responsibility for strategy, participant selection, design, in-person delivery and evaluation. Remote full-time role with UK/US travel roughly 8–12 times a year.",
+      "summary": "Kairos’s Global Challenges Project introduces students and professionals to careers in AI safety, biosecurity and policy through residential programs. The initiative joined Kairos in 2026.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -1483,7 +1483,7 @@
       "title": "Generalist (Workshops)",
       "organization": "Kairos",
       "organization_url": "https://theflyway.work/explore?q=Kairos",
-      "summary": "Run the operational delivery of GCP workshops spanning AI safety, biosecurity and policy, including admissions, venues, guest coordination, participant travel and on-site events. Remote full-time role with UK/US travel roughly 8–12 times a year.",
+      "summary": "Kairos's Global Challenges Project introduces people to careers in AI safety and biosecurity. Its residential programs are expanding to serve more audiences and career stages.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -1519,7 +1519,7 @@
       "title": "Cost-Effectiveness Unit Lead & Economist I/II",
       "organization": "IDinsight",
       "organization_url": "https://theflyway.work/organizations/idinsight",
-      "summary": "Full-time lead improving social programmes through cost-effectiveness analysis and lean intervention design. Office or fully remote alternative offered. Notice lists Remote, United States and six office cities but also says On-site; matching application explicitly offers Fully Remote. Final country eligibility and arrangement require employer confirmation.",
+      "summary": "IDinsight is setting up a unit to help development organizations get more impact from existing budgets. Its focus is on improving how programs are designed and delivered.",
       "location": "Multiple countries",
       "work_formats": [
         "Remote",
@@ -1555,7 +1555,7 @@
       "title": "Associate/Senior Associate",
       "organization": "IDinsight",
       "organization_url": "https://theflyway.work/organizations/idinsight",
-      "summary": "Full-time research and evaluation role labelled Remote, based in Jakarta with relocation and regional project travel. Design studies, manage data collection and turn evidence into social-development decisions. Pipeline recruitment with no fixed start date. The matching application asks Philippine work-authorization questions; this inconsistency remains unresolved.",
+      "summary": "These IDinsight roles support governments, funders, and nonprofits that use data to decide how to design, improve, or expand development programs across Southeast Asia.",
       "location": "Indonesia",
       "work_formats": [
         "Remote",
@@ -1589,7 +1589,7 @@
       "title": "Social Scientist/Economist/Researcher",
       "organization": "IDinsight",
       "organization_url": "https://theflyway.work/organizations/idinsight",
-      "summary": "Full-time researcher designing impact evaluations, monitoring systems and programme studies for social-development partners. Office placement preferred; exceptional candidates may be considered remotely outside offices. Matching application offers Fully Remote. Minimum two-year commitment. French is required for Dakar/Rabat; most nonlocal hires relocate.",
+      "summary": "Join IDinsight’s technical team to help governments, nonprofits, and funders use evidence in public programs. Projects span fields including health, education, agriculture, and governance.",
       "location": "Africa",
       "work_formats": [
         "Remote",
@@ -1626,7 +1626,7 @@
       "title": "Field Manager",
       "organization": "IDinsight",
       "organization_url": "https://theflyway.work/organizations/idinsight",
-      "summary": "Full-time development-research field manager labelled Remote, based in Jakarta. Lead data collection for health, education and agriculture research, including substantial field travel and extended client-site stays. No work-authorization sponsorship. Pipeline recruitment without a fixed start date; Philippine wording in the notice/application conflicts with its Indonesia identity.",
+      "summary": "IDinsight's Southeast Asia teams help clients use evidence to make development decisions. This position supports a range of studies that use both quantitative and qualitative data.",
       "location": "Indonesia",
       "work_formats": [
         "Remote",
@@ -1663,7 +1663,7 @@
       "title": "Associate, Global Markets",
       "organization": "Clinton Health Access Initiative",
       "organization_url": "https://theflyway.work/explore?q=Clinton%20Health%20Access%20Initiative",
-      "summary": "Support maternal-health product access through supplier analysis, demand forecasts, costing, pricing negotiations and country introduction planning. Full-time; telecommuting is explicitly permitted.",
+      "summary": "This Clinton Health Access Initiative role helps improve access to affordable maternal health products for pre-eclampsia and anemia in Ghana, Kenya, Malawi, Senegal, and Tanzania.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -1699,7 +1699,7 @@
       "title": "Manager, AI Diagnostics, Market Shaping",
       "organization": "Clinton Health Access Initiative",
       "organization_url": "https://theflyway.work/explore?q=Clinton%20Health%20Access%20Initiative",
-      "summary": "Expand access to AI diagnostic tools in low- and middle-income countries through market shaping, pricing negotiations, policy and implementation support. Full-time; telecommuting is explicitly permitted.",
+      "summary": "The Clinton Health Access Initiative seeks to make AI-supported diagnostic tools more accessible in low- and middle-income countries. The portfolio includes point-of-care ultrasound and sits within its Market Shaping team.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -1735,7 +1735,7 @@
       "title": "Associate, Women’s and Newborn Health, Global Markets",
       "organization": "Clinton Health Access Initiative",
       "organization_url": "https://theflyway.work/explore?q=Clinton%20Health%20Access%20Initiative",
-      "summary": "Improve access to affordable, quality-assured women’s and newborn health commodities through market analysis, demand forecasting and supplier strategies. Full-time; telecommuting is explicitly permitted.",
+      "summary": "The Clinton Health Access Initiative wants more affordable and reliable access to products for women and newborns in low- and middle-income countries. The work sits within its Global Markets team.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -1771,7 +1771,7 @@
       "title": "Program Manager, Global Markets",
       "organization": "Clinton Health Access Initiative",
       "organization_url": "https://theflyway.work/explore?q=Clinton%20Health%20Access%20Initiative",
-      "summary": "Lead diagnostic market-shaping work for maternal and neonatal health, including supply strategies, access negotiations and coordination of the SECURE programme. Full-time; telecommuting is explicitly permitted.",
+      "summary": "The Clinton Health Access Initiative helps build sustainable markets for vital medical products in lower-income countries. This role focuses on making diagnostics available on terms that suppliers and buyers can sustain.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -1807,7 +1807,7 @@
       "title": "Behavioral Researcher & Strategist – Freelance Projects",
       "organization": "Appleseed",
       "organization_url": "https://theflyway.work/explore?q=Appleseed",
-      "summary": "Senior behavioral research and strategy for nonprofits tackling poverty and environmental challenges. Remote from anywhere, with 2–3 weeks of international fieldwork per project. Initial freelance engagement; ongoing project collaboration or core-team pathway.",
+      "summary": "This Appleseed role applies behavioral research to practical social and environmental issues, including areas such as soil health, clean water, education, and access to care.",
       "location": "Worldwide",
       "work_formats": [
         "Remote",
@@ -1843,7 +1843,7 @@
       "title": "Freelance Researcher",
       "organization": "The Fawcett Society",
       "organization_url": "https://theflyway.work/organizations/the-fawcett-society",
-      "summary": "Conduct investigative research on women’s financial equality, analyse documentary and qualitative evidence, and support public-facing research. A 20-day freelance commission over three months, remote within the UK. Applicants need the right to work in the UK.",
+      "summary": "The Fawcett Society is investigating women’s financial equality in the UK, asking how women experience working life and which barriers shape their economic security.",
       "location": "United Kingdom",
       "work_formats": [
         "Remote",
@@ -1875,11 +1875,189 @@
       "sector": "policy-research-and-comms"
     },
     {
+      "id": "41a690b4-577d-4c43-8ed9-1103fbf2c854",
+      "title": "Asesoramiento en monetización (YouTube y otras redes sociales)",
+      "organization": "Institute for War and Peace Reporting",
+      "organization_url": "https://theflyway.work/explore?q=Institute%20for%20War%20and%20Peace%20Reporting",
+      "summary": "Independent newsrooms in Latin America face restrictions that can complicate earning from platforms like YouTube, including geographic limits and barriers to receiving payments. This consultancy supports those outlets.",
+      "location": "Not specified",
+      "work_formats": [
+        "Remote",
+        "Independent consultant"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "language_requirement": "English + Spanish",
+      "compensation": null,
+      "flyway_url": "https://theflyway.work/jobs/41a690b4-577d-4c43-8ed9-1103fbf2c854",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Policy & Programs",
+      "visa_sponsorship": "unknown",
+      "visa_friendly": false,
+      "visa_evidence": null,
+      "visa_basis": null,
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": 3,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": null,
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "policy-research-and-comms"
+    },
+    {
+      "id": "d4ba93de-1cd5-4a82-87c1-6dc584fbe022",
+      "title": "Tutor en periodismo económico",
+      "organization": "Institute for War and Peace Reporting",
+      "organization_url": "https://theflyway.work/explore?q=Institute%20for%20War%20and%20Peace%20Reporting",
+      "summary": "This consultancy focuses on making complex economic stories accessible within independent Latin American media, where each newsroom retains control of its editorial decisions.",
+      "location": "Not specified",
+      "work_formats": [
+        "Remote",
+        "Independent consultant"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "language_requirement": "Spanish",
+      "compensation": "USD 30–70/hour",
+      "flyway_url": "https://theflyway.work/jobs/d4ba93de-1cd5-4a82-87c1-6dc584fbe022",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Policy & Programs",
+      "visa_sponsorship": "unknown",
+      "visa_friendly": false,
+      "visa_evidence": null,
+      "visa_basis": null,
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": 3,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": null,
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "policy-research-and-comms"
+    },
+    {
+      "id": "ccd4d608-d863-49cb-b896-18ad696b9755",
+      "title": "Nigeria Content Expert - AI Evaluation, Agricultural Content, Research & MEL",
+      "organization": "Digital Green",
+      "organization_url": "https://theflyway.work/explore?q=Digital%20Green",
+      "summary": "FarmerChat gives smallholder farmers advice on topics such as pest management and climate resilience. This Digital Green consultancy focuses on making that guidance useful in the Nigerian context.",
+      "location": "Nigeria",
+      "work_formats": [
+        "Remote",
+        "Independent consultant"
+      ],
+      "languages": [],
+      "language_requirement": null,
+      "compensation": null,
+      "flyway_url": "https://theflyway.work/jobs/ccd4d608-d863-49cb-b896-18ad696b9755",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Policy & Programs",
+      "visa_sponsorship": "unknown",
+      "visa_friendly": false,
+      "visa_evidence": null,
+      "visa_basis": null,
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": 5,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": null,
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "policy-research-and-comms"
+    },
+    {
+      "id": "bfa33900-d208-476f-9cd8-f5471d9f43be",
+      "title": "Consultant·e en cartographie des inégalités territoriales en Tunisie",
+      "organization": "Al Bawsala",
+      "organization_url": "https://theflyway.work/explore?q=Al%20Bawsala",
+      "summary": "Al Bawsala wants to understand how access to services and living conditions differ across Tunisia. The work will inform further research and support public awareness and advocacy.",
+      "location": "Tunisia",
+      "work_formats": [
+        "Remote",
+        "Independent consultant"
+      ],
+      "languages": [
+        "Arabic",
+        "French"
+      ],
+      "language_requirement": "Arabic + French",
+      "compensation": null,
+      "flyway_url": "https://theflyway.work/jobs/bfa33900-d208-476f-9cd8-f5471d9f43be",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Impact Research",
+      "visa_sponsorship": "unknown",
+      "visa_friendly": false,
+      "visa_evidence": null,
+      "visa_basis": null,
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": 5,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": "2026-12-20",
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "policy-research-and-comms"
+    },
+    {
+      "id": "d47c924a-ab3f-41ee-8fa9-3190d8a69104",
+      "title": "Legal Consultant, Return to Work and Employment Legislation",
+      "organization": "Patients of Ukraine",
+      "organization_url": "https://theflyway.work/explore?q=Patients%20of%20Ukraine",
+      "summary": "Ukraine’s trauma rehabilitation programme addresses the increased need for support after injury. This consultancy looks at how people with disabilities can move from rehabilitation back into employment.",
+      "location": "Ukraine",
+      "work_formats": [
+        "Remote",
+        "Independent consultant"
+      ],
+      "languages": [],
+      "language_requirement": null,
+      "compensation": null,
+      "flyway_url": "https://theflyway.work/jobs/d47c924a-ab3f-41ee-8fa9-3190d8a69104",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Policy & Programs",
+      "visa_sponsorship": "unknown",
+      "visa_friendly": false,
+      "visa_evidence": null,
+      "visa_basis": null,
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": 2,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": null,
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "policy-research-and-comms"
+    },
+    {
       "id": "8af8e01a-e411-4c38-87de-87956617c6d8",
       "title": "こども食堂の全国調査を担う、調査・研究プロジェクトリーダー候補",
       "organization": "全国こども食堂支援センター・むすびえ",
       "organization_url": "https://theflyway.work/explore?q=%E5%85%A8%E5%9B%BD%E3%81%93%E3%81%A9%E3%82%82%E9%A3%9F%E5%A0%82%E6%94%AF%E6%8F%B4%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%80%E3%81%99%E3%81%B3%E3%81%88",
-      "summary": "Lead nationwide research on community children’s cafeterias, coordinating survey design, stakeholder participation, data analysis and publication.",
+      "summary": "Musubie has tracked Japan’s community dining spaces for children annually since 2018. Government agencies, journalists and researchers use its findings to understand the network’s growth.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -1915,7 +2093,7 @@
       "title": "Project Manager, Data to Advocacy",
       "organization": "Together for Girls",
       "organization_url": "https://theflyway.work/explore?q=Together%20for%20Girls",
-      "summary": "Manage data and research projects to help survivor advocates turn evidence into policy and action to prevent violence against children.",
+      "summary": "Together for Girls uses evidence to help prevent violence against children and adolescents, particularly sexual violence. This role connects research initiatives such as the Out of the Shadows Index with survivor-led advocacy.",
       "location": "Kenya",
       "work_formats": [
         "Remote",
@@ -1951,7 +2129,7 @@
       "title": "Director of Impact and Learning",
       "organization": "Meliore Foundation",
       "organization_url": "https://theflyway.work/explore?q=Meliore%20Foundation",
-      "summary": "Lead measurement, evaluation and learning for Nura’s climate communications and public-interest information investments.",
+      "summary": "Nura is a philanthropic fund that supports a healthier information environment for public engagement on climate. This new role helps the fund and its partners learn what works.",
       "location": "Worldwide",
       "work_formats": [
         "Remote",
@@ -1987,7 +2165,7 @@
       "title": "Consultancy – Endline Study",
       "organization": "Dr. Denis Mukwege Foundation",
       "organization_url": "https://theflyway.work/explore?q=Dr.%20Denis%20Mukwege%20Foundation",
-      "summary": "Conduct the final external evaluation of a programme supporting survivor-led networks in Central African Republic and South Sudan.",
+      "summary": "The Mukwege Foundation works with survivor-led networks to end violence against women and girls. The consultancy examines its program in the Central African Republic and South Sudan.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -2025,7 +2203,7 @@
       "title": "Consultant – Innovative Finance, South America Fire Fund (SAFF)",
       "organization": "Rare",
       "organization_url": "https://theflyway.work/explore?q=Rare",
-      "summary": "Lead a feasibility assessment of innovative and blended finance for wildfire resilience in Brazil and Bolivia, coordinating with Conservation X Labs and Climate Policy Initiative.",
+      "summary": "Rare’s South America Fire Fund explores ways to sustain financing for communities facing wildfire risks. This consultancy draws on evidence from several priority landscapes.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -2062,7 +2240,7 @@
       "title": "Portfolio Coordinator - REnew Pacific",
       "organization": "Palladium",
       "organization_url": "https://theflyway.work/organizations/palladium",
-      "summary": "Coordinate REnew Pacific renewable-energy grants, monitor portfolio progress and support implementing partners in the Pacific.",
+      "summary": "REnew Pacific helps Pacific countries make climate infrastructure more resilient. Palladium’s portfolio team helps the program put lessons from an earlier Australian-funded pilot into practice.",
       "location": "Australia",
       "work_formats": [
         "Remote",
@@ -2098,7 +2276,7 @@
       "title": "State Policy Director",
       "organization": "Catalyst Mobility",
       "organization_url": "https://theflyway.work/explore?q=Catalyst%20Mobility",
-      "summary": "Lead California and West Coast policy advocacy for zero-emission transport and charging infrastructure.",
+      "summary": "Catalyst Mobility advocates for cleaner and more affordable transport for people and goods. This role leads the organisation’s policy work in California and helps shape its broader state agenda.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -2133,7 +2311,7 @@
       "title": "Addressing Root Causes (ARC) Outcomes Analysis Study",
       "organization": "Global Fund for Children",
       "organization_url": "https://theflyway.work/explore?q=Global%20Fund%20for%20Children",
-      "summary": "Evaluate community-led work to prevent child and youth exploitation in South Asia through participatory research, partner training and outcome harvesting.",
+      "summary": "Global Fund for Children backs community-led efforts to address the causes of child exploitation in South Asia. This study examines what has changed through the initiative.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -2170,7 +2348,7 @@
       "title": "Contratación de una Consultoría para dar continuidad al desarrollo del Sistema Nacional de Información Energética",
       "organization": "Iniciativa Climática de México",
       "organization_url": "https://theflyway.work/explore?q=Iniciativa%20Clim%C3%A1tica%20de%20M%C3%A9xico",
-      "summary": "Continue development and rollout of Mexico’s national energy information system, including data standards, public-sector interoperability, and visualisation specifications.",
+      "summary": "Mexico’s energy ministry is continuing work on a national energy information system. This consultancy helps turn previous development into a service that can share consistent data across institutions.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -2206,7 +2384,7 @@
       "title": "Finance & Administration Officer – REnew Pacific",
       "organization": "Palladium",
       "organization_url": "https://theflyway.work/organizations/palladium",
-      "summary": "Support grant payments, procurement and financial administration for REnew Pacific, a DFAT-backed climate infrastructure programme.",
+      "summary": "REnew Pacific is an Australian-funded programme that aims to expand renewable energy access in the Pacific. This role supports the Palladium team that administers the programme.",
       "location": "Australia",
       "work_formats": [
         "Remote",
@@ -2242,7 +2420,7 @@
       "title": "学生インターン",
       "organization": "Cross Fields",
       "organization_url": "https://theflyway.work/explore?q=Cross%20Fields",
-      "summary": "Research overseas organizations and local contexts to support Cross Fields’ social-issue programs, with additional IT and materials work tailored to skills and needs.",
+      "summary": "Cross Fields offers students experience inside an organization focused on social issues. The internship supports several kinds of work, with assignments adapted to individual skills and interests.",
       "location": "Japan",
       "work_formats": [
         "Remote",
@@ -2279,7 +2457,7 @@
       "title": "Researcher, Koreas",
       "organization": "Human Rights Watch",
       "organization_url": "https://theflyway.work/explore?q=Human%20Rights%20Watch",
-      "summary": "Research and document rights abuses in North Korea and advance human rights in South Korean foreign policy.",
+      "summary": "Human Rights Watch’s Asia Division focuses this role on abuses in North Korea and issues involving the South Korean government. The position combines investigation with efforts to inform policy.",
       "location": "South Korea",
       "work_formats": [
         "Remote",
@@ -2317,7 +2495,7 @@
       "title": "Fundraising Manager - Marine Conservation Programs",
       "organization": "Global Fishing Watch",
       "organization_url": "https://theflyway.work/explore?q=Global%20Fishing%20Watch",
-      "summary": "Develop proposals, steward donors and manage grant reporting for marine protection and sustainable fisheries programs.",
+      "summary": "Global Fishing Watch makes vessel activity visible to improve ocean governance. Two fundraising roles support different parts of that work, including marine programmes and research using satellite data.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -2355,7 +2533,7 @@
       "title": "Fundraising Manager - Science & Tech Innovation",
       "organization": "Global Fishing Watch",
       "organization_url": "https://theflyway.work/explore?q=Global%20Fishing%20Watch",
-      "summary": "Develop proposals, steward donors and manage grant reporting for ocean science and technology projects.",
+      "summary": "Global Fishing Watch uses satellite technology and machine learning to make human activity at sea more visible. This role raises funds for the science and technology behind that work.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -2393,7 +2571,7 @@
       "title": "Southeast Asia SDG Programme Operations Intern",
       "organization": "Socialmatch",
       "organization_url": "https://theflyway.work/explore?q=Socialmatch",
-      "summary": "Help operate Sustainable Development Goals training programmes in Southeast Asia, support outreach and programme logistics, and potentially contribute to launching new countries.",
+      "summary": "Socialmatch is expanding its overseas Sustainable Development Goals training from Cambodia and Malaysia to Vietnam and seeks an intern to help during this period of growth.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -2430,7 +2608,7 @@
       "title": "Independent review of the 2026 CGIAR projected benefits process",
       "organization": "CGIAR System Organization",
       "organization_url": "https://theflyway.work/explore?q=CGIAR%20System%20Organization",
-      "summary": "Independently assess projections of the CGIAR agrifood research portfolio’s benefits and how their results can inform resource allocation.",
+      "summary": "CGIAR estimates future benefits from its research to inform decisions about allocating limited funds. This independent review will examine the process used for the 2026 projections across nine programs.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -2467,7 +2645,7 @@
       "title": "Strategic Communications Intern",
       "organization": "Impact Santé Afrique",
       "organization_url": "https://theflyway.work/explore?q=Impact%20Sant%C3%A9%20Afrique",
-      "summary": "Support content, digital communications and advocacy for malaria and community health with Impact Santé Afrique and its partner networks.",
+      "summary": "Impact Santé Afrique is a women-led African nonprofit focused on malaria. Its communications work supports health advocacy, accountability and community engagement across its partner networks.",
       "location": "Worldwide",
       "work_formats": [
         "Remote",
@@ -2505,7 +2683,7 @@
       "title": "Expert individuel en développement et implémentation de plan d’action Genre_ACDC (H/F)_Projet ACDC",
       "organization": "Expertise France",
       "organization_url": "https://theflyway.work/organizations/expertise-france",
-      "summary": "Lead a gender diagnostic and develop and track a Gender Action Plan for the Africa Connect Digital Campus programme and its national research and education networks.",
+      "summary": "Expertise France’s ACDC project wants women to benefit more equitably from research and education networks. This consultancy examines barriers to participation and access across the project’s three countries.",
       "location": "Côte d’Ivoire",
       "work_formats": [
         "Remote",
@@ -2541,7 +2719,7 @@
       "title": "Diligence Coordinator (Contract Position)",
       "organization": "Chestnut Carbon",
       "organization_url": "https://theflyway.work/explore?q=Chestnut%20Carbon",
-      "summary": "Review land titles, parcel boundaries and transaction risks for improved forest management carbon projects. This remote short-term contract pays $35 to $40 per hour.",
+      "summary": "Forest Carbon Works helps private US forest landowners preserve their land while accessing carbon credit markets. This role supports preparation of new projects before land agreements are signed.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -2578,7 +2756,7 @@
       "title": "Trade Ally Manager I",
       "organization": "Energy Solutions - USA",
       "organization_url": "https://theflyway.work/explore?q=Energy%20Solutions%20-%20USA",
-      "summary": "Support energy-efficiency program outreach to contractors, distributors and manufacturers. The U.S. role is listed as remote, with East Coast or Eastern time preferred.",
+      "summary": "Energy Solutions runs programmes that help businesses and households use less energy. This role supports market engagement with the manufacturers, distributors, and contractors involved in programme delivery.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -2613,7 +2791,7 @@
       "title": "Solar Programs, Project Manager I - Consumer Protection (Remote/Hybrid - Chicago, IL/US)",
       "organization": "Energy Solutions - USA",
       "organization_url": "https://theflyway.work/explore?q=Energy%20Solutions%20-%20USA",
-      "summary": "Support solar-program consumer protection, complaint resolution and vendor oversight in distributed energy programs. The U.S. position may be remote or hybrid, with office attendance depending on team and location.",
+      "summary": "Energy Solutions wants households participating in solar programs to receive fair treatment and have problems addressed clearly. This role helps keep the consumer protection process organized and responsive.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -2648,7 +2826,7 @@
       "title": "Grantmaking Coordinator",
       "organization": "National Forest Foundation",
       "organization_url": "https://theflyway.work/explore?q=National%20Forest%20Foundation",
-      "summary": "Coordinate conservation grantmaking, initially for the Matching Awards Program supporting community stewardship on National Forests and Grasslands. This two-year full-time role is remote within the lower 48 U.S. states.",
+      "summary": "The National Forest Foundation funds conservation that supports forest resilience and healthy watersheds. This role helps the organization distribute those grants and serve the partners doing the work.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -2684,7 +2862,7 @@
       "title": "Southern Region Recreation Infrastructure Project Manager",
       "organization": "National Forest Foundation",
       "organization_url": "https://theflyway.work/explore?q=National%20Forest%20Foundation",
-      "summary": "Oversee reconstruction of three western North Carolina national forest campgrounds damaged by Hurricane Helene. The full-time five-year position combines a home office with frequent work on site.",
+      "summary": "The National Forest Foundation is helping rebuild recreation facilities with the US Forest Service. Initial priorities include three campgrounds in western North Carolina damaged by Hurricane Helene.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -2720,7 +2898,7 @@
       "title": "Recreation Director",
       "organization": "National Forest Foundation",
       "organization_url": "https://theflyway.work/explore?q=National%20Forest%20Foundation",
-      "summary": "Lead recreation infrastructure, funding innovation and visitor-use planning across the National Forest System. This full-time role is remote with frequent U.S. travel.",
+      "summary": "The National Forest Foundation is building a national programme to modernise recreation facilities and expand access to public forests. Visitor use data informs how it plans improvements.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -2756,7 +2934,7 @@
       "title": "Contractor, Market Transformation North America (6-Month Contract)",
       "organization": "Roundtable on Sustainable Palm Oil",
       "organization_url": "https://theflyway.work/explore?q=Roundtable%20on%20Sustainable%20Palm%20Oil",
-      "summary": "Help grow adoption of certified sustainable palm oil in the United States and Canada and support members on certification and compliance. The six-month remote contract accepts individual applications, with North America travel included in the budget.",
+      "summary": "The Roundtable on Sustainable Palm Oil wants more brands and suppliers in North America to use certified palm oil. The contract supports relationships with both current and prospective members.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -2792,7 +2970,7 @@
       "title": "Researcher (Chinese/English fluency) - Remote",
       "organization": "Global Energy Monitor",
       "organization_url": "https://theflyway.work/explore?q=Global%20Energy%20Monitor",
-      "summary": "Research renewable and other power stations in Chinese-speaking countries, maintain open energy datasets, and track projects’ environmental and social impacts. This is a full-time remote role; hiring outside the United States depends on the employer’s location restrictions.",
+      "summary": "Global Energy Monitor publishes open datasets on power generation. This research role focuses on projects in Chinese-speaking countries and supports work covering technologies from solar and wind to nuclear.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -2829,7 +3007,7 @@
       "title": "Senior International Adviser, Strategic Public Financial Management",
       "organization": "Prospera",
       "organization_url": "https://theflyway.work/explore?q=Prospera",
-      "summary": "Advise government counterparts on public financial management and fiscal reform. This six-month consultancy is remote, with some Jakarta business travel and an input schedule of two days per week.",
+      "summary": "Prospera supports Indonesia’s financial reform agenda through its partnership with Australia. The adviser works with senior officials in the Ministry of Finance and national planning agency.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -2865,7 +3043,7 @@
       "title": "Consultor/a en PME para América Latina",
       "organization": "KOLPING INTERNATIONAL Cooperation e.V.",
       "organization_url": "https://theflyway.work/explore?q=KOLPING%20INTERNATIONAL%20Cooperation%20e.V.",
-      "summary": "Work remotely from Latin America and travel within the region to support planning, monitoring and evaluation for development projects. The assignment can be performed as a consultancy.",
+      "summary": "Kolping International promotes sustainable development through local partner organizations in Latin America. This consultancy helps partners connect their project objectives with evidence of what is changing.",
       "location": "Latin America",
       "work_formats": [
         "Remote",
@@ -2901,7 +3079,7 @@
       "title": "Technical Officer (Climate Change Adaptation)",
       "organization": "UN-Habitat",
       "organization_url": "https://theflyway.work/explore?q=UN-Habitat",
-      "summary": "Home-based climate adaptation consultancy supporting UN-Habitat Cambodia, with field visits. The assignment covers 70 working days between 2 January and 30 June 2027. Apply by email as specified in the Terms of Reference.",
+      "summary": "UN-Habitat is developing community-led climate adaptation initiatives in Cambodia. One effort focuses on improving the resilience of ecosystems and settlements around protected areas in Kampong Speu.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -2937,7 +3115,7 @@
       "title": "CRAB Strategic Planning and MEL Systems Strengthening Consultancy",
       "organization": "Caribbean Biodiversity Fund",
       "organization_url": "https://theflyway.work/explore?q=Caribbean%20Biodiversity%20Fund",
-      "summary": "Three-month, home-based biodiversity consultancy for individual consultants, with one mission to Dominica. The official notice and Terms of Reference give conflicting budget wording; see the original documents.",
+      "summary": "The Caribbean Biodiversity Fund is supporting Dominica’s conservation trust in linking its priorities with regional conservation finance. The consultancy focuses on how the trust can understand and improve grant results.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -2974,7 +3152,7 @@
       "title": "Consultant·e pour le diagnostic et la gouvernance du Consortium Méditerranéen pour la Biodiversité",
       "organization": "Tour du Valat",
       "organization_url": "https://theflyway.work/explore?q=Tour%20du%20Valat",
-      "summary": "Short consultancy on governance of a Mediterranean biodiversity consortium, primarily remote with a possible meeting. Individual consultants or teams may apply.",
+      "summary": "Seven organisations formed the Mediterranean Biodiversity Consortium to work together on regional conservation. After more than five years, the members want an independent review of how that cooperation functions.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -3011,7 +3189,7 @@
       "title": "Director of Agricultural Policy",
       "organization": "Spark Climate Solutions",
       "organization_url": "https://theflyway.work/explore?q=Spark%20Climate%20Solutions",
-      "summary": "Develop U.S. agricultural policy for Spark’s livestock methane and agricultural nitrogen programs, working with federal agencies, producers and coalitions.",
+      "summary": "Spark Climate Solutions works on emissions that contribute strongly to warming. This role focuses on federal agricultural policy for reducing methane and nitrous oxide from farms.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3047,7 +3225,7 @@
       "title": "Deputy Director, Zero-Emission Financing",
       "organization": "Catalyst Mobility",
       "organization_url": "https://theflyway.work/explore?q=Catalyst%20Mobility",
-      "summary": "Develop financing programs and partnerships to make zero-emission trucks and equipment more accessible to fleets, and lead analysis of financing risks and policy options.",
+      "summary": "Catalyst Mobility wants more fleets to adopt zero-emission trucks and equipment. Upfront costs and financing barriers are a focus of its work with operators and lenders.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -3082,7 +3260,7 @@
       "title": "Consultancy to Support Commercial Sustainability Data Transformation Project",
       "organization": "International Planned Parenthood Federation",
       "organization_url": "https://theflyway.work/explore?q=International%20Planned%20Parenthood%20Federation",
-      "summary": "Build a data platform and modernise reporting pipelines for IPPF Member Associations, improving the quality and consistency of clinic and service data.",
+      "summary": "IPPF supports member organisations that provide sexual and reproductive healthcare. It wants a clearer view of the information they submit so it can better support their commercial sustainability.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -3121,7 +3299,7 @@
       "title": "Senior Backend Engineer - Asset Sales",
       "organization": "M-KOPA",
       "organization_url": "https://theflyway.work/explore?q=M-KOPA",
-      "summary": "Build and operate distributed .NET services that support access to credit, smartphones, and electric mobility in African markets.",
+      "summary": "M-KOPA’s asset sales platform supports access to smartphones and electric motorbikes through financing across Africa. This backend role helps the platform keep pace with growing demand.",
       "location": "Multiple countries",
       "work_formats": [
         "Remote",
@@ -3157,7 +3335,7 @@
       "title": "Fundraising and Project Development Specialist",
       "organization": "Amazon Cooperation Treaty Organization",
       "organization_url": "https://theflyway.work/explore?q=Amazon%20Cooperation%20Treaty%20Organization",
-      "summary": "Lead fundraising, project development and sustainable financing for the Amazon Basin Strategic Action Programme, focused on transboundary water resources and climate resilience.",
+      "summary": "The Amazon Basin Project seeks financial support to sustain its regional Strategic Action Programme for water resource management in the face of climate variability and change.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -3197,7 +3375,7 @@
       "title": "Director of Strategic Partnerships",
       "organization": "Simprints",
       "organization_url": "https://theflyway.work/explore?q=Simprints",
-      "summary": "Lead partnerships with ministries, multilaterals and funders to expand verified coverage and strengthen global health service delivery.",
+      "summary": "Simprints helps governments and nonprofits check whether health and development services actually reach people. This role brings partners together around projects that close gaps in service delivery data.",
       "location": "Europe",
       "work_formats": [
         "Remote",
@@ -3233,7 +3411,7 @@
       "title": "Partnerships Operations Manager",
       "organization": "Simprints",
       "organization_url": "https://theflyway.work/explore?q=Simprints",
-      "summary": "Help a global-health nonprofit improve partnerships operations, donor research, fundraising workflows, and proposal development.",
+      "summary": "Simprints builds digital tools to help health and aid programs reach the people they serve. This role supports the team developing funding and delivery relationships for that technology.",
       "location": "United Kingdom",
       "work_formats": [
         "Remote",
@@ -3269,7 +3447,7 @@
       "title": "Senior Technical Product Manager",
       "organization": "Simprints",
       "organization_url": "https://theflyway.work/explore?q=Simprints",
-      "summary": "Lead product development for a global-health nonprofit, turning user research and field feedback into solutions with mobile and cloud engineering teams.",
+      "summary": "Simprints builds biometric identification tools to verify that health and aid services reach intended beneficiaries. The role focuses on making those mobile and cloud products useful in real delivery settings.",
       "location": "Africa",
       "work_formats": [
         "Remote",
@@ -3305,7 +3483,7 @@
       "title": "CBF Corporate Board Secretary",
       "organization": "Caribbean Biodiversity Fund",
       "organization_url": "https://theflyway.work/explore?q=Caribbean%20Biodiversity%20Fund",
-      "summary": "Manage the board and committee governance cycle, statutory filings and records, and follow-through for the Caribbean Biodiversity Fund.",
+      "summary": "The Caribbean Biodiversity Fund provides long-term financing for conservation and sustainable development. This position supports the board’s governance and the organisation’s legal obligations as a UK charity.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -3342,7 +3520,7 @@
       "title": "Strategic Initiatives Manager (Executive Office)",
       "organization": "Climate Cabinet",
       "organization_url": "https://theflyway.work/explore?q=Climate%20Cabinet",
-      "summary": "Support the executive director of a state climate policy organization through cross-team project management, events, writing and improved workflows.",
+      "summary": "Climate Cabinet’s executive office helps a national climate organisation set priorities and keep work moving across teams. This role extends the executive director’s ability to act on those priorities.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3378,7 +3556,7 @@
       "title": "Development Partnerships Director",
       "organization": "Climate Cabinet",
       "organization_url": "https://theflyway.work/explore?q=Climate%20Cabinet",
-      "summary": "Cultivate institutional funders, secure gifts and build a durable fundraising portfolio for state and local climate work.",
+      "summary": "Climate Cabinet works where climate policy meets state and local politics. This role helps the organization broaden its funding base among institutions and philanthropic intermediaries.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3414,7 +3592,7 @@
       "title": "Product Engineer, Data Products & UX - Contract",
       "organization": "Climate Cabinet",
       "organization_url": "https://theflyway.work/explore?q=Climate%20Cabinet",
-      "summary": "Build and maintain public and internal data products that make climate policy data useful for lawmakers, staff and coalition partners.",
+      "summary": "Climate Cabinet helps state and local officials act on climate policy. This role makes the organization’s datasets more useful to staff and partners through accessible software.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3451,7 +3629,7 @@
       "title": "Lead Product Manager (Senior)",
       "organization": "EnergyHub",
       "organization_url": "https://theflyway.work/organizations/energyhub",
-      "summary": "Lead utility system integrations for distributed energy assets and virtual power plants.",
+      "summary": "EnergyHub helps utilities connect distributed energy resources to systems they already use. This role focuses on making those connections dependable, so utilities can enrol customers and manage grid programmes.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -3486,7 +3664,7 @@
       "title": "Launch Program Manager - Contract",
       "organization": "EnergyHub",
       "organization_url": "https://theflyway.work/organizations/energyhub",
-      "summary": "Launch and integrate utility thermostat, battery and EV programs for distributed grid flexibility.",
+      "summary": "EnergyHub helps utilities use household devices to manage demand on the grid. This contract role supports new utility programmes involving smart thermostats, batteries and electric vehicles.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3522,7 +3700,7 @@
       "title": "Energy Data Scientist",
       "organization": "EnergyHub",
       "organization_url": "https://theflyway.work/organizations/energyhub",
-      "summary": "Develop forecasting, modeling, and performance evaluation tools for distributed energy devices and grid control algorithms.",
+      "summary": "EnergyHub connects devices such as thermostats, electric vehicles and batteries to the grid. This role helps the company understand what these distributed devices deliver to energy utilities.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -3557,7 +3735,7 @@
       "title": "Senior Data Engineer, C&I",
       "organization": "EnergyHub",
       "organization_url": "https://theflyway.work/organizations/energyhub",
-      "summary": "Build metering, measurement and verification data pipelines for commercial and industrial demand-response programs.",
+      "summary": "EnergyHub helps factories, offices and retailers reduce electricity use when the grid is under pressure. The role supports the systems that turn meter readings into trustworthy measures of participation.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -3592,7 +3770,7 @@
       "title": "Policy Lead",
       "organization": "Reflective",
       "organization_url": "https://theflyway.work/explore?q=Reflective",
-      "summary": "Lead policy research, legal analysis and government engagement on the governance of sunlight reflection research.",
+      "summary": "Reflective is a nonprofit research organisation that helps the world make informed decisions about sunlight reflection. This role addresses the policy and governance questions surrounding that research.",
       "location": "Worldwide",
       "work_formats": [
         "Remote",
@@ -3628,7 +3806,7 @@
       "title": "Head of Policy and Public Affairs",
       "organization": "Arbor Energy",
       "organization_url": "https://theflyway.work/explore?q=Arbor%20Energy",
-      "summary": "Lead federal and state policy, permitting and public affairs for clean-power infrastructure with integrated carbon capture.",
+      "summary": "Arbor Energy is developing baseload power systems with integrated carbon capture. This role helps the company understand the policy conditions that influence where and how its technology can be deployed.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -3663,7 +3841,7 @@
       "title": "Manager, Policy and Regulatory Affairs",
       "organization": "EnergyHub",
       "organization_url": "https://theflyway.work/organizations/energyhub",
-      "summary": "Lead regulatory and legislative advocacy for distributed energy resources, demand flexibility and grid modernization, with a focus on Midwest markets.",
+      "summary": "EnergyHub works with utilities and customers to use distributed energy more effectively. This role focuses on how electricity rules in central and eastern states affect that work.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -3698,7 +3876,7 @@
       "title": "Temporary Washington Organizer",
       "organization": "Food & Water Watch",
       "organization_url": "https://theflyway.work/organizations/food-and-water-watch",
-      "summary": "Build support for a statewide moratorium on new data centers through grassroots organizing in western Washington and help protect water, food and climate.",
+      "summary": "Food & Water Watch campaigns in western Washington for clean water, safe food, and a livable climate. This temporary role is part of its local organising effort.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3735,7 +3913,7 @@
       "title": "New Jersey Organizer",
       "organization": "Food & Water Watch",
       "organization_url": "https://theflyway.work/organizations/food-and-water-watch",
-      "summary": "Organize New Jersey volunteers and coalitions for a data center moratorium and related food, water and climate campaigns.",
+      "summary": "Food & Water Watch wants New Jersey to enact a data centre moratorium. This role joins its state team, which works on that campaign and related environmental issues.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3772,7 +3950,7 @@
       "title": "National Senior Organizer (remote)",
       "organization": "Food & Water Watch",
       "organization_url": "https://theflyway.work/organizations/food-and-water-watch",
-      "summary": "Lead volunteer outreach and grassroots campaigns on food, water and climate, including campaigns to stop the buildout of AI data centers.",
+      "summary": "Food & Water Watch organizes around safe food, clean drinking water and climate. This role supports its national volunteer network, including campaigns opposing data centre expansion.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3810,7 +3988,7 @@
       "title": "Northeast Program Director",
       "organization": "Jobs to Move America",
       "organization_url": "https://theflyway.work/explore?q=Jobs%20to%20Move%20America",
-      "summary": "Lead organizing, research and policy campaigns to secure workforce and community benefits agreements with green manufacturers and promote inclusive public purchasing.",
+      "summary": "Jobs to Move America works to influence public spending and corporate practices in manufacturing. Its Northeast programme focuses on making green manufacturing jobs benefit workers and neighbouring communities.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3846,7 +4024,7 @@
       "title": "Student Extern for Environmental Policy",
       "organization": "New York State Office of the Attorney General",
       "organization_url": "https://theflyway.work/organizations/new-york-state-office-of-the-attorney-general",
-      "summary": "Research environmental policy and contribute to the Albany Environmental Protection Bureau’s work for academic credit.",
+      "summary": "The New York Attorney General’s Environmental Protection Bureau works on matters such as air, energy, water and environmental justice. This placement exposes students to the policy side of that work.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -3881,7 +4059,7 @@
       "title": "Senior Organizer of Campaigns",
       "organization": "Right to the City Alliance",
       "organization_url": "https://theflyway.work/explore?q=Right%20to%20the%20City%20Alliance",
-      "summary": "Co-lead the national Homes for All campaign on rent control and social housing. Coordinate member organizations and support tenant unions, tenant leadership and housing policy organizing.",
+      "summary": "Right to the City Alliance’s Homes for All campaign brings grassroots groups together around housing justice. This role connects national strategy with organizing led by member groups and affected communities.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3915,7 +4093,7 @@
       "title": "High School Reform Project Coordinator",
       "organization": "KATARIBA",
       "organization_url": "https://theflyway.work/explore?q=KATARIBA",
-      "summary": "Help Japanese schools and local education authorities expand learning options and access. Design support plans, coordinate training and share findings with the national education ministry. Fully remote work is available for the contractor option; the standard employee arrangement requires at least two days a week in Tokyo.",
+      "summary": "Katariba helps small Japanese high schools offer more learning choices despite falling enrolment and geographic barriers. This role supports its work with education authorities on national high school reform.",
       "location": "Japan",
       "work_formats": [
         "Remote",
@@ -3951,7 +4129,7 @@
       "title": "Provincial Sustainability Assistant",
       "organization": "Felician Sisters of North America",
       "organization_url": "https://theflyway.work/explore?q=Felician%20Sisters%20of%20North%20America",
-      "summary": "Research sustainability issues, support environmental education and corporate engagement, and help track the impact of stewardship programs. The role averages 20–29 hours a week and is remote within designated U.S. locations, with 15–20% travel in the U.S. and Canada.",
+      "summary": "The Felician Sisters want environmental stewardship to inform the work of their ministries. This position connects provincial sustainability priorities with daily practices across their community.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -3987,7 +4165,7 @@
       "title": "Campaigner, Carnivore Conservation (Staff or Senior)",
       "organization": "Center for Biological Diversity",
       "organization_url": "https://theflyway.work/organizations/center-for-biological-diversity",
-      "summary": "Run advocacy and outreach campaigns to protect imperiled carnivores and their habitats. This full-time remote U.S. position prefers candidates in Montana, Idaho or Wyoming and involves periodic in-person events and travel.",
+      "summary": "The Center for Biological Diversity’s carnivore programme works to protect threatened wolves, grizzly bears and other predators. This role supports advocacy for those species and their habitats.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -4023,7 +4201,7 @@
       "title": "Sustainable Poultry Farming/Agriculture Sales Engagement Manager (India)",
       "organization": "Lever Foundation",
       "organization_url": "https://theflyway.work/explore?q=Lever%20Foundation",
-      "summary": "Help medium and large egg producers in India transition to cage-free production through outreach, producer relationships and sector resources. This full-time position is home-based in India with some travel.",
+      "summary": "The organization works with India’s egg industry to encourage producers to move toward cage-free production. This role focuses on the medium and large businesses that could expand adoption.",
       "location": "India",
       "work_formats": [
         "Remote",
@@ -4061,7 +4239,7 @@
       "title": "Manager, Governance and Business Advising",
       "organization": "ROC USA",
       "organization_url": "https://theflyway.work/explore?q=ROC%20USA",
-      "summary": "Lead a team that advises the volunteer boards of resident-owned housing communities. Improve service standards and coach boards on governance, business planning, and compliance.",
+      "summary": "ROC USA helps residents run their own communities through volunteer boards. This manager leads the team that advises those boards and handles a small set of complex communities.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -4097,7 +4275,7 @@
       "title": "Korea Program Analyst",
       "organization": "Asia Investor Group on Climate Change",
       "organization_url": "https://theflyway.work/explore?q=Asia%20Investor%20Group%20on%20Climate%20Change",
-      "summary": "Analyse Korean climate, energy and sustainable finance policy for institutional investors. Monitor power-sector developments and support investor engagement and policy submissions. This is a full-time remote role based in South Korea.",
+      "summary": "The Asia Investor Group on Climate Change helps investors understand what Korea’s transition means for their portfolios. This analyst follows developments that shape the power market and sustainable finance.",
       "location": "South Korea",
       "work_formats": [
         "Remote",
@@ -4134,7 +4312,7 @@
       "title": "Indonesia Lead, Investor Engagement",
       "organization": "Asia Investor Group on Climate Change",
       "organization_url": "https://theflyway.work/explore?q=Asia%20Investor%20Group%20on%20Climate%20Change",
-      "summary": "Help institutional investors shape co-investment, governance, disclosure and bankability pathways for Indonesia’s solar programme. Based in Jakarta, this is a full-time remote role focused on work in Indonesia.",
+      "summary": "The Asia Investor Group on Climate Change connects Indonesian solar programme leaders with institutional investors. This Jakarta-based position helps address what those investors need to commit capital.",
       "location": "Indonesia",
       "work_formats": [
         "Remote",
@@ -4171,7 +4349,7 @@
       "title": "Policy Analyst, Philippines",
       "organization": "Asia Investor Group on Climate Change",
       "organization_url": "https://theflyway.work/explore?q=Asia%20Investor%20Group%20on%20Climate%20Change",
-      "summary": "Research Philippine energy policy and power-sector investment, develop policy recommendations and engage with policymakers and financial institutions. This is a full-time remote role based in the Philippines.",
+      "summary": "The Asia Investor Group on Climate Change focuses on conditions that enable investment in the Philippine power transition. Its work spans renewable generation, grids and storage.",
       "location": "Philippines",
       "work_formats": [
         "Remote",
@@ -4208,7 +4386,7 @@
       "title": "Director, Indigenous Programs",
       "organization": "Right To Play",
       "organization_url": "https://theflyway.work/explore?q=Right%20To%20Play",
-      "summary": "Lead Indigenous community-led learning, youth development and wellbeing programs across Canada. Full-time; remote arrangements may be accommodated for experienced candidates outside Ontario, with Toronto attendance about 3–7 days monthly and community travel. English required; Indigenous languages and French are assets.",
+      "summary": "Right To Play partners with First Nations, Inuit and Métis communities across Canada. Its play-based programmes help Indigenous young people build leadership skills and strengthen community well-being.",
       "location": "Canada",
       "work_formats": [
         "Remote",
@@ -4244,7 +4422,7 @@
       "title": "Coastal Economics Intern",
       "organization": "University of Georgia",
       "organization_url": "https://theflyway.work/organizations/university-of-georgia",
-      "summary": "Support coastal and marine economics research at UGA Marine Extension and Georgia Sea Grant through literature reviews, survey design, data collection/analysis and outreach materials. Brunswick station/remote option; 19 hours per week and .49 FTE. Currently enrolled students aged18+ with US citizenship or valid US work visa required.",
+      "summary": "University of Georgia Marine Extension and Georgia Sea Grant use economics to understand coastal and marine issues. The internship gives a student practical exposure to research that supports those programs.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -4281,7 +4459,7 @@
       "title": "Manager / Senior Manager, Incubation",
       "organization": "The AI Access Initiative (2AI)",
       "organization_url": "https://theflyway.work/explore?q=The%20AI%20Access%20Initiative%20(2AI)",
-      "summary": "Lead research, cost-effectiveness analysis and field pilots to identify and scale AI-enabled development interventions in low- and middle-income countries. Fully remote within North America, with up to 25% international travel.",
+      "summary": "The AI Access Initiative looks for ways that AI could benefit people in lower-income countries. Its incubation team tests which ideas have enough evidence and potential to warrant further investment.",
       "location": "North America",
       "work_formats": [
         "Remote",
@@ -4317,7 +4495,7 @@
       "title": "Associate Vice President, Philanthropy",
       "organization": "The Humane League",
       "organization_url": "https://theflyway.work/explore?q=The%20Humane%20League",
-      "summary": "Lead global donor relations, major and planned giving, capital-campaign strategy and philanthropy staff for an animal-protection nonprofit. Personally cultivate and secure major gifts while overseeing donor programs and revenue planning.",
+      "summary": "The Humane League works to end the abuse of animals raised for food. This role helps sustain that work through a global philanthropy programme.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -4349,50 +4527,11 @@
       "sector": "policy-research-and-comms"
     },
     {
-      "id": "97e18046-ecc6-4d57-97bc-f39f19db671f",
-      "title": "Global Corporate Relations Lead - Asia",
-      "organization": "The Humane League",
-      "organization_url": "https://theflyway.work/explore?q=The%20Humane%20League",
-      "summary": "Negotiate with multinational food companies on animal-welfare commitments and cage-free egg supply chains; coordinate research, corporate relationships and Open Wing Alliance campaigns across Asia.",
-      "location": "Japan",
-      "work_formats": [
-        "Remote",
-        "Full-time",
-        "Employee"
-      ],
-      "languages": [
-        "English",
-        "Japanese",
-        "Korean"
-      ],
-      "language_requirement": "English or Japanese or Korean",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/97e18046-ecc6-4d57-97bc-f39f19db671f",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Policy & Programs",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
-    },
-    {
       "id": "ce86a5e6-d5ab-4219-b04a-a51b8bc600db",
       "title": "Digital Accessibility Coordinator (IT@JH University Information Systems)",
       "organization": "Johns Hopkins University",
       "organization_url": "https://theflyway.work/organizations/johns-hopkins-university",
-      "summary": "Lead disability-related digital accessibility across JHU through standards, audits, remediation, accessible procurement, staff training and assistive-technology assessment. Explicitly full-time and remote, with less than 10% on-site work allowed by the source.",
+      "summary": "Johns Hopkins University Information Systems wants its digital services to be usable by more people. This role supports accessibility across university websites, platforms, and services.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -4428,7 +4567,7 @@
       "title": "Research Assistant (Epidemiology)",
       "organization": "Johns Hopkins University",
       "organization_url": "https://theflyway.work/organizations/johns-hopkins-university",
-      "summary": "Support the Program for Implementation and Equity Research’s NIH-funded domestic HIV implementation studies through data collection, modeling, statistical analysis and reports. Remote and casual/on-call. The source salary range is malformed, so no compensation label is supplied.",
+      "summary": "Johns Hopkins sought a research assistant for its Program for Implementation and Equity Research, whose NIH-funded studies examined how HIV-related interventions are put into practice in the United States.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -4463,7 +4602,7 @@
       "title": "Research Assistant (Health Policy and Management)",
       "organization": "Johns Hopkins University",
       "organization_url": "https://theflyway.work/organizations/johns-hopkins-university",
-      "summary": "Support the MOVED study on housing mobility, poverty and family health. This Nashville-based role includes phone and in-home interviews and health measurements, with some evenings/weekends. The portal labels it remote, but local fieldwork is required; hours are casual/on-call.",
+      "summary": "Johns Hopkins sought a research assistant for the MOVED Study, which examines whether helping families move to better-resourced neighbourhoods affects the health of adults and children.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -4498,7 +4637,7 @@
       "title": "Sr. Technical Advisor, Research Compliance",
       "organization": "Johns Hopkins University",
       "organization_url": "https://theflyway.work/organizations/johns-hopkins-university",
-      "summary": "Provide Jhpiego research-compliance leadership, human-subjects/non-research reviews, data-management guidance and project closeout support. Remote and casual/on-call; the stated term is July 1, 2026–June 30, 2027. Role-specific 24-hour weekly expectations differ from the general schedule.",
+      "summary": "This Jhpiego role helps international health teams distinguish formal research involving people from other learning activities and meet ethical obligations across both.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -4531,7 +4670,7 @@
       "title": "Research Assistant (Health Policy & Management)",
       "organization": "Johns Hopkins University",
       "organization_url": "https://theflyway.work/organizations/johns-hopkins-university",
-      "summary": "Support research on prescription-drug affordability and access through policy analysis, literature reviews, data documentation, spending analyses and hospital community-benefit work. Remote and casual/on-call, with up to 27 hours weekly; explicit part-time status is not stated.",
+      "summary": "Support a Johns Hopkins initiative investigating what affects prescription drug access and affordability. The research is designed to help inform decisions on drug policy.",
       "location": "Not specified",
       "work_formats": [
         "Remote"
@@ -4566,7 +4705,7 @@
       "title": "Research Assistant (HPM - Center for Gun Violence Solutions)",
       "organization": "Johns Hopkins University",
       "organization_url": "https://theflyway.work/organizations/johns-hopkins-university",
-      "summary": "Collect sensitive gun-violence research data with vulnerable communities at four sites around Chicago. The role requires a Chicago base and independent travel to collection sites despite the portal’s remote label. Casual/on-call, with variable hours up to 27 per week.",
+      "summary": "This Johns Hopkins role supports a Center for Gun Violence Solutions study involving communities whose members are at greater risk of gun violence.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -4601,7 +4740,7 @@
       "title": "Research Assistant (SOM Pediatrics Infectious Disease)",
       "organization": "Johns Hopkins University",
       "organization_url": "https://theflyway.work/organizations/johns-hopkins-university",
-      "summary": "Support the SMILE-TB pediatric tuberculosis study across nine research sites in seven countries, including regulatory and trial operations, study data and participant contact. Remote with variable casual/on-call hours; the source does not classify the role as part-time.",
+      "summary": "This Johns Hopkins University role supports a multi-country pediatric clinical study assessing shorter treatment for children with tuberculosis, with research teams working across partner sites.",
       "location": "United States",
       "work_formats": [
         "Remote"
@@ -4636,7 +4775,7 @@
       "title": "Fellows Program (Economics & Policy)",
       "organization": "Anthropic",
       "organization_url": "https://theflyway.work/explore?q=Anthropic",
-      "summary": "Conduct economics and policy research on AI’s effects on labor markets, the future of work and society. Four-month full-time fellowship, with possible extension. Remote participation is available in the US, UK or Canada, with full-time work authorization for participation and residence in that country. Applications are reviewed on a rolling basis for the cohort expected to begin in January 2027.",
+      "summary": "This Anthropic Institute fellowship focuses on the economic and public-policy implications of AI, including how wider adoption could affect jobs, markets, and society.",
       "location": "Canada",
       "work_formats": [
         "Remote",
@@ -4672,7 +4811,7 @@
       "title": "Visiting Research Fellow, Global Health & Development",
       "organization": "Ambitious Impact",
       "organization_url": "https://theflyway.work/organizations/ambitious-impact",
-      "summary": "Join applied research evaluating global health and development charity ideas. Full-time, fixed-term fellowship of approximately five months, starting around January/February 2027. In-person work in London is preferred; remote work is considered. Approximately GBP 25/hour, up to 35 hours/week, depending on financial needs. No visa sponsorship; UK work rights are needed if based there. Rolling applications.",
+      "summary": "Ambitious Impact’s fellowship trains researchers to help decide which global health and development ideas should become charities. Fellows work with a research team and receive feedback from senior staff.",
       "location": "United Kingdom",
       "work_formats": [
         "Remote",
@@ -4709,7 +4848,7 @@
       "title": "Senior Research Manager, Global Health & Development",
       "organization": "Ambitious Impact",
       "organization_url": "https://theflyway.work/organizations/ambitious-impact",
-      "summary": "Lead global health and development research, evaluate interventions and guide researchers in identifying new charity opportunities. Full-time, based in London; remote-friendly for the right candidate. Salary GBP 45,000–90,000, based on needs and location. Rolling applications begin with an expression of interest.",
+      "summary": "Ambitious Impact wants to launch more effective charities in global health and development. Research feeds directly into its incubator, so the ideas shaped here can become independent organizations.",
       "location": "United Kingdom",
       "work_formats": [
         "Remote",
@@ -4745,7 +4884,7 @@
       "title": "William Randolph Hearst Fellow",
       "organization": "Aspen Institute",
       "organization_url": "https://theflyway.work/explore?q=Aspen%20Institute",
-      "summary": "Working fellowship supporting philanthropy and social innovation through research, writing, and program administration. Remote or Washington, DC; enrolled undergraduate or graduate students with US work authorization.",
+      "summary": "The Aspen Institute's Philanthropy and Social Innovation program works with foundations, nonprofits, social enterprises, and public-private partnerships. This fellowship offers students experience in the social sector.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -4781,7 +4920,7 @@
       "title": "Director, International Government Relations",
       "organization": "Ocean Conservancy",
       "organization_url": "https://theflyway.work/organizations/ocean-conservancy",
-      "summary": "The Director, International Government Relations is responsible for coordinating Ocean Conservancy's (OC) international policy advocacy across conservation programs and the International Government Relations (IGR) team, ensuring OC shows up before governments and institutions with a single, credible Remote in US states AK, CA, FL, MD, OR, TX, WA, WV; Washington DC preferred hybrid; other locations not confirmed remote",
+      "summary": "Ocean Conservancy's international advocacy spans multiple ocean conservation issues. This director helps the organization maintain a unified approach as it works with governments and international institutions.",
       "location": "United States",
       "work_formats": [
         "Remote",
@@ -4813,46 +4952,11 @@
       "sector": "policy-research-and-comms"
     },
     {
-      "id": "e837e4f4-de5c-477c-8f1c-a297fe72ae92",
-      "title": "Dana Wolfe Memorial Legal Intern",
-      "organization": "Ocean Conservancy",
-      "organization_url": "https://theflyway.work/organizations/ocean-conservancy",
-      "summary": "We are currently seeking a legal intern to serve as our Dana Wolfe Memorial Legal Intern during Summer 2027. This is a 40-hour per week working internship for rising second- or third-year law students spanning approximately 10 to 12 weeks. Interns may work remotely from select states or may work fro Remote option limited to AK, CA, DC, FL, MD, OR, TX, VA, WA, WV, United States",
-      "location": "United States",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/e837e4f4-de5c-477c-8f1c-a297fe72ae92",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Policy & Programs",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
-    },
-    {
       "id": "dc6b2202-9531-42a7-8869-d55c6f1e1464",
       "title": "Roster: Internal AI and Automation Consultant",
       "organization": "International Telecommunication Union",
       "organization_url": "https://theflyway.work/explore?q=International%20Telecommunication%20Union",
-      "summary": "Home-based three-month consultancy building internal AI agents, workflow automation and enterprise AI capabilities; possible three-month extension. USD 280–650/day.",
+      "summary": "Join the International Telecommunication Union’s consultant roster to help the agency adopt AI for internal work. The focus is on institutional readiness and practical improvements for staff.",
       "location": "Not specified",
       "work_formats": [
         "Remote",
@@ -4888,7 +4992,7 @@
       "title": "HR Policy Consultant Roster",
       "organization": "UNESCO",
       "organization_url": "https://theflyway.work/explore?q=UNESCO",
-      "summary": "Join UNESCO’s remote roster of international HR-policy consultants for research, benchmarking, policy drafting and staff-rule interpretation. Future assignments may last 1–11 months, full-time or part-time, without relocation. Roster admission guarantees no assignment, hours or income.",
+      "summary": "This UNESCO roster provides specialist support when its human resources bureau needs to update or clarify rules governing employment conditions, benefits, and staff entitlements.",
       "location": "France",
       "work_formats": [
         "Remote",

@@ -1,9 +1,9 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-12",
+  "seed_updated_at": "2026-12-13",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
-  "all_visa_friendly_employers_count": 214,
+  "all_visa_friendly_employers_count": 224,
   "verified_with_evidence": [
     {
       "organization": "80,000 Hours",
@@ -2964,7 +2964,7 @@
   "all_visa_friendly_employers": [
     {
       "organization": "Penn State",
-      "open_jobs_seed": 151,
+      "open_jobs_seed": 158,
       "open_remote_jobs_seed": 7,
       "categories": [
         "Carbon & Energy",
@@ -2980,7 +2980,11 @@
         "Social Impact",
         "Sustainable Agriculture",
         "Water & Sanitation",
-        "其他"
+        "其他",
+        "Environmental Health",
+        "Public Health",
+        "Sustainability",
+        "Waste & Recycling"
       ]
     },
     {
@@ -3003,8 +3007,17 @@
       ]
     },
     {
+      "organization": "PATH",
+      "open_jobs_seed": 58,
+      "open_remote_jobs_seed": 8,
+      "categories": [
+        "International Development",
+        "Global Health"
+      ]
+    },
+    {
       "organization": "Northeastern University",
-      "open_jobs_seed": 47,
+      "open_jobs_seed": 50,
       "open_remote_jobs_seed": 6,
       "categories": [
         "Climate & Environment",
@@ -3012,7 +3025,18 @@
         "Nature & Biodiversity",
         "Policy & Programs",
         "Sustainability",
-        "其他"
+        "其他",
+        "Climate Policy"
+      ]
+    },
+    {
+      "organization": "University of Georgia",
+      "open_jobs_seed": 33,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Impact Research",
+        "其他",
+        "Nature & Biodiversity"
       ]
     },
     {
@@ -3029,15 +3053,33 @@
       ]
     },
     {
+      "organization": "Evidence Action",
+      "open_jobs_seed": 28,
+      "open_remote_jobs_seed": 10,
+      "categories": [
+        "其他",
+        "International Development"
+      ]
+    },
+    {
       "organization": "SLR Consulting",
-      "open_jobs_seed": 24,
-      "open_remote_jobs_seed": 15,
+      "open_jobs_seed": 28,
+      "open_remote_jobs_seed": 18,
       "categories": [
         "Climate & Environment",
         "Environment",
         "ESG & Reporting",
         "sustainability",
-        "Water & Sanitation"
+        "Water & Sanitation",
+        "Nature & Biodiversity"
+      ]
+    },
+    {
+      "organization": "Gates Foundation",
+      "open_jobs_seed": 23,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "International Development"
       ]
     },
     {
@@ -3052,6 +3094,61 @@
       ]
     },
     {
+      "organization": "Google",
+      "open_jobs_seed": 21,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate Policy",
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Mars",
+      "open_jobs_seed": 21,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate Policy",
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "University of North Carolina at Chapel Hill",
+      "open_jobs_seed": 21,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Environment & Sustainability",
+        "Public Health",
+        "Social Development"
+      ]
+    },
+    {
+      "organization": "EcoVadis",
+      "open_jobs_seed": 19,
+      "open_remote_jobs_seed": 4,
+      "categories": [
+        "其他",
+        "ESG"
+      ]
+    },
+    {
+      "organization": "Swedish University of Agricultural Sciences",
+      "open_jobs_seed": 19,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate & Environment",
+        "Nature & Biodiversity",
+        "Sustainable Agriculture"
+      ]
+    },
+    {
+      "organization": "International Union for Conservation of Nature",
+      "open_jobs_seed": 18,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Nature & Biodiversity"
+      ]
+    },
+    {
       "organization": "GiveDirectly",
       "open_jobs_seed": 17,
       "open_remote_jobs_seed": 16,
@@ -3060,6 +3157,40 @@
         "Impact Research",
         "International Development",
         "其他"
+      ]
+    },
+    {
+      "organization": "IDinsight",
+      "open_jobs_seed": 16,
+      "open_remote_jobs_seed": 4,
+      "categories": [
+        "Impact Research",
+        "Policy & Programs",
+        "International Development"
+      ]
+    },
+    {
+      "organization": "Johns Hopkins University",
+      "open_jobs_seed": 16,
+      "open_remote_jobs_seed": 6,
+      "categories": [
+        "impact_research",
+        "policy",
+        "Clean Energy",
+        "Environmental Health",
+        "Public Health"
+      ]
+    },
+    {
+      "organization": "NVIDIA",
+      "open_jobs_seed": 16,
+      "open_remote_jobs_seed": 12,
+      "categories": [
+        "Carbon & Energy",
+        "Impact Research",
+        "其他",
+        "Climate & Energy",
+        "Energy"
       ]
     },
     {
@@ -3073,66 +3204,96 @@
       ]
     },
     {
-      "organization": "University of Georgia",
-      "open_jobs_seed": 14,
+      "organization": "Emory University",
+      "open_jobs_seed": 13,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "其他",
+        "Environmental Science",
+        "Public Health"
+      ]
+    },
+    {
+      "organization": "L’Oréal",
+      "open_jobs_seed": 13,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Environmental Management"
+      ]
+    },
+    {
+      "organization": "University of Washington",
+      "open_jobs_seed": 11,
       "open_remote_jobs_seed": 1,
       "categories": [
+        "其他",
+        "Public Health"
+      ]
+    },
+    {
+      "organization": "Lawrence Livermore National Laboratory",
+      "open_jobs_seed": 10,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate & Environment",
         "Impact Research",
-        "其他"
+        "Climate Policy",
+        "Energy"
+      ]
+    },
+    {
+      "organization": "Right To Play",
+      "open_jobs_seed": 10,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Policy & Programs",
+        "International Development"
       ]
     },
     {
       "organization": "GiveWell",
-      "open_jobs_seed": 13,
-      "open_remote_jobs_seed": 13,
+      "open_jobs_seed": 9,
+      "open_remote_jobs_seed": 9,
       "categories": [
         "International Development"
       ]
     },
     {
-      "organization": "NVIDIA",
-      "open_jobs_seed": 12,
-      "open_remote_jobs_seed": 12,
+      "organization": "Last Mile Health",
+      "open_jobs_seed": 9,
+      "open_remote_jobs_seed": 1,
       "categories": [
-        "Carbon & Energy",
-        "Impact Research",
-        "其他"
+        "other",
+        "Policy & Programs",
+        "Global Health"
       ]
     },
     {
-      "organization": "Teach For All",
-      "open_jobs_seed": 11,
-      "open_remote_jobs_seed": 11,
+      "organization": "Medair",
+      "open_jobs_seed": 9,
+      "open_remote_jobs_seed": 0,
       "categories": [
-        "International Development",
+        "Policy & Programs",
+        "International Development"
+      ]
+    },
+    {
+      "organization": "Microsoft",
+      "open_jobs_seed": 9,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Carbon & Energy",
+        "Climate Policy",
         "Policy & Programs"
       ]
     },
     {
-      "organization": "PATH",
-      "open_jobs_seed": 10,
-      "open_remote_jobs_seed": 7,
-      "categories": [
-        "International Development"
-      ]
-    },
-    {
-      "organization": "Harvard University",
+      "organization": "Teach For All",
       "open_jobs_seed": 9,
-      "open_remote_jobs_seed": 5,
+      "open_remote_jobs_seed": 9,
       "categories": [
-        "Other",
-        "其他"
-      ]
-    },
-    {
-      "organization": "Johns Hopkins University",
-      "open_jobs_seed": 9,
-      "open_remote_jobs_seed": 8,
-      "categories": [
-        "impact_research",
-        "Nature & Biodiversity",
-        "policy"
+        "International Development",
+        "Policy & Programs"
       ]
     },
     {
@@ -3145,15 +3306,50 @@
       ]
     },
     {
+      "organization": "Digital Green",
+      "open_jobs_seed": 8,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Policy & Programs"
+      ]
+    },
+    {
       "organization": "Ocean Conservancy",
       "open_jobs_seed": 8,
-      "open_remote_jobs_seed": 8,
+      "open_remote_jobs_seed": 5,
       "categories": [
         "Carbon & Energy",
-        "Climate & Environment",
         "Nature & Biodiversity",
         "Policy & Programs",
         "其他"
+      ]
+    },
+    {
+      "organization": "Rare",
+      "open_jobs_seed": 8,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "Nature & Biodiversity",
+        "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Rutgers University–New Brunswick",
+      "open_jobs_seed": 8,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他",
+        "Climate & Environment"
+      ]
+    },
+    {
+      "organization": "McGill University",
+      "open_jobs_seed": 7,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "AI Safety",
+        "Environmental Science",
+        "Global Health"
       ]
     },
     {
@@ -3165,11 +3361,15 @@
       ]
     },
     {
-      "organization": "University of Washington",
-      "open_jobs_seed": 7,
-      "open_remote_jobs_seed": 1,
+      "organization": "Environmental Defense Fund",
+      "open_jobs_seed": 6,
+      "open_remote_jobs_seed": 4,
       "categories": [
-        "其他"
+        "Sustainable Finance",
+        "Climate",
+        "Climate Economics",
+        "Climate Finance",
+        "ESG"
       ]
     },
     {
@@ -3181,6 +3381,16 @@
       ]
     },
     {
+      "organization": "Harvard University",
+      "open_jobs_seed": 6,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Other",
+        "其他",
+        "Clean Energy"
+      ]
+    },
+    {
       "organization": "ICRISAT - The International Crops Research Institute for the Semi-Arid Tropics",
       "open_jobs_seed": 6,
       "open_remote_jobs_seed": 0,
@@ -3188,15 +3398,6 @@
         "Environmental Communications",
         "Policy & Programs",
         "Sustainable Agriculture"
-      ]
-    },
-    {
-      "organization": "IDinsight",
-      "open_jobs_seed": 6,
-      "open_remote_jobs_seed": 4,
-      "categories": [
-        "Impact Research",
-        "Policy & Programs"
       ]
     },
     {
@@ -3218,11 +3419,13 @@
       ]
     },
     {
-      "organization": "Emory University",
+      "organization": "Baker Tilly (US)",
       "open_jobs_seed": 5,
-      "open_remote_jobs_seed": 2,
+      "open_remote_jobs_seed": 4,
       "categories": [
-        "其他"
+        "Sustainable Finance",
+        "其他",
+        "Climate Finance"
       ]
     },
     {
@@ -3232,15 +3435,6 @@
       "categories": [
         "Impact Research",
         "Policy & Programs"
-      ]
-    },
-    {
-      "organization": "Lawrence Livermore National Laboratory",
-      "open_jobs_seed": 5,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Climate & Environment",
-        "Impact Research"
       ]
     },
     {
@@ -3263,6 +3457,15 @@
       ]
     },
     {
+      "organization": "Tesla",
+      "open_jobs_seed": 5,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Clean Energy",
+        "Environmental Compliance"
+      ]
+    },
+    {
       "organization": "The University of Hong Kong",
       "open_jobs_seed": 5,
       "open_remote_jobs_seed": 0,
@@ -3270,6 +3473,23 @@
         "Climate",
         "ESG & Sustainability",
         "其他"
+      ]
+    },
+    {
+      "organization": "White Circle",
+      "open_jobs_seed": 5,
+      "open_remote_jobs_seed": 5,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "Carnegie Mellon University",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他",
+        "Policy & Programs"
       ]
     },
     {
@@ -3281,19 +3501,14 @@
       ]
     },
     {
-      "organization": "Cohere",
+      "organization": "Conservation X Labs",
       "open_jobs_seed": 4,
-      "open_remote_jobs_seed": 4,
+      "open_remote_jobs_seed": 3,
       "categories": [
-        "其他"
-      ]
-    },
-    {
-      "organization": "EcoVadis",
-      "open_jobs_seed": 4,
-      "open_remote_jobs_seed": 4,
-      "categories": [
-        "其他"
+        "Biodiversity & Conservation",
+        "Climate & Environment",
+        "Climate Data & Technology",
+        "Nature & Biodiversity"
       ]
     },
     {
@@ -3306,29 +3521,11 @@
       ]
     },
     {
-      "organization": "Interpol",
+      "organization": "Malaria Consortium",
       "open_jobs_seed": 4,
       "open_remote_jobs_seed": 0,
       "categories": [
-        "Policy & Programs"
-      ]
-    },
-    {
-      "organization": "Last Mile Health",
-      "open_jobs_seed": 4,
-      "open_remote_jobs_seed": 1,
-      "categories": [
-        "other",
-        "Policy & Programs"
-      ]
-    },
-    {
-      "organization": "Microsoft",
-      "open_jobs_seed": 4,
-      "open_remote_jobs_seed": 4,
-      "categories": [
-        "Carbon & Energy",
-        "其他"
+        "Public Health"
       ]
     },
     {
@@ -3348,19 +3545,21 @@
       ]
     },
     {
-      "organization": "Rutgers University–New Brunswick",
+      "organization": "Precision Development",
       "open_jobs_seed": 4,
-      "open_remote_jobs_seed": 0,
+      "open_remote_jobs_seed": 1,
       "categories": [
-        "其他"
+        "International Development",
+        "Climate & Environment",
+        "Sustainable Agriculture"
       ]
     },
     {
-      "organization": "University of Michigan",
+      "organization": "University of Oxford",
       "open_jobs_seed": 4,
       "open_remote_jobs_seed": 0,
       "categories": [
-        "其他"
+        "Climate Policy"
       ]
     },
     {
@@ -3392,13 +3591,11 @@
       ]
     },
     {
-      "organization": "Conservation X Labs",
+      "organization": "Cohere",
       "open_jobs_seed": 3,
-      "open_remote_jobs_seed": 2,
+      "open_remote_jobs_seed": 3,
       "categories": [
-        "Biodiversity & Conservation",
-        "Climate & Environment",
-        "Climate Data & Technology"
+        "其他"
       ]
     },
     {
@@ -3410,11 +3607,29 @@
       ]
     },
     {
+      "organization": "Interpol",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Policy & Programs"
+      ]
+    },
+    {
       "organization": "LMH - Last Mile Health",
       "open_jobs_seed": 3,
       "open_remote_jobs_seed": 0,
       "categories": [
         "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Médecins Sans Frontières",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Clean Energy",
+        "Climate & Energy",
+        "Water & Sanitation"
       ]
     },
     {
@@ -3445,10 +3660,30 @@
       ]
     },
     {
-      "organization": "Right To Play",
+      "organization": "Renaissance Philanthropy",
       "open_jobs_seed": 3,
-      "open_remote_jobs_seed": 1,
+      "open_remote_jobs_seed": 3,
       "categories": [
+        "Climate & Environment",
+        "Nature & Biodiversity",
+        "其他"
+      ]
+    },
+    {
+      "organization": "Taptap Send",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "International Development",
+        "Sustainable Finance"
+      ]
+    },
+    {
+      "organization": "Target",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate Policy",
         "Policy & Programs"
       ]
     },
@@ -3458,6 +3693,14 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "Impact Research"
+      ]
+    },
+    {
+      "organization": "ThinkWell",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "International Development"
       ]
     },
     {
@@ -3488,23 +3731,6 @@
       ]
     },
     {
-      "organization": "Baker Tilly (US)",
-      "open_jobs_seed": 2,
-      "open_remote_jobs_seed": 2,
-      "categories": [
-        "Sustainable Finance",
-        "其他"
-      ]
-    },
-    {
-      "organization": "Carnegie Mellon University",
-      "open_jobs_seed": 2,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "其他"
-      ]
-    },
-    {
       "organization": "Center for Strategic and International Studies",
       "open_jobs_seed": 2,
       "open_remote_jobs_seed": 0,
@@ -3522,6 +3748,15 @@
       ]
     },
     {
+      "organization": "Convergent Research",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Other",
+        "Carbon Removal"
+      ]
+    },
+    {
       "organization": "Educate!",
       "open_jobs_seed": 2,
       "open_remote_jobs_seed": 2,
@@ -3531,19 +3766,12 @@
       ]
     },
     {
-      "organization": "Environmental Defense Fund",
+      "organization": "Fairer Fields",
       "open_jobs_seed": 2,
       "open_remote_jobs_seed": 2,
       "categories": [
-        "Sustainable Finance"
-      ]
-    },
-    {
-      "organization": "Experian",
-      "open_jobs_seed": 2,
-      "open_remote_jobs_seed": 1,
-      "categories": [
-        "其他"
+        "其他",
+        "Biodiversity"
       ]
     },
     {
@@ -3587,11 +3815,19 @@
       ]
     },
     {
-      "organization": "Rare",
+      "organization": "Textile Exchange",
       "open_jobs_seed": 2,
       "open_remote_jobs_seed": 2,
       "categories": [
-        "Nature & Biodiversity",
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "organization": "The Humane League",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "Animal Welfare",
         "Policy & Programs"
       ]
     },
@@ -3618,6 +3854,23 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "Climate & Environment"
+      ]
+    },
+    {
+      "organization": "University of Michigan",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
+      "organization": "University of Oslo",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate Policy",
+        "Energy"
       ]
     },
     {
@@ -3662,14 +3915,6 @@
       ]
     },
     {
-      "organization": "Convergent Research",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 1,
-      "categories": [
-        "Other"
-      ]
-    },
-    {
       "organization": "École normale supérieure – PSL",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 0,
@@ -3686,17 +3931,9 @@
       ]
     },
     {
-      "organization": "Evidence Action",
+      "organization": "Experian",
       "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 1,
-      "categories": [
-        "其他"
-      ]
-    },
-    {
-      "organization": "Fairer Fields",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
       "categories": [
         "其他"
       ]
@@ -3782,22 +4019,6 @@
       ]
     },
     {
-      "organization": "McGill University",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "其他"
-      ]
-    },
-    {
-      "organization": "Medair",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Policy & Programs"
-      ]
-    },
-    {
       "organization": "MINES Paris – PSL",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 0,
@@ -3846,14 +4067,6 @@
       ]
     },
     {
-      "organization": "Precision Development",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "International Development"
-      ]
-    },
-    {
       "organization": "Prevail Fund",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 1,
@@ -3875,22 +4088,6 @@
       "open_remote_jobs_seed": 1,
       "categories": [
         "Environmental Communications"
-      ]
-    },
-    {
-      "organization": "Swedish University of Agricultural Sciences",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Climate & Environment"
-      ]
-    },
-    {
-      "organization": "Tesla",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Carbon & Energy"
       ]
     },
     {
@@ -4050,12 +4247,6 @@
       "categories": []
     },
     {
-      "organization": "Digital Green",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
       "organization": "ECPAT International",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4092,12 +4283,6 @@
       "categories": []
     },
     {
-      "organization": "Gates Foundation",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
       "organization": "Gavi, Vaccine Alliance",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4117,12 +4302,6 @@
     },
     {
       "organization": "Global Greengrants Fund",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
-      "organization": "Google",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4206,12 +4385,6 @@
       "categories": []
     },
     {
-      "organization": "International Union for Conservation of Nature",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
       "organization": "Ipas",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4219,12 +4392,6 @@
     },
     {
       "organization": "IsDB - Islamic Development Bank",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
-      "organization": "L’Oréal",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4254,25 +4421,7 @@
       "categories": []
     },
     {
-      "organization": "Malaria Consortium",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
-      "organization": "Mars",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
       "organization": "Médecins du Monde",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
-      "organization": "Médecins Sans Frontières",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4338,6 +4487,12 @@
       "categories": []
     },
     {
+      "organization": "Patagonia",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "Permanent Court of Arbitration",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4362,6 +4517,12 @@
       "categories": []
     },
     {
+      "organization": "RECOFTC",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "Relief International",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4374,6 +4535,18 @@
       "categories": []
     },
     {
+      "organization": "SDSN Association",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Shanti Volunteer Association (SVA)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "Southern African Development Community (SADC) Secretariat",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4381,12 +4554,6 @@
     },
     {
       "organization": "Stockholm Environment Institute (SEI)",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
-      "organization": "Target",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4464,25 +4631,7 @@
       "categories": []
     },
     {
-      "organization": "University of North Carolina at Chapel Hill",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
-      "organization": "University of Oslo",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
       "organization": "University of Otago",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
-      "organization": "University of Oxford",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
