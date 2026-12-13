@@ -6,9 +6,9 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 
 | Organization | Open Jobs | Remote Jobs | Verbatim Quote Record | Flyway Page |
 | --- | ---: | ---: | --- | --- |
-| **Penn State** | 157 | 7 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/penn-state) |
+| **Penn State** | 150 | 7 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/penn-state) |
 | **ERM** | 96 | 4 | Employer registry | [View on Flyway](https://theflyway.work/organizations/erm) |
-| **Northeastern University** | 45 | 5 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/northeastern-university) |
+| **Northeastern University** | 42 | 5 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/northeastern-university) |
 | **Solidarités International** | 30 | 0 | Employer registry | [View on Flyway](https://theflyway.work/organizations/solidarites-international) |
 | **SLR Consulting** | 26 | 18 | Employer registry | [View on Flyway](https://theflyway.work/organizations/slr-consulting) |
 | **Gates Foundation** | 23 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Gates%20Foundation) |
@@ -21,11 +21,10 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **International Union for Conservation of Nature** | 18 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Union%20for%20Conservation%20of%20Nature) |
 | **GiveDirectly** | 17 | 16 | Employer registry | [View on Flyway](https://theflyway.work/organizations/givedirectly) |
 | **NVIDIA** | 16 | 3 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=NVIDIA) |
-| **University of Georgia** | 15 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/university-of-georgia) |
 | **Emory University** | 13 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Emory%20University) |
 | **L’Oréal** | 13 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=L%E2%80%99Or%C3%A9al) |
-| **Johns Hopkins University** | 12 | 11 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/johns-hopkins-university) |
-| **PATH** | 12 | 9 | Employer registry | [View on Flyway](https://theflyway.work/organizations/path) |
+| **University of Georgia** | 13 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/university-of-georgia) |
+| **PATH** | 11 | 8 | Employer registry | [View on Flyway](https://theflyway.work/organizations/path) |
 | **University of Washington** | 11 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Washington) |
 | **Evidence Action** | 10 | 10 | Employer registry | [View on Flyway](https://theflyway.work/organizations/evidence-action) |
 | **Lawrence Livermore National Laboratory** | 10 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Lawrence%20Livermore%20National%20Laboratory) |
@@ -37,6 +36,7 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Teach For All** | 9 | 9 | Employer registry | [View on Flyway](https://theflyway.work/organizations/teach-for-all) |
 | **Clean Air Task Force** | 8 | 8 | Employer registry | [View on Flyway](https://theflyway.work/organizations/clean-air-task-force) |
 | **Digital Green** | 8 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Digital%20Green) |
+| **International Rescue Committee** | 8 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Rescue%20Committee) |
 | **Rare** | 8 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Rare) |
 | **Rutgers University–New Brunswick** | 8 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Rutgers%20University%E2%80%93New%20Brunswick) |
 | **McGill University** | 7 | 0 | Yes (CA) | [View on Flyway](https://theflyway.work/explore?q=McGill%20University) |
@@ -47,19 +47,18 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **ICRISAT - The International Crops Research Institute for the Semi-Arid Tropics** | 6 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=ICRISAT%20-%20The%20International%20Crops%20Research%20Institute%20for%20the%20Semi-Arid%20Tropics) |
 | **IRC - International Rescue Committee** | 6 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=IRC%20-%20International%20Rescue%20Committee) |
 | **Jhpiego** | 6 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Jhpiego) |
+| **Johns Hopkins University** | 6 | 6 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/johns-hopkins-university) |
 | **Ocean Conservancy** | 6 | 5 | Employer registry | [View on Flyway](https://theflyway.work/organizations/ocean-conservancy) |
 | **Baker Tilly (US)** | 5 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Baker%20Tilly%20(US)) |
 | **Human Rights Watch** | 5 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Human%20Rights%20Watch) |
 | **IDinsight** | 5 | 4 | Yes (IN) | [View on Flyway](https://theflyway.work/organizations/idinsight) |
 | **One Acre Fund** | 5 | 2 | Yes (BI, CD, KE, MW, ZM) | [View on Flyway](https://theflyway.work/organizations/one-acre-fund) |
-| **Renaissance Philanthropy** | 5 | 5 | Employer registry | [View on Flyway](https://theflyway.work/organizations/renaissance-philanthropy) |
 | **Rutgers, The State University of New Jersey** | 5 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Rutgers%2C%20The%20State%20University%20of%20New%20Jersey) |
 | **Tesla** | 5 | 0 | Yes (AU) | [View on Flyway](https://theflyway.work/explore?q=Tesla) |
 | **The University of Hong Kong** | 5 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=The%20University%20of%20Hong%20Kong) |
 | **White Circle** | 5 | 5 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=White%20Circle) |
 | **Carnegie Mellon University** | 4 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Carnegie%20Mellon%20University) |
 | **Clinton Health Access Initiative (CHAI)** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Clinton%20Health%20Access%20Initiative%20(CHAI)) |
-| **Cohere** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Cohere) |
 | **Environmental Defense Fund** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/organizations/environmental-defense-fund) |
 | **International Food Policy Research Institute (IFPRI)** | 4 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Food%20Policy%20Research%20Institute%20(IFPRI)) |
 | **Malaria Consortium** | 4 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Malaria%20Consortium) |
@@ -70,6 +69,7 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Voltus** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/organizations/voltus) |
 | **Aspen Institute** | 3 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Aspen%20Institute) |
 | **Atlassian** | 3 | 3 | Yes (AU) | [View on Flyway](https://theflyway.work/explore?q=Atlassian) |
+| **Cohere** | 3 | 3 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Cohere) |
 | **Conservation X Labs** | 3 | 3 | Employer registry | [View on Flyway](https://theflyway.work/organizations/conservation-x-labs) |
 | **e.l.f. Beauty** | 3 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=e.l.f.%20Beauty) |
 | **Interpol** | 3 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Interpol) |
@@ -78,6 +78,7 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Michigan State University** | 3 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/michigan-state-university) |
 | **National University of Singapore** | 3 | 0 | Employer registry | [View on Flyway](https://theflyway.work/organizations/national-university-of-singapore) |
 | **Reflective** | 3 | 3 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Reflective) |
+| **Renaissance Philanthropy** | 3 | 3 | Employer registry | [View on Flyway](https://theflyway.work/organizations/renaissance-philanthropy) |
 | **Taptap Send** | 3 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Taptap%20Send) |
 | **Target** | 3 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Target) |
 | **Texas A&M University** | 3 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/texas-a-and-m-university) |
@@ -90,7 +91,6 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Convergent Research** | 2 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Convergent%20Research) |
 | **Educate!** | 2 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Educate!) |
 | **Fairer Fields** | 2 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Fairer%20Fields) |
-| **International Rescue Committee** | 2 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Rescue%20Committee) |
 | **International Telecommunication Union (ITU)** | 2 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Telecommunication%20Union%20(ITU)) |
 | **Kairos** | 2 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Kairos) |
 | **LMU Munich** | 2 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=LMU%20Munich) |

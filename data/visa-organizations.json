@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-13T00:38:53Z",
+  "synced_at_utc": "2026-12-13T14:47:18Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 110,
@@ -16,7 +16,7 @@
       ],
       "latest_checked_at": "2026-11-24",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 157,
+      "active_open_jobs_on_flyway": 150,
       "active_remote_jobs_on_flyway": 7,
       "has_dedicated_flyway_page": true,
       "flyway_url": "https://theflyway.work/organizations/penn-state",
@@ -44,7 +44,7 @@
       ],
       "latest_checked_at": "2026-11-24",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 45,
+      "active_open_jobs_on_flyway": 42,
       "active_remote_jobs_on_flyway": 5,
       "has_dedicated_flyway_page": true,
       "flyway_url": "https://theflyway.work/organizations/northeastern-university",
@@ -129,34 +129,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "University of Georgia",
-      "countries": [
-        "US"
-      ],
-      "support_types": [
-        "Work visa sponsorship available"
-      ],
-      "latest_checked_at": "2026-11-25",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 15,
-      "active_remote_jobs_on_flyway": 1,
-      "has_dedicated_flyway_page": true,
-      "flyway_url": "https://theflyway.work/organizations/university-of-georgia",
-      "evidence": [
-        {
-          "country": "US",
-          "outcome": "sponsor_available",
-          "support_type": "Work visa sponsorship available",
-          "evidence_type": "employer_policy",
-          "role": "Qualifying direct University of Georgia appointments",
-          "quote": "UGA Hiring Departments will initiate visa sponsorship with Immigration Services.",
-          "checked_at": "2026-11-25",
-          "source_url": "https://globalengagement.uga.edu/immigration/uga-departments/temporary-work-visa/"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Emory University",
       "countries": [
         "US"
@@ -185,7 +157,7 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Johns Hopkins University",
+      "organization": "University of Georgia",
       "countries": [
         "US"
       ],
@@ -194,20 +166,20 @@
       ],
       "latest_checked_at": "2026-11-25",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 12,
-      "active_remote_jobs_on_flyway": 11,
+      "active_open_jobs_on_flyway": 13,
+      "active_remote_jobs_on_flyway": 1,
       "has_dedicated_flyway_page": true,
-      "flyway_url": "https://theflyway.work/organizations/johns-hopkins-university",
+      "flyway_url": "https://theflyway.work/organizations/university-of-georgia",
       "evidence": [
         {
           "country": "US",
           "outcome": "sponsor_available",
           "support_type": "Work visa sponsorship available",
           "evidence_type": "employer_policy",
-          "role": null,
-          "quote": "JHU limits H-1B sponsorship to full-time positions only.",
+          "role": "Qualifying direct University of Georgia appointments",
+          "quote": "UGA Hiring Departments will initiate visa sponsorship with Immigration Services.",
           "checked_at": "2026-11-25",
-          "source_url": "https://ois.jhu.edu/department-administrators/h-1b-employees/h-1b-process-and-obligations-of-sponsorship/"
+          "source_url": "https://globalengagement.uga.edu/immigration/uga-departments/temporary-work-visa/"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -386,6 +358,34 @@
           "quote": "The University generally provides visa sponsorship only for researchers and faculty members.",
           "checked_at": "2026-11-24",
           "source_url": "https://www.hio.harvard.edu/visas-immigration/administrators/sponsorship"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Johns Hopkins University",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 6,
+      "active_remote_jobs_on_flyway": 6,
+      "has_dedicated_flyway_page": true,
+      "flyway_url": "https://theflyway.work/organizations/johns-hopkins-university",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "JHU limits H-1B sponsorship to full-time positions only.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://ois.jhu.edu/department-administrators/h-1b-employees/h-1b-process-and-obligations-of-sponsorship/"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -767,6 +767,44 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "International Telecommunication Union",
+      "countries": [
+        "CH"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 1,
+      "has_dedicated_flyway_page": false,
+      "flyway_url": "https://theflyway.work/explore?q=International%20Telecommunication%20Union",
+      "evidence": [
+        {
+          "country": "CH",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "ITU onboarding guidance: attestation/permit; HR support by contract type",
+          "quote": "A legitimation card is issued to ITU staff members by the Swiss authorities.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.itu.int/itudoc/gs/promo/gs/admin/81023.pdf"
+        },
+        {
+          "country": "CH",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "government_policy",
+          "role": "Swiss Mission sections 1, 2 and 9: ITU is named and formal institutional filing is required",
+          "quote": "the international organisation must register them with the Swiss Mission",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.eda.admin.ch/dam/mission-onu-omc-aele-geneve/en/documents/Lignes-directrices-Organisations-internationales_EN.pdf"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Pacific Community (SPC)",
       "countries": [
         "FJ",
@@ -1094,44 +1132,6 @@
           "quote": "It is the university’s responsibility as an employer to apply for the authorisations you need",
           "checked_at": "2026-11-25",
           "source_url": "https://www.ugent.be/plone_portal/en/work/talent/next-steps"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "International Telecommunication Union",
-      "countries": [
-        "CH"
-      ],
-      "support_types": [
-        "Employer handles work-permit processing"
-      ],
-      "latest_checked_at": "2026-11-25",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 1,
-      "active_remote_jobs_on_flyway": 1,
-      "has_dedicated_flyway_page": false,
-      "flyway_url": "https://theflyway.work/explore?q=International%20Telecommunication%20Union",
-      "evidence": [
-        {
-          "country": "CH",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "employer_policy",
-          "role": "ITU onboarding guidance: attestation/permit; HR support by contract type",
-          "quote": "A legitimation card is issued to ITU staff members by the Swiss authorities.",
-          "checked_at": "2026-11-25",
-          "source_url": "https://www.itu.int/itudoc/gs/promo/gs/admin/81023.pdf"
-        },
-        {
-          "country": "CH",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "government_policy",
-          "role": "Swiss Mission sections 1, 2 and 9: ITU is named and formal institutional filing is required",
-          "quote": "the international organisation must register them with the Swiss Mission",
-          "checked_at": "2026-11-25",
-          "source_url": "https://www.eda.admin.ch/dam/mission-onu-omc-aele-geneve/en/documents/Lignes-directrices-Organisations-internationales_EN.pdf"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -3604,7 +3604,7 @@
     {
       "organization": "Penn State",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 157,
+      "active_open_jobs_on_flyway": 150,
       "active_remote_jobs_on_flyway": 7,
       "has_verbatim_evidence_record": true,
       "countries_with_evidence": [
@@ -3660,7 +3660,7 @@
     {
       "organization": "Northeastern University",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 45,
+      "active_open_jobs_on_flyway": 42,
       "active_remote_jobs_on_flyway": 5,
       "has_verbatim_evidence_record": true,
       "countries_with_evidence": [
@@ -3866,23 +3866,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "University of Georgia",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 15,
-      "active_remote_jobs_on_flyway": 1,
-      "has_verbatim_evidence_record": true,
-      "countries_with_evidence": [
-        "US"
-      ],
-      "categories": [
-        "Impact Research",
-        "Other",
-        "Nature & Biodiversity"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/university-of-georgia",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Emory University",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 13,
@@ -3913,29 +3896,27 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Johns Hopkins University",
+      "organization": "University of Georgia",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 12,
-      "active_remote_jobs_on_flyway": 11,
+      "active_open_jobs_on_flyway": 13,
+      "active_remote_jobs_on_flyway": 1,
       "has_verbatim_evidence_record": true,
       "countries_with_evidence": [
         "US"
       ],
       "categories": [
-        "impact_research",
-        "policy",
-        "Clean Energy",
-        "Environmental Health",
-        "Public Health"
+        "Impact Research",
+        "Other",
+        "Nature & Biodiversity"
       ],
-      "flyway_url": "https://theflyway.work/organizations/johns-hopkins-university",
+      "flyway_url": "https://theflyway.work/organizations/university-of-georgia",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
       "organization": "PATH",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 12,
-      "active_remote_jobs_on_flyway": 9,
+      "active_open_jobs_on_flyway": 11,
+      "active_remote_jobs_on_flyway": 8,
       "has_verbatim_evidence_record": false,
       "countries_with_evidence": [],
       "categories": [
@@ -4106,6 +4087,19 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "International Rescue Committee",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 8,
+      "active_remote_jobs_on_flyway": 2,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Program Management"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=International%20Rescue%20Committee",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Rare",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 8,
@@ -4255,6 +4249,25 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Johns Hopkins University",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 6,
+      "active_remote_jobs_on_flyway": 6,
+      "has_verbatim_evidence_record": true,
+      "countries_with_evidence": [
+        "US"
+      ],
+      "categories": [
+        "impact_research",
+        "policy",
+        "Clean Energy",
+        "Environmental Health",
+        "Public Health"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/johns-hopkins-university",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Ocean Conservancy",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 6,
@@ -4336,21 +4349,6 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/organizations/one-acre-fund",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Renaissance Philanthropy",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 5,
-      "active_remote_jobs_on_flyway": 5,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Climate & Environment",
-        "Nature & Biodiversity",
-        "Other"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/renaissance-philanthropy",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4437,19 +4435,6 @@
         "Policy & Programs"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Clinton%20Health%20Access%20Initiative%20(CHAI)",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Cohere",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 4,
-      "active_remote_jobs_on_flyway": 4,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Other"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=Cohere",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4598,6 +4583,19 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Cohere",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 3,
+      "active_remote_jobs_on_flyway": 3,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Cohere",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Conservation X Labs",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 3,
@@ -4712,6 +4710,21 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Reflective",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Renaissance Philanthropy",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 3,
+      "active_remote_jobs_on_flyway": 3,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Climate & Environment",
+        "Nature & Biodiversity",
+        "Other"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/renaissance-philanthropy",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4881,19 +4894,6 @@
         "Biodiversity"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Fairer%20Fields",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "International Rescue Committee",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 2,
-      "active_remote_jobs_on_flyway": 2,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Program Management"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=International%20Rescue%20Committee",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {

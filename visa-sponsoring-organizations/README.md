@@ -19,9 +19,9 @@ Finding climate, ESG, sustainability, research, and international development em
 
 | Organization | Open Jobs on Flyway | Remote Jobs | Evidence Countries | Live Flyway Page |
 | --- | ---: | ---: | --- | --- |
-| **Penn State** | 157 | 7 | US | [View on Flyway](https://theflyway.work/organizations/penn-state) |
+| **Penn State** | 150 | 7 | US | [View on Flyway](https://theflyway.work/organizations/penn-state) |
 | **ERM** | 96 | 4 | Verified employer | [View on Flyway](https://theflyway.work/organizations/erm) |
-| **Northeastern University** | 45 | 5 | US | [View on Flyway](https://theflyway.work/organizations/northeastern-university) |
+| **Northeastern University** | 42 | 5 | US | [View on Flyway](https://theflyway.work/organizations/northeastern-university) |
 | **Solidarités International** | 30 | 0 | Verified employer | [View on Flyway](https://theflyway.work/organizations/solidarites-international) |
 | **SLR Consulting** | 26 | 18 | Verified employer | [View on Flyway](https://theflyway.work/organizations/slr-consulting) |
 | **Gates Foundation** | 23 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Gates%20Foundation) |
@@ -34,10 +34,10 @@ Finding climate, ESG, sustainability, research, and international development em
 | **International Union for Conservation of Nature** | 18 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=International%20Union%20for%20Conservation%20of%20Nature) |
 | **GiveDirectly** | 17 | 16 | Verified employer | [View on Flyway](https://theflyway.work/organizations/givedirectly) |
 | **NVIDIA** | 16 | 3 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=NVIDIA) |
-| **University of Georgia** | 15 | 1 | US | [View on Flyway](https://theflyway.work/organizations/university-of-georgia) |
 | **Emory University** | 13 | 1 | US | [View on Flyway](https://theflyway.work/explore?q=Emory%20University) |
 | **L’Oréal** | 13 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=L%E2%80%99Or%C3%A9al) |
-| **Johns Hopkins University** | 12 | 11 | US | [View on Flyway](https://theflyway.work/organizations/johns-hopkins-university) |
-| **PATH** | 12 | 9 | Verified employer | [View on Flyway](https://theflyway.work/organizations/path) |
+| **University of Georgia** | 13 | 1 | US | [View on Flyway](https://theflyway.work/organizations/university-of-georgia) |
+| **PATH** | 11 | 8 | Verified employer | [View on Flyway](https://theflyway.work/organizations/path) |
+| **University of Washington** | 11 | 1 | US | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Washington) |
 
 Know an ESG, climate, or social-impact organization with public visa-sponsorship evidence? [Submit an organization via Issue](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml).

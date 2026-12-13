@@ -1,6 +1,6 @@
 # Remote Jobs — International Development, Global Health & Social Impact
 
-> Auto-updated daily · Last synced: **2026-12-13** (UTC) · **125** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-13** (UTC) · **123** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/international-development)**
 
 Remote roles across international development, humanitarian response, global health, human rights, education, and social-impact nonprofits.
@@ -95,7 +95,6 @@ Remote roles across international development, humanitarian response, global hea
 | [**Communications and Storytelling Consultant**](https://theflyway.work/jobs/18075c8c-8225-4a10-b7bb-76d839696f5c) | [International Organization for Cooperation in Evaluation](https://theflyway.work/explore?q=International%20Organization%20for%20Cooperation%20in%20Evaluation) | International Development | Not specified | Part-time, Independent consultant | — | English |
 | [**Facilitator for a Community of Practice on Gender-Based Violence in Higher Education Institutions**](https://theflyway.work/jobs/b7b73873-45d4-4db2-b0de-407fa440d8b6) | [Sexual Violence Research Initiative](https://theflyway.work/explore?q=Sexual%20Violence%20Research%20Initiative) | International Development | Not specified | Independent consultant | — | English |
 | [**Project Consultant: Financial Model for Income Share Agreements and Loans**](https://theflyway.work/jobs/4643432d-1672-4261-8609-e9d9ca7a028d) | [Labor Mobility Partnerships](https://theflyway.work/explore?q=Labor%20Mobility%20Partnerships) | International Development | Not specified | Independent consultant | — | English, Spanish |
-| [**Water Programs Manager (Remote)**](https://theflyway.work/jobs/dc5fbf40-9f7f-4e26-b2d1-e9f45d79f942) | [charity: water](https://theflyway.work/organizations/charity-water) | International Development | United States | Full-time | USD 74,000–80,000/year | French |
 | [**International Development Law Researcher**](https://theflyway.work/jobs/490845db-b07a-47da-ad33-5d1c7f80e76d) | [YouthShare Initiatives](https://theflyway.work/organizations/youthshare-initiatives) | International Development | Worldwide | Part-time | Unpaid | French |
 | [**生成AI活用・業務改善担当**](https://theflyway.work/jobs/818459c2-a48f-4696-b3f3-b632fbb55321) | [Musubie](https://theflyway.work/explore?q=Musubie) | Social Impact | Japan | Contract | JPY 350,000–480,000/month | Japanese |
 | [**Director, Programs and Community Development**](https://theflyway.work/jobs/6ff97157-c933-44ec-a1c4-7c0b76650897) | [Digital Moment](https://theflyway.work/explore?q=Digital%20Moment) | Social Impact | Canada | Full-time, Open-ended | — | English |
@@ -112,7 +111,6 @@ Remote roles across international development, humanitarian response, global hea
 | [**Regional Clinical Officer, REACH Malaria**](https://theflyway.work/jobs/5377bfb4-661b-41bf-9455-80828b4340d9) | [PATH](https://theflyway.work/organizations/path) | International Development | Ethiopia | Full-time | — | English |
 | [**Head of Philanthropy**](https://theflyway.work/jobs/5856ec40-6194-455f-8ce2-1e914b0f727b) | [PATH](https://theflyway.work/organizations/path) | International Development | United States | Full-time, Employee | — | English |
 | [**Supply Chain, Quantification Analytics Tool Advisor**](https://theflyway.work/jobs/66b9f2b6-9655-4608-a7bf-a0146d5d2588) | [PATH](https://theflyway.work/organizations/path) | International Development | Multiple countries | Full-time, Employee | — | English, French |
-| [**Global Head, Vaccine Chemistry, Manufacturing and Controls (CMC), Center for Vaccine Innovation and Access (CVIA)**](https://theflyway.work/jobs/6c569ce3-7720-48e0-befa-0c5c27ed3c66) | [PATH](https://theflyway.work/organizations/path) | International Development | Multiple countries | Full-time, Employee | — | English |
 | [**Regional Clinical Officer 3, REACH Malaria**](https://theflyway.work/jobs/8b59a696-aaa5-43ad-ad54-5f34e2a8d2ef) | [PATH](https://theflyway.work/organizations/path) | International Development | Ethiopia | Full-time | — | English |
 | [**Regional Clinical Officer, REACH Malaria**](https://theflyway.work/jobs/a47ea08c-332a-4b6f-b6fc-9e8e2da76143) | [PATH](https://theflyway.work/organizations/path) | International Development | Ethiopia | Full-time | — | English |
 | [**Senior Philanthropy Advisor**](https://theflyway.work/jobs/01529f68-27ea-419d-ac5f-3cc5a9e65c70) | [GiveWell](https://theflyway.work/organizations/givewell) | International Development | United States | Full-time, Career-changer friendly | — | English |

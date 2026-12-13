@@ -1,6 +1,6 @@
 # Remote Jobs — Awaiting sector classification
 
-> Auto-updated daily · Last synced: **2026-12-13** (UTC) · **127** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-13** (UTC) · **122** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/remote)**
 
 These open roles have no supported thematic classification yet.
@@ -15,13 +15,11 @@ These open roles have no supported thematic classification yet.
 | [**Senior Manager, Marketing Strategy & Operations**](https://theflyway.work/jobs/ad70ee9a-639b-40af-909f-5c8bce3d145e) | [GiveDirectly](https://theflyway.work/organizations/givedirectly) | Unclassified | Multiple countries | No sponsorship | — | English |
 | [**Monitoring, Evaluation, and Learning (MEL) Manager**](https://theflyway.work/jobs/9d3796cd-a977-42cc-a206-a7c8b3c376cf) | [Pure Earth](https://theflyway.work/organizations/pure-earth) | Unclassified | United States | Full-time, Existing work authorization required | — | See listing |
 | [**Data Scientist**](https://theflyway.work/jobs/ac569298-13d3-4d4a-8de9-c43acd687a51) | [Pure Earth](https://theflyway.work/organizations/pure-earth) | Unclassified | United States | Full-time | — | See listing |
-| [**Sr. Program Manager, Center for Civic Futures**](https://theflyway.work/jobs/62238a72-0ede-4837-9355-55eb979933b1) | [Renaissance Philanthropy](https://theflyway.work/organizations/renaissance-philanthropy) | Unclassified | United States | Remote | — | English |
 | [**Philanthropy Lead (Fixed-Term)**](https://theflyway.work/jobs/96d9dae7-6dc0-49db-bc4a-5a143f5976cd) | [One Acre Fund](https://theflyway.work/organizations/one-acre-fund) | Unclassified | Switzerland | Remote | — | English, French, German |
 | [**Partnerships Director**](https://theflyway.work/jobs/10d3f572-a1d5-4d5d-92a6-4968545e3242) | [National Fund for Women](https://theflyway.work/explore?q=National%20Fund%20for%20Women) | Unclassified | United States | Full-time | — | English |
 | [**Fundraising Lead**](https://theflyway.work/jobs/0a668ca2-9069-4fbf-9320-0bebcaf0f22c) | [Uninhibited](https://theflyway.work/explore?q=Uninhibited) | Unclassified | India | Remote | INR 8,00,000–12,00,000 | English, Hindi |
 | [**Philanthropy Manager, Effective Giving**](https://theflyway.work/jobs/32a6757c-2afc-4115-86f2-ace57e2a9aaa) | [New Seed (Semilla Nueva)](https://theflyway.work/explore?q=New%20Seed%20(Semilla%20Nueva)) | Unclassified | United States | Remote | — | English |
 | [**Clinical AI Mental Health Researcher & Product Owner**](https://theflyway.work/jobs/feb33506-38f1-4b23-bcd7-265290063b4e) | [Rethink Wellbeing](https://theflyway.work/explore?q=Rethink%20Wellbeing) | Unclassified | Not specified | Contract | USD 40,000/year | English |
-| [**Deputy Director, Aggregate**](https://theflyway.work/jobs/be41bf96-2955-43a0-8193-5db100f9dcb2) | [Renaissance Philanthropy](https://theflyway.work/organizations/renaissance-philanthropy) | Unclassified | United States | Remote | — | English |
 | [**Fundraising Lead (Kickstarting For Good)**](https://theflyway.work/jobs/fdabd0d3-31ee-4941-a0e7-e76b5d3db06f) | [ProVeg International](https://theflyway.work/explore?q=ProVeg%20International) | Unclassified | Germany | Full-time | — | English |
 | [**Recruiter, Hiring & Talent Operations**](https://theflyway.work/jobs/02663f80-509c-4db2-b423-7935adf97c73) | [Outcapped](https://theflyway.work/explore?q=Outcapped) | Unclassified | Worldwide | Full-time, Open-ended | — | English |
 | [**Funding & Impact**](https://theflyway.work/jobs/2c8d69b6-96ab-4693-9c6f-e0be270df5af) | [Norn Group](https://theflyway.work/explore?q=Norn%20Group) | Unclassified | United States | Full-time | USD 80,000–150,000/year | English |
@@ -68,15 +66,12 @@ These open roles have no supported thematic classification yet.
 | [**Business Development / Sales Advisor, Nature Based Solutions**](https://theflyway.work/jobs/6af177db-bb64-42cd-854b-11227bd5c6b3) | [Emergent](https://theflyway.work/explore?q=Emergent) | Unclassified | Not specified | Part-time, Independent consultant | — | English |
 | [**Senior AI/ML Engineer**](https://theflyway.work/jobs/bf4dec7a-0ba4-49a3-bc28-ddd8a122fc43) | [EcoVadis](https://theflyway.work/explore?q=EcoVadis) | Unclassified | Spain | Full-time | — | English |
 | [**Senior AI/ML Engineer**](https://theflyway.work/jobs/ea9f1893-be81-45f9-9341-7cba9536d5c4) | [EcoVadis](https://theflyway.work/explore?q=EcoVadis) | Unclassified | Poland | Full-time | — | English |
-| [**Data Center Security Architect**](https://theflyway.work/jobs/08984dc8-51cc-414e-a5e2-d40736962942) | [Lucid Computing](https://theflyway.work/explore?q=Lucid%20Computing) | Unclassified | United Kingdom | Full-time | — | English |
 | [**Member of Technical Staff**](https://theflyway.work/jobs/38d5f152-92e9-4621-85ba-93562230c5dd) | [Lucid Computing](https://theflyway.work/explore?q=Lucid%20Computing) | Unclassified | United Kingdom | Full-time | — | English |
 | [**Member of Technical Staff — Network Engineer (Software)**](https://theflyway.work/jobs/68c65486-9721-48c3-9752-0eb7a01b01dd) | [Lucid Computing](https://theflyway.work/explore?q=Lucid%20Computing) | Unclassified | United Kingdom | Full-time | — | English |
 | [**VP of Research**](https://theflyway.work/jobs/836bb434-51e4-4a2d-840c-fbfaf5805d55) | [Lucid Computing](https://theflyway.work/explore?q=Lucid%20Computing) | Unclassified | United Kingdom | Full-time | — | English |
 | [**Director, Center for Advancing Cybersecurity**](https://theflyway.work/jobs/e030ae0c-d2ca-4f54-a2f8-fa13b7cba46a) | [Institute for Security and Technology](https://theflyway.work/explore?q=Institute%20for%20Security%20and%20Technology) | Unclassified | United States | Full-time | — | English |
 | [**Researcher / Senior Researcher**](https://theflyway.work/jobs/74ccf8ec-f0b6-41e6-add1-c231132ad062) | [Epoch AI](https://theflyway.work/explore?q=Epoch%20AI) | Unclassified | Not specified | Full-time, Career-changer friendly | — | English |
-| [**Senior Communications Manager**](https://theflyway.work/jobs/1315045d-300b-4c84-a15d-577857f3367b) | [EIT Food](https://theflyway.work/explore?q=EIT%20Food) | Unclassified | Poland | Full-time, Open-ended | PLN 155,300–207,000/year | See listing |
 | [**Senior Research Engineer - Safety Tooling and Data**](https://theflyway.work/jobs/2ef667f5-327f-4e95-b322-98b1ecb5ab42) | [Cohere](https://theflyway.work/explore?q=Cohere) | Unclassified | Worldwide | Full-time | — | English |
-| [**Software Engineer, Security Agents**](https://theflyway.work/jobs/3998a728-352a-4b60-9d87-b3e886fc111c) | [Cohere](https://theflyway.work/explore?q=Cohere) | Unclassified | Canada | Full-time | — | English |
 | [**Senior Member of Technical Staff, Safety and Security for Agents**](https://theflyway.work/jobs/53bfadf9-4b30-49a7-8a9f-10f791f97837) | [Cohere](https://theflyway.work/explore?q=Cohere) | Unclassified | Worldwide | Full-time | — | English |
 | [**Product Security Engineer, North Security**](https://theflyway.work/jobs/f9bca3e6-72fa-4054-911b-1a18a58de6ff) | [Cohere](https://theflyway.work/explore?q=Cohere) | Unclassified | Canada | Full-time | — | English |
 | [**Research Scientist or Director**](https://theflyway.work/jobs/85683805-64d5-4d21-a4dd-755b9f3c2920) | [AI Verification and Evaluation Research Institute](https://theflyway.work/explore?q=AI%20Verification%20and%20Evaluation%20Research%20Institute) | Unclassified | Worldwide | Full-time | — | English |

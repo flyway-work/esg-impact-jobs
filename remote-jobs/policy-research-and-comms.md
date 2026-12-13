@@ -1,6 +1,6 @@
 # Remote Jobs — Policy, Impact Research, Communications & Data
 
-> Auto-updated daily · Last synced: **2026-12-13** (UTC) · **137** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-13** (UTC) · **133** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/remote-research)**
 
 Remote roles across climate & impact policy, empirical research, science/grant communications, data analysis, and software/technology for impact.
@@ -131,12 +131,8 @@ Remote roles across climate & impact policy, empirical research, science/grant c
 | [**Manager / Senior Manager, Incubation**](https://theflyway.work/jobs/33e4f413-cb3d-4646-b2c0-3ebe45f59a3a) | [The AI Access Initiative (2AI)](https://theflyway.work/explore?q=The%20AI%20Access%20Initiative%20(2AI)) | Impact Research | North America | Full-time, No sponsorship | USD 100,000–135,000 | English |
 | [**Associate Vice President, Philanthropy**](https://theflyway.work/jobs/800cc628-45eb-43b9-8f8f-e29da9790fa8) | [The Humane League](https://theflyway.work/explore?q=The%20Humane%20League) | Policy & Programs | United States | Full-time | — | English |
 | [**Digital Accessibility Coordinator (IT@JH University Information Systems)**](https://theflyway.work/jobs/ce86a5e6-d5ab-4219-b04a-a51b8bc600db) | [Johns Hopkins University](https://theflyway.work/organizations/johns-hopkins-university) | policy | Not specified | Full-time | — | English |
-| [**Research Assistant (Epidemiology)**](https://theflyway.work/jobs/e3136ead-433f-4ff8-8ca7-ea6f5304eb2f) | [Johns Hopkins University](https://theflyway.work/organizations/johns-hopkins-university) | impact_research | Not specified | Remote | — | English |
-| [**Research Assistant (Health Policy and Management)**](https://theflyway.work/jobs/121a7e66-9dac-4814-a866-ab368972e5b1) | [Johns Hopkins University](https://theflyway.work/organizations/johns-hopkins-university) | impact_research | United States | Remote | — | English |
 | [**Sr. Technical Advisor, Research Compliance**](https://theflyway.work/jobs/1efe0869-e45c-4250-afbd-276cc75ba57b) | [Johns Hopkins University](https://theflyway.work/organizations/johns-hopkins-university) | policy | Not specified | Remote | — | See listing |
 | [**Research Assistant (Health Policy & Management)**](https://theflyway.work/jobs/281abd9c-041d-4cac-8767-0b69d9b302d2) | [Johns Hopkins University](https://theflyway.work/organizations/johns-hopkins-university) | impact_research | Not specified | Remote | — | English |
-| [**Research Assistant (HPM - Center for Gun Violence Solutions)**](https://theflyway.work/jobs/4f089bda-48a4-4120-9ae6-c2aa573a2680) | [Johns Hopkins University](https://theflyway.work/organizations/johns-hopkins-university) | impact_research | United States | Remote | — | English |
-| [**Research Assistant (SOM Pediatrics Infectious Disease)**](https://theflyway.work/jobs/7e45b519-c03f-4464-a555-6a7d177175b5) | [Johns Hopkins University](https://theflyway.work/organizations/johns-hopkins-university) | impact_research | United States | Remote | — | English |
 | [**Fellows Program (Economics & Policy)**](https://theflyway.work/jobs/b2df11dd-0bb2-44fa-aaa1-32649620d3f3) | [Anthropic](https://theflyway.work/explore?q=Anthropic) | Policy & Programs | Canada | Full-time, Career-changer friendly | USD 3,850 · GBP 2,310 · CAD 4,300/week | English |
 | [**Visiting Research Fellow, Global Health & Development**](https://theflyway.work/jobs/0aaa0886-5ee0-4e30-b13a-3d2e23ed15ca) | [Ambitious Impact](https://theflyway.work/organizations/ambitious-impact) | Impact Research | United Kingdom | Full-time, Contract | GBP 25/hour | English |
 | [**Senior Research Manager, Global Health & Development**](https://theflyway.work/jobs/642e73a2-eeb9-4d17-8a15-c22eb91fbf70) | [Ambitious Impact](https://theflyway.work/organizations/ambitious-impact) | Impact Research | United Kingdom | Full-time | GBP 45,000–90,000 | English |
