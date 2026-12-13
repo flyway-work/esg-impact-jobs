@@ -431,7 +431,24 @@ async function main() {
   const sponsorshipSummary = `${remoteVisaCount} visa-friendly (${offeredCount} offered, ${conditionalCount} conditional)`;
   const remoteCareerChangerCount = remoteJobs.filter(j => j.open_to_career_changers).length;
   const snapshotDate = insights.snapshotDate || today;
-  const totalOpenCatalog = insights?.metrics?.headlineOpenListings || insights?.headline?.openListings || null;
+  const h = insights?.headline || {};
+  const benchmarkRows = [];
+  if (Number.isFinite(h.openFlexibleJobs)) {
+    benchmarkRows.push(`| Open topic-eligible jobs | **${h.openFlexibleJobs.toLocaleString('en-US')}** across ${h.activeEmployers ?? llms.organizations.length} employers & ${h.activeCountries ?? llms.countries.length} countries | [Hiring Index](${ORIGIN}/insights) |`);
+  }
+  if (Number.isFinite(h.fullyRemoteCount) && Number.isFinite(h.fullyRemoteSharePct)) {
+    const ww = Number.isFinite(h.worldwideRemoteCount) ? `; ${h.worldwideRemoteCount} explicitly worldwide` : '';
+    benchmarkRows.push(`| Fully remote share | **${h.fullyRemoteSharePct}%** (${h.fullyRemoteCount} remote${ww}) | [Remote jobs](${ORIGIN}/topics/remote) |`);
+  }
+  if (Number.isFinite(h.medianAnnualizedPayUsd) && Number.isFinite(h.annualizedPaySampleSize)) {
+    benchmarkRows.push(`| Median disclosed annual pay | **US$${h.medianAnnualizedPayUsd.toLocaleString('en-US')}** (n = ${h.annualizedPaySampleSize} annualized roles) | [data.json](${ORIGIN}/insights/data.json) |`);
+  }
+  if (Number.isFinite(h.nonEnglishCount) && Number.isFinite(h.nonEnglishSharePct)) {
+    benchmarkRows.push(`| Non-English working languages | **${h.nonEnglishSharePct}%** (${h.nonEnglishCount} roles across ${llms.languages.length} language hubs) | [Languages](${ORIGIN}/languages) |`);
+  }
+  const benchmarkSection = benchmarkRows.length
+    ? `\n## Live Market Benchmark (${snapshotDate})\n\nAuto-synced from the [**Flyway Green & Impact Hiring Index**](${ORIGIN}/insights) ([JSON](${ORIGIN}/insights/data.json) · [CSV](${ORIGIN}/insights/daily.csv)). Role-level visa counts and verified employer records remain tracked separately in this directory.\n\n| Metric | Live Value | Source |\n| --- | --- | --- |\n${benchmarkRows.join('\n')}\n\n---`
+    : '';
 
   // Group remote jobs by sector
   const jobsBySector = Object.fromEntries(SECTORS.map(s => [s.slug, []]));
@@ -739,7 +756,7 @@ ${allVisaFriendly.map(o => `| **${mdCell(o.organization)}** | ${o.active_open_jo
 [![Languages](https://img.shields.io/badge/Working_Languages-${llms.languages.length}-48627f?style=flat-square)](./topics/regions-languages-and-guides.md)
 [![License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-555555?style=flat-square)](./LICENSE)
 
-[Explore Live Jobs on Flyway](${ORIGIN}/explore) · [Visa-Friendly Jobs](${ORIGIN}/topics/visa-friendly) · [Open to Career Changers](${ORIGIN}/explore?career_changers=yes) · [Use with AI Agents](#search-this-directory-with-an-ai-agent) · [Structured JSON/CSV](./data/README.md)
+[Explore Live Jobs on Flyway](${ORIGIN}/explore) · [Visa-Sponsored Jobs](${ORIGIN}/topics/visa-sponsored) · [Visa-Friendly Jobs](${ORIGIN}/topics/visa-friendly) · [Hiring Index](${ORIGIN}/insights) · [Use with AI Agents](#search-this-directory-with-an-ai-agent) · [Structured JSON/CSV](./data/README.md)
 
 </div>
 
@@ -755,8 +772,7 @@ This repository is automatically synced **every day** from [**Flyway**](${ORIGIN
 | [**\`remote-jobs/\`**](./remote-jobs/README.md) | All currently open remote ESG, climate & impact roles organized by sector (links to live Flyway pages) | **${remoteJobs.length}** open remote jobs · ${sponsorshipSummary} |
 | [**\`visa-sponsoring-organizations/\`**](./visa-sponsoring-organizations/README.md) | Verified ESG & impact employers offering visa sponsorship or work-permit assistance, with verbatim quotes | **${allVisaFriendly.length}** visa-friendly orgs (${verifiedWithEvidence.length} with policy/job quotes) |
 | [**\`data/\`**](./data/README.md) | Clean JSON & CSV datasets + schema specifically structured for AI agents & scripts | \`remote-jobs.json\`, \`visa-organizations.json\`, \`topics.json\` |
-
----
+${benchmarkSection}
 
 ## Search This Directory with an AI Agent
 
@@ -808,7 +824,8 @@ ${topVisaActive.map(o => `| **${mdCell(o.organization)}** | ${o.active_open_jobs
 ## Popular Flyway Collections
 
 - [**All Open Jobs Explorer**](${ORIGIN}/explore) — Search and filter by remote, part-time, contract, visa sponsorship, career changers, compensation, and 12 working languages.
-- [**Visa-Friendly Climate & Impact Jobs**](${ORIGIN}/topics/visa-friendly) — Roles with explicit or conditional visa sponsorship.
+- [**Visa-Sponsored Jobs**](${ORIGIN}/topics/visa-sponsored) — Roles with an explicit sponsorship offer or documented discretionary sponsorship policy.
+- [**Visa-Friendly Climate & Impact Jobs**](${ORIGIN}/topics/visa-friendly) — Visa-sponsored roles plus open listings at employers with documented work-visa support history.
 - [**Entry-Level & Career-Changer Friendly**](${ORIGIN}/topics/entry-level) — Roles welcoming under 3 years of experience or transferable skills.
 - [**Global Remote (Worldwide)**](${ORIGIN}/topics/global-remote) — Roles explicitly open to applicants worldwide without country residence restrictions.
 - [**ESG & Sustainability**](${ORIGIN}/topics/esg-sustainability) · [**Climate & Environment**](${ORIGIN}/topics/climate) · [**International Development**](${ORIGIN}/topics/international-development) · [**Contract & Consultancies**](${ORIGIN}/topics/contract) · [**Part-Time**](${ORIGIN}/topics/part-time)

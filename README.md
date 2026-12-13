@@ -16,7 +16,7 @@
 [![Languages](https://img.shields.io/badge/Working_Languages-12-48627f?style=flat-square)](./topics/regions-languages-and-guides.md)
 [![License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-555555?style=flat-square)](./LICENSE)
 
-[Explore Live Jobs on Flyway](https://theflyway.work/explore) · [Visa-Friendly Jobs](https://theflyway.work/topics/visa-friendly) · [Open to Career Changers](https://theflyway.work/explore?career_changers=yes) · [Use with AI Agents](#search-this-directory-with-an-ai-agent) · [Structured JSON/CSV](./data/README.md)
+[Explore Live Jobs on Flyway](https://theflyway.work/explore) · [Visa-Sponsored Jobs](https://theflyway.work/topics/visa-sponsored) · [Visa-Friendly Jobs](https://theflyway.work/topics/visa-friendly) · [Hiring Index](https://theflyway.work/insights) · [Use with AI Agents](#search-this-directory-with-an-ai-agent) · [Structured JSON/CSV](./data/README.md)
 
 </div>
 
@@ -32,6 +32,17 @@ This repository is automatically synced **every day** from [**Flyway**](https://
 | [**`remote-jobs/`**](./remote-jobs/README.md) | All currently open remote ESG, climate & impact roles organized by sector (links to live Flyway pages) | **737** open remote jobs · 26 visa-friendly (1 offered, 25 conditional) |
 | [**`visa-sponsoring-organizations/`**](./visa-sponsoring-organizations/README.md) | Verified ESG & impact employers offering visa sponsorship or work-permit assistance, with verbatim quotes | **224** visa-friendly orgs (110 with policy/job quotes) |
 | [**`data/`**](./data/README.md) | Clean JSON & CSV datasets + schema specifically structured for AI agents & scripts | `remote-jobs.json`, `visa-organizations.json`, `topics.json` |
+
+## Live Market Benchmark (2026-12-12)
+
+Auto-synced from the [**Flyway Green & Impact Hiring Index**](https://theflyway.work/insights) ([JSON](https://theflyway.work/insights/data.json) · [CSV](https://theflyway.work/insights/daily.csv)). Role-level visa counts and verified employer records remain tracked separately in this directory.
+
+| Metric | Live Value | Source |
+| --- | --- | --- |
+| Open topic-eligible jobs | **1,637** across 571 employers & 87 countries | [Hiring Index](https://theflyway.work/insights) |
+| Fully remote share | **45%** (737 remote; 4 explicitly worldwide) | [Remote jobs](https://theflyway.work/topics/remote) |
+| Median disclosed annual pay | **US$87,500** (n = 192 annualized roles) | [data.json](https://theflyway.work/insights/data.json) |
+| Non-English working languages | **21.7%** (355 roles across 12 language hubs) | [Languages](https://theflyway.work/languages) |
 
 ---
 
@@ -110,7 +121,8 @@ Showing **12** of **224** verified visa-friendly employers (**110** with **159**
 ## Popular Flyway Collections
 
 - [**All Open Jobs Explorer**](https://theflyway.work/explore) — Search and filter by remote, part-time, contract, visa sponsorship, career changers, compensation, and 12 working languages.
-- [**Visa-Friendly Climate & Impact Jobs**](https://theflyway.work/topics/visa-friendly) — Roles with explicit or conditional visa sponsorship.
+- [**Visa-Sponsored Jobs**](https://theflyway.work/topics/visa-sponsored) — Roles with an explicit sponsorship offer or documented discretionary sponsorship policy.
+- [**Visa-Friendly Climate & Impact Jobs**](https://theflyway.work/topics/visa-friendly) — Visa-sponsored roles plus open listings at employers with documented work-visa support history.
 - [**Entry-Level & Career-Changer Friendly**](https://theflyway.work/topics/entry-level) — Roles welcoming under 3 years of experience or transferable skills.
 - [**Global Remote (Worldwide)**](https://theflyway.work/topics/global-remote) — Roles explicitly open to applicants worldwide without country residence restrictions.
 - [**ESG & Sustainability**](https://theflyway.work/topics/esg-sustainability) · [**Climate & Environment**](https://theflyway.work/topics/climate) · [**International Development**](https://theflyway.work/topics/international-development) · [**Contract & Consultancies**](https://theflyway.work/topics/contract) · [**Part-Time**](https://theflyway.work/topics/part-time)
@@ -121,6 +133,6 @@ Showing **12** of **224** verified visa-friendly employers (**110** with **159**
 ## Automated Daily Sync & Contributing
 
 - **Daily refresh:** GitHub Actions runs `node scripts/sync.mjs` daily at **01:30 UTC** using public Flyway endpoints (no private credentials) and updates this repository automatically when listings or counts change.
-- **Last synced (UTC):** `2026-12-13T00:01:10Z`
+- **Last synced (UTC):** `2026-12-13T00:38:53Z`
 - **Source & attribution:** All job listings, topic counts, and employer visa evidence are maintained by [**Flyway**](https://theflyway.work). Dataset licensed under [CC BY 4.0](./LICENSE) (please attribute **Flyway — https://theflyway.work** when reusing or citing).
 - **Contribute:** Know an ESG, climate, or social-impact organization that sponsors visas? [Open an Issue with public evidence](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml) or read [CONTRIBUTING.md](./CONTRIBUTING.md).
