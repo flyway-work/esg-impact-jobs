@@ -1,6 +1,6 @@
 # Remote Jobs — Climate, Energy, Nature & Environment
 
-> Auto-updated daily · Last synced: **2026-12-13** (UTC) · **275** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-14** (UTC) · **274** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/climate)**
 
 Remote roles across climate science, clean energy, carbon markets, biodiversity, conservation, circular economy, sustainable agriculture, and water.
@@ -198,7 +198,6 @@ Remote roles across climate science, clean energy, carbon markets, biodiversity,
 | [**Customer Success Associate**](https://theflyway.work/jobs/89ca2deb-67a9-41c5-a010-82066050977a) | [Granular Energy](https://theflyway.work/organizations/granular-energy) | Climate & Energy | Europe | Full-time | EUR 40,000–55,000 | English |
 | [**Manager, Policy and Regulatory Affairs**](https://theflyway.work/jobs/ba79cb0b-785a-4456-b379-8c56de09b537) | [WeaveGrid](https://theflyway.work/explore?q=WeaveGrid) | Climate & Energy | United States | Full-time | USD 110,000–156,000/year | English |
 | [**Chief Executive Officer**](https://theflyway.work/jobs/ad53bcc4-b5dc-4085-a120-c18f401beaff) | [Wild Trout Trust](https://theflyway.work/explore?q=Wild%20Trout%20Trust) | Nature & Biodiversity | Ireland | Full-time | — | English |
-| [**Assistant Site Manager - Cheshire and Merseyside**](https://theflyway.work/jobs/b1dc6f46-4e7b-4042-9192-75248a609dca) | [The Woodland Trust](https://theflyway.work/explore?q=The%20Woodland%20Trust) | Climate & Environment | United Kingdom | Part-time, Open-ended | — | English |
 | [**Senior / Principal Ecologist – Product & Domain Specialist**](https://theflyway.work/jobs/24ab8a2a-1217-4ebd-ae18-5eb12ce4ab3b) | [Coreo (Natural Apptitude Ltd)](https://theflyway.work/explore?q=Coreo%20(Natural%20Apptitude%20Ltd)) | Nature & Biodiversity | United Kingdom | Part-time | — | English |
 | [**Senior Expert Consultant**](https://theflyway.work/jobs/50b515a4-5033-4a25-8d80-121c3fcefa96) | [Conservation Strategy Fund](https://theflyway.work/explore?q=Conservation%20Strategy%20Fund) | Climate & Environment | Not specified | Independent consultant | — | English |
 | [**Mitarbeiter:in für Öffentlichkeitsarbeit und Organisation**](https://theflyway.work/jobs/4be3b946-a426-4c86-b918-1721d048b220) | [BUND Hessen e.V. – Kreisverband Bergstraße](https://theflyway.work/explore?q=BUND%20Hessen%20e.V.%20%E2%80%93%20Kreisverband%20Bergstra%C3%9Fe) | Climate & Environment | Germany | Part-time | — | German |

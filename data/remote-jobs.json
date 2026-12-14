@@ -1,7 +1,7 @@
 {
-  "synced_at_utc": "2026-12-13T14:47:18Z",
+  "synced_at_utc": "2026-12-14T00:01:20Z",
   "source": "https://theflyway.work/topics/remote",
-  "count": 719,
+  "count": 718,
   "jobs": [
     {
       "id": "68c11898-8628-4a60-bc6f-d590333d956e",
@@ -16347,43 +16347,6 @@
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "international-development-and-impact"
-    },
-    {
-      "id": "b1dc6f46-4e7b-4042-9192-75248a609dca",
-      "title": "Assistant Site Manager - Cheshire and Merseyside",
-      "organization": "The Woodland Trust",
-      "organization_url": "https://theflyway.work/explore?q=The%20Woodland%20Trust",
-      "summary": "The Woodland Trust manages sites that need to support wildlife and remain welcoming to visitors. This role helps sustain those places with community members and volunteers.",
-      "location": "United Kingdom",
-      "work_formats": [
-        "Remote",
-        "Part-time",
-        "Open-ended"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/b1dc6f46-4e7b-4042-9192-75248a609dca",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-13",
-      "deadline_at": "2026-12-13T23:59:00+00:00",
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
     },
     {
       "id": "26c22f0e-f273-4b46-9eaa-0f964a8cab06",
