@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-14T00:01:20Z",
+  "synced_at_utc": "2026-12-14T15:22:31Z",
   "sector": "international-development-and-impact",
   "title": "International Development, Global Health & Social Impact",
   "source": "https://theflyway.work/topics/international-development",
-  "count": 123,
+  "count": 122,
   "jobs": [
     {
       "id": "87317797-29c8-4fed-8407-88b3b38bcc25",
@@ -2460,42 +2460,6 @@
       "onsite_requirement": null,
       "deadline": "2026-12-15",
       "deadline_at": "2026-12-15T21:59:00+00:00",
-      "deadline_policy": null,
-      "sector": "international-development-and-impact"
-    },
-    {
-      "id": "bf8d2368-0c91-43c0-904a-d8ccb6e5fb1f",
-      "title": "Grants Adviser – Helsinki, Finland",
-      "organization": "Finn Church Aid",
-      "organization_url": "https://theflyway.work/explore?q=Finn%20Church%20Aid",
-      "summary": "Finn Church Aid seeks institutional funding for humanitarian and development work. The advisers sit in its partnership unit, supporting country programmes as they work with different donor systems.",
-      "location": "Finland",
-      "work_formats": [
-        "Remote",
-        "Employee"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": "EUR 3,638.59–4,054.43",
-      "flyway_url": "https://theflyway.work/jobs/bf8d2368-0c91-43c0-904a-d8ccb6e5fb1f",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "International Development",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-13",
-      "deadline_at": null,
       "deadline_policy": null,
       "sector": "international-development-and-impact"
     },

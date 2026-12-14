@@ -1,6 +1,6 @@
 # Remote Jobs — Climate, Energy, Nature & Environment
 
-> Auto-updated daily · Last synced: **2026-12-14** (UTC) · **274** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-14** (UTC) · **272** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/climate)**
 
 Remote roles across climate science, clean energy, carbon markets, biodiversity, conservation, circular economy, sustainable agriculture, and water.
@@ -209,13 +209,11 @@ Remote roles across climate science, clean energy, carbon markets, biodiversity,
 | [**Senior Philanthropic Fundraiser**](https://theflyway.work/jobs/e5f96c48-f1be-4974-96de-fa2c241c248d) | [Branch Institute](https://theflyway.work/explore?q=Branch%20Institute) | Nature & Biodiversity | Not specified | Part-time, Career-changer friendly | — | English |
 | [**Global Head, Commercialization**](https://theflyway.work/jobs/cdb39910-42fc-4dd1-af81-4f69c69214c7) | [Terraformation](https://theflyway.work/explore?q=Terraformation) | Climate & Environment | United States | Full-time | — | English |
 | [**Certification Specialist**](https://theflyway.work/jobs/895ba96e-9037-48d7-8336-c3a1193f7b07) | [Regenerative Organic Alliance](https://theflyway.work/explore?q=Regenerative%20Organic%20Alliance) | Sustainable Agriculture | South America | Part-time, Contract | — | English, Portuguese, Spanish |
-| [**Executive Assistant - Maternity cover**](https://theflyway.work/jobs/3601823c-685c-4ec3-a869-0d3cead101ad) | [Climate Outreach](https://theflyway.work/explore?q=Climate%20Outreach) | Climate & Environment | United Kingdom | Full-time | GBP 40,000/year | English |
 | [**Senior Offtake Strategist**](https://theflyway.work/jobs/e3ed0bbc-61be-481c-b0e7-81e171fe241c) | [Relae](https://theflyway.work/organizations/relae) | Climate & Environment | United States | Remote | USD 133,000–168,000 | English |
 | [**Electrical Engineer**](https://theflyway.work/jobs/f91c0c64-f7d4-4247-bb3b-12461f94981c) | [Relae](https://theflyway.work/organizations/relae) | Climate & Environment | United States | Remote | USD 133,000–163,000/year | English |
 | [**Carbon Accountant - Contract Position**](https://theflyway.work/jobs/211beb7c-40bf-4a2d-8647-b10644a68a07) | [Greenplaces](https://theflyway.work/explore?q=Greenplaces) | Climate & Environment | North America | Full-time, Contract | — | English |
 | [**Sustainability Reporting Manager**](https://theflyway.work/jobs/4e83a7fd-81a9-4f70-9de5-e23846037be5) | [Greenplaces](https://theflyway.work/explore?q=Greenplaces) | Climate & Environment | Not specified | Remote | — | English |
 | [**Climate Success Manager**](https://theflyway.work/jobs/0117e74d-6466-45ef-96d0-ca942c5b2fe2) | [SINAI Technologies](https://theflyway.work/explore?q=SINAI%20Technologies) | Climate & Environment | Brazil | Full-time | — | English, Portuguese |
-| [**Operations Manager**](https://theflyway.work/jobs/8eb4b932-809a-463b-8966-5e4b87750a0d) | [Friends of Parks Queensland Incorporated](https://theflyway.work/explore?q=Friends%20of%20Parks%20Queensland%20Incorporated) | Nature & Biodiversity | Australia | Part-time | AUD 46.70/hour | English |
 | [**GIS and Mapping Specialist (Volunteer)**](https://theflyway.work/jobs/fc0292fd-7c21-4821-b7fc-3f56b50c8d3b) | [YouthShare Initiatives](https://theflyway.work/organizations/youthshare-initiatives) | Climate Change | Worldwide | Part-time | Unpaid | English, French |
 | [**Conservation Support Engineer – Latin America**](https://theflyway.work/jobs/727b7365-317f-4dc3-a92f-f072b79aacd4) | [Nimble Gravity](https://theflyway.work/explore?q=Nimble%20Gravity) | Nature & Biodiversity | Latin America | Career-changer friendly | — | English, Portuguese, Spanish |
 | [**Environmental Compliance Team Member**](https://theflyway.work/jobs/50b7c7de-3026-4901-be8c-62a9bd51e9c3) | [Intersect](https://theflyway.work/organizations/intersect) | Climate & Energy | Canada | Full-time | USD 128,000–148,000 | English |

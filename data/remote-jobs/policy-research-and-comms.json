@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-14T00:01:20Z",
+  "synced_at_utc": "2026-12-14T15:22:31Z",
   "sector": "policy-research-and-comms",
   "title": "Policy, Impact Research, Communications & Data",
   "source": "https://theflyway.work/topics/remote-research",
-  "count": 133,
+  "count": 132,
   "jobs": [
     {
       "id": "f7d2ac0d-0f61-47f4-ae0d-9c938004b66f",
@@ -2195,43 +2195,6 @@
       "onsite_requirement": null,
       "deadline": "2026-12-16",
       "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
-    },
-    {
-      "id": "11448573-7793-4972-a038-6f18c9e08408",
-      "title": "Consultant – Innovative Finance, South America Fire Fund (SAFF)",
-      "organization": "Rare",
-      "organization_url": "https://theflyway.work/explore?q=Rare",
-      "summary": "Rare’s South America Fire Fund explores ways to sustain financing for communities facing wildfire risks. This consultancy draws on evidence from several priority landscapes.",
-      "location": "Not specified",
-      "work_formats": [
-        "Remote",
-        "Full-time",
-        "Independent consultant"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/11448573-7793-4972-a038-6f18c9e08408",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Policy & Programs",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 7,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-13",
-      "deadline_at": "2026-12-14T04:59:00+00:00",
       "deadline_policy": null,
       "sector": "policy-research-and-comms"
     },

@@ -37,7 +37,7 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Clean Air Task Force** | 8 | 8 | Employer registry | [View on Flyway](https://theflyway.work/organizations/clean-air-task-force) |
 | **Digital Green** | 8 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Digital%20Green) |
 | **International Rescue Committee** | 8 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Rescue%20Committee) |
-| **Rare** | 8 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Rare) |
+| **Rare** | 8 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Rare) |
 | **Rutgers University–New Brunswick** | 8 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Rutgers%20University%E2%80%93New%20Brunswick) |
 | **McGill University** | 7 | 0 | Yes (CA) | [View on Flyway](https://theflyway.work/explore?q=McGill%20University) |
 | **Prosper Global** | 7 | 3 | Employer registry | [View on Flyway](https://theflyway.work/organizations/prosper-global) |

@@ -1,6 +1,6 @@
 # Remote Jobs — Policy, Impact Research, Communications & Data
 
-> Auto-updated daily · Last synced: **2026-12-14** (UTC) · **133** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-14** (UTC) · **132** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/remote-research)**
 
 Remote roles across climate & impact policy, empirical research, science/grant communications, data analysis, and software/technology for impact.
@@ -66,7 +66,6 @@ Remote roles across climate & impact policy, empirical research, science/grant c
 | [**Project Manager, Data to Advocacy**](https://theflyway.work/jobs/d1e2365e-cf7e-4499-9be9-ae32fa624f4f) | [Together for Girls](https://theflyway.work/explore?q=Together%20for%20Girls) | Impact Research | Kenya | Full-time, Existing work authorization required | USD 72,000–84,000/year · GBP 55,800–63,350/year · GBP 45,400–52,275/year · KES 5,571,000–6,477,500/year | English |
 | [**Director of Impact and Learning**](https://theflyway.work/jobs/c138ed1e-a1a0-4bb1-bd2b-b0f3b775ffab) | [Meliore Foundation](https://theflyway.work/explore?q=Meliore%20Foundation) | Impact Research | Worldwide | Full-time, Existing work authorization required | — | English |
 | [**Consultancy – Endline Study**](https://theflyway.work/jobs/94eb5dd0-5ca9-49cf-af71-be350a4c3e35) | [Dr. Denis Mukwege Foundation](https://theflyway.work/explore?q=Dr.%20Denis%20Mukwege%20Foundation) | Impact Research | Not specified | Independent consultant, Short-term | USD 22,000 | English, French |
-| [**Consultant – Innovative Finance, South America Fire Fund (SAFF)**](https://theflyway.work/jobs/11448573-7793-4972-a038-6f18c9e08408) | [Rare](https://theflyway.work/explore?q=Rare) | Policy & Programs | Not specified | Full-time, Independent consultant | — | English |
 | [**Portfolio Coordinator - REnew Pacific**](https://theflyway.work/jobs/e878e744-94e3-4df6-92d4-d7c56bd69975) | [Palladium](https://theflyway.work/organizations/palladium) | Policy & Programs | Australia | Full-time, Existing work authorization required | — | English |
 | [**State Policy Director**](https://theflyway.work/jobs/5c0638ef-7466-4f11-b204-824b4d79f51e) | [Catalyst Mobility](https://theflyway.work/explore?q=Catalyst%20Mobility) | Policy & Programs | United States | Remote | USD 138,000–161,000/year | English |
 | [**Addressing Root Causes (ARC) Outcomes Analysis Study**](https://theflyway.work/jobs/1c1b46a2-3f08-45c4-81c8-ce4cf64f9f63) | [Global Fund for Children](https://theflyway.work/explore?q=Global%20Fund%20for%20Children) | Impact Research | Not specified | Independent consultant, Short-term | — | English |

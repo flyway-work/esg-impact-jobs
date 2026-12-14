@@ -756,7 +756,7 @@ ${allVisaFriendly.map(o => `| **${mdCell(o.organization)}** | ${o.active_open_jo
 [![Languages](https://img.shields.io/badge/Working_Languages-${llms.languages.length}-48627f?style=flat-square)](./topics/regions-languages-and-guides.md)
 [![License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-555555?style=flat-square)](./LICENSE)
 
-[Explore Live Jobs on Flyway](${ORIGIN}/explore) · [Visa-Sponsored Jobs](${ORIGIN}/topics/visa-sponsored) · [Visa-Friendly Jobs](${ORIGIN}/topics/visa-friendly) · [Hiring Index](${ORIGIN}/insights) · [Use with AI Agents](#search-this-directory-with-an-ai-agent) · [Structured JSON/CSV](./data/README.md)
+[Remote Climate Jobs](${ORIGIN}/topics/remote-climate) · [Remote ESG Jobs](${ORIGIN}/topics/remote-esg-sustainability) · [Visa-Sponsored Jobs](${ORIGIN}/topics/visa-sponsored) · [Visa-Friendly Jobs](${ORIGIN}/topics/visa-friendly) · [Explore All Jobs](${ORIGIN}/explore) · [Hiring Index](${ORIGIN}/insights) · [Structured JSON/CSV](./data/README.md)
 
 </div>
 
@@ -828,6 +828,7 @@ ${topVisaActive.map(o => `| **${mdCell(o.organization)}** | ${o.active_open_jobs
 - [**Visa-Friendly Climate & Impact Jobs**](${ORIGIN}/topics/visa-friendly) — Visa-sponsored roles plus open listings at employers with documented work-visa support history.
 - [**Entry-Level & Career-Changer Friendly**](${ORIGIN}/topics/entry-level) — Roles welcoming under 3 years of experience or transferable skills.
 - [**Global Remote (Worldwide)**](${ORIGIN}/topics/global-remote) — Roles explicitly open to applicants worldwide without country residence restrictions.
+- [**Remote Climate & Environment Jobs**](${ORIGIN}/topics/remote-climate) · [**Remote ESG & Sustainability Jobs**](${ORIGIN}/topics/remote-esg-sustainability) · [**All Remote Impact Jobs**](${ORIGIN}/topics/remote)
 - [**ESG & Sustainability**](${ORIGIN}/topics/esg-sustainability) · [**Climate & Environment**](${ORIGIN}/topics/climate) · [**International Development**](${ORIGIN}/topics/international-development) · [**Contract & Consultancies**](${ORIGIN}/topics/contract) · [**Part-Time**](${ORIGIN}/topics/part-time)
 - [**Green & Impact Hiring Index**](${ORIGIN}/insights) — Open market data & daily hiring trends ([JSON](${ORIGIN}/insights/data.json) · [CSV](${ORIGIN}/insights/daily.csv)).
 

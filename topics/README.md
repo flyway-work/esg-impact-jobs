@@ -10,7 +10,7 @@ Browse Flyway's curated, live-filtered topic collections, applicant regions, wor
 | --- | --- | ---: |
 | [Fields, Work Formats & Core Topics](./fields-and-formats.md) | Core ESG, climate, development, remote, part-time, contract, visa-friendly & career-changer hubs | 73 collections |
 | [Regions, Countries, Languages & Guides](./regions-languages-and-guides.md) | World regions, hiring countries, cities, 12 working languages, and 10 career guides | 51 hubs |
-| [Structured JSON for AI Agents](../data/topics.json) | Machine-readable list of all live Flyway hubs & active hiring organizations | 103 org pages |
+| [Structured JSON for AI Agents](../data/topics.json) | Machine-readable list of all live Flyway hubs & active hiring organizations | 102 org pages |
 
 ## Start Here
 
@@ -22,7 +22,7 @@ Browse Flyway's curated, live-filtered topic collections, applicant regions, wor
 - [Latest jobs RSS feed](https://theflyway.work/feed.xml) — RSS 2.0 feed of the 50 newest open postings.
 - [Jobs by location](https://theflyway.work/locations) — 6 world regions, 24 country/territory pages and 0 major hiring city hubs.
 - [Jobs by working language](https://theflyway.work/languages) — 11 active working-language collections including German, French, Japanese, Spanish and English.
-- [Hiring organizations](https://theflyway.work/organizations) — 103 recurring NGOs, UN agencies, climate institutes and ESG consultancies.
+- [Hiring organizations](https://theflyway.work/organizations) — 102 recurring NGOs, UN agencies, climate institutes and ESG consultancies.
 - [Career guides](https://theflyway.work/guides) — Regional, compensation, consultancy and working-format career guides with live openings.
 - [Featured topics](https://theflyway.work/topics) — Curated collections by field, work format, role and applicant region.
 - [All topics](https://theflyway.work/topics/all) — Complete directory of open topic collections.
@@ -33,14 +33,14 @@ Browse Flyway's curated, live-filtered topic collections, applicant regions, wor
 
 ## Live Catalog Snapshot
 
-- Open topic-eligible jobs: 1592
-- Fully remote share: 45.1% (718 remote; 4 explicitly worldwide)
-- Contract & fixed-term share: 35.7% (569); part-time share: 35.6% (566)
-- Non-English working-language share: 21.8% (347 notices across 11 active language hubs)
+- Open topic-eligible jobs: 1570
+- Fully remote share: 45.5% (714 remote; 4 explicitly worldwide)
+- Contract & fixed-term share: 35% (550); part-time share: 35% (549)
+- Non-English working-language share: 21.2% (333 notices across 11 active language hubs)
 - Active location pages: 6 world regions, 24 countries and territories, 0 major hiring cities
 - Active working-language pages: 11
-- Active hiring organization pages: 103
+- Active hiring organization pages: 102
 - Active topic collections: 73
 - Regional & format career guides: 10
-- Median annualized pay (disclosed convertible roles): US$88,750 (n = 189)
-- Catalog snapshot refreshed (UTC): 2026-12-13T19:00:21.730961+00:00
+- Median annualized pay (disclosed convertible roles): US$88,750 (n = 187)
+- Catalog snapshot refreshed (UTC): 2026-12-14T07:00:24.347613+00:00

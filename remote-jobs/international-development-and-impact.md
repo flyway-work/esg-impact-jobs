@@ -1,6 +1,6 @@
 # Remote Jobs — International Development, Global Health & Social Impact
 
-> Auto-updated daily · Last synced: **2026-12-14** (UTC) · **123** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-14** (UTC) · **122** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/international-development)**
 
 Remote roles across international development, humanitarian response, global health, human rights, education, and social-impact nonprofits.
@@ -77,7 +77,6 @@ Remote roles across international development, humanitarian response, global hea
 | [**Head of Partnerships & Strategy**](https://theflyway.work/jobs/3a8a2845-c6ce-4b4a-a6ee-02491b208fac) | [Taimaka](https://theflyway.work/explore?q=Taimaka) | Global Health | Not specified | Full-time, Career-changer friendly | — | See listing |
 | [**Digital Systems Officer**](https://theflyway.work/jobs/759d96b6-5927-4fe9-b9e9-2efefed7160a) | [MiracleFeet](https://theflyway.work/explore?q=MiracleFeet) | Global Health | Not specified | Contract, Existing work authorization required | — | See listing |
 | [**Professional Events Coordinator (Consultant)**](https://theflyway.work/jobs/a5ef5a20-5996-43d4-a220-5227804111bb) | [Patients of Ukraine](https://theflyway.work/explore?q=Patients%20of%20Ukraine) | Global Health | Ukraine | Independent consultant | — | English |
-| [**Grants Adviser – Helsinki, Finland**](https://theflyway.work/jobs/bf8d2368-0c91-43c0-904a-d8ccb6e5fb1f) | [Finn Church Aid](https://theflyway.work/explore?q=Finn%20Church%20Aid) | International Development | Finland | Employee | EUR 3,638.59–4,054.43 | English |
 | [**Consultancy: Developing a guide for Informed Decisions and Guided Setting Up of Social Enterprise for CSOs**](https://theflyway.work/jobs/c3a3df50-6c94-46a5-9eaf-c00779d10342) | [HelpAge International](https://theflyway.work/explore?q=HelpAge%20International) | International Development | Not specified | Independent consultant | — | English |
 | [**Research Coordinator**](https://theflyway.work/jobs/0e1b1c28-23cc-4440-b763-f78c73bd00db) | [Bodhi Global Analysis](https://theflyway.work/explore?q=Bodhi%20Global%20Analysis) | International Development | Kenya | Full-time, Existing work authorization required | KES 200,000/month | English |
 | [**Social Media Manager to Promote Sustainability and Animal Welfare (Vietnam)**](https://theflyway.work/jobs/4601a089-f878-42b3-b5cc-441fbd9bec40) | [Lever Foundation](https://theflyway.work/explore?q=Lever%20Foundation) | Animal Welfare | Vietnam | Part-time | — | English, Vietnamese |
