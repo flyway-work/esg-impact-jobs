@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-14T16:04:26Z",
+  "synced_at_utc": "2026-12-15T00:04:48Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 110,
@@ -4003,20 +4003,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Medair",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 9,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Policy & Programs",
-        "International Development"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=Medair",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Microsoft",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 9,
@@ -4100,17 +4086,17 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Rare",
+      "organization": "Medair",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 8,
-      "active_remote_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 0,
       "has_verbatim_evidence_record": false,
       "countries_with_evidence": [],
       "categories": [
-        "Nature & Biodiversity",
-        "Policy & Programs"
+        "Policy & Programs",
+        "International Development"
       ],
-      "flyway_url": "https://theflyway.work/explore?q=Rare",
+      "flyway_url": "https://theflyway.work/explore?q=Medair",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4159,6 +4145,19 @@
         "International Development"
       ],
       "flyway_url": "https://theflyway.work/organizations/prosper-global",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Rare",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 7,
+      "active_remote_jobs_on_flyway": 1,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Nature & Biodiversity"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Rare",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4234,21 +4233,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Jhpiego",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 6,
-      "active_remote_jobs_on_flyway": 2,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Policy & Programs",
-        "Public Health",
-        "Global Health"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=Jhpiego",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Johns Hopkins University",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 6,
@@ -4296,20 +4280,6 @@
         "Climate Finance"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Baker%20Tilly%20(US)",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Human Rights Watch",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 5,
-      "active_remote_jobs_on_flyway": 1,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Impact Research",
-        "Policy & Programs"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=Human%20Rights%20Watch",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4625,6 +4595,20 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Human Rights Watch",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 3,
+      "active_remote_jobs_on_flyway": 1,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Impact Research",
+        "Policy & Programs"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Human%20Rights%20Watch",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Interpol",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 3,
@@ -4635,6 +4619,20 @@
         "Policy & Programs"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Interpol",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Jhpiego",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 3,
+      "active_remote_jobs_on_flyway": 2,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Policy & Programs",
+        "Public Health"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Jhpiego",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {

@@ -1,6 +1,6 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-14",
+  "seed_updated_at": "2026-12-15",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
   "all_visa_friendly_employers_count": 224,
@@ -3260,15 +3260,6 @@
       ]
     },
     {
-      "organization": "Medair",
-      "open_jobs_seed": 9,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Policy & Programs",
-        "International Development"
-      ]
-    },
-    {
       "organization": "Microsoft",
       "open_jobs_seed": 9,
       "open_remote_jobs_seed": 1,
@@ -3314,6 +3305,15 @@
       ]
     },
     {
+      "organization": "Medair",
+      "open_jobs_seed": 8,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Policy & Programs",
+        "International Development"
+      ]
+    },
+    {
       "organization": "Ocean Conservancy",
       "open_jobs_seed": 8,
       "open_remote_jobs_seed": 5,
@@ -3322,15 +3322,6 @@
         "Nature & Biodiversity",
         "Policy & Programs",
         "其他"
-      ]
-    },
-    {
-      "organization": "Rare",
-      "open_jobs_seed": 8,
-      "open_remote_jobs_seed": 2,
-      "categories": [
-        "Nature & Biodiversity",
-        "Policy & Programs"
       ]
     },
     {
@@ -3350,6 +3341,14 @@
         "AI Safety",
         "Environmental Science",
         "Global Health"
+      ]
+    },
+    {
+      "organization": "Rare",
+      "open_jobs_seed": 7,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Nature & Biodiversity"
       ]
     },
     {
@@ -3409,16 +3408,6 @@
       ]
     },
     {
-      "organization": "Jhpiego",
-      "open_jobs_seed": 6,
-      "open_remote_jobs_seed": 2,
-      "categories": [
-        "Policy & Programs",
-        "Public Health",
-        "Global Health"
-      ]
-    },
-    {
       "organization": "Baker Tilly (US)",
       "open_jobs_seed": 5,
       "open_remote_jobs_seed": 4,
@@ -3426,15 +3415,6 @@
         "Sustainable Finance",
         "其他",
         "Climate Finance"
-      ]
-    },
-    {
-      "organization": "Human Rights Watch",
-      "open_jobs_seed": 5,
-      "open_remote_jobs_seed": 1,
-      "categories": [
-        "Impact Research",
-        "Policy & Programs"
       ]
     },
     {
@@ -3607,11 +3587,29 @@
       ]
     },
     {
+      "organization": "Human Rights Watch",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Impact Research",
+        "Policy & Programs"
+      ]
+    },
+    {
       "organization": "Interpol",
       "open_jobs_seed": 3,
       "open_remote_jobs_seed": 0,
       "categories": [
         "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Jhpiego",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "Policy & Programs",
+        "Public Health"
       ]
     },
     {

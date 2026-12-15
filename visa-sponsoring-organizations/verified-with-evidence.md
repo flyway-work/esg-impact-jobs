@@ -1,6 +1,6 @@
 # Verified Visa-Sponsoring ESG & Impact Organizations (With Evidence)
 
-> Last synced: **2026-12-14** (UTC) · **110** organizations · **159** verbatim evidence quotes  
+> Last synced: **2026-12-15** (UTC) · **110** organizations · **159** verbatim evidence quotes  
 > Browse live visa-friendly openings: **[theflyway.work/topics/visa-friendly](https://theflyway.work/topics/visa-friendly)**
 
 Sorted with organizations actively hiring on Flyway first. For all 159 full quotes and source URLs (including multiple countries per organization), query [`data/visa-organizations.json`](../data/visa-organizations.json).
