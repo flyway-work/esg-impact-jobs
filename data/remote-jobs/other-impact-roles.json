@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-15T00:04:48Z",
+  "synced_at_utc": "2026-12-15T20:42:22Z",
   "sector": "other-impact-roles",
   "title": "Operations, Program Delivery & Cross-Cutting Impact Roles",
   "source": "https://theflyway.work/topics/remote-project-operations",
-  "count": 6,
+  "count": 4,
   "jobs": [
     {
       "id": "1e3c7ece-6d5b-47ac-b840-243b4d1c4d41",
@@ -142,76 +142,6 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "other-impact-roles"
-    },
-    {
-      "id": "1e675428-1b19-4166-9160-a6af840da883",
-      "title": "Deputy Director, NVPPA",
-      "organization": "International Rescue Committee",
-      "organization_url": "https://theflyway.work/explore?q=International%20Rescue%20Committee",
-      "summary": "The International Rescue Committee’s National Virtual Program for Professional Advancement supports eligible clients pursuing career goals while meeting initial resettlement needs. The program is federally funded.",
-      "location": "United States",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/1e675428-1b19-4166-9160-a6af840da883",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Program Management",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-14",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "other-impact-roles"
-    },
-    {
-      "id": "f665ef27-7cb8-4559-8646-dee413564d7f",
-      "title": "NVPPA Supervisor (Service Staff Supervisor)",
-      "organization": "International Rescue Committee",
-      "organization_url": "https://theflyway.work/explore?q=International%20Rescue%20Committee",
-      "summary": "The International Rescue Committee’s national program helps newly arrived refugees advance toward career goals through training, placement support, and financial assistance. This supervisor helps keep service consistent across the caseload.",
-      "location": "United States",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/f665ef27-7cb8-4559-8646-dee413564d7f",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Program Management",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-14",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "other-impact-roles"

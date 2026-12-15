@@ -1,6 +1,6 @@
 # Remote Jobs — ESG, Corporate Sustainability & Sustainable Finance
 
-> Auto-updated daily · Last synced: **2026-12-15** (UTC) · **60** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-15** (UTC) · **61** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/esg-sustainability)**
 
 Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, green investment, and corporate sustainability advisory.
@@ -16,6 +16,7 @@ Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, gre
 | [**Senior Machine Learning Engineer - Responsible AI**](https://theflyway.work/jobs/92efcdea-9b53-4993-93d8-a5dff6fb0f33) | [Atlassian](https://theflyway.work/explore?q=Atlassian) | ESG & Reporting | India | Remote | — | English |
 | [**Finance Accelerator for Solar + Storage (FASST) Consultant**](https://theflyway.work/jobs/e85977dd-34d4-4a5c-9971-4bd8a56618ce) | [Global Solar Council](https://theflyway.work/explore?q=Global%20Solar%20Council) | Sustainable Finance | Not specified | Independent consultant | — | English |
 | [**Account Executive**](https://theflyway.work/jobs/8b3d0fad-96f0-4d1c-9d9a-83057f30d333) | [McPherson Strategies](https://theflyway.work/explore?q=McPherson%20Strategies) | ESG & Social Impact | United States | Remote | USD 62,500–72,500 | English |
+| [**Fundraising Professional**](https://theflyway.work/jobs/d4e7a5b0-9f4f-43f0-8644-7a8fdf8e2dd1) | [Green.Earth](https://theflyway.work/explore?q=Green.Earth) | Sustainable Finance | United States | Full-time | USD 110,000–500,000 | English |
 | [**Business Operations Lead**](https://theflyway.work/jobs/a9b24d7f-b09f-4094-bbd4-a8c0a0a64a07) | [Crux](https://theflyway.work/organizations/crux) | Sustainable Finance | United States | Full-time | USD 150,000–200,000 | See listing |
 | [**VP, Industry Coverage & Advisory (Platform Transactions)**](https://theflyway.work/jobs/bb4cf7da-6102-40ae-a8c1-d8a8f2e529ca) | [Crux](https://theflyway.work/organizations/crux) | Sustainable Finance | United States | Full-time | — | See listing |
 | [**Hubspot & Revenue Systems Lead**](https://theflyway.work/jobs/e5a9fbce-331e-47ce-8db4-0155bfee419a) | [Crux](https://theflyway.work/organizations/crux) | Sustainable Finance | United States | Full-time | USD 126,000–143,000 | See listing |

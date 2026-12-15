@@ -35,7 +35,6 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Teach For All** | 9 | 9 | Employer registry | [View on Flyway](https://theflyway.work/organizations/teach-for-all) |
 | **Clean Air Task Force** | 8 | 8 | Employer registry | [View on Flyway](https://theflyway.work/organizations/clean-air-task-force) |
 | **Digital Green** | 8 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Digital%20Green) |
-| **International Rescue Committee** | 8 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Rescue%20Committee) |
 | **Medair** | 8 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Medair) |
 | **Rutgers University–New Brunswick** | 8 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Rutgers%20University%E2%80%93New%20Brunswick) |
 | **McGill University** | 7 | 0 | Yes (CA) | [View on Flyway](https://theflyway.work/explore?q=McGill%20University) |
@@ -45,6 +44,7 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Gray Swan AI** | 6 | 5 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Gray%20Swan%20AI) |
 | **Harvard University** | 6 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Harvard%20University) |
 | **ICRISAT - The International Crops Research Institute for the Semi-Arid Tropics** | 6 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=ICRISAT%20-%20The%20International%20Crops%20Research%20Institute%20for%20the%20Semi-Arid%20Tropics) |
+| **International Rescue Committee** | 6 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Rescue%20Committee) |
 | **IRC - International Rescue Committee** | 6 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=IRC%20-%20International%20Rescue%20Committee) |
 | **Johns Hopkins University** | 6 | 6 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/johns-hopkins-university) |
 | **Ocean Conservancy** | 6 | 5 | Employer registry | [View on Flyway](https://theflyway.work/organizations/ocean-conservancy) |

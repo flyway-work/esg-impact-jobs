@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-15T00:04:48Z",
+  "synced_at_utc": "2026-12-15T20:42:22Z",
   "sector": "esg-sustainability-and-finance",
   "title": "ESG, Corporate Sustainability & Sustainable Finance",
   "source": "https://theflyway.work/topics/esg-sustainability",
-  "count": 60,
+  "count": 61,
   "jobs": [
     {
       "id": "575d1e12-aadd-4af4-ab17-fb566a709396",
@@ -313,6 +313,42 @@
       "flyway_url": "https://theflyway.work/jobs/8b3d0fad-96f0-4d1c-9d9a-83057f30d333",
       "source": "Flyway (https://theflyway.work)",
       "category": "ESG & Social Impact",
+      "visa_sponsorship": "unknown",
+      "visa_friendly": false,
+      "visa_evidence": null,
+      "visa_basis": null,
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": null,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": null,
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "esg-sustainability-and-finance"
+    },
+    {
+      "id": "d4e7a5b0-9f4f-43f0-8644-7a8fdf8e2dd1",
+      "title": "Fundraising Professional",
+      "organization": "Green.Earth",
+      "organization_url": "https://theflyway.work/explore?q=Green.Earth",
+      "summary": "Green Earth is expanding its investment funds into the US market after developing a European platform for nature projects, green bonds and carbon credits.",
+      "location": "United States",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": "USD 110,000–500,000",
+      "flyway_url": "https://theflyway.work/jobs/d4e7a5b0-9f4f-43f0-8644-7a8fdf8e2dd1",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Sustainable Finance",
       "visa_sponsorship": "unknown",
       "visa_friendly": false,
       "visa_evidence": null,

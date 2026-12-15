@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-15T00:04:48Z",
+  "synced_at_utc": "2026-12-15T20:42:22Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 110,
@@ -4073,19 +4073,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "International Rescue Committee",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 8,
-      "active_remote_jobs_on_flyway": 2,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Program Management"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=International%20Rescue%20Committee",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Medair",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 8,
@@ -4217,6 +4204,19 @@
         "Sustainable Agriculture"
       ],
       "flyway_url": "https://theflyway.work/explore?q=ICRISAT%20-%20The%20International%20Crops%20Research%20Institute%20for%20the%20Semi-Arid%20Tropics",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "International Rescue Committee",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 6,
+      "active_remote_jobs_on_flyway": 2,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Program Management"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=International%20Rescue%20Committee",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
