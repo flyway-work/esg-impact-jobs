@@ -1,14 +1,12 @@
 # Remote Jobs — ESG, Corporate Sustainability & Sustainable Finance
 
-> Auto-updated daily · Last synced: **2026-12-16** (UTC) · **61** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-16** (UTC) · **59** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/esg-sustainability)**
 
 Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, green investment, and corporate sustainability advisory.
 
 | Role (Flyway Listing) | Organization | Category | Listed Location | Tags | Compensation | Languages |
 | --- | --- | --- | --- | --- | --- | --- |
-| [**Associate**](https://theflyway.work/jobs/575d1e12-aadd-4af4-ab17-fb566a709396) | [SNV](https://theflyway.work/organizations/snv) | Sustainable Finance | Not specified | Remote | — | English, French, Portuguese |
-| [**Senior Manager Impact and Intelligence**](https://theflyway.work/jobs/f4aada6b-c7eb-4ae2-95f2-62f5b899da84) | [SNV](https://theflyway.work/organizations/snv) | Sustainable Finance | Not specified | Remote | — | English, French, Portuguese |
 | [**Sustainability Reporting Specialist (Seasonal)**](https://theflyway.work/jobs/f4955220-a265-4251-abd8-b2ed25f33cd6) | [Measurabl](https://theflyway.work/explore?q=Measurabl) | ESG & Reporting | United States | Remote | USD 30–35/hour | English |
 | [**Principal Process Safety Consultant**](https://theflyway.work/jobs/8a4a9392-58e7-480c-b12b-5690c4209a9a) | [SLR Consulting](https://theflyway.work/organizations/slr-consulting) | ESG & Reporting | United Kingdom | Full-time | — | English |
 | [**Principal Technical Consultant, Archaeologist**](https://theflyway.work/jobs/f566816b-8a40-4087-bf1f-0c0f3d1ca743) | [ERM](https://theflyway.work/organizations/erm) | ESG & Reporting | United States | Full-time | — | English |

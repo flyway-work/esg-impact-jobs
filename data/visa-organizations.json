@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-16T00:01:23Z",
+  "synced_at_utc": "2026-12-16T12:43:24Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 110,
@@ -4348,19 +4348,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "University of Bern",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 5,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Impact Research"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/university-of-bern",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "White Circle",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 5,
@@ -4500,6 +4487,19 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/explore?q=The%20University%20of%20Hong%20Kong",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "University of Bern",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 4,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Impact Research"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/university-of-bern",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
