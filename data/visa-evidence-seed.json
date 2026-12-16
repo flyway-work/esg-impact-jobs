@@ -1,9 +1,9 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-15",
+  "seed_updated_at": "2026-12-16",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
-  "all_visa_friendly_employers_count": 224,
+  "all_visa_friendly_employers_count": 225,
   "verified_with_evidence": [
     {
       "organization": "80,000 Hours",
@@ -3075,14 +3075,6 @@
       ]
     },
     {
-      "organization": "Gates Foundation",
-      "open_jobs_seed": 23,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "International Development"
-      ]
-    },
-    {
       "organization": "Nanyang Technological University",
       "open_jobs_seed": 22,
       "open_remote_jobs_seed": 0,
@@ -3112,13 +3104,11 @@
       ]
     },
     {
-      "organization": "University of North Carolina at Chapel Hill",
-      "open_jobs_seed": 21,
+      "organization": "Gates Foundation",
+      "open_jobs_seed": 20,
       "open_remote_jobs_seed": 0,
       "categories": [
-        "Environment & Sustainability",
-        "Public Health",
-        "Social Development"
+        "International Development"
       ]
     },
     {
@@ -3141,14 +3131,6 @@
       ]
     },
     {
-      "organization": "International Union for Conservation of Nature",
-      "open_jobs_seed": 18,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Nature & Biodiversity"
-      ]
-    },
-    {
       "organization": "GiveDirectly",
       "open_jobs_seed": 17,
       "open_remote_jobs_seed": 16,
@@ -3157,6 +3139,15 @@
         "Impact Research",
         "International Development",
         "其他"
+      ]
+    },
+    {
+      "organization": "University of North Carolina at Chapel Hill",
+      "open_jobs_seed": 17,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Environment & Sustainability",
+        "Public Health"
       ]
     },
     {
@@ -3201,6 +3192,14 @@
         "Energy Transition",
         "Impact Research",
         "International Development"
+      ]
+    },
+    {
+      "organization": "International Union for Conservation of Nature",
+      "open_jobs_seed": 15,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Nature & Biodiversity"
       ]
     },
     {
@@ -3270,21 +3269,20 @@
       ]
     },
     {
-      "organization": "Right To Play",
-      "open_jobs_seed": 9,
-      "open_remote_jobs_seed": 1,
-      "categories": [
-        "Policy & Programs",
-        "International Development"
-      ]
-    },
-    {
       "organization": "Teach For All",
       "open_jobs_seed": 9,
       "open_remote_jobs_seed": 9,
       "categories": [
         "International Development",
         "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "University of Bern",
+      "open_jobs_seed": 9,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Impact Research"
       ]
     },
     {
@@ -3349,6 +3347,15 @@
       "open_remote_jobs_seed": 1,
       "categories": [
         "Nature & Biodiversity"
+      ]
+    },
+    {
+      "organization": "Right To Play",
+      "open_jobs_seed": 7,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Policy & Programs",
+        "International Development"
       ]
     },
     {
@@ -3763,14 +3770,6 @@
       ]
     },
     {
-      "organization": "International Rescue Committee",
-      "open_jobs_seed": 2,
-      "open_remote_jobs_seed": 2,
-      "categories": [
-        "Program Management"
-      ]
-    },
-    {
       "organization": "International Telecommunication Union (ITU)",
       "open_jobs_seed": 2,
       "open_remote_jobs_seed": 1,
@@ -3859,15 +3858,6 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "其他"
-      ]
-    },
-    {
-      "organization": "University of Oslo",
-      "open_jobs_seed": 2,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Climate Policy",
-        "Energy"
       ]
     },
     {
@@ -4120,11 +4110,11 @@
       ]
     },
     {
-      "organization": "University of Lapland",
+      "organization": "University of Oslo",
       "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
       "categories": [
-        "Climate Change"
+        "Energy"
       ]
     },
     {
@@ -4371,6 +4361,12 @@
     },
     {
       "organization": "International Medical Corps",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "International Rescue Committee",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4623,6 +4619,12 @@
     },
     {
       "organization": "United Nations World Food Programme (WFP)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "University of Lapland",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []

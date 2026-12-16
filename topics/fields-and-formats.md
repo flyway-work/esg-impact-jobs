@@ -1,6 +1,6 @@
 # ESG, Climate & Impact Topic Collections
 
-> Auto-updated daily from [theflyway.work/topics](https://theflyway.work/topics) · Last synced: **2026-12-15** (UTC)
+> Auto-updated daily from [theflyway.work/topics](https://theflyway.work/topics) · Last synced: **2026-12-16** (UTC)
 
 All **73** active topic collections on Flyway. Each collection updates continuously as new roles open and expired roles archive.
 

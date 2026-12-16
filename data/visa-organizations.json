@@ -1,10 +1,10 @@
 {
-  "synced_at_utc": "2026-12-15T20:42:22Z",
+  "synced_at_utc": "2026-12-16T00:01:23Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 110,
   "total_evidence_quotes": 159,
-  "all_visa_friendly_employers_count": 224,
+  "all_visa_friendly_employers_count": 225,
   "verified_with_evidence": [
     {
       "organization": "Penn State",
@@ -73,34 +73,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "University of North Carolina at Chapel Hill",
-      "countries": [
-        "US"
-      ],
-      "support_types": [
-        "Work visa sponsorship available"
-      ],
-      "latest_checked_at": "2026-11-26",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 21,
-      "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": false,
-      "flyway_url": "https://theflyway.work/explore?q=University%20of%20North%20Carolina%20at%20Chapel%20Hill",
-      "evidence": [
-        {
-          "country": "US",
-          "outcome": "sponsor_available",
-          "support_type": "Work visa sponsorship available",
-          "evidence_type": "employer_policy",
-          "role": null,
-          "quote": "Export Compliance and Science and Security approvals are both required to proceed in the visa sponsorship process.",
-          "checked_at": "2026-11-26",
-          "source_url": "https://research.unc.edu/wp-content/uploads/2024/08/QRC-ECSS-Visa-Review-Guidance.pdf"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Swedish University of Agricultural Sciences",
       "countries": [
         "SE"
@@ -124,6 +96,34 @@
           "quote": "When the documentation is complete, the HR Administrator will register the application online at the Migration Agency website.",
           "checked_at": "2026-11-26",
           "source_url": "https://internt.slu.se/en/targeted-info/administrativa-roller/personalrollen-personalregistreringsrollen/work-and-residence-permit/"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "University of North Carolina at Chapel Hill",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 17,
+      "active_remote_jobs_on_flyway": 0,
+      "has_dedicated_flyway_page": false,
+      "flyway_url": "https://theflyway.work/explore?q=University%20of%20North%20Carolina%20at%20Chapel%20Hill",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "Export Compliance and Science and Security approvals are both required to proceed in the visa sponsorship process.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://research.unc.edu/wp-content/uploads/2024/08/QRC-ECSS-Visa-Review-Guidance.pdf"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -949,34 +949,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "University of Oslo",
-      "countries": [
-        "NO"
-      ],
-      "support_types": [
-        "Employer handles work-permit processing"
-      ],
-      "latest_checked_at": "2026-11-26",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 2,
-      "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": false,
-      "flyway_url": "https://theflyway.work/explore?q=University%20of%20Oslo",
-      "evidence": [
-        {
-          "country": "NO",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "employer_policy",
-          "role": null,
-          "quote": "ISMO offer to apply on behalf of all internationals who are formally employed by UiO, including family members.",
-          "checked_at": "2026-11-26",
-          "source_url": "https://www.uio.no/english/about/vacancies/ismo/before-arrival/visa-permits/non-eu-eea-employed.html"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Anthropic",
       "countries": [
         "US"
@@ -1254,6 +1226,34 @@
           "quote": "In order to facilitate this process, you must send a legible copy of your passport",
           "checked_at": "2026-11-25",
           "source_url": "https://www.unesco.org/sites/default/files/medias/fichiers/2024/02/Brochure%20staff%20benefits%20-%20HR%20International%20Staff.pdf?hub=132389"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "University of Oslo",
+      "countries": [
+        "NO"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 0,
+      "has_dedicated_flyway_page": false,
+      "flyway_url": "https://theflyway.work/explore?q=University%20of%20Oslo",
+      "evidence": [
+        {
+          "country": "NO",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "ISMO offer to apply on behalf of all internationals who are formally employed by UiO, including family members.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://www.uio.no/english/about/vacancies/ismo/before-arrival/visa-permits/non-eu-eea-employed.html"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -3715,19 +3715,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Gates Foundation",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 23,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "International Development"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=Gates%20Foundation",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Google",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 21,
@@ -3756,20 +3743,16 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "University of North Carolina at Chapel Hill",
+      "organization": "Gates Foundation",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 21,
+      "active_open_jobs_on_flyway": 20,
       "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": true,
-      "countries_with_evidence": [
-        "US"
-      ],
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
       "categories": [
-        "Environment & Sustainability",
-        "Public Health",
-        "Social Development"
+        "International Development"
       ],
-      "flyway_url": "https://theflyway.work/explore?q=University%20of%20North%20Carolina%20at%20Chapel%20Hill",
+      "flyway_url": "https://theflyway.work/explore?q=Gates%20Foundation",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -3820,19 +3803,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "International Union for Conservation of Nature",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 18,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Nature & Biodiversity"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=International%20Union%20for%20Conservation%20of%20Nature",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "GiveDirectly",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 17,
@@ -3846,6 +3816,22 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/organizations/givedirectly",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "University of North Carolina at Chapel Hill",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 17,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": true,
+      "countries_with_evidence": [
+        "US"
+      ],
+      "categories": [
+        "Environment & Sustainability",
+        "Public Health"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=University%20of%20North%20Carolina%20at%20Chapel%20Hill",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -3863,6 +3849,19 @@
         "Energy"
       ],
       "flyway_url": "https://theflyway.work/explore?q=NVIDIA",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "International Union for Conservation of Nature",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 15,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Nature & Biodiversity"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=International%20Union%20for%20Conservation%20of%20Nature",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4018,20 +4017,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Right To Play",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 9,
-      "active_remote_jobs_on_flyway": 1,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Policy & Programs",
-        "International Development"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=Right%20To%20Play",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Teach For All",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 9,
@@ -4148,6 +4133,20 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Right To Play",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 7,
+      "active_remote_jobs_on_flyway": 1,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Policy & Programs",
+        "International Development"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Right%20To%20Play",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Trajectory Labs",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 7,
@@ -4210,12 +4209,10 @@
       "organization": "International Rescue Committee",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 6,
-      "active_remote_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 0,
       "has_verbatim_evidence_record": false,
       "countries_with_evidence": [],
-      "categories": [
-        "Program Management"
-      ],
+      "categories": [],
       "flyway_url": "https://theflyway.work/explore?q=International%20Rescue%20Committee",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
@@ -4348,6 +4345,19 @@
         "Environmental Compliance"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Tesla",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "University of Bern",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 5,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Impact Research"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/university-of-bern",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -5035,22 +5045,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "University of Oslo",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 2,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": true,
-      "countries_with_evidence": [
-        "NO"
-      ],
-      "categories": [
-        "Climate Policy",
-        "Energy"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=University%20of%20Oslo",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Youth Impact",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 2,
@@ -5478,16 +5472,18 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "University of Lapland",
+      "organization": "University of Oslo",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 1,
-      "active_remote_jobs_on_flyway": 1,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Climate Change"
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": true,
+      "countries_with_evidence": [
+        "NO"
       ],
-      "flyway_url": "https://theflyway.work/explore?q=University%20of%20Lapland",
+      "categories": [
+        "Energy"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=University%20of%20Oslo",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -6399,6 +6395,17 @@
     },
     {
       "organization": "United Nations World Food Programme (WFP)",
+      "currently_hiring": false,
+      "active_open_jobs_on_flyway": 0,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [],
+      "flyway_url": "https://theflyway.work/topics/visa-friendly",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "University of Lapland",
       "currently_hiring": false,
       "active_open_jobs_on_flyway": 0,
       "active_remote_jobs_on_flyway": 0,

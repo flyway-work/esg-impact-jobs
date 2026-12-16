@@ -1,6 +1,6 @@
 # Remote Jobs — Climate, Energy, Nature & Environment
 
-> Auto-updated daily · Last synced: **2026-12-15** (UTC) · **279** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-16** (UTC) · **278** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/climate)**
 
 Remote roles across climate science, clean energy, carbon markets, biodiversity, conservation, circular economy, sustainable agriculture, and water.
@@ -102,7 +102,6 @@ Remote roles across climate science, clean energy, carbon markets, biodiversity,
 | [**Senior Software Engineer (Home Energy)**](https://theflyway.work/jobs/2b1eb61b-df77-4bea-92ca-e43c67884846) | [Enode](https://theflyway.work/organizations/enode) | Climate & Energy | Europe | Full-time | — | English |
 | [**Engineering Manager**](https://theflyway.work/jobs/4e34ad66-1c79-456c-8e09-5de9f935c439) | [Enode](https://theflyway.work/organizations/enode) | Climate & Energy | Europe | Full-time | — | English |
 | [**Research Manager, Electricity Policy**](https://theflyway.work/jobs/fe2ba696-0e2f-4f44-8d06-fb494fcf65a4) | [Clean Prosperity](https://theflyway.work/explore?q=Clean%20Prosperity) | Carbon & Energy | Canada | Full-time | — | English |
-| [**Senior Researcher, Arctic Transitions**](https://theflyway.work/jobs/70d6ff17-dd53-4357-ae40-5539aeb2c420) | [University of Lapland](https://theflyway.work/explore?q=University%20of%20Lapland) | Climate Change | Finland | Contract | EUR 4,009.33–5,883.36/month | English |
 | [**Consultant - Data Analysis and Biometrics Support, Dryland Crops Program**](https://theflyway.work/jobs/031d3507-b6ac-4782-857e-09f0e5f295eb) | [CIMMYT](https://theflyway.work/explore?q=CIMMYT) | Sustainable Agriculture | India | Independent consultant, Existing work authorization required | — | English |
 | [**Warwickshire Project Officer**](https://theflyway.work/jobs/785110ad-cf23-43e6-929b-39b5f5d090ce) | [Freshwater Habitats Trust](https://theflyway.work/explore?q=Freshwater%20Habitats%20Trust) | Nature & Biodiversity | United Kingdom | Full-time, Employee, Open-ended | GBP 28,000/year | English |
 | [**Freelance Senior Transmission Lines & Substations Engineer**](https://theflyway.work/jobs/2243f274-6381-4f89-9e45-6ab4425f7bd7) | [3E](https://theflyway.work/organizations/3e) | Carbon & Energy | South Africa | Contract | — | English |

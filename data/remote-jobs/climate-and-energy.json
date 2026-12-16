@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-15T20:42:22Z",
+  "synced_at_utc": "2026-12-16T00:01:23Z",
   "sector": "climate-and-energy",
   "title": "Climate, Energy, Nature & Environment",
   "source": "https://theflyway.work/topics/climate",
-  "count": 279,
+  "count": 278,
   "jobs": [
     {
       "id": "68c11898-8628-4a60-bc6f-d590333d956e",
@@ -3396,42 +3396,6 @@
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "70d6ff17-dd53-4357-ae40-5539aeb2c420",
-      "title": "Senior Researcher, Arctic Transitions",
-      "organization": "University of Lapland",
-      "organization_url": "https://theflyway.work/explore?q=University%20of%20Lapland",
-      "summary": "The University of Lapland’s Arctic Transitions project examines how climate change and demand for rare materials reshape resource extraction and governance. It compares developments across Arctic nations and their effects on communities.",
-      "location": "Finland",
-      "work_formats": [
-        "Remote",
-        "Contract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": "EUR 4,009.33–5,883.36/month",
-      "flyway_url": "https://theflyway.work/jobs/70d6ff17-dd53-4357-ae40-5539aeb2c420",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate Change",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-15",
-      "deadline_at": "2026-12-15T21:59:00+00:00",
       "deadline_policy": null,
       "sector": "climate-and-energy"
     },

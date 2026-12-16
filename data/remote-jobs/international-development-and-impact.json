@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-15T20:42:22Z",
+  "synced_at_utc": "2026-12-16T00:01:23Z",
   "sector": "international-development-and-impact",
   "title": "International Development, Global Health & Social Impact",
   "source": "https://theflyway.work/topics/international-development",
-  "count": 123,
+  "count": 121,
   "jobs": [
     {
       "id": "447eb3be-b587-4b88-a43e-eb15ccb29002",
@@ -2180,43 +2180,6 @@
       "sector": "international-development-and-impact"
     },
     {
-      "id": "2de2e49b-ea1b-48d4-8609-8115267dc97c",
-      "title": "Consultancy Opportunity – Development of the Cook Islands Investment Bill",
-      "organization": "PACER Plus Implementation Unit",
-      "organization_url": "https://theflyway.work/explore?q=PACER%20Plus%20Implementation%20Unit",
-      "summary": "The PACER Plus Implementation Unit is supporting a new investment law for the Cook Islands. The work connects domestic regulatory reform with the country’s investment policy framework.",
-      "location": "Cook Islands",
-      "work_formats": [
-        "Remote",
-        "Independent consultant",
-        "Short-term"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/2de2e49b-ea1b-48d4-8609-8115267dc97c",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "International Development",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-16",
-      "deadline_at": "2026-12-15T23:00:00+00:00",
-      "deadline_policy": null,
-      "sector": "international-development-and-impact"
-    },
-    {
       "id": "528dc32d-9522-402f-a109-0b2e05bcb59f",
       "title": "Social Media Manager to Promote Sustainability and Animal Welfare (India)",
       "organization": "Lever Foundation",
@@ -2502,42 +2465,6 @@
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "international-development-and-impact"
-    },
-    {
-      "id": "a5ef5a20-5996-43d4-a220-5227804111bb",
-      "title": "Professional Events Coordinator (Consultant)",
-      "organization": "Patients of Ukraine",
-      "organization_url": "https://theflyway.work/explore?q=Patients%20of%20Ukraine",
-      "summary": "The Trauma Rehabilitation for Ukraine project supports better rehabilitation services for people with disabilities. This consultancy brings together professionals who can improve how those services are delivered.",
-      "location": "Ukraine",
-      "work_formats": [
-        "Remote",
-        "Independent consultant"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/a5ef5a20-5996-43d4-a220-5227804111bb",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Global Health",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 5,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-15",
-      "deadline_at": "2026-12-15T21:59:00+00:00",
       "deadline_policy": null,
       "sector": "international-development-and-impact"
     },
