@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-17T00:04:43Z",
+  "synced_at_utc": "2026-12-17T07:34:45Z",
   "sector": "policy-research-and-comms",
   "title": "Policy, Impact Research, Communications & Data",
   "source": "https://theflyway.work/topics/remote-research",
-  "count": 132,
+  "count": 133,
   "jobs": [
     {
       "id": "f7d2ac0d-0f61-47f4-ae0d-9c938004b66f",
@@ -1829,6 +1829,44 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": null,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": null,
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "policy-research-and-comms"
+    },
+    {
+      "id": "e6cc8da4-46a9-4b3d-8ca2-d0d5a0325638",
+      "title": "Andes-Amazon Regional Lead (Peru)",
+      "organization": "Dalberg Catalyst",
+      "organization_url": "https://theflyway.work/explore?q=Dalberg%20Catalyst",
+      "summary": "This role explores how demand for construction materials could help protect forests in the Peruvian Andes and Amazon, drawing on commissioned research into local forest industries.",
+      "location": "Peru",
+      "work_formats": [
+        "Remote",
+        "Full-time",
+        "Contract"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "language_requirement": "English or Spanish",
+      "compensation": null,
+      "flyway_url": "https://theflyway.work/jobs/e6cc8da4-46a9-4b3d-8ca2-d0d5a0325638",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Policy & Programs",
+      "visa_sponsorship": "unknown",
+      "visa_friendly": false,
+      "visa_evidence": null,
+      "visa_basis": null,
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": 5,
       "remote_scope": "unknown",
       "allowed_work_locations": [],
       "remote_scope_evidence": null,

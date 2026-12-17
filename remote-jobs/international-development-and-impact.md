@@ -1,6 +1,6 @@
 # Remote Jobs — International Development, Global Health & Social Impact
 
-> Auto-updated daily · Last synced: **2026-12-17** (UTC) · **118** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-17** (UTC) · **119** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/international-development)**
 
 Remote roles across international development, humanitarian response, global health, human rights, education, and social-impact nonprofits.
@@ -44,6 +44,7 @@ Remote roles across international development, humanitarian response, global hea
 | [**Senior Compensation and Benefits Advisor, Europe and Strategic Initiatives**](https://theflyway.work/jobs/ed9ec0aa-ce17-44ed-b4b0-64255ed5e4dd) | [Prosper Global](https://theflyway.work/organizations/prosper-global) | International Development | Netherlands | Full-time, Career-changer friendly | — | English |
 | [**MSME Access to Finance Assessment and Approach Consultant**](https://theflyway.work/jobs/f26ec875-b316-4360-af6c-ed967cb5bbb8) | [Prosper Global](https://theflyway.work/organizations/prosper-global) | International Development | Not specified | Independent consultant | — | English |
 | [**Business Development Freelancer, France**](https://theflyway.work/jobs/66513224-bf30-424e-84a9-cdbf48953d63) | [exnaton AG](https://theflyway.work/organizations/exnaton-ag) | Business Development | France | Part-time | — | English, French |
+| [**Adviser – Business Process Improvements and Data Analytics**](https://theflyway.work/jobs/8feef007-d846-4a49-a005-9b5e52207f12) | [Prospera Indonesia](https://theflyway.work/explore?q=Prospera%20Indonesia) | Social Impact & Development | Indonesia | Part-time, Independent consultant, Short-term | — | English, Indonesian |
 | [**Donor Care Projects Lead**](https://theflyway.work/jobs/6dfea980-534a-4949-a805-8f2658352ae9) | [The Humane League](https://theflyway.work/explore?q=The%20Humane%20League) | Animal Welfare | United States | Full-time, Existing work authorization required | — | See listing |
 | [**Public Health Program Associate, Georgia Memory Net**](https://theflyway.work/jobs/2b7a9108-946f-4e14-827a-d51200c08ff8) | [Emory University](https://theflyway.work/explore?q=Emory%20University) | Public Health | United States | Full-time | — | See listing |
 | [**Ebola Response Consultant**](https://theflyway.work/jobs/89973a88-b4dc-413b-b2a2-5385ca2f85ae) | [PATH](https://theflyway.work/organizations/path) | Global Health | Democratic Republic of the Congo | Full-time | — | English, French |

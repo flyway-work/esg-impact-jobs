@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-17T00:04:43Z",
+  "synced_at_utc": "2026-12-17T07:34:45Z",
   "sector": "international-development-and-impact",
   "title": "International Development, Global Health & Social Impact",
   "source": "https://theflyway.work/topics/international-development",
-  "count": 118,
+  "count": 119,
   "jobs": [
     {
       "id": "6e8981b6-e884-4393-ba30-89c018d15534",
@@ -1310,6 +1310,45 @@
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "international-development-and-impact"
+    },
+    {
+      "id": "8feef007-d846-4a49-a005-9b5e52207f12",
+      "title": "Adviser – Business Process Improvements and Data Analytics",
+      "organization": "Prospera Indonesia",
+      "organization_url": "https://theflyway.work/explore?q=Prospera%20Indonesia",
+      "summary": "Indonesia’s Ministry of Finance seeks to make public finances and state assets more transparent by improving how officials use data and organise their work.",
+      "location": "Indonesia",
+      "work_formats": [
+        "Remote",
+        "Part-time",
+        "Independent consultant",
+        "Short-term"
+      ],
+      "languages": [
+        "English",
+        "Indonesian"
+      ],
+      "language_requirement": "English + Indonesian",
+      "compensation": null,
+      "flyway_url": "https://theflyway.work/jobs/8feef007-d846-4a49-a005-9b5e52207f12",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Social Impact & Development",
+      "visa_sponsorship": "unknown",
+      "visa_friendly": false,
+      "visa_evidence": null,
+      "visa_basis": null,
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": 8,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": "2027-01-06",
+      "deadline_at": "2027-01-06T16:59:00+00:00",
       "deadline_policy": null,
       "sector": "international-development-and-impact"
     },

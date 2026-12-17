@@ -1,6 +1,6 @@
 # Remote Jobs — Policy, Impact Research, Communications & Data
 
-> Auto-updated daily · Last synced: **2026-12-17** (UTC) · **132** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-17** (UTC) · **133** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/remote-research)**
 
 Remote roles across climate & impact policy, empirical research, science/grant communications, data analysis, and software/technology for impact.
@@ -56,6 +56,7 @@ Remote roles across climate & impact policy, empirical research, science/grant c
 | [**Program Manager, Global Markets**](https://theflyway.work/jobs/d245a106-8063-4d4e-b141-5f95ffc47a3d) | [Clinton Health Access Initiative](https://theflyway.work/explore?q=Clinton%20Health%20Access%20Initiative) | Policy & Programs | United States | Full-time | — | English |
 | [**Behavioral Researcher & Strategist – Freelance Projects**](https://theflyway.work/jobs/cb5ec7fc-bc4e-4db0-86f6-06899ef6676c) | [Appleseed](https://theflyway.work/explore?q=Appleseed) | Impact Research | Worldwide | Independent consultant | — | English |
 | [**Freelance Researcher**](https://theflyway.work/jobs/f04033b4-d7d2-4d0e-a245-711f913144d5) | [The Fawcett Society](https://theflyway.work/organizations/the-fawcett-society) | impact_research | United Kingdom | Contract | GBP 400/day | English |
+| [**Andes-Amazon Regional Lead (Peru)**](https://theflyway.work/jobs/e6cc8da4-46a9-4b3d-8ca2-d0d5a0325638) | [Dalberg Catalyst](https://theflyway.work/explore?q=Dalberg%20Catalyst) | Policy & Programs | Peru | Full-time, Contract | — | English, Spanish |
 | [**Legal Lead**](https://theflyway.work/jobs/96a5f5d6-061d-4b02-bed5-924d579dedfb) | [Commonwealth Climate and Law Initiative](https://theflyway.work/explore?q=Commonwealth%20Climate%20and%20Law%20Initiative) | Policy & Programs | United Kingdom | Full-time, Employee, Existing work authorization required | GBP 65,000/year | English |
 | [**【1/3〆切】JVC広報インターンを募集しています！**](https://theflyway.work/jobs/5b6d9503-3d0d-40b0-8b07-9824e88add37) | [Japan International Volunteer Center](https://theflyway.work/explore?q=Japan%20International%20Volunteer%20Center) | Policy & Programs | Japan | Internship, Career-changer friendly | JPY 10,000/month | Japanese |
 | [**Agente de Fortalecimento Institucional e Captação II**](https://theflyway.work/jobs/fb559313-7f58-45ce-9818-cf55e84ca814) | [Instituto de Direito Coletivo](https://theflyway.work/explore?q=Instituto%20de%20Direito%20Coletivo) | Policy & Programs | Brazil | Full-time, Employee, Open-ended | — | English, Portuguese |
