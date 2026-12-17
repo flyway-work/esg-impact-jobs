@@ -1,6 +1,6 @@
 # All Verified Visa-Friendly ESG & Impact Employers (225)
 
-> Last synced: **2026-12-16** (UTC) · Powered by **[Flyway](https://theflyway.work/topics/visa-friendly)**
+> Last synced: **2026-12-17** (UTC) · Powered by **[Flyway](https://theflyway.work/topics/visa-friendly)**
 
 Every employer below is verified as visa-friendly in Flyway's employer registry (documented work-visa sponsorship, permit processing, or immigration facilitation for eligible appointments).
 
@@ -13,10 +13,10 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **SLR Consulting** | 26 | 18 | Employer registry | [View on Flyway](https://theflyway.work/organizations/slr-consulting) |
 | **Google** | 21 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Google) |
 | **Mars** | 21 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Mars) |
-| **Gates Foundation** | 20 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Gates%20Foundation) |
 | **Nanyang Technological University** | 20 | 0 | Employer registry | [View on Flyway](https://theflyway.work/organizations/nanyang-technological-university) |
 | **EcoVadis** | 19 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=EcoVadis) |
-| **Swedish University of Agricultural Sciences** | 19 | 0 | Yes (SE) | [View on Flyway](https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences) |
+| **Gates Foundation** | 19 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Gates%20Foundation) |
+| **Swedish University of Agricultural Sciences** | 18 | 0 | Yes (SE) | [View on Flyway](https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences) |
 | **GiveDirectly** | 17 | 16 | Employer registry | [View on Flyway](https://theflyway.work/organizations/givedirectly) |
 | **University of North Carolina at Chapel Hill** | 17 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20North%20Carolina%20at%20Chapel%20Hill) |
 | **NVIDIA** | 16 | 3 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=NVIDIA) |
@@ -25,15 +25,15 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **L’Oréal** | 13 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=L%E2%80%99Or%C3%A9al) |
 | **University of Georgia** | 13 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/university-of-georgia) |
 | **PATH** | 11 | 8 | Employer registry | [View on Flyway](https://theflyway.work/organizations/path) |
-| **University of Washington** | 11 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Washington) |
 | **Evidence Action** | 10 | 10 | Employer registry | [View on Flyway](https://theflyway.work/organizations/evidence-action) |
 | **Lawrence Livermore National Laboratory** | 10 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Lawrence%20Livermore%20National%20Laboratory) |
 | **GiveWell** | 9 | 9 | Employer registry | [View on Flyway](https://theflyway.work/organizations/givewell) |
-| **Last Mile Health** | 9 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Last%20Mile%20Health) |
 | **Microsoft** | 9 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Microsoft) |
 | **Teach For All** | 9 | 9 | Employer registry | [View on Flyway](https://theflyway.work/organizations/teach-for-all) |
+| **University of Washington** | 9 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Washington) |
 | **Clean Air Task Force** | 8 | 8 | Employer registry | [View on Flyway](https://theflyway.work/organizations/clean-air-task-force) |
 | **Digital Green** | 8 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Digital%20Green) |
+| **Last Mile Health** | 8 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Last%20Mile%20Health) |
 | **Medair** | 8 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Medair) |
 | **Rutgers University–New Brunswick** | 8 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Rutgers%20University%E2%80%93New%20Brunswick) |
 | **McGill University** | 7 | 0 | Yes (CA) | [View on Flyway](https://theflyway.work/explore?q=McGill%20University) |
@@ -58,7 +58,6 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Clinton Health Access Initiative (CHAI)** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Clinton%20Health%20Access%20Initiative%20(CHAI)) |
 | **Environmental Defense Fund** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/organizations/environmental-defense-fund) |
 | **International Food Policy Research Institute (IFPRI)** | 4 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Food%20Policy%20Research%20Institute%20(IFPRI)) |
-| **Malaria Consortium** | 4 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Malaria%20Consortium) |
 | **ŌURA** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=%C5%8CURA) |
 | **People in Need** | 4 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=People%20in%20Need) |
 | **Precision Development** | 4 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Precision%20Development) |
@@ -75,12 +74,12 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Interpol** | 3 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Interpol) |
 | **Jhpiego** | 3 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Jhpiego) |
 | **LMH - Last Mile Health** | 3 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=LMH%20-%20Last%20Mile%20Health) |
+| **Malaria Consortium** | 3 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Malaria%20Consortium) |
 | **Michigan State University** | 3 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/michigan-state-university) |
 | **National University of Singapore** | 3 | 0 | Employer registry | [View on Flyway](https://theflyway.work/organizations/national-university-of-singapore) |
 | **Reflective** | 3 | 3 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Reflective) |
 | **Renaissance Philanthropy** | 3 | 3 | Employer registry | [View on Flyway](https://theflyway.work/organizations/renaissance-philanthropy) |
 | **Taptap Send** | 3 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Taptap%20Send) |
-| **Target** | 3 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Target) |
 | **Texas A&M University** | 3 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/texas-a-and-m-university) |
 | **ThinkWell** | 3 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=ThinkWell) |
 | **University of Maryland, College Park** | 3 | 1 | Employer registry | [View on Flyway](https://theflyway.work/organizations/university-of-maryland-college-park) |
@@ -96,6 +95,7 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **LMU Munich** | 2 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=LMU%20Munich) |
 | **Médecins Sans Frontières** | 2 | 0 | Yes (CD, NG) | [View on Flyway](https://theflyway.work/explore?q=M%C3%A9decins%20Sans%20Fronti%C3%A8res) |
 | **Pacific Community (SPC)** | 2 | 0 | Yes (FJ, NC) | [View on Flyway](https://theflyway.work/explore?q=Pacific%20Community%20(SPC)) |
+| **Target** | 2 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Target) |
 | **Textile Exchange** | 2 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Textile%20Exchange) |
 | **The Humane League** | 2 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=The%20Humane%20League) |
 | **Transparency International** | 2 | 2 | Yes (DE) | [View on Flyway](https://theflyway.work/explore?q=Transparency%20International) |
@@ -134,7 +134,6 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Transluce** | 1 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Transluce) |
 | **UNESCO** | 1 | 1 | Yes (FR) | [View on Flyway](https://theflyway.work/explore?q=UNESCO) |
 | **United Nations Foundation** | 1 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=United%20Nations%20Foundation) |
-| **University of Oslo** | 1 | 0 | Yes (NO) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Oslo) |
 | **Verra** | 1 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Verra) |
 | **Action contre la Faim France** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
 | **AECOM** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
@@ -218,6 +217,7 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **United Nations Environment Programme (UNEP)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
 | **United Nations World Food Programme (WFP)** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
 | **University of Lapland** | 0 | 0 | Employer registry | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
+| **University of Oslo** | 0 | 0 | Yes (NO) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
 | **University of Otago** | 0 | 0 | Yes (NZ) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
 | **University of Southampton** | 0 | 0 | Yes (GB) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |
 | **UNOPS** | 0 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/topics/visa-friendly) |

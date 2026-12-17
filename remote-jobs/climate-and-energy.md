@@ -1,6 +1,6 @@
 # Remote Jobs — Climate, Energy, Nature & Environment
 
-> Auto-updated daily · Last synced: **2026-12-16** (UTC) · **283** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-17** (UTC) · **289** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/climate)**
 
 Remote roles across climate science, clean energy, carbon markets, biodiversity, conservation, circular economy, sustainable agriculture, and water.
@@ -102,6 +102,12 @@ Remote roles across climate science, clean energy, carbon markets, biodiversity,
 | [**Senior Software Engineer (Home Energy)**](https://theflyway.work/jobs/2b1eb61b-df77-4bea-92ca-e43c67884846) | [Enode](https://theflyway.work/organizations/enode) | Climate & Energy | Europe | Full-time | — | English |
 | [**Engineering Manager**](https://theflyway.work/jobs/4e34ad66-1c79-456c-8e09-5de9f935c439) | [Enode](https://theflyway.work/organizations/enode) | Climate & Energy | Europe | Full-time | — | English |
 | [**Research Manager, Electricity Policy**](https://theflyway.work/jobs/fe2ba696-0e2f-4f44-8d06-fb494fcf65a4) | [Clean Prosperity](https://theflyway.work/explore?q=Clean%20Prosperity) | Carbon & Energy | Canada | Full-time | — | English |
+| [**Legislative Fellow**](https://theflyway.work/jobs/d987242a-ebf5-4810-bbb9-31af8c4ca716) | [Clean Air Council](https://theflyway.work/explore?q=Clean%20Air%20Council) | Environmental Governance | United States | Full-time, Employee, Career-changer friendly | — | English |
+| [**Senior Associate - Corporate Development**](https://theflyway.work/jobs/5df648c3-2b6a-4471-84bf-87e2b815a2ed) | [Mati Carbon PBC](https://theflyway.work/explore?q=Mati%20Carbon%20PBC) | Climate & Energy | India | Full-time, Career-changer friendly | — | English |
+| [**Research / Lead / Chief Scientist**](https://theflyway.work/jobs/8e9dd3c8-1f19-4582-ae63-238fd58579fb) | [Mati Carbon PBC](https://theflyway.work/explore?q=Mati%20Carbon%20PBC) | Climate & Energy | Worldwide | Full-time | — | English |
+| [**Volunteer Website Editor**](https://theflyway.work/jobs/d1c442bc-a35f-4129-805f-e7776f6efed3) | [SEED Madagascar](https://theflyway.work/explore?q=SEED%20Madagascar) | Environmental Communications | Not specified | Remote | — | English |
+| [**Development and Communications Director**](https://theflyway.work/jobs/fbc1ad8e-432c-4df4-9226-7bdbd190b8fe) | [Salonga Conservation Initiative](https://theflyway.work/explore?q=Salonga%20Conservation%20Initiative) | Nature & Biodiversity | United States | Full-time, Employee | — | English |
+| [**Species Conservation Technician**](https://theflyway.work/jobs/4069a052-bd87-478b-9571-640888d7d3f4) | [Ontario Land Trust Alliance](https://theflyway.work/explore?q=Ontario%20Land%20Trust%20Alliance) | Nature & Biodiversity | Canada | Contract | — | English |
 | [**GHG Quantification & Geospatial Software Engineer Project/Product Manager**](https://theflyway.work/jobs/1711fcf7-b6a1-4727-9f0b-e8ebf8c326d2) | [Terra Global Capital LLC](https://theflyway.work/explore?q=Terra%20Global%20Capital%20LLC) | Nature & Biodiversity | United States | Full-time, Employee | — | English |
 | [**Local Project Coordinator - Équateur Province, DRC for Gender Outcomes in Jurisdictional REDD+ Program**](https://theflyway.work/jobs/8de67190-a4f8-4bd8-9340-b2a22fe2966c) | [Terra Global Capital LLC](https://theflyway.work/explore?q=Terra%20Global%20Capital%20LLC) | Nature & Biodiversity | Democratic Republic of the Congo | Full-time, Independent consultant, Existing work authorization required | — | English, French, Lingala |
 | [**Preserve Development Lead**](https://theflyway.work/jobs/7b6f9e86-ea36-4231-9751-dfda0ea291ab) | [West Virginia Land Trust](https://theflyway.work/organizations/west-virginia-land-trust) | Nature & Biodiversity | United States | Full-time, Employee | — | English |

@@ -1,6 +1,6 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-16",
+  "seed_updated_at": "2026-12-17",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
   "all_visa_friendly_employers_count": 225,
@@ -3053,15 +3053,6 @@
       ]
     },
     {
-      "organization": "Evidence Action",
-      "open_jobs_seed": 28,
-      "open_remote_jobs_seed": 10,
-      "categories": [
-        "其他",
-        "International Development"
-      ]
-    },
-    {
       "organization": "SLR Consulting",
       "open_jobs_seed": 28,
       "open_remote_jobs_seed": 18,
@@ -3072,6 +3063,15 @@
         "sustainability",
         "Water & Sanitation",
         "Nature & Biodiversity"
+      ]
+    },
+    {
+      "organization": "Evidence Action",
+      "open_jobs_seed": 26,
+      "open_remote_jobs_seed": 10,
+      "categories": [
+        "其他",
+        "International Development"
       ]
     },
     {
@@ -3104,14 +3104,6 @@
       ]
     },
     {
-      "organization": "Gates Foundation",
-      "open_jobs_seed": 20,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "International Development"
-      ]
-    },
-    {
       "organization": "EcoVadis",
       "open_jobs_seed": 19,
       "open_remote_jobs_seed": 4,
@@ -3121,8 +3113,16 @@
       ]
     },
     {
-      "organization": "Swedish University of Agricultural Sciences",
+      "organization": "Gates Foundation",
       "open_jobs_seed": 19,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "International Development"
+      ]
+    },
+    {
+      "organization": "Swedish University of Agricultural Sciences",
+      "open_jobs_seed": 18,
       "open_remote_jobs_seed": 0,
       "categories": [
         "Climate & Environment",
@@ -3221,15 +3221,6 @@
       ]
     },
     {
-      "organization": "University of Washington",
-      "open_jobs_seed": 11,
-      "open_remote_jobs_seed": 1,
-      "categories": [
-        "其他",
-        "Public Health"
-      ]
-    },
-    {
       "organization": "Lawrence Livermore National Laboratory",
       "open_jobs_seed": 10,
       "open_remote_jobs_seed": 0,
@@ -3246,16 +3237,6 @@
       "open_remote_jobs_seed": 9,
       "categories": [
         "International Development"
-      ]
-    },
-    {
-      "organization": "Last Mile Health",
-      "open_jobs_seed": 9,
-      "open_remote_jobs_seed": 1,
-      "categories": [
-        "other",
-        "Policy & Programs",
-        "Global Health"
       ]
     },
     {
@@ -3278,11 +3259,12 @@
       ]
     },
     {
-      "organization": "University of Bern",
+      "organization": "University of Washington",
       "open_jobs_seed": 9,
-      "open_remote_jobs_seed": 0,
+      "open_remote_jobs_seed": 1,
       "categories": [
-        "Impact Research"
+        "其他",
+        "Public Health"
       ]
     },
     {
@@ -3300,6 +3282,16 @@
       "open_remote_jobs_seed": 1,
       "categories": [
         "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Last Mile Health",
+      "open_jobs_seed": 8,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "other",
+        "Policy & Programs",
+        "Global Health"
       ]
     },
     {
@@ -3329,6 +3321,14 @@
       "categories": [
         "其他",
         "Climate & Environment"
+      ]
+    },
+    {
+      "organization": "University of Bern",
+      "open_jobs_seed": 8,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Impact Research"
       ]
     },
     {
@@ -3498,14 +3498,6 @@
       ]
     },
     {
-      "organization": "Malaria Consortium",
-      "open_jobs_seed": 4,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Public Health"
-      ]
-    },
-    {
       "organization": "ŌURA",
       "open_jobs_seed": 4,
       "open_remote_jobs_seed": 4,
@@ -3628,6 +3620,14 @@
       ]
     },
     {
+      "organization": "Malaria Consortium",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Public Health"
+      ]
+    },
+    {
       "organization": "Michigan State University",
       "open_jobs_seed": 3,
       "open_remote_jobs_seed": 0,
@@ -3671,15 +3671,6 @@
       "categories": [
         "International Development",
         "Sustainable Finance"
-      ]
-    },
-    {
-      "organization": "Target",
-      "open_jobs_seed": 3,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Climate Policy",
-        "Policy & Programs"
       ]
     },
     {
@@ -3808,6 +3799,15 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "Fisheries"
+      ]
+    },
+    {
+      "organization": "Target",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate Policy",
+        "Policy & Programs"
       ]
     },
     {
@@ -4107,14 +4107,6 @@
       "open_remote_jobs_seed": 1,
       "categories": [
         "Climate & Environment"
-      ]
-    },
-    {
-      "organization": "University of Oslo",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Energy"
       ]
     },
     {
@@ -4625,6 +4617,12 @@
     },
     {
       "organization": "University of Lapland",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "University of Oslo",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
