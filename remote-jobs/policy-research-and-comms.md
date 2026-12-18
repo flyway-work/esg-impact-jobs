@@ -1,6 +1,6 @@
 # Remote Jobs — Policy, Impact Research, Communications & Data
 
-> Auto-updated daily · Last synced: **2026-12-18** (UTC) · **133** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-18** (UTC) · **132** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/remote-research)**
 
 Remote roles across climate & impact policy, empirical research, science/grant communications, data analysis, and software/technology for impact.
@@ -74,7 +74,6 @@ Remote roles across climate & impact policy, empirical research, science/grant c
 | [**Portfolio Coordinator - REnew Pacific**](https://theflyway.work/jobs/e878e744-94e3-4df6-92d4-d7c56bd69975) | [Palladium](https://theflyway.work/organizations/palladium) | Policy & Programs | Australia | Full-time, Existing work authorization required | — | English |
 | [**State Policy Director**](https://theflyway.work/jobs/5c0638ef-7466-4f11-b204-824b4d79f51e) | [Catalyst Mobility](https://theflyway.work/explore?q=Catalyst%20Mobility) | Policy & Programs | United States | Remote | USD 138,000–161,000/year | English |
 | [**Addressing Root Causes (ARC) Outcomes Analysis Study**](https://theflyway.work/jobs/1c1b46a2-3f08-45c4-81c8-ce4cf64f9f63) | [Global Fund for Children](https://theflyway.work/explore?q=Global%20Fund%20for%20Children) | Impact Research | Not specified | Independent consultant, Short-term | — | English |
-| [**Contratación de una Consultoría para dar continuidad al desarrollo del Sistema Nacional de Información Energética**](https://theflyway.work/jobs/29c0d6b4-3d5d-46dd-9a72-4a2a8f7a93fb) | [Iniciativa Climática de México](https://theflyway.work/explore?q=Iniciativa%20Clim%C3%A1tica%20de%20M%C3%A9xico) | Policy & Programs | Not specified | Independent consultant | — | Spanish |
 | [**Finance & Administration Officer – REnew Pacific**](https://theflyway.work/jobs/10cbc575-3431-4f39-9306-90225becfe28) | [Palladium](https://theflyway.work/organizations/palladium) | Policy & Programs | Australia | Full-time, Existing work authorization required | — | English |
 | [**学生インターン**](https://theflyway.work/jobs/53cf7068-43c3-44c7-8fa8-a438ffeaf2d4) | [Cross Fields](https://theflyway.work/explore?q=Cross%20Fields) | Policy & Programs | Japan | Internship | JPY 15,000/month · JPY 2,000/day | English, Japanese |
 | [**Researcher, Koreas**](https://theflyway.work/jobs/9d730a75-1224-4473-a124-416157ddaadc) | [Human Rights Watch](https://theflyway.work/explore?q=Human%20Rights%20Watch) | Impact Research | South Korea | Full-time, Independent consultant, Existing work authorization required | — | English, Korean |

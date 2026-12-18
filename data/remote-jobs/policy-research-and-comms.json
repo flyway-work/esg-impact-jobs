@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-18T00:00:50Z",
+  "synced_at_utc": "2026-12-18T06:57:17Z",
   "sector": "policy-research-and-comms",
   "title": "Policy, Impact Research, Communications & Data",
   "source": "https://theflyway.work/topics/remote-research",
-  "count": 133,
+  "count": 132,
   "jobs": [
     {
       "id": "f7d2ac0d-0f61-47f4-ae0d-9c938004b66f",
@@ -2488,42 +2488,6 @@
       "onsite_requirement": null,
       "deadline": "2026-12-19",
       "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
-    },
-    {
-      "id": "29c0d6b4-3d5d-46dd-9a72-4a2a8f7a93fb",
-      "title": "Contratación de una Consultoría para dar continuidad al desarrollo del Sistema Nacional de Información Energética",
-      "organization": "Iniciativa Climática de México",
-      "organization_url": "https://theflyway.work/explore?q=Iniciativa%20Clim%C3%A1tica%20de%20M%C3%A9xico",
-      "summary": "Mexico’s energy ministry is continuing work on a national energy information system. This consultancy helps turn previous development into a service that can share consistent data across institutions.",
-      "location": "Not specified",
-      "work_formats": [
-        "Remote",
-        "Independent consultant"
-      ],
-      "languages": [
-        "Spanish"
-      ],
-      "language_requirement": "Spanish",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/29c0d6b4-3d5d-46dd-9a72-4a2a8f7a93fb",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Policy & Programs",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 2,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-17",
-      "deadline_at": "2026-12-18T05:59:00+00:00",
       "deadline_policy": null,
       "sector": "policy-research-and-comms"
     },
