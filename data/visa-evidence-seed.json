@@ -1,6 +1,6 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-17",
+  "seed_updated_at": "2026-12-18",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
   "all_visa_friendly_employers_count": 225,
@@ -3008,7 +3008,7 @@
     },
     {
       "organization": "PATH",
-      "open_jobs_seed": 58,
+      "open_jobs_seed": 57,
       "open_remote_jobs_seed": 8,
       "categories": [
         "International Development",
@@ -3121,16 +3121,6 @@
       ]
     },
     {
-      "organization": "Swedish University of Agricultural Sciences",
-      "open_jobs_seed": 18,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Climate & Environment",
-        "Nature & Biodiversity",
-        "Sustainable Agriculture"
-      ]
-    },
-    {
       "organization": "GiveDirectly",
       "open_jobs_seed": 17,
       "open_remote_jobs_seed": 16,
@@ -3139,6 +3129,16 @@
         "Impact Research",
         "International Development",
         "其他"
+      ]
+    },
+    {
+      "organization": "Swedish University of Agricultural Sciences",
+      "open_jobs_seed": 17,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate & Environment",
+        "Nature & Biodiversity",
+        "Sustainable Agriculture"
       ]
     },
     {
@@ -3295,15 +3295,6 @@
       ]
     },
     {
-      "organization": "Medair",
-      "open_jobs_seed": 8,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Policy & Programs",
-        "International Development"
-      ]
-    },
-    {
       "organization": "Ocean Conservancy",
       "open_jobs_seed": 8,
       "open_remote_jobs_seed": 5,
@@ -3412,6 +3403,15 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Medair",
+      "open_jobs_seed": 6,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Policy & Programs",
+        "International Development"
       ]
     },
     {
@@ -3531,14 +3531,6 @@
         "Climate",
         "ESG & Sustainability",
         "其他"
-      ]
-    },
-    {
-      "organization": "University of Oxford",
-      "open_jobs_seed": 4,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Climate Policy"
       ]
     },
     {
@@ -3699,6 +3691,14 @@
       ]
     },
     {
+      "organization": "University of Oxford",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate Policy"
+      ]
+    },
+    {
       "organization": "University of Twente",
       "open_jobs_seed": 3,
       "open_remote_jobs_seed": 0,
@@ -3782,15 +3782,6 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "其他"
-      ]
-    },
-    {
-      "organization": "Médecins Sans Frontières",
-      "open_jobs_seed": 2,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Clean Energy",
-        "Climate & Energy"
       ]
     },
     {
@@ -4003,6 +3994,14 @@
       "open_remote_jobs_seed": 1,
       "categories": [
         "Environmental Health"
+      ]
+    },
+    {
+      "organization": "Médecins Sans Frontières",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate & Energy"
       ]
     },
     {

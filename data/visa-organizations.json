@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-17T07:34:45Z",
+  "synced_at_utc": "2026-12-18T00:00:50Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 110,
@@ -82,7 +82,7 @@
       ],
       "latest_checked_at": "2026-11-26",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 18,
+      "active_open_jobs_on_flyway": 17,
       "active_remote_jobs_on_flyway": 0,
       "has_dedicated_flyway_page": false,
       "flyway_url": "https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences",
@@ -557,34 +557,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "University of Oxford",
-      "countries": [
-        "GB"
-      ],
-      "support_types": [
-        "Work visa sponsorship available"
-      ],
-      "latest_checked_at": "2026-11-25",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 4,
-      "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": false,
-      "flyway_url": "https://theflyway.work/explore?q=University%20of%20Oxford",
-      "evidence": [
-        {
-          "country": "GB",
-          "outcome": "sponsor_available",
-          "support_type": "Work visa sponsorship available",
-          "evidence_type": "employer_policy",
-          "role": null,
-          "quote": "the University's Staff Immigration Team will issue a Certificate of Sponsorship and assist you with the visa application",
-          "checked_at": "2026-11-25",
-          "source_url": "https://www.ox.ac.uk/about/jobs/explore-our-careers/applications-process/pre-employment-screening"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Atlassian",
       "countries": [
         "AU"
@@ -669,6 +641,34 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "University of Oxford",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 3,
+      "active_remote_jobs_on_flyway": 0,
+      "has_dedicated_flyway_page": false,
+      "flyway_url": "https://theflyway.work/explore?q=University%20of%20Oxford",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "the University's Staff Immigration Team will issue a Certificate of Sponsorship and assist you with the visa application",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.ox.ac.uk/about/jobs/explore-our-careers/applications-process/pre-employment-screening"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "University of Twente",
       "countries": [
         "NL"
@@ -741,65 +741,6 @@
           "quote": "the international organisation must register them with the Swiss Mission",
           "checked_at": "2026-11-25",
           "source_url": "https://www.eda.admin.ch/dam/mission-onu-omc-aele-geneve/en/documents/Lignes-directrices-Organisations-internationales_EN.pdf"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Médecins Sans Frontières",
-      "countries": [
-        "CD",
-        "NG"
-      ],
-      "support_types": [
-        "Employer handles work-permit processing"
-      ],
-      "latest_checked_at": "2026-11-25",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 2,
-      "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": false,
-      "flyway_url": "https://theflyway.work/explore?q=M%C3%A9decins%20Sans%20Fronti%C3%A8res",
-      "evidence": [
-        {
-          "country": "CD",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "employer_policy",
-          "role": "Operational Centre Brussels international mobility, page 2; documentation explicitly includes visas and work permits",
-          "quote": "Their core responsibilities include ensuring that international mobile staff (IMS) have the necessary documentation",
-          "checked_at": "2026-11-25",
-          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
-        },
-        {
-          "country": "CD",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "employer_policy",
-          "role": "Nigeria and DRC operating model, page 2",
-          "quote": "In two countries, Nigeria and the DRC, mobility functions are delegated to locally hired mobility officers",
-          "checked_at": "2026-11-25",
-          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
-        },
-        {
-          "country": "NG",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "employer_policy",
-          "role": "Nigeria and DRC operating model, page 2",
-          "quote": "In two countries, Nigeria and the DRC, mobility functions are delegated to locally hired mobility officers",
-          "checked_at": "2026-11-25",
-          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
-        },
-        {
-          "country": "NG",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "employer_policy",
-          "role": "Operational Centre Brussels international mobility, page 2; documentation explicitly includes visas and work permits",
-          "quote": "Their core responsibilities include ensuring that international mobile staff (IMS) have the necessary documentation",
-          "checked_at": "2026-11-25",
-          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -1104,6 +1045,65 @@
           "quote": "It is the university’s responsibility as an employer to apply for the authorisations you need",
           "checked_at": "2026-11-25",
           "source_url": "https://www.ugent.be/plone_portal/en/work/talent/next-steps"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Médecins Sans Frontières",
+      "countries": [
+        "CD",
+        "NG"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 0,
+      "has_dedicated_flyway_page": false,
+      "flyway_url": "https://theflyway.work/explore?q=M%C3%A9decins%20Sans%20Fronti%C3%A8res",
+      "evidence": [
+        {
+          "country": "CD",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Operational Centre Brussels international mobility, page 2; documentation explicitly includes visas and work permits",
+          "quote": "Their core responsibilities include ensuring that international mobile staff (IMS) have the necessary documentation",
+          "checked_at": "2026-11-25",
+          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
+        },
+        {
+          "country": "CD",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Nigeria and DRC operating model, page 2",
+          "quote": "In two countries, Nigeria and the DRC, mobility functions are delegated to locally hired mobility officers",
+          "checked_at": "2026-11-25",
+          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
+        },
+        {
+          "country": "NG",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Nigeria and DRC operating model, page 2",
+          "quote": "In two countries, Nigeria and the DRC, mobility functions are delegated to locally hired mobility officers",
+          "checked_at": "2026-11-25",
+          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
+        },
+        {
+          "country": "NG",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Operational Centre Brussels international mobility, page 2; documentation explicitly includes visas and work permits",
+          "quote": "Their core responsibilities include ensuring that international mobile staff (IMS) have the necessary documentation",
+          "checked_at": "2026-11-25",
+          "source_url": "https://evaluation.msf.org/sites/default/files/2025-07/evl_2025_ocbhr_pre_tor_0.pdf"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -3786,23 +3786,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Swedish University of Agricultural Sciences",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 18,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": true,
-      "countries_with_evidence": [
-        "SE"
-      ],
-      "categories": [
-        "Climate & Environment",
-        "Nature & Biodiversity",
-        "Sustainable Agriculture"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "GiveDirectly",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 17,
@@ -3816,6 +3799,23 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/organizations/givedirectly",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Swedish University of Agricultural Sciences",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 17,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": true,
+      "countries_with_evidence": [
+        "SE"
+      ],
+      "categories": [
+        "Climate & Environment",
+        "Nature & Biodiversity",
+        "Sustainable Agriculture"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4058,20 +4058,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Medair",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 8,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Policy & Programs",
-        "International Development"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=Medair",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Rutgers University–New Brunswick",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 8,
@@ -4246,6 +4232,20 @@
         "Public Health"
       ],
       "flyway_url": "https://theflyway.work/organizations/johns-hopkins-university",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Medair",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 6,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Policy & Programs",
+        "International Development"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Medair",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4487,21 +4487,6 @@
         "Impact Research"
       ],
       "flyway_url": "https://theflyway.work/organizations/university-of-bern",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "University of Oxford",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 4,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": true,
-      "countries_with_evidence": [
-        "GB"
-      ],
-      "categories": [
-        "Climate Policy"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=University%20of%20Oxford",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4774,6 +4759,21 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "University of Oxford",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 3,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": true,
+      "countries_with_evidence": [
+        "GB"
+      ],
+      "categories": [
+        "Climate Policy"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=University%20of%20Oxford",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "University of Twente",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 3,
@@ -4909,23 +4909,6 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/explore?q=LMU%20Munich",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Médecins Sans Frontières",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 2,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": true,
-      "countries_with_evidence": [
-        "CD",
-        "NG"
-      ],
-      "categories": [
-        "Clean Energy",
-        "Climate & Energy"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=M%C3%A9decins%20Sans%20Fronti%C3%A8res",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -5294,6 +5277,22 @@
         "Environmental Health"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Lead%20Exposure%20Elimination%20Project",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Médecins Sans Frontières",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": true,
+      "countries_with_evidence": [
+        "CD",
+        "NG"
+      ],
+      "categories": [
+        "Climate & Energy"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=M%C3%A9decins%20Sans%20Fronti%C3%A8res",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
