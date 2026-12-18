@@ -125,6 +125,7 @@ function parseLlmsFull(text) {
     cities: parseBullets(sections['Major hiring cities']),
     languages: parseBullets(sections['Active working languages']),
     countries: parseBullets(sections['All active countries and territories']),
+    location_combos: parseBullets(sections['Regional & topic combinations']),
     organizations: parseBullets(sections['All active hiring organizations']),
     topics: parseBullets(sections['All active topic collections']),
   };
@@ -472,6 +473,7 @@ async function main() {
       verified_visa_evidence_quotes: totalQuotes,
       all_visa_friendly_employers: allVisaFriendly.length,
       active_topic_collections: llms.topics.length,
+      active_location_topic_combinations: llms.location_combos.length,
       active_working_languages: llms.languages.length,
       active_countries: llms.countries.length,
       active_hiring_organizations: llms.organizations.length,
@@ -503,6 +505,7 @@ async function main() {
     regions: llms.regions,
     cities: llms.cities,
     countries: llms.countries,
+    location_combos: llms.location_combos,
     languages: llms.languages,
     guides: llms.guides,
     organizations: llms.organizations,
@@ -571,7 +574,7 @@ Browse Flyway's curated, live-filtered topic collections, applicant regions, wor
 | File | Contents | Count |
 | --- | --- | ---: |
 | [Fields, Work Formats & Core Topics](./fields-and-formats.md) | Core ESG, climate, development, remote, part-time, contract, visa-friendly & career-changer hubs | ${llms.topics.length} collections |
-| [Regions, Countries, Languages & Guides](./regions-languages-and-guides.md) | World regions, hiring countries, cities, 12 working languages, and 10 career guides | ${llms.regions.length + llms.countries.length + llms.cities.length + llms.languages.length + llms.guides.length} hubs |
+| [Regions, Countries, Languages & Guides](./regions-languages-and-guides.md) | World regions, regional × topic combinations, hiring countries, cities, 12 working languages, and 10 career guides | ${llms.regions.length + llms.location_combos.length + llms.countries.length + llms.cities.length + llms.languages.length + llms.guides.length} hubs |
 | [Structured JSON for AI Agents](../data/topics.json) | Machine-readable list of all live Flyway hubs & active hiring organizations | ${llms.organizations.length} org pages |
 
 ## Start Here
@@ -607,6 +610,13 @@ ${llms.guides.map(g => `- [**${g.label}**](${g.url})${g.description ? ` — ${g.
 ## World Regions (${llms.regions.length})
 
 ${llms.regions.map(r => `- [**${r.label}**](${r.url})${r.description ? ` — ${r.description}` : ''}`).join('\n')}
+${llms.location_combos.length ? `
+## Regional & Topic Combinations (${llms.location_combos.length})
+
+| Regional Combination Hub | Live Flyway Page | Details |
+| --- | --- | --- |
+${llms.location_combos.map(c => `| **${mdCell(c.label)}** | [View](${c.url}) | ${mdCell(c.description)} |`).join('\n')}
+` : ''}
 
 ## Active Working Languages (${llms.languages.length})
 
@@ -829,6 +839,7 @@ ${topVisaActive.map(o => `| **${mdCell(o.organization)}** | ${o.active_open_jobs
 - [**Entry-Level & Career-Changer Friendly**](${ORIGIN}/topics/entry-level) — Roles welcoming under 3 years of experience or transferable skills.
 - [**Global Remote (Worldwide)**](${ORIGIN}/topics/global-remote) — Roles explicitly open to applicants worldwide without country residence restrictions.
 - [**Remote Climate & Environment Jobs**](${ORIGIN}/topics/remote-climate) · [**Remote ESG & Sustainability Jobs**](${ORIGIN}/topics/remote-esg-sustainability) · [**All Remote Impact Jobs**](${ORIGIN}/topics/remote)
+- [**Remote Jobs in United States**](${ORIGIN}/locations/united-states/remote) · [**Remote Jobs in Europe**](${ORIGIN}/locations/europe/remote) · [**Remote Jobs in United Kingdom**](${ORIGIN}/locations/united-kingdom/remote) · [**Climate Jobs in Europe**](${ORIGIN}/locations/europe/climate)
 - [**ESG & Sustainability**](${ORIGIN}/topics/esg-sustainability) · [**Climate & Environment**](${ORIGIN}/topics/climate) · [**International Development**](${ORIGIN}/topics/international-development) · [**Contract & Consultancies**](${ORIGIN}/topics/contract) · [**Part-Time**](${ORIGIN}/topics/part-time)
 - [**Green & Impact Hiring Index**](${ORIGIN}/insights) — Open market data & daily hiring trends ([JSON](${ORIGIN}/insights/data.json) · [CSV](${ORIGIN}/insights/daily.csv)).
 

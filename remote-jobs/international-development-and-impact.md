@@ -1,6 +1,6 @@
 # Remote Jobs — International Development, Global Health & Social Impact
 
-> Auto-updated daily · Last synced: **2026-12-18** (UTC) · **119** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-18** (UTC) · **118** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/international-development)**
 
 Remote roles across international development, humanitarian response, global health, human rights, education, and social-impact nonprofits.
@@ -91,7 +91,6 @@ Remote roles across international development, humanitarian response, global hea
 | [**Communications and Storytelling Consultant**](https://theflyway.work/jobs/18075c8c-8225-4a10-b7bb-76d839696f5c) | [International Organization for Cooperation in Evaluation](https://theflyway.work/explore?q=International%20Organization%20for%20Cooperation%20in%20Evaluation) | International Development | Not specified | Part-time, Independent consultant | — | English |
 | [**Facilitator for a Community of Practice on Gender-Based Violence in Higher Education Institutions**](https://theflyway.work/jobs/b7b73873-45d4-4db2-b0de-407fa440d8b6) | [Sexual Violence Research Initiative](https://theflyway.work/explore?q=Sexual%20Violence%20Research%20Initiative) | International Development | Not specified | Independent consultant | — | English |
 | [**Project Consultant: Financial Model for Income Share Agreements and Loans**](https://theflyway.work/jobs/4643432d-1672-4261-8609-e9d9ca7a028d) | [Labor Mobility Partnerships](https://theflyway.work/explore?q=Labor%20Mobility%20Partnerships) | International Development | Not specified | Independent consultant | — | English, Spanish |
-| [**International Development Law Researcher**](https://theflyway.work/jobs/490845db-b07a-47da-ad33-5d1c7f80e76d) | [YouthShare Initiatives](https://theflyway.work/organizations/youthshare-initiatives) | International Development | Worldwide | Part-time | Unpaid | French |
 | [**生成AI活用・業務改善担当**](https://theflyway.work/jobs/818459c2-a48f-4696-b3f3-b632fbb55321) | [Musubie](https://theflyway.work/explore?q=Musubie) | Social Impact | Japan | Contract | JPY 350,000–480,000/month | Japanese |
 | [**Director, Programs and Community Development**](https://theflyway.work/jobs/6ff97157-c933-44ec-a1c4-7c0b76650897) | [Digital Moment](https://theflyway.work/explore?q=Digital%20Moment) | Social Impact | Canada | Full-time, Open-ended | — | English |
 | [**Research Assistant - General Internal Medicine**](https://theflyway.work/jobs/77bda772-bc78-449c-aafc-0684aa09dc42) | [Penn State](https://theflyway.work/organizations/penn-state) | Global Health | United States | Part-time | — | English |

@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-18T06:57:17Z",
+  "synced_at_utc": "2026-12-18T12:59:31Z",
   "sector": "policy-research-and-comms",
   "title": "Policy, Impact Research, Communications & Data",
   "source": "https://theflyway.work/topics/remote-research",
-  "count": 132,
+  "count": 130,
   "jobs": [
     {
       "id": "f7d2ac0d-0f61-47f4-ae0d-9c938004b66f",
@@ -2384,42 +2384,6 @@
       "sector": "policy-research-and-comms"
     },
     {
-      "id": "e878e744-94e3-4df6-92d4-d7c56bd69975",
-      "title": "Portfolio Coordinator - REnew Pacific",
-      "organization": "Palladium",
-      "organization_url": "https://theflyway.work/organizations/palladium",
-      "summary": "REnew Pacific helps Pacific countries make climate infrastructure more resilient. Palladium’s portfolio team helps the program put lessons from an earlier Australian-funded pilot into practice.",
-      "location": "Australia",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/e878e744-94e3-4df6-92d4-d7c56bd69975",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Policy & Programs",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": "Candidates must have valid right to work in Australia. Palladium cannot consider applicants who require work authorisation sponsorship for this role.",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 5,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": "All staff are expected to work autonomously and remotely from a location of their choosing, in a jurisdiction within in which you have working rights (in this case, Australia).",
-      "onsite_requirement": null,
-      "deadline": "2026-12-18",
-      "deadline_at": "2026-12-18T12:59:00+00:00",
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
-    },
-    {
       "id": "5c0638ef-7466-4f11-b204-824b4d79f51e",
       "title": "State Policy Director",
       "organization": "Catalyst Mobility",
@@ -2488,42 +2452,6 @@
       "onsite_requirement": null,
       "deadline": "2026-12-19",
       "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
-    },
-    {
-      "id": "10cbc575-3431-4f39-9306-90225becfe28",
-      "title": "Finance & Administration Officer – REnew Pacific",
-      "organization": "Palladium",
-      "organization_url": "https://theflyway.work/organizations/palladium",
-      "summary": "REnew Pacific is an Australian-funded programme that aims to expand renewable energy access in the Pacific. This role supports the Palladium team that administers the programme.",
-      "location": "Australia",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/10cbc575-3431-4f39-9306-90225becfe28",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Policy & Programs",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": "Candidates must have valid right to work in Australia. Palladium cannot consider applicants who require work authorisation sponsorship for this role.",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 3,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": "All staff are expected to work autonomously and remotely from a location of their choosing, in a jurisdiction within in which you have working rights (in this case, Australia).",
-      "onsite_requirement": null,
-      "deadline": "2026-12-18",
-      "deadline_at": "2026-12-18T12:59:00+00:00",
       "deadline_policy": null,
       "sector": "policy-research-and-comms"
     },
@@ -2747,8 +2675,8 @@
       "allowed_work_locations": [],
       "remote_scope_evidence": null,
       "onsite_requirement": null,
-      "deadline": "2026-12-18",
-      "deadline_at": "2026-12-18T17:00:00+00:00",
+      "deadline": "2026-12-23",
+      "deadline_at": "2026-12-23T17:00:00+00:00",
       "deadline_policy": null,
       "sector": "policy-research-and-comms"
     },

@@ -8,8 +8,8 @@ Browse Flyway's curated, live-filtered topic collections, applicant regions, wor
 
 | File | Contents | Count |
 | --- | --- | ---: |
-| [Fields, Work Formats & Core Topics](./fields-and-formats.md) | Core ESG, climate, development, remote, part-time, contract, visa-friendly & career-changer hubs | 73 collections |
-| [Regions, Countries, Languages & Guides](./regions-languages-and-guides.md) | World regions, hiring countries, cities, 12 working languages, and 10 career guides | 51 hubs |
+| [Fields, Work Formats & Core Topics](./fields-and-formats.md) | Core ESG, climate, development, remote, part-time, contract, visa-friendly & career-changer hubs | 72 collections |
+| [Regions, Countries, Languages & Guides](./regions-languages-and-guides.md) | World regions, regional × topic combinations, hiring countries, cities, 12 working languages, and 10 career guides | 62 hubs |
 | [Structured JSON for AI Agents](../data/topics.json) | Machine-readable list of all live Flyway hubs & active hiring organizations | 100 org pages |
 
 ## Start Here
@@ -33,14 +33,15 @@ Browse Flyway's curated, live-filtered topic collections, applicant regions, wor
 
 ## Live Catalog Snapshot
 
-- Open topic-eligible jobs: 1618
-- Fully remote share: 45.9% (743 remote; 4 explicitly worldwide)
-- Contract & fixed-term share: 35% (566); part-time share: 36.3% (588)
-- Non-English working-language share: 21% (339 notices across 11 active language hubs)
+- Open topic-eligible jobs: 1620
+- Fully remote share: 45.7% (741 remote; 4 explicitly worldwide)
+- Contract & fixed-term share: 35.1% (568); part-time share: 36.4% (589)
+- Non-English working-language share: 20.9% (339 notices across 11 active language hubs)
 - Active location pages: 6 world regions, 24 countries and territories, 0 major hiring cities
+- Active regional & topic combinations: 11
 - Active working-language pages: 11
 - Active hiring organization pages: 100
-- Active topic collections: 73
+- Active topic collections: 72
 - Regional & format career guides: 10
-- Median annualized pay (disclosed convertible roles): US$87,500 (n = 202)
-- Catalog snapshot refreshed (UTC): 2026-12-17T19:00:35.242549+00:00
+- Median annualized pay (disclosed convertible roles): US$87,500 (n = 204)
+- Catalog snapshot refreshed (UTC): 2026-12-18T07:00:36.990064+00:00

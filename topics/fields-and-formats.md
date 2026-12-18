@@ -2,7 +2,7 @@
 
 > Auto-updated daily from [theflyway.work/topics](https://theflyway.work/topics) · Last synced: **2026-12-18** (UTC)
 
-All **73** active topic collections on Flyway. Each collection updates continuously as new roles open and expired roles archive.
+All **72** active topic collections on Flyway. Each collection updates continuously as new roles open and expired roles archive.
 
 | Topic Collection | Live Flyway Link | Summary |
 | --- | --- | --- |
@@ -39,7 +39,6 @@ All **73** active topic collections on Flyway. Each collection updates continuou
 | **Part-time international development** | [View](https://theflyway.work/topics/part-time-international-development) | Part-time international development, global-health, and humanitarian roles with stated weekly hours or fractional FTE schedules across NGOs and research partnerships. |
 | **Development contracts & consultancies** | [View](https://theflyway.work/topics/contract-international-development) | Individual consultant Terms of Reference and fixed-term contracts with UN agencies, development banks, and humanitarian NGOs across evaluation, policy, and program delivery. |
 | **Short-term international development** | [View](https://theflyway.work/topics/short-term-international-development) | Short-term humanitarian deployments, baseline evaluations, and time-bounded development consultancies with defined assignment durations in days, weeks, or months. |
-| **Entry-level international development** | [View](https://theflyway.work/topics/entry-level-international-development) | Daily Picks selection of early-career humanitarian, global-health, and development program roles, internships, and fellowships requiring under three years of experience. |
 | **Entry-level remote** | [View](https://theflyway.work/topics/entry-level-remote) | Daily Picks selection of fully remote early-career, student, and career-change roles in climate, research, data, and social impact, indexed with eligible hiring countries. Eligibility follows each employer's stated conditions. |
 | **Entry-level part-time** | [View](https://theflyway.work/topics/entry-level-part-time) | Daily Picks selection of part-time internships, research assistantships, and early-career project roles combining reduced weekly hours with under three years of required experience. Eligibility follows each employer's stated conditions. |
 | **Entry-level contracts** | [View](https://theflyway.work/topics/entry-level-contract) | Daily Picks selection of fixed-term contracts, fellowships, and junior consulting assignments accessible to early-career applicants and career changers. Eligibility follows each employer's stated conditions. |

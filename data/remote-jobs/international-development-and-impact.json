@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-18T06:57:17Z",
+  "synced_at_utc": "2026-12-18T12:59:31Z",
   "sector": "international-development-and-impact",
   "title": "International Development, Global Health & Social Impact",
   "source": "https://theflyway.work/topics/international-development",
-  "count": 119,
+  "count": 118,
   "jobs": [
     {
       "id": "6e8981b6-e884-4393-ba30-89c018d15534",
@@ -2973,42 +2973,6 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "international-development-and-impact"
-    },
-    {
-      "id": "490845db-b07a-47da-ad33-5d1c7f80e76d",
-      "title": "International Development Law Researcher",
-      "organization": "YouthShare Initiatives",
-      "organization_url": "https://theflyway.work/organizations/youthshare-initiatives",
-      "summary": "La Boussole Sud studies questions affecting young people across Africa and the wider Global South. This volunteer position adds a legal perspective to its work on resources, livelihoods and cooperation.",
-      "location": "Worldwide",
-      "work_formats": [
-        "Remote",
-        "Part-time"
-      ],
-      "languages": [
-        "French"
-      ],
-      "language_requirement": "French",
-      "compensation": "Unpaid",
-      "flyway_url": "https://theflyway.work/jobs/490845db-b07a-47da-ad33-5d1c7f80e76d",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "International Development",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-17",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "international-development-and-impact"
