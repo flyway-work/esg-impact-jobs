@@ -1,19 +1,19 @@
 {
-  "synced_at_utc": "2026-12-18T12:59:31Z",
+  "synced_at_utc": "2026-12-19T00:06:36Z",
   "source": "https://theflyway.work/llms-full.txt",
   "snapshot_summary": [
-    "Open topic-eligible jobs: 1620",
-    "Fully remote share: 45.7% (741 remote; 4 explicitly worldwide)",
-    "Contract & fixed-term share: 35.1% (568); part-time share: 36.4% (589)",
-    "Non-English working-language share: 20.9% (339 notices across 11 active language hubs)",
+    "Open topic-eligible jobs: 1617",
+    "Fully remote share: 45.6% (738 remote; 4 explicitly worldwide)",
+    "Contract & fixed-term share: 35.1% (567); part-time share: 36.4% (588)",
+    "Non-English working-language share: 21% (339 notices across 11 active language hubs)",
     "Active location pages: 6 world regions, 24 countries and territories, 0 major hiring cities",
     "Active regional & topic combinations: 11",
     "Active working-language pages: 11",
     "Active hiring organization pages: 100",
     "Active topic collections: 72",
     "Regional & format career guides: 10",
-    "Median annualized pay (disclosed convertible roles): US$87,500 (n = 204)",
-    "Catalog snapshot refreshed (UTC): 2026-12-18T07:00:36.990064+00:00"
+    "Median annualized pay (disclosed convertible roles): US$87,500 (n = 203)",
+    "Catalog snapshot refreshed (UTC): 2026-12-18T19:00:28.455330+00:00"
   ],
   "start_here": [
     {
@@ -208,19 +208,19 @@
       "label": "Writing & communications",
       "url": "https://theflyway.work/topics/communications-jobs",
       "description": "Writing, editorial, media-relations, digital-campaign, and proposal-writing roles translating climate science, sustainability, and international development for public and policy audiences.",
-      "open_jobs": 61
+      "open_jobs": 60
     },
     {
       "label": "Part-time writing & communications",
       "url": "https://theflyway.work/topics/part-time-communications",
       "description": "Part-time writing, editorial, social-media, and environmental outreach roles offering reduced weekly hours across universities, conservation trusts, and advocacy groups.",
-      "open_jobs": 19
+      "open_jobs": 18
     },
     {
       "label": "Writing & communications contracts",
       "url": "https://theflyway.work/topics/contract-communications",
       "description": "Editorial, policy-brief, campaign-communications, and donor proposal-writing consultancies and fixed-term contracts in climate, conservation, and international development.",
-      "open_jobs": 23
+      "open_jobs": 22
     },
     {
       "label": "Project & operations",
@@ -244,7 +244,7 @@
       "label": "Remote climate & environment",
       "url": "https://theflyway.work/topics/remote-climate",
       "description": "Fully remote climate and environmental roles spanning power-systems engineering, biodiversity and carbon-market research, forest policy, and greenhouse-gas impact consulting.",
-      "open_jobs": 261
+      "open_jobs": 260
     },
     {
       "label": "Part-time climate & environment",
@@ -292,19 +292,19 @@
       "label": "Remote international development",
       "url": "https://theflyway.work/topics/remote-international-development",
       "description": "Fully remote international development, humanitarian, and global-health jobs and consultancies supporting country programs, policy research, and technical operations.",
-      "open_jobs": 80
+      "open_jobs": 79
     },
     {
       "label": "Part-time international development",
       "url": "https://theflyway.work/topics/part-time-international-development",
       "description": "Part-time international development, global-health, and humanitarian roles with stated weekly hours or fractional FTE schedules across NGOs and research partnerships.",
-      "open_jobs": 59
+      "open_jobs": 58
     },
     {
       "label": "Development contracts & consultancies",
       "url": "https://theflyway.work/topics/contract-international-development",
       "description": "Individual consultant Terms of Reference and fixed-term contracts with UN agencies, development banks, and humanitarian NGOs across evaluation, policy, and program delivery.",
-      "open_jobs": 36
+      "open_jobs": 35
     },
     {
       "label": "Short-term international development",
@@ -346,7 +346,7 @@
       "label": "Biodiversity & conservation",
       "url": "https://theflyway.work/topics/biodiversity-conservation",
       "description": "Biodiversity, wildlife recovery, forest genetics, marine ecology, and habitat-restoration jobs and internships across wildlife trusts, aquariums, universities, and NGOs.",
-      "open_jobs": 255
+      "open_jobs": 253
     },
     {
       "label": "Sustainable agriculture & food systems",
@@ -424,7 +424,7 @@
       "label": "Remote writing & communications",
       "url": "https://theflyway.work/topics/remote-communications",
       "description": "Fully remote writing, editorial, digital-content, and communications roles with climate coalitions, research institutes, and international development organizations.",
-      "open_jobs": 35
+      "open_jobs": 34
     },
     {
       "label": "Remote project & operations",
@@ -454,7 +454,7 @@
       "label": "Climate & environment",
       "url": "https://theflyway.work/topics/climate",
       "description": "Climate science, clean energy, biodiversity conservation, climate adaptation, and sustainable-agriculture jobs, fellowships, and consulting contracts across NGOs, utilities, and research institutes.",
-      "open_jobs": 603
+      "open_jobs": 602
     },
     {
       "label": "ESG & sustainability",
@@ -466,25 +466,25 @@
       "label": "International development",
       "url": "https://theflyway.work/topics/international-development",
       "description": "International development cooperation, humanitarian response, global-health, food-security, and refugee-support jobs and individual consultancies across UN agencies, development banks, and NGOs.",
-      "open_jobs": 149
+      "open_jobs": 148
     },
     {
       "label": "Fully remote",
       "url": "https://theflyway.work/topics/remote",
       "description": "Fully remote jobs and independent consultancies across climate science, ESG reporting, data engineering, policy research, and international development, indexed with hiring-country and language rules.",
-      "open_jobs": 741
+      "open_jobs": 738
     },
     {
       "label": "Part-time",
       "url": "https://theflyway.work/topics/part-time",
       "description": "Part-time jobs, fractional FTE appointments, and reduced-hour research, conservation, and communications roles across climate, ESG, and social-impact organizations.",
-      "open_jobs": 589
+      "open_jobs": 588
     },
     {
       "label": "Contract & consultancy",
       "url": "https://theflyway.work/topics/contract",
       "description": "Independent consulting Terms of Reference, individual contractor assignments, retainers, and fixed-term employment contracts across climate, ESG advisory, and international development.",
-      "open_jobs": 568
+      "open_jobs": 567
     },
     {
       "label": "Short-term",
@@ -804,8 +804,8 @@
     {
       "label": "English",
       "url": "https://theflyway.work/languages/english",
-      "description": "Browse 1227 open English-language climate, ESG and impact jobs, including 620 fully remote openings across Climate & Environment, Policy & Programs, Nature & Biodiversity.",
-      "open_jobs": 1227
+      "description": "Browse 1224 open English-language climate, ESG and impact jobs, including 617 fully remote openings across Climate & Environment, Policy & Programs, Nature & Biodiversity.",
+      "open_jobs": 1224
     },
     {
       "label": "French",
@@ -909,7 +909,7 @@
       "label": "How to apply for UN, multilateral & NGO individual consultancies (IC & TOR)",
       "url": "https://theflyway.work/guides/un-ngo-individual-consultancies-tor-guide",
       "description": "Practical guide to navigating Terms of Reference (TOR), Individual Contractor (IC) notices, deliverable pricing and technical proposals across UN agencies, development banks and NGOs.",
-      "open_jobs": 78
+      "open_jobs": 77
     },
     {
       "label": "How to find climate, ESG & sustainability internships, fellowships & entry-level roles",
@@ -927,7 +927,7 @@
       "label": "Climate, ESG & impact remote pay: salary bands, day rates & unpaid roles",
       "url": "https://theflyway.work/guides/climate-esg-remote-pay-salary-guide",
       "description": "How flexible climate, ESG and international development jobs state salaries, pro-rata part-time pay, consulting day rates and unpaid terms—paired with live pay-disclosed listings.",
-      "open_jobs": 574
+      "open_jobs": 573
     }
   ],
   "organizations": [

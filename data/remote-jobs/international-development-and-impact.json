@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-18T12:59:31Z",
+  "synced_at_utc": "2026-12-19T00:06:36Z",
   "sector": "international-development-and-impact",
   "title": "International Development, Global Health & Social Impact",
   "source": "https://theflyway.work/topics/international-development",
-  "count": 118,
+  "count": 117,
   "jobs": [
     {
       "id": "6e8981b6-e884-4393-ba30-89c018d15534",
@@ -2864,43 +2864,6 @@
       "onsite_requirement": null,
       "deadline": "2026-12-29",
       "deadline_at": "2026-12-29T10:00:00+00:00",
-      "deadline_policy": null,
-      "sector": "international-development-and-impact"
-    },
-    {
-      "id": "18075c8c-8225-4a10-b7bb-76d839696f5c",
-      "title": "Communications and Storytelling Consultant",
-      "organization": "International Organization for Cooperation in Evaluation",
-      "organization_url": "https://theflyway.work/explore?q=International%20Organization%20for%20Cooperation%20in%20Evaluation",
-      "summary": "IOCE strengthens evaluation practice worldwide and works with EvalPartners to share learning. This role makes that work more visible, initially including communications for the EvalIndigenous network.",
-      "location": "Not specified",
-      "work_formats": [
-        "Remote",
-        "Part-time",
-        "Independent consultant"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/18075c8c-8225-4a10-b7bb-76d839696f5c",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "International Development",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 2,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-18",
-      "deadline_at": "2026-12-18T23:59:00+00:00",
       "deadline_policy": null,
       "sector": "international-development-and-impact"
     },

@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-18T12:59:31Z",
+  "synced_at_utc": "2026-12-19T00:06:36Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 110,
@@ -110,7 +110,7 @@
       ],
       "latest_checked_at": "2026-11-26",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 17,
+      "active_open_jobs_on_flyway": 16,
       "active_remote_jobs_on_flyway": 0,
       "has_dedicated_flyway_page": false,
       "flyway_url": "https://theflyway.work/explore?q=University%20of%20North%20Carolina%20at%20Chapel%20Hill",
@@ -279,34 +279,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "McGill University",
-      "countries": [
-        "CA"
-      ],
-      "support_types": [
-        "Employer handles work-permit processing"
-      ],
-      "latest_checked_at": "2026-11-24",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 7,
-      "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": false,
-      "flyway_url": "https://theflyway.work/explore?q=McGill%20University",
-      "evidence": [
-        {
-          "country": "CA",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "employer_policy",
-          "role": null,
-          "quote": "Immigration Services will assist in securing work permits for tenure-stream and tenured academic and librarian staff",
-          "checked_at": "2026-11-24",
-          "source_url": "https://www.mcgill.ca/apo/immigration/tenure-stream-contract-academic-staff"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Trajectory Labs",
       "countries": [
         "US"
@@ -386,6 +358,34 @@
           "quote": "JHU limits H-1B sponsorship to full-time positions only.",
           "checked_at": "2026-11-25",
           "source_url": "https://ois.jhu.edu/department-administrators/h-1b-employees/h-1b-process-and-obligations-of-sponsorship/"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "McGill University",
+      "countries": [
+        "CA"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 6,
+      "active_remote_jobs_on_flyway": 0,
+      "has_dedicated_flyway_page": false,
+      "flyway_url": "https://theflyway.work/explore?q=McGill%20University",
+      "evidence": [
+        {
+          "country": "CA",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "Immigration Services will assist in securing work permits for tenure-stream and tenured academic and librarian staff",
+          "checked_at": "2026-11-24",
+          "source_url": "https://www.mcgill.ca/apo/immigration/tenure-stream-contract-academic-staff"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -3775,7 +3775,7 @@
     {
       "organization": "Gates Foundation",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 19,
+      "active_open_jobs_on_flyway": 18,
       "active_remote_jobs_on_flyway": 0,
       "has_verbatim_evidence_record": false,
       "countries_with_evidence": [],
@@ -3819,22 +3819,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "University of North Carolina at Chapel Hill",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 17,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": true,
-      "countries_with_evidence": [
-        "US"
-      ],
-      "categories": [
-        "Environment & Sustainability",
-        "Public Health"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=University%20of%20North%20Carolina%20at%20Chapel%20Hill",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "NVIDIA",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 16,
@@ -3849,6 +3833,22 @@
         "Energy"
       ],
       "flyway_url": "https://theflyway.work/explore?q=NVIDIA",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "University of North Carolina at Chapel Hill",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 16,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": true,
+      "countries_with_evidence": [
+        "US"
+      ],
+      "categories": [
+        "Environment & Sustainability",
+        "Public Health"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=University%20of%20North%20Carolina%20at%20Chapel%20Hill",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4074,23 +4074,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "McGill University",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 7,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": true,
-      "countries_with_evidence": [
-        "CA"
-      ],
-      "categories": [
-        "AI Safety",
-        "Environmental Science",
-        "Global Health"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=McGill%20University",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Prosper Global",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 7,
@@ -4232,6 +4215,23 @@
         "Public Health"
       ],
       "flyway_url": "https://theflyway.work/organizations/johns-hopkins-university",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "McGill University",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 6,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": true,
+      "countries_with_evidence": [
+        "CA"
+      ],
+      "categories": [
+        "AI Safety",
+        "Environmental Science",
+        "Global Health"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=McGill%20University",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {

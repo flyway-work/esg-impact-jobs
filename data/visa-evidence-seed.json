@@ -1,6 +1,6 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-18",
+  "seed_updated_at": "2026-12-19",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
   "all_visa_friendly_employers_count": 225,
@@ -3008,7 +3008,7 @@
     },
     {
       "organization": "PATH",
-      "open_jobs_seed": 57,
+      "open_jobs_seed": 53,
       "open_remote_jobs_seed": 8,
       "categories": [
         "International Development",
@@ -3114,7 +3114,7 @@
     },
     {
       "organization": "Gates Foundation",
-      "open_jobs_seed": 19,
+      "open_jobs_seed": 18,
       "open_remote_jobs_seed": 0,
       "categories": [
         "International Development"
@@ -3139,15 +3139,6 @@
         "Climate & Environment",
         "Nature & Biodiversity",
         "Sustainable Agriculture"
-      ]
-    },
-    {
-      "organization": "University of North Carolina at Chapel Hill",
-      "open_jobs_seed": 17,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Environment & Sustainability",
-        "Public Health"
       ]
     },
     {
@@ -3192,6 +3183,15 @@
         "Energy Transition",
         "Impact Research",
         "International Development"
+      ]
+    },
+    {
+      "organization": "University of North Carolina at Chapel Hill",
+      "open_jobs_seed": 16,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Environment & Sustainability",
+        "Public Health"
       ]
     },
     {
@@ -3323,16 +3323,6 @@
       ]
     },
     {
-      "organization": "McGill University",
-      "open_jobs_seed": 7,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "AI Safety",
-        "Environmental Science",
-        "Global Health"
-      ]
-    },
-    {
       "organization": "Rare",
       "open_jobs_seed": 7,
       "open_remote_jobs_seed": 1,
@@ -3403,6 +3393,16 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "McGill University",
+      "open_jobs_seed": 6,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "AI Safety",
+        "Environmental Science",
+        "Global Health"
       ]
     },
     {

@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-18T12:59:31Z",
+  "synced_at_utc": "2026-12-19T00:06:36Z",
   "sector": "climate-and-energy",
   "title": "Climate, Energy, Nature & Environment",
   "source": "https://theflyway.work/topics/climate",
-  "count": 308,
+  "count": 307,
   "jobs": [
     {
       "id": "9ee4097f-df69-441f-be3d-d93847aa0b19",
@@ -4867,43 +4867,6 @@
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "a9169301-6960-4a39-a1eb-cc590330e8c6",
-      "title": "Stewardship Specialist",
-      "organization": "Unique Places to Save",
-      "organization_url": "https://theflyway.work/explore?q=Unique%20Places%20to%20Save",
-      "summary": "Unique Places to Save protects working lands and aquatic resources. This role supports the nonprofit’s conservation easement program and suits someone comfortable working independently in the field.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time",
-        "Employee"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/a9169301-6960-4a39-a1eb-cc590330e8c6",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Nature & Biodiversity",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-18",
-      "deadline_at": "2026-12-18T22:00:00+00:00",
       "deadline_policy": null,
       "sector": "climate-and-energy"
     },

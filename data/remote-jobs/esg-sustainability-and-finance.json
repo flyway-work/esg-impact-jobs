@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-18T12:59:31Z",
+  "synced_at_utc": "2026-12-19T00:06:36Z",
   "sector": "esg-sustainability-and-finance",
   "title": "ESG, Corporate Sustainability & Sustainable Finance",
   "source": "https://theflyway.work/topics/esg-sustainability",
-  "count": 59,
+  "count": 58,
   "jobs": [
     {
       "id": "f4955220-a265-4251-abd8-b2ed25f33cd6",
@@ -1131,42 +1131,6 @@
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "esg-sustainability-and-finance"
-    },
-    {
-      "id": "81dcc59c-75db-4676-b3ab-66300cad5f59",
-      "title": "Financial Analyst",
-      "organization": "Royal Society for the Protection of Birds",
-      "organization_url": "https://theflyway.work/explore?q=Royal%20Society%20for%20the%20Protection%20of%20Birds",
-      "summary": "The RSPB’s finance team helps leaders assess choices that affect the charity’s conservation work. This role connects detailed financial results with longer-term decisions about resources and sustainability.",
-      "location": "United Kingdom",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/81dcc59c-75db-4676-b3ab-66300cad5f59",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Finance & Operations",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-18",
-      "deadline_at": "2026-12-18T23:59:00+00:00",
       "deadline_policy": null,
       "sector": "esg-sustainability-and-finance"
     },

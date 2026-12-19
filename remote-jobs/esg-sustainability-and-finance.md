@@ -1,6 +1,6 @@
 # Remote Jobs — ESG, Corporate Sustainability & Sustainable Finance
 
-> Auto-updated daily · Last synced: **2026-12-18** (UTC) · **59** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-19** (UTC) · **58** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/esg-sustainability)**
 
 Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, green investment, and corporate sustainability advisory.
@@ -38,7 +38,6 @@ Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, gre
 | [**Head of Sales, Commercial Solar Lending**](https://theflyway.work/jobs/05ff18c0-5208-43a4-92c4-287060f6e507) | [Climate First Bank](https://theflyway.work/organizations/climate-first-bank) | Sustainable Finance | United States | No sponsorship | — | English |
 | [**Senior Principal, Industry Coverage & Advisory (Clean Fuels)**](https://theflyway.work/jobs/c9ed5ec4-ef1b-446b-8f8a-c03b25c1082f) | [Crux](https://theflyway.work/organizations/crux) | Sustainable Finance | United States | Full-time | — | English |
 | [**VP, Industry Coverage & Advisory (Mid-market IPPs)**](https://theflyway.work/jobs/51b386f7-c303-4c29-bec1-59e995710e54) | [Crux](https://theflyway.work/organizations/crux) | Sustainable Finance | United States | Full-time | USD 200,000 | English |
-| [**Financial Analyst**](https://theflyway.work/jobs/81dcc59c-75db-4676-b3ab-66300cad5f59) | [Royal Society for the Protection of Birds](https://theflyway.work/explore?q=Royal%20Society%20for%20the%20Protection%20of%20Birds) | Finance & Operations | United Kingdom | Full-time | — | English |
 | [**Applied Artificial Intelligence Manager**](https://theflyway.work/jobs/120c24da-bca5-4b55-825a-b79fe4bd4fad) | [ClimateWorks Foundation](https://theflyway.work/explore?q=ClimateWorks%20Foundation) | ESG & Sustainability | United States | Full-time | — | English |
 | [**Sustainability Consultant - Carbon Accounting & Net Zero**](https://theflyway.work/jobs/581b7222-c55a-4c5b-a894-f3d516da2782) | [D2B](https://theflyway.work/explore?q=D2B) | ESG & Sustainability | South Africa | Full-time | — | English |
 | [**Structured Finance - Business Development Officer**](https://theflyway.work/jobs/981024ac-4478-44d3-a899-2cefa9051c09) | [Climate First Bank](https://theflyway.work/organizations/climate-first-bank) | Sustainable Finance | United States | No sponsorship | — | English |

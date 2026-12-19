@@ -1,6 +1,6 @@
 # Remote Jobs — Climate, Energy, Nature & Environment
 
-> Auto-updated daily · Last synced: **2026-12-18** (UTC) · **308** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-19** (UTC) · **307** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/climate)**
 
 Remote roles across climate science, clean energy, carbon markets, biodiversity, conservation, circular economy, sustainable agriculture, and water.
@@ -142,7 +142,6 @@ Remote roles across climate science, clean energy, carbon markets, biodiversity,
 | [**Freelance Senior Wind Engineer**](https://theflyway.work/jobs/22a80489-6e22-47c2-a9a1-8824ed4e6102) | [3E](https://theflyway.work/organizations/3e) | Carbon & Energy | Belgium | Contract | — | English |
 | [**Freelance Senior Environmental & Social (E&S) Specialist**](https://theflyway.work/jobs/4d4bd8d4-0f9d-407d-ad49-2c4fb2bd6213) | [3E](https://theflyway.work/organizations/3e) | Carbon & Energy | South Africa | Contract, Existing work authorization required | — | English |
 | [**Freelance Engineer & Business Developer**](https://theflyway.work/jobs/75702d12-b149-4271-a75f-a714c95a1427) | [3E](https://theflyway.work/organizations/3e) | Carbon & Energy | Zambia | Contract | — | English |
-| [**Stewardship Specialist**](https://theflyway.work/jobs/a9169301-6960-4a39-a1eb-cc590330e8c6) | [Unique Places to Save](https://theflyway.work/explore?q=Unique%20Places%20to%20Save) | Nature & Biodiversity | United States | Full-time, Employee | — | English |
 | [**Project Coordinator Ukraine**](https://theflyway.work/jobs/277aa0a7-5f88-4644-b187-e5f86613e474) | [Green.Earth](https://theflyway.work/explore?q=Green.Earth) | Carbon & Energy | Ukraine | Full-time | — | English, Russian, Ukrainian |
 | [**Northeast Region Coordinator**](https://theflyway.work/jobs/546025c2-6d51-436a-8208-f21c21b1cf87) | [Forest Stewards Guild](https://theflyway.work/explore?q=Forest%20Stewards%20Guild) | Nature & Biodiversity | United States | Full-time, Existing work authorization required | USD 27.50–30.74/hour | English |
 | [**Director, International Advocacy and Diplomacy**](https://theflyway.work/jobs/4c388ffb-f0b1-4c5f-adc9-8f7429cdb3f0) | [Opportunity Green](https://theflyway.work/explore?q=Opportunity%20Green) | climate_change | Belgium | Full-time, Employee, Open-ended, Conditional sponsorship | GBP 80,000 · EUR 6,437.75 | English |
