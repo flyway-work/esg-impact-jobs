@@ -1,7 +1,7 @@
 {
-  "synced_at_utc": "2026-12-19T00:06:36Z",
+  "synced_at_utc": "2026-12-19T06:43:35Z",
   "source": "https://theflyway.work/topics/remote",
-  "count": 738,
+  "count": 737,
   "jobs": [
     {
       "id": "9ee4097f-df69-441f-be3d-d93847aa0b19",
@@ -10471,45 +10471,6 @@
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "esg-sustainability-and-finance"
-    },
-    {
-      "id": "fb559313-7f58-45ce-9818-cf55e84ca814",
-      "title": "Agente de Fortalecimento Institucional e Captação II",
-      "organization": "Instituto de Direito Coletivo",
-      "organization_url": "https://theflyway.work/explore?q=Instituto%20de%20Direito%20Coletivo",
-      "summary": "The Instituto de Direito Coletivo seeks independent funding for its work on climate justice, waste management, access to rights and government transparency in Brazil.",
-      "location": "Brazil",
-      "work_formats": [
-        "Remote",
-        "Full-time",
-        "Employee",
-        "Open-ended"
-      ],
-      "languages": [
-        "English",
-        "Portuguese"
-      ],
-      "language_requirement": "English or Portuguese",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/fb559313-7f58-45ce-9818-cf55e84ca814",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Policy & Programs",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 2,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-18",
-      "deadline_at": "2026-12-19T02:59:59+00:00",
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
     },
     {
       "id": "9a8800ef-949d-4a8e-ad0a-54f94bbb5a45",

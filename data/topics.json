@@ -1,11 +1,11 @@
 {
-  "synced_at_utc": "2026-12-19T00:06:36Z",
+  "synced_at_utc": "2026-12-19T06:43:35Z",
   "source": "https://theflyway.work/llms-full.txt",
   "snapshot_summary": [
-    "Open topic-eligible jobs: 1617",
-    "Fully remote share: 45.6% (738 remote; 4 explicitly worldwide)",
+    "Open topic-eligible jobs: 1616",
+    "Fully remote share: 45.6% (737 remote; 4 explicitly worldwide)",
     "Contract & fixed-term share: 35.1% (567); part-time share: 36.4% (588)",
-    "Non-English working-language share: 21% (339 notices across 11 active language hubs)",
+    "Non-English working-language share: 20.9% (338 notices across 11 active language hubs)",
     "Active location pages: 6 world regions, 24 countries and territories, 0 major hiring cities",
     "Active regional & topic combinations: 11",
     "Active working-language pages: 11",
@@ -472,7 +472,7 @@
       "label": "Fully remote",
       "url": "https://theflyway.work/topics/remote",
       "description": "Fully remote jobs and independent consultancies across climate science, ESG reporting, data engineering, policy research, and international development, indexed with hiring-country and language rules.",
-      "open_jobs": 738
+      "open_jobs": 737
     },
     {
       "label": "Part-time",
@@ -520,7 +520,7 @@
       "label": "Multilingual",
       "url": "https://theflyway.work/topics/multilingual",
       "description": "Climate, ESG, conservation, and international development roles requiring or accepting working languages beyond English, including Spanish, French, Portuguese, German, and Arabic.",
-      "open_jobs": 339
+      "open_jobs": 338
     },
     {
       "label": "Visa sponsored",
@@ -804,8 +804,8 @@
     {
       "label": "English",
       "url": "https://theflyway.work/languages/english",
-      "description": "Browse 1224 open English-language climate, ESG and impact jobs, including 617 fully remote openings across Climate & Environment, Policy & Programs, Nature & Biodiversity.",
-      "open_jobs": 1224
+      "description": "Browse 1223 open English-language climate, ESG and impact jobs, including 616 fully remote openings across Climate & Environment, Policy & Programs, Nature & Biodiversity.",
+      "open_jobs": 1223
     },
     {
       "label": "French",
@@ -834,8 +834,8 @@
     {
       "label": "Portuguese",
       "url": "https://theflyway.work/languages/portuguese",
-      "description": "Browse 13 open Portuguese-language climate, ESG and impact jobs, including 8 fully remote openings across Climate & Environment, Environment, Policy & Programs.",
-      "open_jobs": 13
+      "description": "Browse 12 open Portuguese-language climate, ESG and impact jobs, including 7 fully remote openings across Climate & Environment, Environment, Climate & Energy.",
+      "open_jobs": 12
     },
     {
       "label": "Dutch",
@@ -921,13 +921,13 @@
       "label": "How to find multilingual climate, ESG & development jobs (French, German, Spanish & more)",
       "url": "https://theflyway.work/guides/multilingual-climate-esg-jobs-french-german-spanish",
       "description": "Guide to finding remote, part-time and contract climate, ESG and international development jobs requiring French, German, Spanish, Japanese, Portuguese or bilingual working languages.",
-      "open_jobs": 301
+      "open_jobs": 300
     },
     {
       "label": "Climate, ESG & impact remote pay: salary bands, day rates & unpaid roles",
       "url": "https://theflyway.work/guides/climate-esg-remote-pay-salary-guide",
       "description": "How flexible climate, ESG and international development jobs state salaries, pro-rata part-time pay, consulting day rates and unpaid terms—paired with live pay-disclosed listings.",
-      "open_jobs": 573
+      "open_jobs": 572
     }
   ],
   "organizations": [

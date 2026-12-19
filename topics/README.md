@@ -33,10 +33,10 @@ Browse Flyway's curated, live-filtered topic collections, applicant regions, wor
 
 ## Live Catalog Snapshot
 
-- Open topic-eligible jobs: 1617
-- Fully remote share: 45.6% (738 remote; 4 explicitly worldwide)
+- Open topic-eligible jobs: 1616
+- Fully remote share: 45.6% (737 remote; 4 explicitly worldwide)
 - Contract & fixed-term share: 35.1% (567); part-time share: 36.4% (588)
-- Non-English working-language share: 21% (339 notices across 11 active language hubs)
+- Non-English working-language share: 20.9% (338 notices across 11 active language hubs)
 - Active location pages: 6 world regions, 24 countries and territories, 0 major hiring cities
 - Active regional & topic combinations: 11
 - Active working-language pages: 11

@@ -1,6 +1,6 @@
 # Remote Jobs — Policy, Impact Research, Communications & Data
 
-> Auto-updated daily · Last synced: **2026-12-19** (UTC) · **130** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-19** (UTC) · **129** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/remote-research)**
 
 Remote roles across climate & impact policy, empirical research, science/grant communications, data analysis, and software/technology for impact.
@@ -60,7 +60,6 @@ Remote roles across climate & impact policy, empirical research, science/grant c
 | [**Andes-Amazon Regional Lead (Peru)**](https://theflyway.work/jobs/e6cc8da4-46a9-4b3d-8ca2-d0d5a0325638) | [Dalberg Catalyst](https://theflyway.work/explore?q=Dalberg%20Catalyst) | Policy & Programs | Peru | Full-time, Contract | — | English, Spanish |
 | [**Legal Lead**](https://theflyway.work/jobs/96a5f5d6-061d-4b02-bed5-924d579dedfb) | [Commonwealth Climate and Law Initiative](https://theflyway.work/explore?q=Commonwealth%20Climate%20and%20Law%20Initiative) | Policy & Programs | United Kingdom | Full-time, Employee, Existing work authorization required | GBP 65,000/year | English |
 | [**【1/3〆切】JVC広報インターンを募集しています！**](https://theflyway.work/jobs/5b6d9503-3d0d-40b0-8b07-9824e88add37) | [Japan International Volunteer Center](https://theflyway.work/explore?q=Japan%20International%20Volunteer%20Center) | Policy & Programs | Japan | Internship, Career-changer friendly | JPY 10,000/month | Japanese |
-| [**Agente de Fortalecimento Institucional e Captação II**](https://theflyway.work/jobs/fb559313-7f58-45ce-9818-cf55e84ca814) | [Instituto de Direito Coletivo](https://theflyway.work/explore?q=Instituto%20de%20Direito%20Coletivo) | Policy & Programs | Brazil | Full-time, Employee, Open-ended | — | English, Portuguese |
 | [**Research Intern**](https://theflyway.work/jobs/9a8800ef-949d-4a8e-ad0a-54f94bbb5a45) | [Climate Sentinel Foundation](https://theflyway.work/explore?q=Climate%20Sentinel%20Foundation) | Impact Research | India | Internship | — | English |
 | [**Research & Programme Lead**](https://theflyway.work/jobs/d34b42ba-d98c-4f5b-907d-88192edc346b) | [Climate Sentinel Foundation](https://theflyway.work/explore?q=Climate%20Sentinel%20Foundation) | Impact Research | India | Full-time, Contract | — | English |
 | [**Asesoramiento en monetización (YouTube y otras redes sociales)**](https://theflyway.work/jobs/41a690b4-577d-4c43-8ed9-1103fbf2c854) | [Institute for War and Peace Reporting](https://theflyway.work/explore?q=Institute%20for%20War%20and%20Peace%20Reporting) | Policy & Programs | Not specified | Independent consultant | — | English, Spanish |

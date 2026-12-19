@@ -43,12 +43,12 @@
 
 ## Active Working Languages (11)
 
-- [**English**](https://theflyway.work/languages/english) — Browse 1224 open English-language climate, ESG and impact jobs, including 617 fully remote openings across Climate & Environment, Policy & Programs, Nature & Biodiversity.
+- [**English**](https://theflyway.work/languages/english) — Browse 1223 open English-language climate, ESG and impact jobs, including 616 fully remote openings across Climate & Environment, Policy & Programs, Nature & Biodiversity.
 - [**French**](https://theflyway.work/languages/french) — Browse 121 open French-language climate, ESG and impact jobs, including 22 fully remote openings across Nature & Biodiversity, Climate & Environment, Policy & Programs.
 - [**German**](https://theflyway.work/languages/german) — Browse 68 open German-language climate, ESG and impact jobs, including 13 fully remote openings across Climate & Environment, Nature & Biodiversity, Environmental Communications.
 - [**Japanese**](https://theflyway.work/languages/japanese) — Browse 54 open Japanese-language climate, ESG and impact jobs, including 11 fully remote openings across Policy & Programs, International Development, Nature & Biodiversity.
 - [**Spanish**](https://theflyway.work/languages/spanish) — Browse 22 open Spanish-language climate, ESG and impact jobs, including 15 fully remote openings across Policy & Programs, International Development, Sustainable Finance.
-- [**Portuguese**](https://theflyway.work/languages/portuguese) — Browse 13 open Portuguese-language climate, ESG and impact jobs, including 8 fully remote openings across Climate & Environment, Environment, Policy & Programs.
+- [**Portuguese**](https://theflyway.work/languages/portuguese) — Browse 12 open Portuguese-language climate, ESG and impact jobs, including 7 fully remote openings across Climate & Environment, Environment, Climate & Energy.
 - [**Dutch**](https://theflyway.work/languages/dutch) — Browse 10 open Dutch-language climate, ESG and impact jobs, including flexible, contract and part-time openings across Climate & Environment, International Development, Climate & Energy.
 - [**Hindi**](https://theflyway.work/languages/hindi) — Browse 8 open Hindi-language climate, ESG and impact jobs, including 2 fully remote openings across Climate & Environment, Policy & Programs, Animal Welfare.
 - [**Czech**](https://theflyway.work/languages/czech) — Browse 7 open Czech-language climate, ESG and impact jobs, including 1 fully remote opening across Policy & Programs, Climate & Energy, Animal Welfare.
