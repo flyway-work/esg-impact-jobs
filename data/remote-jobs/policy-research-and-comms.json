@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-19T06:43:35Z",
+  "synced_at_utc": "2026-12-20T00:00:50Z",
   "sector": "policy-research-and-comms",
   "title": "Policy, Impact Research, Communications & Data",
   "source": "https://theflyway.work/topics/remote-research",
-  "count": 129,
+  "count": 127,
   "jobs": [
     {
       "id": "f7d2ac0d-0f61-47f4-ae0d-9c938004b66f",
@@ -1806,7 +1806,7 @@
       "id": "f04033b4-d7d2-4d0e-a245-711f913144d5",
       "title": "Freelance Researcher",
       "organization": "The Fawcett Society",
-      "organization_url": "https://theflyway.work/organizations/the-fawcett-society",
+      "organization_url": "https://theflyway.work/explore?q=The%20Fawcett%20Society",
       "summary": "The Fawcett Society is investigating women’s financial equality in the UK, asking how women experience working life and which barriers shape their economic security.",
       "location": "United Kingdom",
       "work_formats": [
@@ -1908,43 +1908,6 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
-    },
-    {
-      "id": "96a5f5d6-061d-4b02-bed5-924d579dedfb",
-      "title": "Legal Lead",
-      "organization": "Commonwealth Climate and Law Initiative",
-      "organization_url": "https://theflyway.work/explore?q=Commonwealth%20Climate%20and%20Law%20Initiative",
-      "summary": "This role considers what directors and trustees must do about climate and nature risks, and how legal interpretation affects company strategy, disclosure and sustainable governance.",
-      "location": "United Kingdom",
-      "work_formats": [
-        "Remote",
-        "Full-time",
-        "Employee"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": "GBP 65,000/year",
-      "flyway_url": "https://theflyway.work/jobs/96a5f5d6-061d-4b02-bed5-924d579dedfb",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Policy & Programs",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": "The right to live and work in the UK for the duration of the role.",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 5,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-18",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "policy-research-and-comms"
@@ -2411,7 +2374,7 @@
       "allowed_work_locations": [],
       "remote_scope_evidence": null,
       "onsite_requirement": null,
-      "deadline": "2026-12-19",
+      "deadline": "2026-12-28",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "policy-research-and-comms"
@@ -3144,45 +3107,6 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
-    },
-    {
-      "id": "5cdde5cb-cdaf-4098-9db8-6c55957d44cd",
-      "title": "Consultancy to Support Commercial Sustainability Data Transformation Project",
-      "organization": "International Planned Parenthood Federation",
-      "organization_url": "https://theflyway.work/explore?q=International%20Planned%20Parenthood%20Federation",
-      "summary": "IPPF supports member organisations that provide sexual and reproductive healthcare. It wants a clearer view of the information they submit so it can better support their commercial sustainability.",
-      "location": "Not specified",
-      "work_formats": [
-        "Remote",
-        "Independent consultant",
-        "Short-term"
-      ],
-      "languages": [
-        "English",
-        "French",
-        "Spanish"
-      ],
-      "language_requirement": "English or French or Spanish",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/5cdde5cb-cdaf-4098-9db8-6c55957d44cd",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Data & Technology",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-18",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "policy-research-and-comms"

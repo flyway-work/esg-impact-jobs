@@ -1,6 +1,6 @@
 # Verified Visa-Sponsoring ESG & Impact Organizations (With Evidence)
 
-> Last synced: **2026-12-19** (UTC) · **110** organizations · **159** verbatim evidence quotes  
+> Last synced: **2026-12-20** (UTC) · **110** organizations · **159** verbatim evidence quotes  
 > Browse live visa-friendly openings: **[theflyway.work/topics/visa-friendly](https://theflyway.work/topics/visa-friendly)**
 
 Sorted with organizations actively hiring on Flyway first. For all 159 full quotes and source URLs (including multiple countries per organization), query [`data/visa-organizations.json`](../data/visa-organizations.json).
@@ -9,7 +9,7 @@ Sorted with organizations actively hiring on Flyway first. For all 159 full quot
 | --- | --- | --- | --- | ---: | --- | --- |
 | **Penn State** | US | Work visa sponsorship available | "The university offers visa sponsorship and work eligibility for full-time academic teaching or research positions" | 150 | 2026-11-24 | [View on Flyway](https://theflyway.work/organizations/penn-state) |
 | **Northeastern University** | US | Work visa sponsorship available | "The Office of the General Counsel has the authority for immigration and work authorization sponsorship on behalf of the university." (+1 more in JSON) | 42 | 2026-11-24 | [View on Flyway](https://theflyway.work/organizations/northeastern-university) |
-| **Swedish University of Agricultural Sciences** | SE | Employer handles work-permit processing | "When the documentation is complete, the HR Administrator will register the application online at the Migration Agency website." | 17 | 2026-11-26 | [View on Flyway](https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences) |
+| **Swedish University of Agricultural Sciences** | SE | Employer handles work-permit processing | "When the documentation is complete, the HR Administrator will register the application online at the Migration Agency website." | 16 | 2026-11-26 | [View on Flyway](https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences) |
 | **University of North Carolina at Chapel Hill** | US | Work visa sponsorship available | "Export Compliance and Science and Security approvals are both required to proceed in the visa sponsorship process." | 16 | 2026-11-26 | [View on Flyway](https://theflyway.work/explore?q=University%20of%20North%20Carolina%20at%20Chapel%20Hill) |
 | **Emory University** | US | Work visa sponsorship available | "Emory must file an I-129 on behalf of all H-1B and O-1 nonimmigrant employees." | 13 | 2026-11-24 | [View on Flyway](https://theflyway.work/explore?q=Emory%20University) |
 | **University of Georgia** | US | Work visa sponsorship available | "UGA Hiring Departments will initiate visa sponsorship with Immigration Services." | 13 | 2026-11-25 | [View on Flyway](https://theflyway.work/organizations/university-of-georgia) |

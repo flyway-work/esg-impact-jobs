@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-19T06:43:35Z",
+  "synced_at_utc": "2026-12-20T00:00:50Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 110,
@@ -82,7 +82,7 @@
       ],
       "latest_checked_at": "2026-11-26",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 17,
+      "active_open_jobs_on_flyway": 16,
       "active_remote_jobs_on_flyway": 0,
       "has_dedicated_flyway_page": false,
       "flyway_url": "https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences",
@@ -3699,7 +3699,7 @@
     {
       "organization": "SLR Consulting",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 26,
+      "active_open_jobs_on_flyway": 25,
       "active_remote_jobs_on_flyway": 18,
       "has_verbatim_evidence_record": false,
       "countries_with_evidence": [],
@@ -3708,7 +3708,6 @@
         "Environment",
         "ESG & Reporting",
         "sustainability",
-        "Water & Sanitation",
         "Nature & Biodiversity"
       ],
       "flyway_url": "https://theflyway.work/organizations/slr-consulting",
@@ -3773,19 +3772,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Gates Foundation",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 18,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "International Development"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=Gates%20Foundation",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "GiveDirectly",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 17,
@@ -3802,20 +3788,16 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Swedish University of Agricultural Sciences",
+      "organization": "Gates Foundation",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 17,
+      "active_open_jobs_on_flyway": 16,
       "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": true,
-      "countries_with_evidence": [
-        "SE"
-      ],
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
       "categories": [
-        "Climate & Environment",
-        "Nature & Biodiversity",
-        "Sustainable Agriculture"
+        "International Development"
       ],
-      "flyway_url": "https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences",
+      "flyway_url": "https://theflyway.work/explore?q=Gates%20Foundation",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -3833,6 +3815,23 @@
         "Energy"
       ],
       "flyway_url": "https://theflyway.work/explore?q=NVIDIA",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Swedish University of Agricultural Sciences",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 16,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": true,
+      "countries_with_evidence": [
+        "SE"
+      ],
+      "categories": [
+        "Climate & Environment",
+        "Nature & Biodiversity",
+        "Sustainable Agriculture"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -3854,7 +3853,7 @@
     {
       "organization": "International Union for Conservation of Nature",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 15,
+      "active_open_jobs_on_flyway": 14,
       "active_remote_jobs_on_flyway": 0,
       "has_verbatim_evidence_record": false,
       "countries_with_evidence": [],
@@ -4235,20 +4234,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Medair",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 6,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Policy & Programs",
-        "International Development"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=Medair",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Ocean Conservancy",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 6,
@@ -4294,6 +4279,20 @@
         "International Development"
       ],
       "flyway_url": "https://theflyway.work/organizations/idinsight",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Medair",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 5,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Policy & Programs",
+        "International Development"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Medair",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4474,19 +4473,6 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/explore?q=The%20University%20of%20Hong%20Kong",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "University of Bern",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 4,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Impact Research"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/university-of-bern",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4742,6 +4728,19 @@
         "International Development"
       ],
       "flyway_url": "https://theflyway.work/explore?q=ThinkWell",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "University of Bern",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 3,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Impact Research"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/university-of-bern",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {

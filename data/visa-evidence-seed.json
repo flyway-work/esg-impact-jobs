@@ -1,6 +1,6 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-19",
+  "seed_updated_at": "2026-12-20",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
   "all_visa_friendly_employers_count": 225,
@@ -3054,14 +3054,13 @@
     },
     {
       "organization": "SLR Consulting",
-      "open_jobs_seed": 28,
+      "open_jobs_seed": 27,
       "open_remote_jobs_seed": 18,
       "categories": [
         "Climate & Environment",
         "Environment",
         "ESG & Reporting",
         "sustainability",
-        "Water & Sanitation",
         "Nature & Biodiversity"
       ]
     },
@@ -3113,14 +3112,6 @@
       ]
     },
     {
-      "organization": "Gates Foundation",
-      "open_jobs_seed": 18,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "International Development"
-      ]
-    },
-    {
       "organization": "GiveDirectly",
       "open_jobs_seed": 17,
       "open_remote_jobs_seed": 16,
@@ -3132,13 +3123,11 @@
       ]
     },
     {
-      "organization": "Swedish University of Agricultural Sciences",
-      "open_jobs_seed": 17,
+      "organization": "Gates Foundation",
+      "open_jobs_seed": 16,
       "open_remote_jobs_seed": 0,
       "categories": [
-        "Climate & Environment",
-        "Nature & Biodiversity",
-        "Sustainable Agriculture"
+        "International Development"
       ]
     },
     {
@@ -3186,6 +3175,16 @@
       ]
     },
     {
+      "organization": "Swedish University of Agricultural Sciences",
+      "open_jobs_seed": 16,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate & Environment",
+        "Nature & Biodiversity",
+        "Sustainable Agriculture"
+      ]
+    },
+    {
       "organization": "University of North Carolina at Chapel Hill",
       "open_jobs_seed": 16,
       "open_remote_jobs_seed": 0,
@@ -3196,7 +3195,7 @@
     },
     {
       "organization": "International Union for Conservation of Nature",
-      "open_jobs_seed": 15,
+      "open_jobs_seed": 14,
       "open_remote_jobs_seed": 0,
       "categories": [
         "Nature & Biodiversity"
@@ -3315,14 +3314,6 @@
       ]
     },
     {
-      "organization": "University of Bern",
-      "open_jobs_seed": 8,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Impact Research"
-      ]
-    },
-    {
       "organization": "Rare",
       "open_jobs_seed": 7,
       "open_remote_jobs_seed": 1,
@@ -3343,6 +3334,14 @@
       "organization": "Trajectory Labs",
       "open_jobs_seed": 7,
       "open_remote_jobs_seed": 7,
+      "categories": [
+        "Impact Research"
+      ]
+    },
+    {
+      "organization": "University of Bern",
+      "open_jobs_seed": 7,
+      "open_remote_jobs_seed": 0,
       "categories": [
         "Impact Research"
       ]
@@ -3406,15 +3405,6 @@
       ]
     },
     {
-      "organization": "Medair",
-      "open_jobs_seed": 6,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Policy & Programs",
-        "International Development"
-      ]
-    },
-    {
       "organization": "Baker Tilly (US)",
       "open_jobs_seed": 5,
       "open_remote_jobs_seed": 4,
@@ -3422,6 +3412,15 @@
         "Sustainable Finance",
         "其他",
         "Climate Finance"
+      ]
+    },
+    {
+      "organization": "Medair",
+      "open_jobs_seed": 5,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Policy & Programs",
+        "International Development"
       ]
     },
     {

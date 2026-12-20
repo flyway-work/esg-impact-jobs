@@ -1,6 +1,6 @@
 # Flyway ESG, Climate & Impact Topic Directory
 
-> Auto-updated daily from [theflyway.work](https://theflyway.work) · Last synced: **2026-12-19** (UTC)
+> Auto-updated daily from [theflyway.work](https://theflyway.work) · Last synced: **2026-12-20** (UTC)
 
 Browse Flyway's curated, live-filtered topic collections, applicant regions, working languages, hiring organizations, and career guides. Every link opens a live, totally free collection on **[theflyway.work](https://theflyway.work)**.
 
@@ -10,7 +10,7 @@ Browse Flyway's curated, live-filtered topic collections, applicant regions, wor
 | --- | --- | ---: |
 | [Fields, Work Formats & Core Topics](./fields-and-formats.md) | Core ESG, climate, development, remote, part-time, contract, visa-friendly & career-changer hubs | 72 collections |
 | [Regions, Countries, Languages & Guides](./regions-languages-and-guides.md) | World regions, regional × topic combinations, hiring countries, cities, 12 working languages, and 10 career guides | 62 hubs |
-| [Structured JSON for AI Agents](../data/topics.json) | Machine-readable list of all live Flyway hubs & active hiring organizations | 100 org pages |
+| [Structured JSON for AI Agents](../data/topics.json) | Machine-readable list of all live Flyway hubs & active hiring organizations | 98 org pages |
 
 ## Start Here
 
@@ -22,7 +22,7 @@ Browse Flyway's curated, live-filtered topic collections, applicant regions, wor
 - [Latest jobs RSS feed](https://theflyway.work/feed.xml) — RSS 2.0 feed of the 50 newest open postings.
 - [Jobs by location](https://theflyway.work/locations) — 6 world regions, 24 country/territory pages and 0 major hiring city hubs.
 - [Jobs by working language](https://theflyway.work/languages) — 11 active working-language collections including German, French, Japanese, Spanish and English.
-- [Hiring organizations](https://theflyway.work/organizations) — 100 recurring NGOs, UN agencies, climate institutes and ESG consultancies.
+- [Hiring organizations](https://theflyway.work/organizations) — 98 recurring NGOs, UN agencies, climate institutes and ESG consultancies.
 - [Career guides](https://theflyway.work/guides) — Regional, compensation, consultancy and working-format career guides with live openings.
 - [Featured topics](https://theflyway.work/topics) — Curated collections by field, work format, role and applicant region.
 - [All topics](https://theflyway.work/topics/all) — Complete directory of open topic collections.
@@ -33,15 +33,15 @@ Browse Flyway's curated, live-filtered topic collections, applicant regions, wor
 
 ## Live Catalog Snapshot
 
-- Open topic-eligible jobs: 1616
-- Fully remote share: 45.6% (737 remote; 4 explicitly worldwide)
-- Contract & fixed-term share: 35.1% (567); part-time share: 36.4% (588)
-- Non-English working-language share: 20.9% (338 notices across 11 active language hubs)
+- Open topic-eligible jobs: 1593
+- Fully remote share: 45.6% (727 remote; 4 explicitly worldwide)
+- Contract & fixed-term share: 34.6% (551); part-time share: 36.5% (582)
+- Non-English working-language share: 20.8% (331 notices across 11 active language hubs)
 - Active location pages: 6 world regions, 24 countries and territories, 0 major hiring cities
 - Active regional & topic combinations: 11
 - Active working-language pages: 11
-- Active hiring organization pages: 100
+- Active hiring organization pages: 98
 - Active topic collections: 72
 - Regional & format career guides: 10
-- Median annualized pay (disclosed convertible roles): US$87,500 (n = 203)
-- Catalog snapshot refreshed (UTC): 2026-12-18T19:00:28.455330+00:00
+- Median annualized pay (disclosed convertible roles): US$87,500 (n = 207)
+- Catalog snapshot refreshed (UTC): 2026-12-19T19:00:48.334409+00:00
