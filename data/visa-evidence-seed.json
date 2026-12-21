@@ -1,6 +1,6 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-20",
+  "seed_updated_at": "2026-12-21",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
   "all_visa_friendly_employers_count": 225,
@@ -3007,15 +3007,6 @@
       ]
     },
     {
-      "organization": "PATH",
-      "open_jobs_seed": 53,
-      "open_remote_jobs_seed": 8,
-      "categories": [
-        "International Development",
-        "Global Health"
-      ]
-    },
-    {
       "organization": "Northeastern University",
       "open_jobs_seed": 50,
       "open_remote_jobs_seed": 6,
@@ -3027,6 +3018,15 @@
         "Sustainability",
         "其他",
         "Climate Policy"
+      ]
+    },
+    {
+      "organization": "PATH",
+      "open_jobs_seed": 49,
+      "open_remote_jobs_seed": 8,
+      "categories": [
+        "International Development",
+        "Global Health"
       ]
     },
     {
@@ -3123,14 +3123,6 @@
       ]
     },
     {
-      "organization": "Gates Foundation",
-      "open_jobs_seed": 16,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "International Development"
-      ]
-    },
-    {
       "organization": "IDinsight",
       "open_jobs_seed": 16,
       "open_remote_jobs_seed": 4,
@@ -3191,6 +3183,14 @@
       "categories": [
         "Environment & Sustainability",
         "Public Health"
+      ]
+    },
+    {
+      "organization": "Gates Foundation",
+      "open_jobs_seed": 15,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "International Development"
       ]
     },
     {
@@ -3322,15 +3322,6 @@
       ]
     },
     {
-      "organization": "Right To Play",
-      "open_jobs_seed": 7,
-      "open_remote_jobs_seed": 1,
-      "categories": [
-        "Policy & Programs",
-        "International Development"
-      ]
-    },
-    {
       "organization": "Trajectory Labs",
       "open_jobs_seed": 7,
       "open_remote_jobs_seed": 7,
@@ -3402,6 +3393,15 @@
         "AI Safety",
         "Environmental Science",
         "Global Health"
+      ]
+    },
+    {
+      "organization": "Right To Play",
+      "open_jobs_seed": 6,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Policy & Programs",
+        "International Development"
       ]
     },
     {

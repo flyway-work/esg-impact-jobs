@@ -1,7 +1,7 @@
 {
-  "synced_at_utc": "2026-12-20T06:51:57Z",
+  "synced_at_utc": "2026-12-21T00:00:49Z",
   "source": "https://theflyway.work/topics/remote",
-  "count": 727,
+  "count": 724,
   "jobs": [
     {
       "id": "9ee4097f-df69-441f-be3d-d93847aa0b19",
@@ -1727,42 +1727,6 @@
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
-    },
-    {
-      "id": "4cbdf02f-cc1c-4fe2-b729-90f74241b69b",
-      "title": "Consultancy - A cross-country assessment of the implementation of health and vulnerability screening",
-      "organization": "Médecins du Monde Belgium",
-      "organization_url": "https://theflyway.work/explore?q=M%C3%A9decins%20du%20Monde%20Belgium",
-      "summary": "Médecins du Monde wants to understand how new European border screening rules affect people seeking protection. The pilot study will inform its advocacy on access to healthcare.",
-      "location": "Not specified",
-      "work_formats": [
-        "Remote",
-        "Independent consultant"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/4cbdf02f-cc1c-4fe2-b729-90f74241b69b",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Impact Research",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 7,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-20",
-      "deadline_at": "2026-12-20T22:59:00+00:00",
       "deadline_policy": null,
       "sector": "policy-research-and-comms"
     },
@@ -16174,39 +16138,6 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "112bbcd0-d45b-4155-86ab-8bcf786afeb1",
-      "title": "Empowering Youth & Women Through Vocational and Employability Skills Development",
-      "organization": "Purewish Foundation Uganda",
-      "organization_url": "https://theflyway.work/explore?q=Purewish%20Foundation%20Uganda",
-      "summary": "Purewish Foundation Uganda wants more young people and women to build skills that lead to work. This volunteer assignment helps the foundation secure resources for vocational training.",
-      "location": "Uganda",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [],
-      "language_requirement": null,
-      "compensation": "Unpaid",
-      "flyway_url": "https://theflyway.work/jobs/112bbcd0-d45b-4155-86ab-8bcf786afeb1",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "International Development",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-19",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "international-development-and-impact"
-    },
-    {
       "id": "d580d554-831c-40f1-adba-904fa638d70e",
       "title": "CRAB Strategic Planning and MEL Systems Strengthening Consultancy",
       "organization": "Caribbean Biodiversity Fund",
@@ -19271,43 +19202,6 @@
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "ef507099-2273-419b-adb2-79abd2bcf740",
-      "title": "Indigenous Engagement Coordinator",
-      "organization": "International Association for Great Lakes Research",
-      "organization_url": "https://theflyway.work/explore?q=International%20Association%20for%20Great%20Lakes%20Research",
-      "summary": "Great Lakes research organizations want stronger collaboration with Indigenous Nations. This role supports participation that respects community protocols and brings Indigenous knowledge and priorities into scientific settings.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Part-time",
-        "Contract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/ef507099-2273-419b-adb2-79abd2bcf740",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Nature & Biodiversity",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-20",
-      "deadline_at": "2026-12-20T22:00:00+00:00",
       "deadline_policy": null,
       "sector": "climate-and-energy"
     },

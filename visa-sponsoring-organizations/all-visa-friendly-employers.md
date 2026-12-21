@@ -1,6 +1,6 @@
 # All Verified Visa-Friendly ESG & Impact Employers (225)
 
-> Last synced: **2026-12-20** (UTC) · Powered by **[Flyway](https://theflyway.work/topics/visa-friendly)**
+> Last synced: **2026-12-21** (UTC) · Powered by **[Flyway](https://theflyway.work/topics/visa-friendly)**
 
 Every employer below is verified as visa-friendly in Flyway's employer registry (documented work-visa sponsorship, permit processing, or immigration facilitation for eligible appointments).
 
@@ -16,10 +16,10 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Nanyang Technological University** | 20 | 0 | Employer registry | [View on Flyway](https://theflyway.work/organizations/nanyang-technological-university) |
 | **EcoVadis** | 19 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=EcoVadis) |
 | **GiveDirectly** | 17 | 16 | Employer registry | [View on Flyway](https://theflyway.work/organizations/givedirectly) |
-| **Gates Foundation** | 16 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Gates%20Foundation) |
 | **NVIDIA** | 16 | 3 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=NVIDIA) |
 | **Swedish University of Agricultural Sciences** | 16 | 0 | Yes (SE) | [View on Flyway](https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences) |
 | **University of North Carolina at Chapel Hill** | 16 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20North%20Carolina%20at%20Chapel%20Hill) |
+| **Gates Foundation** | 15 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Gates%20Foundation) |
 | **International Union for Conservation of Nature** | 14 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Union%20for%20Conservation%20of%20Nature) |
 | **Emory University** | 13 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Emory%20University) |
 | **L’Oréal** | 13 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=L%E2%80%99Or%C3%A9al) |
@@ -37,7 +37,6 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Rutgers University–New Brunswick** | 8 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Rutgers%20University%E2%80%93New%20Brunswick) |
 | **Prosper Global** | 7 | 3 | Employer registry | [View on Flyway](https://theflyway.work/organizations/prosper-global) |
 | **Rare** | 7 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Rare) |
-| **Right To Play** | 7 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Right%20To%20Play) |
 | **Trajectory Labs** | 7 | 7 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/trajectory-labs) |
 | **Gray Swan AI** | 6 | 5 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Gray%20Swan%20AI) |
 | **Harvard University** | 6 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Harvard%20University) |
@@ -47,6 +46,7 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Johns Hopkins University** | 6 | 6 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/johns-hopkins-university) |
 | **McGill University** | 6 | 0 | Yes (CA) | [View on Flyway](https://theflyway.work/explore?q=McGill%20University) |
 | **Ocean Conservancy** | 6 | 5 | Employer registry | [View on Flyway](https://theflyway.work/organizations/ocean-conservancy) |
+| **Right To Play** | 6 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Right%20To%20Play) |
 | **Baker Tilly (US)** | 5 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Baker%20Tilly%20(US)) |
 | **IDinsight** | 5 | 4 | Yes (IN) | [View on Flyway](https://theflyway.work/organizations/idinsight) |
 | **Medair** | 5 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Medair) |

@@ -1,6 +1,6 @@
 # Remote Jobs — Policy, Impact Research, Communications & Data
 
-> Auto-updated daily · Last synced: **2026-12-20** (UTC) · **127** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-21** (UTC) · **126** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/remote-research)**
 
 Remote roles across climate & impact policy, empirical research, science/grant communications, data analysis, and software/technology for impact.
@@ -23,7 +23,6 @@ Remote roles across climate & impact policy, empirical research, science/grant c
 | [**Product Manager Fellow (1 year contract)**](https://theflyway.work/jobs/dd7b236c-cccb-4427-b6ac-92d3507ed876) | [The Agency Fund](https://theflyway.work/organizations/the-agency-fund) | Policy & Programs | Africa | Contract | — | English |
 | [**Senior Director - Partner Engagement & Institutional Relationships (Europe)**](https://theflyway.work/jobs/0b7ddee5-0a2c-49f4-86aa-3acfca170dd3) | [Teach For All](https://theflyway.work/organizations/teach-for-all) | Policy & Programs | Not specified | No sponsorship | — | English |
 | [**Product Manager, Global Learning & Knowledge Platforms**](https://theflyway.work/jobs/ffd5dca6-e4dd-45f0-9aef-5101de59031a) | [Teach For All](https://theflyway.work/organizations/teach-for-all) | Policy & Programs | Not specified | No sponsorship | — | English |
-| [**Consultancy - A cross-country assessment of the implementation of health and vulnerability screening**](https://theflyway.work/jobs/4cbdf02f-cc1c-4fe2-b729-90f74241b69b) | [Médecins du Monde Belgium](https://theflyway.work/explore?q=M%C3%A9decins%20du%20Monde%20Belgium) | Impact Research | Not specified | Independent consultant | — | English |
 | [**Junior Data Analyst – Latin America**](https://theflyway.work/jobs/ab18be7c-443a-4121-959b-40b02758756e) | [Enveritas](https://theflyway.work/organizations/enveritas) | Impact Research | Brazil | Remote | — | English, Spanish |
 | [**Marketing Manager**](https://theflyway.work/jobs/c8241344-7a35-4f09-a541-2db261ac680b) | [Aquaculture Stewardship Council](https://theflyway.work/explore?q=Aquaculture%20Stewardship%20Council) | Communications | United Kingdom | Full-time | — | English |
 | [**Proposal Development Manager (f/m/d)**](https://theflyway.work/jobs/9fdbf95f-b24b-4e57-bdbc-218cd2441995) | [Climate Analytics](https://theflyway.work/explore?q=Climate%20Analytics) | Policy & Programs | Germany | Contract, Short-term | — | English |

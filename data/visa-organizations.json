@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-20T06:51:57Z",
+  "synced_at_utc": "2026-12-21T00:00:49Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 110,
@@ -3788,19 +3788,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Gates Foundation",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 16,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "International Development"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=Gates%20Foundation",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "NVIDIA",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 16,
@@ -3848,6 +3835,19 @@
         "Public Health"
       ],
       "flyway_url": "https://theflyway.work/explore?q=University%20of%20North%20Carolina%20at%20Chapel%20Hill",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Gates Foundation",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 15,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "International Development"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Gates%20Foundation",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4101,20 +4101,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Right To Play",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 7,
-      "active_remote_jobs_on_flyway": 1,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Policy & Programs",
-        "International Development"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=Right%20To%20Play",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Trajectory Labs",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 7,
@@ -4247,6 +4233,20 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/organizations/ocean-conservancy",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Right To Play",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 6,
+      "active_remote_jobs_on_flyway": 1,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Policy & Programs",
+        "International Development"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Right%20To%20Play",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {

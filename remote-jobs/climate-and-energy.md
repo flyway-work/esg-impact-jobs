@@ -1,6 +1,6 @@
 # Remote Jobs — Climate, Energy, Nature & Environment
 
-> Auto-updated daily · Last synced: **2026-12-20** (UTC) · **304** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-21** (UTC) · **303** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/climate)**
 
 Remote roles across climate science, clean energy, carbon markets, biodiversity, conservation, circular economy, sustainable agriculture, and water.
@@ -266,7 +266,6 @@ Remote roles across climate science, clean energy, carbon markets, biodiversity,
 | [**Energy Finance Specialist, South Korea**](https://theflyway.work/jobs/070ee9d9-2b24-42b1-a384-b331ef7a7126) | [Institute for Energy Economics and Financial Analysis](https://theflyway.work/organizations/institute-for-energy-economics-and-financial-analysis) | Climate & Energy | South Korea | Full-time, Contract | — | English |
 | [**Research Manager**](https://theflyway.work/jobs/bd41f417-3349-4cba-b509-3e9a24388a30) | [Stand.earth](https://theflyway.work/explore?q=Stand.earth) | Climate & Environment | Canada | Full-time, Employee | — | English |
 | [**Coalition Coordinator**](https://theflyway.work/jobs/c288d65e-f3ab-4f6b-bfb4-57103a7cb842) | [Pacific Wolf Coalition](https://theflyway.work/explore?q=Pacific%20Wolf%20Coalition) | Nature & Biodiversity | United States | Part-time, Independent consultant | USD 36–39/hour | English |
-| [**Indigenous Engagement Coordinator**](https://theflyway.work/jobs/ef507099-2273-419b-adb2-79abd2bcf740) | [International Association for Great Lakes Research](https://theflyway.work/explore?q=International%20Association%20for%20Great%20Lakes%20Research) | Nature & Biodiversity | United States | Part-time, Contract | — | English |
 | [**Southeast Regional Director**](https://theflyway.work/jobs/a9b8a58e-d2d2-44fe-ab0d-553c18a89b6c) | [American Rivers](https://theflyway.work/explore?q=American%20Rivers) | Nature & Biodiversity | United States | Employee, Career-changer friendly | USD 126,000–154,000/year | English |
 | [**Long Island Sound Program Manager**](https://theflyway.work/jobs/1bd48b0f-4baf-49ac-8264-4e731f9510a4) | [Restore America's Estuaries](https://theflyway.work/explore?q=Restore%20America's%20Estuaries) | Nature & Biodiversity | United States | Full-time | USD 80,000–88,000/year | English |
 | [**Building Energy Certification Technician**](https://theflyway.work/jobs/10fd60db-a561-4e4b-b82f-18bb96e1ea96) | [OEKOPLAN](https://theflyway.work/explore?q=OEKOPLAN) | Climate & Energy | Czechia | Part-time | — | Czech |
