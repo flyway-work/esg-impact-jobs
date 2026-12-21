@@ -33,7 +33,7 @@ This repository is automatically synced **every day** from [**Flyway**](https://
 | [**`visa-sponsoring-organizations/`**](./visa-sponsoring-organizations/README.md) | Verified ESG & impact employers offering visa sponsorship or work-permit assistance, with verbatim quotes | **225** visa-friendly orgs (110 with policy/job quotes) |
 | [**`data/`**](./data/README.md) | Clean JSON & CSV datasets + schema specifically structured for AI agents & scripts | `remote-jobs.json`, `visa-organizations.json`, `topics.json` |
 
-## Live Market Benchmark (2026-12-20)
+## Live Market Benchmark (2026-12-21)
 
 Auto-synced from the [**Flyway Green & Impact Hiring Index**](https://theflyway.work/insights) ([JSON](https://theflyway.work/insights/data.json) · [CSV](https://theflyway.work/insights/daily.csv)). Role-level visa counts and verified employer records remain tracked separately in this directory.
 
@@ -135,6 +135,6 @@ Showing **12** of **225** verified visa-friendly employers (**110** with **159**
 ## Automated Daily Sync & Contributing
 
 - **Daily refresh:** GitHub Actions runs `node scripts/sync.mjs` daily at **01:30 UTC** using public Flyway endpoints (no private credentials) and updates this repository automatically when listings or counts change.
-- **Last synced (UTC):** `2026-12-21T00:00:49Z`
+- **Last synced (UTC):** `2026-12-21T07:38:18Z`
 - **Source & attribution:** All job listings, topic counts, and employer visa evidence are maintained by [**Flyway**](https://theflyway.work). Dataset licensed under [CC BY 4.0](./LICENSE) (please attribute **Flyway — https://theflyway.work** when reusing or citing).
 - **Contribute:** Know an ESG, climate, or social-impact organization that sponsors visas? [Open an Issue with public evidence](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml) or read [CONTRIBUTING.md](./CONTRIBUTING.md).

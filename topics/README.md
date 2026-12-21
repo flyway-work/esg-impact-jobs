@@ -44,4 +44,4 @@ Browse Flyway's curated, live-filtered topic collections, applicant regions, wor
 - Active topic collections: 72
 - Regional & format career guides: 10
 - Median annualized pay (disclosed convertible roles): US$87,500 (n = 206)
-- Catalog snapshot refreshed (UTC): 2026-12-20T19:00:31.378063+00:00
+- Catalog snapshot refreshed (UTC): 2026-12-21T07:00:27.957789+00:00
