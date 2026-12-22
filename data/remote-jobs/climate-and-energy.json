@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-21T07:38:18Z",
+  "synced_at_utc": "2026-12-22T07:46:16Z",
   "sector": "climate-and-energy",
   "title": "Climate, Energy, Nature & Environment",
   "source": "https://theflyway.work/topics/climate",
-  "count": 303,
+  "count": 301,
   "jobs": [
     {
       "id": "9ee4097f-df69-441f-be3d-d93847aa0b19",
@@ -3119,7 +3119,7 @@
       "id": "a0a28167-3d7c-4335-9077-c5e078a4048f",
       "title": "Transformative Technology Lead, South America Fire Fund",
       "organization": "Conservation X Labs",
-      "organization_url": "https://theflyway.work/organizations/conservation-x-labs",
+      "organization_url": "https://theflyway.work/explore?q=Conservation%20X%20Labs",
       "summary": "The South America Fire Fund seeks to prevent fire from driving lasting ecological damage in the Amazon, Pantanal, and Chiquitania. This role shapes its technology effort.",
       "location": "Multiple countries",
       "work_formats": [
@@ -5117,42 +5117,6 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "79af47c9-bd9d-4f03-a138-6f5203325d5e",
-      "title": "Regulatory Toxicologist (Consultant)",
-      "organization": "Conservation X Labs",
-      "organization_url": "https://theflyway.work/organizations/conservation-x-labs",
-      "summary": "Conservation X Labs is assessing candidate technologies with different safety and environmental profiles. This consultancy brings a regulatory perspective to potential effects beyond the intended targets.",
-      "location": "Not specified",
-      "work_formats": [
-        "Remote",
-        "Independent consultant"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/79af47c9-bd9d-4f03-a138-6f5203325d5e",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Nature & Biodiversity",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 5,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-20",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "c7b358af-46a7-4406-a375-da24d1301148",
       "title": "Product Manager, Weather Data Systems",
       "organization": "Precision Development",
@@ -6480,7 +6444,7 @@
       "id": "8248ecf3-7728-4ace-abf4-7f124c3e1e2d",
       "title": "Challenge Manager, Accelerated Restoration Grand Challenge",
       "organization": "Conservation X Labs",
-      "organization_url": "https://theflyway.work/organizations/conservation-x-labs",
+      "organization_url": "https://theflyway.work/explore?q=Conservation%20X%20Labs",
       "summary": "Conservation X Labs is running a competition within its South America fire initiative. The challenge seeks approaches that restore burned areas faster so they are less likely to burn again.",
       "location": "United States",
       "work_formats": [
@@ -7696,43 +7660,6 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "e33c33df-3126-46a5-8b84-7b8a3823839a",
-      "title": "Mitigation Data Services Intern",
-      "organization": "UNFCCC",
-      "organization_url": "https://theflyway.work/organizations/unfccc",
-      "summary": "The UN climate secretariat supports countries in developing emissions commitments and long-term strategies. This internship explores where language models and other machine-learning tools can help with that work.",
-      "location": "Not specified",
-      "work_formats": [
-        "Remote",
-        "Full-time",
-        "Internship"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": "Unpaid",
-      "flyway_url": "https://theflyway.work/jobs/e33c33df-3126-46a5-8b84-7b8a3823839a",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-20",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "climate-and-energy"

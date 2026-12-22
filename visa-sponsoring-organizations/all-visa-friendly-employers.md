@@ -1,6 +1,6 @@
 # All Verified Visa-Friendly ESG & Impact Employers (225)
 
-> Last synced: **2026-12-21** (UTC) · Powered by **[Flyway](https://theflyway.work/topics/visa-friendly)**
+> Last synced: **2026-12-22** (UTC) · Powered by **[Flyway](https://theflyway.work/topics/visa-friendly)**
 
 Every employer below is verified as visa-friendly in Flyway's employer registry (documented work-visa sponsorship, permit processing, or immigration facilitation for eligible appointments).
 
@@ -56,6 +56,7 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **White Circle** | 5 | 5 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=White%20Circle) |
 | **Carnegie Mellon University** | 4 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Carnegie%20Mellon%20University) |
 | **Clinton Health Access Initiative (CHAI)** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Clinton%20Health%20Access%20Initiative%20(CHAI)) |
+| **Conservation X Labs** | 4 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Conservation%20X%20Labs) |
 | **Environmental Defense Fund** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/organizations/environmental-defense-fund) |
 | **International Food Policy Research Institute (IFPRI)** | 4 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Food%20Policy%20Research%20Institute%20(IFPRI)) |
 | **ŌURA** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=%C5%8CURA) |
@@ -66,7 +67,6 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Aspen Institute** | 3 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Aspen%20Institute) |
 | **Atlassian** | 3 | 3 | Yes (AU) | [View on Flyway](https://theflyway.work/explore?q=Atlassian) |
 | **Cohere** | 3 | 3 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Cohere) |
-| **Conservation X Labs** | 3 | 3 | Employer registry | [View on Flyway](https://theflyway.work/organizations/conservation-x-labs) |
 | **e.l.f. Beauty** | 3 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=e.l.f.%20Beauty) |
 | **Human Rights Watch** | 3 | 1 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Human%20Rights%20Watch) |
 | **Interpol** | 3 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Interpol) |

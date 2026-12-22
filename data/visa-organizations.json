@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-21T07:38:18Z",
+  "synced_at_utc": "2026-12-22T07:46:16Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 110,
@@ -4389,6 +4389,22 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Conservation X Labs",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 4,
+      "active_remote_jobs_on_flyway": 2,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Biodiversity & Conservation",
+        "Climate & Environment",
+        "Climate Data & Technology",
+        "Nature & Biodiversity"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Conservation%20X%20Labs",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Environmental Defense Fund",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 4,
@@ -4531,22 +4547,6 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Cohere",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Conservation X Labs",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 3,
-      "active_remote_jobs_on_flyway": 3,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Biodiversity & Conservation",
-        "Climate & Environment",
-        "Climate Data & Technology",
-        "Nature & Biodiversity"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/conservation-x-labs",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {

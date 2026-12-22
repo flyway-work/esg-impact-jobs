@@ -3,10 +3,10 @@
   "website": "https://theflyway.work",
   "repository": "https://github.com/flyway-work/esg-impact-jobs",
   "license": "CC-BY-4.0 (attribution to Flyway https://theflyway.work)",
-  "synced_at_utc": "2026-12-21T07:38:18Z",
-  "snapshot_date": "2026-12-21",
+  "synced_at_utc": "2026-12-22T07:46:16Z",
+  "snapshot_date": "2026-12-22",
   "summary": {
-    "active_remote_jobs": 724,
+    "active_remote_jobs": 718,
     "active_remote_visa_friendly_jobs": 27,
     "active_remote_career_changer_jobs": 39,
     "verified_visa_orgs_with_quotes": 110,
@@ -14,9 +14,9 @@
     "all_visa_friendly_employers": 225,
     "active_topic_collections": 72,
     "active_location_topic_combinations": 11,
-    "active_working_languages": 11,
+    "active_working_languages": 10,
     "active_countries": 24,
-    "active_hiring_organizations": 98,
+    "active_hiring_organizations": 96,
     "career_guides": 10
   },
   "agent_endpoints": {
