@@ -1,6 +1,6 @@
 # Verified Visa-Sponsoring ESG & Impact Organizations
 
-> Curated & verified by [Flyway](https://theflyway.work/topics/visa-friendly) · Last synced: **2026-12-22** (UTC)  
+> Curated & verified by [Flyway](https://theflyway.work/topics/visa-friendly) · Last synced: **2026-12-23** (UTC)  
 > **110** organizations with **159** verbatim policy/vacancy quotes · **225** total verified visa-friendly employers on Flyway
 
 Finding climate, ESG, sustainability, research, and international development employers that genuinely sponsor work visas or assist with work permits is notoriously hard. This directory compiles **source-backed evidence** collected by [Flyway](https://theflyway.work) from official employer policies and reviewed job postings.
@@ -30,14 +30,14 @@ Finding climate, ESG, sustainability, research, and international development em
 | **EcoVadis** | 19 | 4 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=EcoVadis) |
 | **GiveDirectly** | 17 | 16 | Verified employer | [View on Flyway](https://theflyway.work/organizations/givedirectly) |
 | **NVIDIA** | 16 | 3 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=NVIDIA) |
-| **Swedish University of Agricultural Sciences** | 16 | 0 | SE | [View on Flyway](https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences) |
-| **University of North Carolina at Chapel Hill** | 16 | 0 | US | [View on Flyway](https://theflyway.work/explore?q=University%20of%20North%20Carolina%20at%20Chapel%20Hill) |
 | **Gates Foundation** | 15 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Gates%20Foundation) |
-| **International Union for Conservation of Nature** | 14 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=International%20Union%20for%20Conservation%20of%20Nature) |
+| **University of North Carolina at Chapel Hill** | 14 | 0 | US | [View on Flyway](https://theflyway.work/explore?q=University%20of%20North%20Carolina%20at%20Chapel%20Hill) |
 | **Emory University** | 13 | 1 | US | [View on Flyway](https://theflyway.work/explore?q=Emory%20University) |
 | **L’Oréal** | 13 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=L%E2%80%99Or%C3%A9al) |
 | **University of Georgia** | 13 | 1 | US | [View on Flyway](https://theflyway.work/organizations/university-of-georgia) |
 | **PATH** | 11 | 8 | Verified employer | [View on Flyway](https://theflyway.work/organizations/path) |
+| **Swedish University of Agricultural Sciences** | 11 | 0 | SE | [View on Flyway](https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences) |
 | **Evidence Action** | 10 | 10 | Verified employer | [View on Flyway](https://theflyway.work/organizations/evidence-action) |
+| **Lawrence Livermore National Laboratory** | 10 | 0 | US | [View on Flyway](https://theflyway.work/explore?q=Lawrence%20Livermore%20National%20Laboratory) |
 
 Know an ESG, climate, or social-impact organization with public visa-sponsorship evidence? [Submit an organization via Issue](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml).

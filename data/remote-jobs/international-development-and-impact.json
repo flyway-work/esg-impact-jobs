@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-22T07:46:16Z",
+  "synced_at_utc": "2026-12-23T00:02:05Z",
   "sector": "international-development-and-impact",
   "title": "International Development, Global Health & Social Impact",
   "source": "https://theflyway.work/topics/international-development",
-  "count": 111,
+  "count": 109,
   "jobs": [
     {
       "id": "6e8981b6-e884-4393-ba30-89c018d15534",
@@ -2367,42 +2367,6 @@
       "sector": "international-development-and-impact"
     },
     {
-      "id": "c3a3df50-6c94-46a5-9eaf-c00779d10342",
-      "title": "Consultancy: Developing a guide for Informed Decisions and Guided Setting Up of Social Enterprise for CSOs",
-      "organization": "HelpAge International",
-      "organization_url": "https://theflyway.work/explore?q=HelpAge%20International",
-      "summary": "HelpAge International wants civil society groups in its network to make informed choices about generating income. This consultancy focuses on social enterprise models that protect each organisation’s charitable mission.",
-      "location": "Not specified",
-      "work_formats": [
-        "Remote",
-        "Independent consultant"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/c3a3df50-6c94-46a5-9eaf-c00779d10342",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "International Development",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 8,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-21",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "international-development-and-impact"
-    },
-    {
       "id": "4601a089-f878-42b3-b5cc-441fbd9bec40",
       "title": "Social Media Manager to Promote Sustainability and Animal Welfare (Vietnam)",
       "organization": "Lever Foundation",
@@ -2652,42 +2616,6 @@
       "onsite_requirement": null,
       "deadline": "2026-12-29",
       "deadline_at": "2026-12-29T10:00:00+00:00",
-      "deadline_policy": null,
-      "sector": "international-development-and-impact"
-    },
-    {
-      "id": "b7b73873-45d4-4db2-b0de-407fa440d8b6",
-      "title": "Facilitator for a Community of Practice on Gender-Based Violence in Higher Education Institutions",
-      "organization": "Sexual Violence Research Initiative",
-      "organization_url": "https://theflyway.work/explore?q=Sexual%20Violence%20Research%20Initiative",
-      "summary": "SVRI is creating a member-led network for people addressing gender-based violence in higher education. It aims to help researchers and practitioners share learning and support institutional change.",
-      "location": "Not specified",
-      "work_formats": [
-        "Remote",
-        "Independent consultant"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/b7b73873-45d4-4db2-b0de-407fa440d8b6",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "International Development",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-21",
-      "deadline_at": null,
       "deadline_policy": null,
       "sector": "international-development-and-impact"
     },

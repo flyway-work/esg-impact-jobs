@@ -1,6 +1,6 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-21",
+  "seed_updated_at": "2026-12-23",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
   "all_visa_friendly_employers_count": 225,
@@ -3123,16 +3123,6 @@
       ]
     },
     {
-      "organization": "IDinsight",
-      "open_jobs_seed": 16,
-      "open_remote_jobs_seed": 4,
-      "categories": [
-        "Impact Research",
-        "Policy & Programs",
-        "International Development"
-      ]
-    },
-    {
       "organization": "Johns Hopkins University",
       "open_jobs_seed": 16,
       "open_remote_jobs_seed": 6,
@@ -3167,25 +3157,6 @@
       ]
     },
     {
-      "organization": "Swedish University of Agricultural Sciences",
-      "open_jobs_seed": 16,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Climate & Environment",
-        "Nature & Biodiversity",
-        "Sustainable Agriculture"
-      ]
-    },
-    {
-      "organization": "University of North Carolina at Chapel Hill",
-      "open_jobs_seed": 16,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Environment & Sustainability",
-        "Public Health"
-      ]
-    },
-    {
       "organization": "Gates Foundation",
       "open_jobs_seed": 15,
       "open_remote_jobs_seed": 0,
@@ -3194,11 +3165,12 @@
       ]
     },
     {
-      "organization": "International Union for Conservation of Nature",
+      "organization": "University of North Carolina at Chapel Hill",
       "open_jobs_seed": 14,
       "open_remote_jobs_seed": 0,
       "categories": [
-        "Nature & Biodiversity"
+        "Environment & Sustainability",
+        "Public Health"
       ]
     },
     {
@@ -3212,11 +3184,31 @@
       ]
     },
     {
+      "organization": "IDinsight",
+      "open_jobs_seed": 13,
+      "open_remote_jobs_seed": 4,
+      "categories": [
+        "Impact Research",
+        "Policy & Programs",
+        "International Development"
+      ]
+    },
+    {
       "organization": "L’Oréal",
       "open_jobs_seed": 13,
       "open_remote_jobs_seed": 0,
       "categories": [
         "Environmental Management"
+      ]
+    },
+    {
+      "organization": "Swedish University of Agricultural Sciences",
+      "open_jobs_seed": 11,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate & Environment",
+        "Nature & Biodiversity",
+        "Sustainable Agriculture"
       ]
     },
     {
@@ -3314,6 +3306,14 @@
       ]
     },
     {
+      "organization": "International Union for Conservation of Nature",
+      "open_jobs_seed": 7,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Nature & Biodiversity"
+      ]
+    },
+    {
       "organization": "Rare",
       "open_jobs_seed": 7,
       "open_remote_jobs_seed": 1,
@@ -3325,14 +3325,6 @@
       "organization": "Trajectory Labs",
       "open_jobs_seed": 7,
       "open_remote_jobs_seed": 7,
-      "categories": [
-        "Impact Research"
-      ]
-    },
-    {
-      "organization": "University of Bern",
-      "open_jobs_seed": 7,
-      "open_remote_jobs_seed": 0,
       "categories": [
         "Impact Research"
       ]
@@ -3405,6 +3397,14 @@
       ]
     },
     {
+      "organization": "University of Bern",
+      "open_jobs_seed": 6,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Impact Research"
+      ]
+    },
+    {
       "organization": "Baker Tilly (US)",
       "open_jobs_seed": 5,
       "open_remote_jobs_seed": 4,
@@ -3474,17 +3474,6 @@
       "open_remote_jobs_seed": 4,
       "categories": [
         "Policy & Programs"
-      ]
-    },
-    {
-      "organization": "Conservation X Labs",
-      "open_jobs_seed": 4,
-      "open_remote_jobs_seed": 3,
-      "categories": [
-        "Biodiversity & Conservation",
-        "Climate & Environment",
-        "Climate Data & Technology",
-        "Nature & Biodiversity"
       ]
     },
     {
@@ -3569,6 +3558,16 @@
       ]
     },
     {
+      "organization": "Conservation X Labs",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "Biodiversity & Conservation",
+        "Climate & Environment",
+        "Climate Data & Technology"
+      ]
+    },
+    {
       "organization": "e.l.f. Beauty",
       "open_jobs_seed": 3,
       "open_remote_jobs_seed": 0,
@@ -3582,14 +3581,6 @@
       "open_remote_jobs_seed": 1,
       "categories": [
         "Impact Research",
-        "Policy & Programs"
-      ]
-    },
-    {
-      "organization": "Interpol",
-      "open_jobs_seed": 3,
-      "open_remote_jobs_seed": 0,
-      "categories": [
         "Policy & Programs"
       ]
     },
@@ -3765,6 +3756,14 @@
       "open_remote_jobs_seed": 1,
       "categories": [
         "Impact Research"
+      ]
+    },
+    {
+      "organization": "Interpol",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Policy & Programs"
       ]
     },
     {
@@ -3993,14 +3992,6 @@
       "open_remote_jobs_seed": 1,
       "categories": [
         "Environmental Health"
-      ]
-    },
-    {
-      "organization": "Médecins Sans Frontières",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Climate & Energy"
       ]
     },
     {
@@ -4405,6 +4396,12 @@
     },
     {
       "organization": "Médecins du Monde",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Médecins Sans Frontières",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []

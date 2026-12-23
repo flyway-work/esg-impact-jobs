@@ -1,6 +1,6 @@
 # Remote Jobs — Climate, Energy, Nature & Environment
 
-> Auto-updated daily · Last synced: **2026-12-22** (UTC) · **301** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-23** (UTC) · **300** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/climate)**
 
 Remote roles across climate science, clean energy, carbon markets, biodiversity, conservation, circular economy, sustainable agriculture, and water.
@@ -231,7 +231,6 @@ Remote roles across climate science, clean energy, carbon markets, biodiversity,
 | [**Senior Commercial Manager**](https://theflyway.work/jobs/a8b84013-cd65-46b4-b55e-6ad691f139d8) | [Granular Energy](https://theflyway.work/organizations/granular-energy) | Climate & Energy | Europe | Full-time | EUR 77 · EUR 110 | English |
 | [**Customer Success Associate**](https://theflyway.work/jobs/89ca2deb-67a9-41c5-a010-82066050977a) | [Granular Energy](https://theflyway.work/organizations/granular-energy) | Climate & Energy | Europe | Full-time | EUR 40,000–55,000 | English |
 | [**Manager, Policy and Regulatory Affairs**](https://theflyway.work/jobs/ba79cb0b-785a-4456-b379-8c56de09b537) | [WeaveGrid](https://theflyway.work/explore?q=WeaveGrid) | Climate & Energy | United States | Full-time | USD 110,000–156,000/year | English |
-| [**Chief Executive Officer**](https://theflyway.work/jobs/ad53bcc4-b5dc-4085-a120-c18f401beaff) | [Wild Trout Trust](https://theflyway.work/explore?q=Wild%20Trout%20Trust) | Nature & Biodiversity | Ireland | Full-time | — | English |
 | [**Senior / Principal Ecologist – Product & Domain Specialist**](https://theflyway.work/jobs/24ab8a2a-1217-4ebd-ae18-5eb12ce4ab3b) | [Coreo (Natural Apptitude Ltd)](https://theflyway.work/explore?q=Coreo%20(Natural%20Apptitude%20Ltd)) | Nature & Biodiversity | United Kingdom | Part-time | — | English |
 | [**Mitarbeiter:in für Öffentlichkeitsarbeit und Organisation**](https://theflyway.work/jobs/4be3b946-a426-4c86-b918-1721d048b220) | [BUND Hessen e.V. – Kreisverband Bergstraße](https://theflyway.work/explore?q=BUND%20Hessen%20e.V.%20%E2%80%93%20Kreisverband%20Bergstra%C3%9Fe) | Climate & Environment | Germany | Part-time | — | German |
 | [**Technical Due Diligence Consultant**](https://theflyway.work/jobs/c62fdc5b-119b-403a-8fb4-508fc61171b6) | [Relae](https://theflyway.work/organizations/relae) | Climate & Environment | Not specified | Contract | — | English |
