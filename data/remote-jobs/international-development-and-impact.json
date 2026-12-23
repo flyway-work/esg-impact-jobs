@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-23T00:02:05Z",
+  "synced_at_utc": "2026-12-23T07:37:53Z",
   "sector": "international-development-and-impact",
   "title": "International Development, Global Health & Social Impact",
   "source": "https://theflyway.work/topics/international-development",
-  "count": 109,
+  "count": 108,
   "jobs": [
     {
       "id": "6e8981b6-e884-4393-ba30-89c018d15534",
@@ -75,44 +75,6 @@
       "onsite_requirement": null,
       "deadline": "2027-01-05",
       "deadline_at": "2027-01-05T09:00:00+00:00",
-      "deadline_policy": null,
-      "sector": "international-development-and-impact"
-    },
-    {
-      "id": "488d298b-988c-40ac-8624-21b6c5d9b90f",
-      "title": "Learning Manager, Kenya",
-      "organization": "Raspberry Pi Foundation",
-      "organization_url": "https://theflyway.work/explore?q=Raspberry%20Pi%20Foundation",
-      "summary": "The Raspberry Pi Foundation expands access to free computing and AI education across Kenya, particularly for children facing educational disadvantage in schools and community settings.",
-      "location": "Kenya",
-      "work_formats": [
-        "Remote",
-        "Part-time",
-        "Employee",
-        "Open-ended"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/488d298b-988c-40ac-8624-21b6c5d9b90f",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Education",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": "You must be eligible to work in Kenya",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-23",
-      "deadline_at": "2026-12-23T06:00:00+00:00",
       "deadline_policy": null,
       "sector": "international-development-and-impact"
     },

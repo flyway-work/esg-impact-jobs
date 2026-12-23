@@ -1,6 +1,6 @@
 # Remote Jobs — International Development, Global Health & Social Impact
 
-> Auto-updated daily · Last synced: **2026-12-23** (UTC) · **109** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-23** (UTC) · **108** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/international-development)**
 
 Remote roles across international development, humanitarian response, global health, human rights, education, and social-impact nonprofits.
@@ -9,7 +9,6 @@ Remote roles across international development, humanitarian response, global hea
 | --- | --- | --- | --- | --- | --- | --- |
 | [**Senior Manager, Financial Planning and Analysis (FP&A)**](https://theflyway.work/jobs/6e8981b6-e884-4393-ba30-89c018d15534) | [Spark Microgrants](https://theflyway.work/explore?q=Spark%20Microgrants) | International Development | United States | Full-time | — | English |
 | [**Code Club Community Coordinator (Scotland)**](https://theflyway.work/jobs/447eb3be-b587-4b88-a43e-eb15ccb29002) | [Raspberry Pi Foundation](https://theflyway.work/explore?q=Raspberry%20Pi%20Foundation) | Education | United Kingdom | Part-time, Employee, Existing work authorization required | GBP 31,238–35,832 | English |
-| [**Learning Manager, Kenya**](https://theflyway.work/jobs/488d298b-988c-40ac-8624-21b6c5d9b90f) | [Raspberry Pi Foundation](https://theflyway.work/explore?q=Raspberry%20Pi%20Foundation) | Education | Kenya | Part-time, Employee, Open-ended, Existing work authorization required | — | English |
 | [**Computer Science Trainer (Odisha)**](https://theflyway.work/jobs/69ca1003-e217-4933-90f8-00a4aa9a6fa5) | [Raspberry Pi Foundation](https://theflyway.work/explore?q=Raspberry%20Pi%20Foundation) | Education | India | Part-time, Employee, Open-ended, Existing work authorization required | — | English, Odia |
 | [**Vice President, Intelligence & Impact**](https://theflyway.work/jobs/87317797-29c8-4fed-8407-88b3b38bcc25) | [Mercy For Animals](https://theflyway.work/explore?q=Mercy%20For%20Animals) | Animal Welfare | Worldwide | Full-time | USD 130,720–150,800 | See listing |
 | [**Undercover Investigator, United States (Contractor)**](https://theflyway.work/jobs/e0a4300d-6915-4dd0-95be-e75fc5eb7cd5) | [Mercy For Animals](https://theflyway.work/explore?q=Mercy%20For%20Animals) | Animal Welfare | United States | Full-time, Contract | USD 245/day | See listing |

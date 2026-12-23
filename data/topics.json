@@ -1,19 +1,19 @@
 {
-  "synced_at_utc": "2026-12-23T00:02:05Z",
+  "synced_at_utc": "2026-12-23T07:37:53Z",
   "source": "https://theflyway.work/llms-full.txt",
   "snapshot_summary": [
-    "Open topic-eligible jobs: 1552",
-    "Fully remote share: 46.1% (715 remote; 4 explicitly worldwide)",
-    "Contract & fixed-term share: 33.8% (525); part-time share: 36.2% (562)",
-    "Non-English working-language share: 20% (311 notices across 10 active language hubs)",
+    "Open topic-eligible jobs: 1550",
+    "Fully remote share: 46.1% (714 remote; 4 explicitly worldwide)",
+    "Contract & fixed-term share: 33.8% (524); part-time share: 36.1% (560)",
+    "Non-English working-language share: 20.1% (311 notices across 10 active language hubs)",
     "Active location pages: 6 world regions, 24 countries and territories, 0 major hiring cities",
     "Active regional & topic combinations: 11",
     "Active working-language pages: 10",
     "Active hiring organization pages: 94",
     "Active topic collections: 72",
     "Regional & format career guides: 10",
-    "Median annualized pay (disclosed convertible roles): US$87,500 (n = 203)",
-    "Catalog snapshot refreshed (UTC): 2026-12-22T19:00:30.335559+00:00"
+    "Median annualized pay (disclosed convertible roles): US$87,500 (n = 202)",
+    "Catalog snapshot refreshed (UTC): 2026-12-23T07:00:29.552753+00:00"
   ],
   "start_here": [
     {
@@ -160,7 +160,7 @@
       "label": "Development project & operations",
       "url": "https://theflyway.work/topics/development-project-operations",
       "description": "Program management, country-office operations, and humanitarian implementation roles across UN agencies, development banks, and international NGOs.",
-      "open_jobs": 11
+      "open_jobs": 10
     },
     {
       "label": "Remote ESG reporting",
@@ -226,19 +226,19 @@
       "label": "Project & operations",
       "url": "https://theflyway.work/topics/project-jobs",
       "description": "Project management, program coordination, grant-compliance, and organizational operations roles across climate initiatives, ESG workstreams, and humanitarian programs.",
-      "open_jobs": 95
+      "open_jobs": 94
     },
     {
       "label": "Project & operations contracts",
       "url": "https://theflyway.work/topics/contract-project",
       "description": "Fixed-term program-management contracts and operational consultancies covering grant implementation, multi-partner coordination, procurement, and monitoring workflows.",
-      "open_jobs": 23
+      "open_jobs": 22
     },
     {
       "label": "Short-term project & operations",
       "url": "https://theflyway.work/topics/short-term-project",
       "description": "Short-term program coordination, project launch or closeout, and temporary operations appointments with defined contract durations across climate and development organizations.",
-      "open_jobs": 19
+      "open_jobs": 18
     },
     {
       "label": "Remote climate & environment",
@@ -298,19 +298,19 @@
       "label": "Part-time international development",
       "url": "https://theflyway.work/topics/part-time-international-development",
       "description": "Part-time international development, global-health, and humanitarian roles with stated weekly hours or fractional FTE schedules across NGOs and research partnerships.",
-      "open_jobs": 54
+      "open_jobs": 53
     },
     {
       "label": "Development contracts & consultancies",
       "url": "https://theflyway.work/topics/contract-international-development",
       "description": "Individual consultant Terms of Reference and fixed-term contracts with UN agencies, development banks, and humanitarian NGOs across evaluation, policy, and program delivery.",
-      "open_jobs": 29
+      "open_jobs": 28
     },
     {
       "label": "Short-term international development",
       "url": "https://theflyway.work/topics/short-term-international-development",
       "description": "Short-term humanitarian deployments, baseline evaluations, and time-bounded development consultancies with defined assignment durations in days, weeks, or months.",
-      "open_jobs": 19
+      "open_jobs": 18
     },
     {
       "label": "Entry-level remote",
@@ -466,31 +466,31 @@
       "label": "International development",
       "url": "https://theflyway.work/topics/international-development",
       "description": "International development cooperation, humanitarian response, global-health, food-security, and refugee-support jobs and individual consultancies across UN agencies, development banks, and NGOs.",
-      "open_jobs": 138
+      "open_jobs": 137
     },
     {
       "label": "Fully remote",
       "url": "https://theflyway.work/topics/remote",
       "description": "Fully remote jobs and independent consultancies across climate science, ESG reporting, data engineering, policy research, and international development, indexed with hiring-country and language rules.",
-      "open_jobs": 715
+      "open_jobs": 714
     },
     {
       "label": "Part-time",
       "url": "https://theflyway.work/topics/part-time",
       "description": "Part-time jobs, fractional FTE appointments, and reduced-hour research, conservation, and communications roles across climate, ESG, and social-impact organizations.",
-      "open_jobs": 562
+      "open_jobs": 560
     },
     {
       "label": "Contract & consultancy",
       "url": "https://theflyway.work/topics/contract",
       "description": "Independent consulting Terms of Reference, individual contractor assignments, retainers, and fixed-term employment contracts across climate, ESG advisory, and international development.",
-      "open_jobs": 525
+      "open_jobs": 524
     },
     {
       "label": "Short-term",
       "url": "https://theflyway.work/topics/short-term",
       "description": "Seasonal ecological field appointments, short-term technical consulting briefs, and fixed-term project roles in climate, conservation, and humanitarian operations.",
-      "open_jobs": 426
+      "open_jobs": 425
     },
     {
       "label": "Flexible hours",
@@ -563,8 +563,8 @@
     {
       "label": "Asia-Pacific",
       "url": "https://theflyway.work/locations/asia-pacific",
-      "description": "Browse 130 open climate, ESG and impact jobs across Asia-Pacific, including 2 fully remote openings across Policy & Programs, Climate & Environment, International Development.",
-      "open_jobs": 130
+      "description": "Browse 129 open climate, ESG and impact jobs across Asia-Pacific, including 2 fully remote openings across Policy & Programs, Climate & Environment, Nature & Biodiversity.",
+      "open_jobs": 129
     },
     {
       "label": "Africa",
@@ -668,8 +668,8 @@
     {
       "label": "Australia",
       "url": "https://theflyway.work/locations/australia",
-      "description": "Browse 12 open climate, ESG and impact jobs in Australia, including 2 fully remote openings across Nature & Biodiversity, Climate & Environment, International Development.",
-      "open_jobs": 12
+      "description": "Browse 11 open climate, ESG and impact jobs in Australia, including 2 fully remote openings across Nature & Biodiversity, Climate & Environment, Policy & Programs.",
+      "open_jobs": 11
     },
     {
       "label": "Belgium",
@@ -804,8 +804,8 @@
     {
       "label": "English",
       "url": "https://theflyway.work/languages/english",
-      "description": "Browse 1180 open English-language climate, ESG and impact jobs, including 598 fully remote openings across Climate & Environment, Policy & Programs, Nature & Biodiversity.",
-      "open_jobs": 1180
+      "description": "Browse 1178 open English-language climate, ESG and impact jobs, including 597 fully remote openings across Climate & Environment, Policy & Programs, Nature & Biodiversity.",
+      "open_jobs": 1178
     },
     {
       "label": "French",
