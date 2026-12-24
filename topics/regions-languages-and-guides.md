@@ -43,7 +43,7 @@
 
 ## Active Working Languages (10)
 
-- [**English**](https://theflyway.work/languages/english) — Browse 1173 open English-language climate, ESG and impact jobs, including 594 fully remote openings across Climate & Environment, Policy & Programs, Nature & Biodiversity.
+- [**English**](https://theflyway.work/languages/english) — Browse 1172 open English-language climate, ESG and impact jobs, including 593 fully remote openings across Climate & Environment, Policy & Programs, Nature & Biodiversity.
 - [**French**](https://theflyway.work/languages/french) — Browse 99 open French-language climate, ESG and impact jobs, including 18 fully remote openings across Nature & Biodiversity, Policy & Programs, Climate & Environment.
 - [**German**](https://theflyway.work/languages/german) — Browse 60 open German-language climate, ESG and impact jobs, including 13 fully remote openings across Climate & Environment, Nature & Biodiversity, Environmental Communications.
 - [**Japanese**](https://theflyway.work/languages/japanese) — Browse 51 open Japanese-language climate, ESG and impact jobs, including 11 fully remote openings across Policy & Programs, International Development, Nature & Biodiversity.

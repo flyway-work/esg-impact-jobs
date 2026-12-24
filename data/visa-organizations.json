@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-24T00:05:57Z",
+  "synced_at_utc": "2026-12-24T07:42:19Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 110,
@@ -3972,20 +3972,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Teach For All",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 9,
-      "active_remote_jobs_on_flyway": 9,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "International Development",
-        "Policy & Programs"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/teach-for-all",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Clean Air Task Force",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 8,
@@ -4247,6 +4233,20 @@
         "International Development"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Right%20To%20Play",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Teach For All",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 6,
+      "active_remote_jobs_on_flyway": 6,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "International Development",
+        "Policy & Programs"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/teach-for-all",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {

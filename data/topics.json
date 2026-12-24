@@ -1,10 +1,10 @@
 {
-  "synced_at_utc": "2026-12-24T00:05:57Z",
+  "synced_at_utc": "2026-12-24T07:42:19Z",
   "source": "https://theflyway.work/llms-full.txt",
   "snapshot_summary": [
-    "Open topic-eligible jobs: 1543",
-    "Fully remote share: 46.1% (711 remote; 4 explicitly worldwide)",
-    "Contract & fixed-term share: 33.6% (519); part-time share: 36.2% (558)",
+    "Open topic-eligible jobs: 1540",
+    "Fully remote share: 46% (708 remote; 4 explicitly worldwide)",
+    "Contract & fixed-term share: 33.6% (518); part-time share: 36.2% (558)",
     "Non-English working-language share: 20% (308 notices across 10 active language hubs)",
     "Active location pages: 6 world regions, 23 countries and territories, 0 major hiring cities",
     "Active regional & topic combinations: 11",
@@ -13,7 +13,7 @@
     "Active topic collections: 72",
     "Regional & format career guides: 10",
     "Median annualized pay (disclosed convertible roles): US$87,500 (n = 201)",
-    "Catalog snapshot refreshed (UTC): 2026-12-23T19:00:31.008616+00:00"
+    "Catalog snapshot refreshed (UTC): 2026-12-24T07:00:27.968369+00:00"
   ],
   "start_here": [
     {
@@ -196,13 +196,13 @@
       "label": "Data & software",
       "url": "https://theflyway.work/topics/data-jobs",
       "description": "Data analysis, software engineering, machine-learning, GIS, and registry data-management openings supporting climate modeling, ESG reporting platforms, and public-health systems.",
-      "open_jobs": 53
+      "open_jobs": 52
     },
     {
       "label": "Data & software contracts",
       "url": "https://theflyway.work/topics/contract-data",
       "description": "Independent technical consultancies and fixed-term data or software contracts covering database architecture, geospatial pipelines, statistical modeling, and monitoring systems.",
-      "open_jobs": 24
+      "open_jobs": 23
     },
     {
       "label": "Writing & communications",
@@ -292,7 +292,7 @@
       "label": "Remote international development",
       "url": "https://theflyway.work/topics/remote-international-development",
       "description": "Fully remote international development, humanitarian, and global-health jobs and consultancies supporting country programs, policy research, and technical operations.",
-      "open_jobs": 74
+      "open_jobs": 71
     },
     {
       "label": "Part-time international development",
@@ -304,7 +304,7 @@
       "label": "Development contracts & consultancies",
       "url": "https://theflyway.work/topics/contract-international-development",
       "description": "Individual consultant Terms of Reference and fixed-term contracts with UN agencies, development banks, and humanitarian NGOs across evaluation, policy, and program delivery.",
-      "open_jobs": 27
+      "open_jobs": 26
     },
     {
       "label": "Short-term international development",
@@ -394,7 +394,7 @@
       "label": "Environmental education & outreach",
       "url": "https://theflyway.work/topics/environmental-education",
       "description": "Environmental education, school energy-efficiency outreach, public conservation workshops, and campus sustainability instruction roles at universities, museums, and NGOs.",
-      "open_jobs": 38
+      "open_jobs": 37
     },
     {
       "label": "United States",
@@ -418,7 +418,7 @@
       "label": "Remote data & software",
       "url": "https://theflyway.work/topics/remote-data",
       "description": "Fully remote data analyst, software engineer, machine-learning, and geospatial or clinical data-abstraction roles across climate tech, environmental NGOs, and health institutions.",
-      "open_jobs": 28
+      "open_jobs": 27
     },
     {
       "label": "Remote writing & communications",
@@ -436,19 +436,19 @@
       "label": "Africa",
       "url": "https://theflyway.work/topics/africa",
       "description": "Climate adaptation, biodiversity conservation, renewable energy, and international development jobs and consultancies open to applicants in named African countries. Eligibility follows each employer's stated conditions.",
-      "open_jobs": 15
+      "open_jobs": 12
     },
     {
       "label": "Latin America & Caribbean",
       "url": "https://theflyway.work/topics/latin-america",
       "description": "Climate, forest conservation, sustainable agriculture, and development openings whose applicant eligibility explicitly includes countries in Latin America and the Caribbean. Eligibility follows each employer's stated conditions.",
-      "open_jobs": 9
+      "open_jobs": 7
     },
     {
       "label": "Global South",
       "url": "https://theflyway.work/topics/global-south",
       "description": "Climate, ESG, and international development jobs and consultancies naming eligible applicant countries in Africa, Latin America, Asia, or Oceania within Flyway's 186-country Global South scope. Eligibility follows each employer's stated conditions.",
-      "open_jobs": 42
+      "open_jobs": 39
     },
     {
       "label": "Climate & environment",
@@ -466,13 +466,13 @@
       "label": "International development",
       "url": "https://theflyway.work/topics/international-development",
       "description": "International development cooperation, humanitarian response, global-health, food-security, and refugee-support jobs and individual consultancies across UN agencies, development banks, and NGOs.",
-      "open_jobs": 136
+      "open_jobs": 133
     },
     {
       "label": "Fully remote",
       "url": "https://theflyway.work/topics/remote",
       "description": "Fully remote jobs and independent consultancies across climate science, ESG reporting, data engineering, policy research, and international development, indexed with hiring-country and language rules.",
-      "open_jobs": 711
+      "open_jobs": 708
     },
     {
       "label": "Part-time",
@@ -484,7 +484,7 @@
       "label": "Contract & consultancy",
       "url": "https://theflyway.work/topics/contract",
       "description": "Independent consulting Terms of Reference, individual contractor assignments, retainers, and fixed-term employment contracts across climate, ESG advisory, and international development.",
-      "open_jobs": 519
+      "open_jobs": 518
     },
     {
       "label": "Short-term",
@@ -508,7 +508,7 @@
       "label": "Regional",
       "url": "https://theflyway.work/topics/regional",
       "description": "Daily Picks opportunities indexed by stated applicant country, nationality, or legal work-authorization eligibility across Europe, the Americas, Africa, and Asia-Pacific. Eligibility follows each employer's stated conditions.",
-      "open_jobs": 66
+      "open_jobs": 65
     },
     {
       "label": "Entry-level Friendly",
@@ -798,8 +798,8 @@
     {
       "label": "English",
       "url": "https://theflyway.work/languages/english",
-      "description": "Browse 1173 open English-language climate, ESG and impact jobs, including 594 fully remote openings across Climate & Environment, Policy & Programs, Nature & Biodiversity.",
-      "open_jobs": 1173
+      "description": "Browse 1172 open English-language climate, ESG and impact jobs, including 593 fully remote openings across Climate & Environment, Policy & Programs, Nature & Biodiversity.",
+      "open_jobs": 1172
     },
     {
       "label": "French",
@@ -861,13 +861,13 @@
       "label": "How to find remote climate, ESG & development jobs from the Global South",
       "url": "https://theflyway.work/guides/global-south-remote-climate-esg-jobs",
       "description": "Practical guide to finding remote climate, ESG and international development jobs and individual consultancies open to applicants across Africa, Latin America and Asia.",
-      "open_jobs": 20
+      "open_jobs": 17
     },
     {
       "label": "How to find remote international development & climate consultancies in Africa",
       "url": "https://theflyway.work/guides/africa-remote-development-climate-consultancies",
       "description": "Where to find remote and home-based international development, humanitarian, MEAL and climate-adaptation jobs and consultancies open to applicants in Africa.",
-      "open_jobs": 36
+      "open_jobs": 33
     },
     {
       "label": "How to find part-time ESG, CSRD & sustainability jobs in the UK & Europe",
@@ -879,7 +879,7 @@
       "label": "How to find remote climate, conservation & development jobs in Latin America & the Caribbean",
       "url": "https://theflyway.work/guides/latin-america-remote-climate-development-jobs",
       "description": "Guide to finding remote and contract climate, biodiversity, forest-carbon and international development jobs open to applicants in Latin America and the Caribbean.",
-      "open_jobs": 6
+      "open_jobs": 4
     },
     {
       "label": "How to find part-time & contract climate, ESG & research jobs in the US & Canada",
@@ -1016,12 +1016,6 @@
       "open_jobs": 10
     },
     {
-      "label": "Teach For All",
-      "url": "https://theflyway.work/organizations/teach-for-all",
-      "description": "Global education network recruiting remote specialists across 30+ eligible countries in climate education, research evaluation, multilingual communications, fundraising and digital systems.",
-      "open_jobs": 9
-    },
-    {
       "label": "Center for Biological Diversity",
       "url": "https://theflyway.work/organizations/center-for-biological-diversity",
       "description": "9 current environment & conservation openings at Center for Biological Diversity, spanning fully remote roles.",
@@ -1068,6 +1062,12 @@
       "url": "https://theflyway.work/organizations/trajectory-labs",
       "description": "7 current impact research openings at Trajectory Labs, spanning fully remote roles.",
       "open_jobs": 7
+    },
+    {
+      "label": "Teach For All",
+      "url": "https://theflyway.work/organizations/teach-for-all",
+      "description": "Global education network recruiting remote specialists across 30+ eligible countries in climate education, research evaluation, multilingual communications, fundraising and digital systems.",
+      "open_jobs": 6
     },
     {
       "label": "Enode",

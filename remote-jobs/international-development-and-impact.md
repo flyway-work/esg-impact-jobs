@@ -1,6 +1,6 @@
 # Remote Jobs — International Development, Global Health & Social Impact
 
-> Auto-updated daily · Last synced: **2026-12-24** (UTC) · **108** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-24** (UTC) · **105** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/international-development)**
 
 Remote roles across international development, humanitarian response, global health, human rights, education, and social-impact nonprofits.
@@ -24,12 +24,9 @@ Remote roles across international development, humanitarian response, global hea
 | [**Senior Accountant, Finance and Business Services**](https://theflyway.work/jobs/66892739-dab6-4ff5-a793-924eb2dbd6ec) | [Global Impact](https://theflyway.work/organizations/global-impact) | International Development | United States | Full-time, No sponsorship | — | English |
 | [**Director, Global Finance & Business Services**](https://theflyway.work/jobs/d7b86ee6-a30b-414c-bcd5-8f279ee9f362) | [Global Impact](https://theflyway.work/organizations/global-impact) | International Development | United States | Full-time, No sponsorship | — | English |
 | [**Chief Operating Officer**](https://theflyway.work/jobs/0def6827-da24-461e-81b8-ae0579a5295f) | [Splash](https://theflyway.work/explore?q=Splash) | International Development | Worldwide | Full-time | USD 175,000–185,000/year | English |
-| [**Senior Director, Network Engagement & Resource Mobilization (Africa Region)**](https://theflyway.work/jobs/07687dc9-09fe-426e-8017-823a6426ace1) | [Teach For All](https://theflyway.work/organizations/teach-for-all) | International Development | Multiple countries | No sponsorship | — | See listing |
 | [**Director of Alumni Leadership, Asia Pacific**](https://theflyway.work/jobs/0af812cb-761d-4b27-a658-2a2bfe24430e) | [Teach For All](https://theflyway.work/organizations/teach-for-all) | International Development | Multiple countries | No sponsorship | — | English |
 | [**Deputy Director, Flourishing and Future of Education**](https://theflyway.work/jobs/2f08c4eb-ccb0-4ef5-aff3-9bf2a6fd2923) | [Teach For All](https://theflyway.work/organizations/teach-for-all) | International Development | Multiple countries | No sponsorship | — | English |
 | [**Regional Strategy & Operations Manager, Americas**](https://theflyway.work/jobs/3569758a-5ad1-4815-adde-e21531e13acb) | [Teach For All](https://theflyway.work/organizations/teach-for-all) | International Development | Multiple countries | No sponsorship | — | See listing |
-| [**AI Specialist, Global Institute**](https://theflyway.work/jobs/5978b35f-f309-49a1-9614-5c07bdc89d85) | [Teach For All](https://theflyway.work/organizations/teach-for-all) | International Development | Multiple countries | No sponsorship | — | See listing |
-| [**Head of AI Solutions & Engineering - Technology & Innovation**](https://theflyway.work/jobs/5bc55967-df6b-4654-9187-0526de3fc225) | [Teach For All](https://theflyway.work/organizations/teach-for-all) | International Development | Multiple countries | Contract, No sponsorship | — | English |
 | [**Risk Management Program Manager (DRC)**](https://theflyway.work/jobs/12cc75ea-ccf8-474d-b49b-238ac4f83e51) | [GiveDirectly](https://theflyway.work/organizations/givedirectly) | International Development | Democratic Republic of the Congo | Remote | — | See listing |
 | [**Senior Software Engineer (Fundraising)**](https://theflyway.work/jobs/4f92fc4d-f73d-45e2-ad2a-851fb96d3837) | [GiveDirectly](https://theflyway.work/organizations/givedirectly) | International Development | United States | Remote | — | English |
 | [**Director, Revenue Operations (Fundraising)**](https://theflyway.work/jobs/7dfd326a-9026-4db6-bd8b-f165faa7b8b4) | [GiveDirectly](https://theflyway.work/organizations/givedirectly) | International Development | Not specified | Remote | — | English |
