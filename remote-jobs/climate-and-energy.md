@@ -1,6 +1,6 @@
 # Remote Jobs — Climate, Energy, Nature & Environment
 
-> Auto-updated daily · Last synced: **2026-12-23** (UTC) · **300** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-24** (UTC) · **298** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/climate)**
 
 Remote roles across climate science, clean energy, carbon markets, biodiversity, conservation, circular economy, sustainable agriculture, and water.
@@ -141,7 +141,6 @@ Remote roles across climate science, clean energy, carbon markets, biodiversity,
 | [**Freelance Senior Environmental & Social (E&S) Specialist**](https://theflyway.work/jobs/4d4bd8d4-0f9d-407d-ad49-2c4fb2bd6213) | [3E](https://theflyway.work/organizations/3e) | Carbon & Energy | South Africa | Contract, Existing work authorization required | — | English |
 | [**Freelance Engineer & Business Developer**](https://theflyway.work/jobs/75702d12-b149-4271-a75f-a714c95a1427) | [3E](https://theflyway.work/organizations/3e) | Carbon & Energy | Zambia | Contract | — | English |
 | [**Project Coordinator Ukraine**](https://theflyway.work/jobs/277aa0a7-5f88-4644-b187-e5f86613e474) | [Green.Earth](https://theflyway.work/explore?q=Green.Earth) | Carbon & Energy | Ukraine | Full-time | — | English, Russian, Ukrainian |
-| [**Northeast Region Coordinator**](https://theflyway.work/jobs/546025c2-6d51-436a-8208-f21c21b1cf87) | [Forest Stewards Guild](https://theflyway.work/explore?q=Forest%20Stewards%20Guild) | Nature & Biodiversity | United States | Full-time, Existing work authorization required | USD 27.50–30.74/hour | English |
 | [**Director, International Advocacy and Diplomacy**](https://theflyway.work/jobs/4c388ffb-f0b1-4c5f-adc9-8f7429cdb3f0) | [Opportunity Green](https://theflyway.work/explore?q=Opportunity%20Green) | climate_change | Belgium | Full-time, Employee, Open-ended, Conditional sponsorship | GBP 80,000 · EUR 6,437.75 | English |
 | [**PhD Research Intern, AI for Climate and Weather Simulation - 2027**](https://theflyway.work/jobs/4fc8bc18-47fd-4c78-952c-40507f60e4cb) | [NVIDIA](https://theflyway.work/explore?q=NVIDIA) | Climate & Energy | United Kingdom | Full-time, Internship | — | See listing |
 | [**Sr. Research Project Coordinator (Environmental Health and Engineering)**](https://theflyway.work/jobs/bc74f0e3-4961-4aa6-9834-20d33b32bcc0) | [Johns Hopkins University](https://theflyway.work/organizations/johns-hopkins-university) | Environmental Health | United States | Full-time | — | See listing |
@@ -255,7 +254,6 @@ Remote roles across climate science, clean energy, carbon markets, biodiversity,
 | [**Data Science & Engineering Fellow**](https://theflyway.work/jobs/7420d086-9885-4cd9-a1c1-f188f8e555bc) | [Intertidal Agency](https://theflyway.work/explore?q=Intertidal%20Agency) | Nature & Biodiversity | United States | Full-time | USD 78,000–88,000/year | English |
 | [**Student Assistant for Environmental Justice, GIS, and Data Analysis**](https://theflyway.work/jobs/13a256c0-de56-4e45-9286-a1576ef5886f) | [New York State Office of the Attorney General](https://theflyway.work/organizations/new-york-state-office-of-the-attorney-general) | Climate & Environment | United States | Part-time | USD 17.13/hour · USD 20.25/hour | English |
 | [**Student Assistant for Environmental Science (Albany)**](https://theflyway.work/jobs/870e5490-af1d-4a0d-85c0-c981a73c79f2) | [New York State Office of the Attorney General](https://theflyway.work/organizations/new-york-state-office-of-the-attorney-general) | Climate & Environment | United States | Part-time | USD 17.13/hour · USD 20.25/hour | English |
-| [**Ornithologist, Bird Ecologist, Trainer**](https://theflyway.work/jobs/43039521-2757-4548-9a2b-683dd26fe744) | [Wildlife Acoustics Australia (Faunatech)](https://theflyway.work/explore?q=Wildlife%20Acoustics%20Australia%20(Faunatech)) | Nature & Biodiversity | Australia | Remote | — | English |
 | [**Advocacy Coordinator**](https://theflyway.work/jobs/500f2329-79d9-4888-9ac2-bff0a5403859) | [Michigan Association of Conservation Districts](https://theflyway.work/explore?q=Michigan%20Association%20of%20Conservation%20Districts) | Nature & Biodiversity | United States | Full-time | USD 65,000–68,000/year | English |
 | [**Blended Finance Manager**](https://theflyway.work/jobs/51a67608-8085-4f32-af93-d22bd1ad87f0) | [Human Planet](https://theflyway.work/organizations/human-planet) | Climate & Energy | Not specified | Part-time | — | English |
 | [**Impact Investor Engagement Manager**](https://theflyway.work/jobs/9fe70616-6fff-4ab8-96f5-bc1958ca0406) | [Human Planet](https://theflyway.work/organizations/human-planet) | Climate & Energy | Not specified | Part-time | — | English |

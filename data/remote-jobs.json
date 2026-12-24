@@ -1,7 +1,7 @@
 {
-  "synced_at_utc": "2026-12-23T07:37:53Z",
+  "synced_at_utc": "2026-12-24T00:05:57Z",
   "source": "https://theflyway.work/topics/remote",
-  "count": 714,
+  "count": 711,
   "jobs": [
     {
       "id": "9ee4097f-df69-441f-be3d-d93847aa0b19",
@@ -9917,7 +9917,7 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": "2027-01-03",
-      "deadline_at": null,
+      "deadline_at": "2027-01-03T14:59:00+00:00",
       "deadline_policy": null,
       "sector": "policy-research-and-comms"
     },
@@ -10285,42 +10285,6 @@
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "policy-research-and-comms"
-    },
-    {
-      "id": "546025c2-6d51-436a-8208-f21c21b1cf87",
-      "title": "Northeast Region Coordinator",
-      "organization": "Forest Stewards Guild",
-      "organization_url": "https://theflyway.work/explore?q=Forest%20Stewards%20Guild",
-      "summary": "This role supports the Resilient Forests Initiative, a partnership with the National Park Service that restores Eastern forests and scenic vistas. It also contributes to regional workforce development and outreach.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": "USD 27.50–30.74/hour",
-      "flyway_url": "https://theflyway.work/jobs/546025c2-6d51-436a-8208-f21c21b1cf87",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Nature & Biodiversity",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": "Legally authorized to work in the U.S.",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 2,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-22",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
     },
     {
       "id": "4c388ffb-f0b1-4c5f-adc9-8f7429cdb3f0",
@@ -15054,43 +15018,6 @@
       "sector": "policy-research-and-comms"
     },
     {
-      "id": "4b338f65-5c6d-4d56-8654-94c8a949b50d",
-      "title": "Independent review of the 2026 CGIAR projected benefits process",
-      "organization": "CGIAR System Organization",
-      "organization_url": "https://theflyway.work/explore?q=CGIAR%20System%20Organization",
-      "summary": "CGIAR estimates future benefits from its research to inform decisions about allocating limited funds. This independent review will examine the process used for the 2026 projections across nine programs.",
-      "location": "Not specified",
-      "work_formats": [
-        "Remote",
-        "Independent consultant",
-        "Short-term"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/4b338f65-5c6d-4d56-8654-94c8a949b50d",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Impact Research",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-23",
-      "deadline_at": "2026-12-23T17:00:00+00:00",
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
-    },
-    {
       "id": "55463331-ab1d-4f8b-bdb2-f3197fbe6059",
       "title": "Senior Machine Learning Engineer",
       "organization": "Floodbase",
@@ -18510,41 +18437,6 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": "2027-01-29",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "43039521-2757-4548-9a2b-683dd26fe744",
-      "title": "Ornithologist, Bird Ecologist, Trainer",
-      "organization": "Wildlife Acoustics Australia (Faunatech)",
-      "organization_url": "https://theflyway.work/explore?q=Wildlife%20Acoustics%20Australia%20(Faunatech)",
-      "summary": "Faunatech helps customers use sound recordings to study birds and other wildlife. This casual role connects ecological expertise with the people learning to use monitoring tools.",
-      "location": "Australia",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/43039521-2757-4548-9a2b-683dd26fe744",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Nature & Biodiversity",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-22",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "climate-and-energy"

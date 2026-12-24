@@ -1,9 +1,9 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-23",
+  "seed_updated_at": "2026-12-24",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
-  "all_visa_friendly_employers_count": 225,
+  "all_visa_friendly_employers_count": 237,
   "verified_with_evidence": [
     {
       "organization": "80,000 Hours",
@@ -3202,16 +3202,6 @@
       ]
     },
     {
-      "organization": "Swedish University of Agricultural Sciences",
-      "open_jobs_seed": 11,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Climate & Environment",
-        "Nature & Biodiversity",
-        "Sustainable Agriculture"
-      ]
-    },
-    {
       "organization": "Lawrence Livermore National Laboratory",
       "open_jobs_seed": 10,
       "open_remote_jobs_seed": 0,
@@ -3220,6 +3210,16 @@
         "Impact Research",
         "Climate Policy",
         "Energy"
+      ]
+    },
+    {
+      "organization": "Swedish University of Agricultural Sciences",
+      "open_jobs_seed": 10,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate & Environment",
+        "Nature & Biodiversity",
+        "Sustainable Agriculture"
       ]
     },
     {
@@ -3238,24 +3238,6 @@
         "Carbon & Energy",
         "Climate Policy",
         "Policy & Programs"
-      ]
-    },
-    {
-      "organization": "Teach For All",
-      "open_jobs_seed": 9,
-      "open_remote_jobs_seed": 9,
-      "categories": [
-        "International Development",
-        "Policy & Programs"
-      ]
-    },
-    {
-      "organization": "University of Washington",
-      "open_jobs_seed": 9,
-      "open_remote_jobs_seed": 1,
-      "categories": [
-        "其他",
-        "Public Health"
       ]
     },
     {
@@ -3306,11 +3288,12 @@
       ]
     },
     {
-      "organization": "International Union for Conservation of Nature",
-      "open_jobs_seed": 7,
-      "open_remote_jobs_seed": 0,
+      "organization": "University of Washington",
+      "open_jobs_seed": 8,
+      "open_remote_jobs_seed": 1,
       "categories": [
-        "Nature & Biodiversity"
+        "其他",
+        "Public Health"
       ]
     },
     {
@@ -3370,6 +3353,14 @@
       ]
     },
     {
+      "organization": "International Union for Conservation of Nature",
+      "open_jobs_seed": 6,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Nature & Biodiversity"
+      ]
+    },
+    {
       "organization": "IRC - International Rescue Committee",
       "open_jobs_seed": 6,
       "open_remote_jobs_seed": 0,
@@ -3394,6 +3385,15 @@
       "categories": [
         "Policy & Programs",
         "International Development"
+      ]
+    },
+    {
+      "organization": "Teach For All",
+      "open_jobs_seed": 6,
+      "open_remote_jobs_seed": 6,
+      "categories": [
+        "International Development",
+        "Policy & Programs"
       ]
     },
     {
@@ -3599,14 +3599,6 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "Policy & Programs"
-      ]
-    },
-    {
-      "organization": "Malaria Consortium",
-      "open_jobs_seed": 3,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Public Health"
       ]
     },
     {
@@ -3995,6 +3987,14 @@
       ]
     },
     {
+      "organization": "Malaria Consortium",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Public Health"
+      ]
+    },
+    {
       "organization": "MINES Paris – PSL",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 0,
@@ -4107,6 +4107,12 @@
       ]
     },
     {
+      "organization": "Aberdeenshire Council",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "Action contre la Faim France",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4126,6 +4132,12 @@
     },
     {
       "organization": "ALIMA",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Argyll and Bute Council",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4221,6 +4233,12 @@
       "categories": []
     },
     {
+      "organization": "Environment Canterbury",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "EUROCONTROL - Supporting European Aviation",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4264,6 +4282,12 @@
     },
     {
       "organization": "GGGI - Global Green Growth Institute",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Glasgow City Council",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4395,6 +4419,12 @@
       "categories": []
     },
     {
+      "organization": "Manchester City Council",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "Médecins du Monde",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4419,7 +4449,19 @@
       "categories": []
     },
     {
+      "organization": "Montclair State University",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "Monterey Bay Aquarium",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Moray Council",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4450,6 +4492,12 @@
     },
     {
       "organization": "OSCE - Organization for Security and Co-operation in Europe",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Otago Regional Council",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4515,6 +4563,12 @@
       "categories": []
     },
     {
+      "organization": "Rhodes University",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "SDSN Association",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4527,6 +4581,12 @@
       "categories": []
     },
     {
+      "organization": "Somerset Council",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "Southern African Development Community (SADC) Secretariat",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4534,6 +4594,12 @@
     },
     {
       "organization": "Stockholm Environment Institute (SEI)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Taranaki Regional Council",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4612,6 +4678,12 @@
     },
     {
       "organization": "University of Lapland",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "University of Leeds",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []

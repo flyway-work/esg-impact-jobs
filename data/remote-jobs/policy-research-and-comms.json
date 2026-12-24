@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-23T07:37:53Z",
+  "synced_at_utc": "2026-12-24T00:05:57Z",
   "sector": "policy-research-and-comms",
   "title": "Policy, Impact Research, Communications & Data",
   "source": "https://theflyway.work/topics/remote-research",
-  "count": 122,
+  "count": 121,
   "jobs": [
     {
       "id": "f7d2ac0d-0f61-47f4-ae0d-9c938004b66f",
@@ -1908,7 +1908,7 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": "2027-01-03",
-      "deadline_at": null,
+      "deadline_at": "2027-01-03T14:59:00+00:00",
       "deadline_policy": null,
       "sector": "policy-research-and-comms"
     },
@@ -2491,43 +2491,6 @@
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
-    },
-    {
-      "id": "4b338f65-5c6d-4d56-8654-94c8a949b50d",
-      "title": "Independent review of the 2026 CGIAR projected benefits process",
-      "organization": "CGIAR System Organization",
-      "organization_url": "https://theflyway.work/explore?q=CGIAR%20System%20Organization",
-      "summary": "CGIAR estimates future benefits from its research to inform decisions about allocating limited funds. This independent review will examine the process used for the 2026 projections across nine programs.",
-      "location": "Not specified",
-      "work_formats": [
-        "Remote",
-        "Independent consultant",
-        "Short-term"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/4b338f65-5c6d-4d56-8654-94c8a949b50d",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Impact Research",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-23",
-      "deadline_at": "2026-12-23T17:00:00+00:00",
       "deadline_policy": null,
       "sector": "policy-research-and-comms"
     },

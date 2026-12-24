@@ -1,7 +1,7 @@
 # Verified Visa-Sponsoring ESG & Impact Organizations
 
-> Curated & verified by [Flyway](https://theflyway.work/topics/visa-friendly) · Last synced: **2026-12-23** (UTC)  
-> **110** organizations with **159** verbatim policy/vacancy quotes · **225** total verified visa-friendly employers on Flyway
+> Curated & verified by [Flyway](https://theflyway.work/topics/visa-friendly) · Last synced: **2026-12-24** (UTC)  
+> **110** organizations with **159** verbatim policy/vacancy quotes · **237** total verified visa-friendly employers on Flyway
 
 Finding climate, ESG, sustainability, research, and international development employers that genuinely sponsor work visas or assist with work permits is notoriously hard. This directory compiles **source-backed evidence** collected by [Flyway](https://theflyway.work) from official employer policies and reviewed job postings.
 
@@ -12,7 +12,7 @@ Finding climate, ESG, sustainability, research, and international development em
 | File | Description | Coverage |
 | --- | --- | --- |
 | [**Verified Organizations with Verbatim Evidence**](./verified-with-evidence.md) | Country-by-country table with exact policy/posting quotes, support type, verification date & Flyway jobs link | **110** orgs · **159** quotes |
-| [**All Visa-Friendly ESG & Impact Employers (A–Z)**](./all-visa-friendly-employers.md) | Complete Flyway index of verified visa-friendly employers with live open-job counts | **225** employers |
+| [**All Visa-Friendly ESG & Impact Employers (A–Z)**](./all-visa-friendly-employers.md) | Complete Flyway index of verified visa-friendly employers with live open-job counts | **237** employers |
 | [**Structured JSON / CSV for AI Agents**](../data/visa-organizations.json) | Filter by country code, sponsorship type, or open-job count programmatically | JSON + CSV |
 
 ## Highlights — Visa-Friendly Employers Currently Hiring on Flyway
@@ -36,8 +36,8 @@ Finding climate, ESG, sustainability, research, and international development em
 | **L’Oréal** | 13 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=L%E2%80%99Or%C3%A9al) |
 | **University of Georgia** | 13 | 1 | US | [View on Flyway](https://theflyway.work/organizations/university-of-georgia) |
 | **PATH** | 11 | 8 | Verified employer | [View on Flyway](https://theflyway.work/organizations/path) |
-| **Swedish University of Agricultural Sciences** | 11 | 0 | SE | [View on Flyway](https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences) |
 | **Evidence Action** | 10 | 10 | Verified employer | [View on Flyway](https://theflyway.work/organizations/evidence-action) |
 | **Lawrence Livermore National Laboratory** | 10 | 0 | US | [View on Flyway](https://theflyway.work/explore?q=Lawrence%20Livermore%20National%20Laboratory) |
+| **Swedish University of Agricultural Sciences** | 10 | 0 | SE | [View on Flyway](https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences) |
 
 Know an ESG, climate, or social-impact organization with public visa-sponsorship evidence? [Submit an organization via Issue](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml).

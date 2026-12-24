@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-23T07:37:53Z",
+  "synced_at_utc": "2026-12-24T00:05:57Z",
   "sector": "climate-and-energy",
   "title": "Climate, Energy, Nature & Environment",
   "source": "https://theflyway.work/topics/climate",
-  "count": 300,
+  "count": 298,
   "jobs": [
     {
       "id": "9ee4097f-df69-441f-be3d-d93847aa0b19",
@@ -4835,42 +4835,6 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "546025c2-6d51-436a-8208-f21c21b1cf87",
-      "title": "Northeast Region Coordinator",
-      "organization": "Forest Stewards Guild",
-      "organization_url": "https://theflyway.work/explore?q=Forest%20Stewards%20Guild",
-      "summary": "This role supports the Resilient Forests Initiative, a partnership with the National Park Service that restores Eastern forests and scenic vistas. It also contributes to regional workforce development and outreach.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": "USD 27.50–30.74/hour",
-      "flyway_url": "https://theflyway.work/jobs/546025c2-6d51-436a-8208-f21c21b1cf87",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Nature & Biodiversity",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": "Legally authorized to work in the U.S.",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 2,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-22",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "4c388ffb-f0b1-4c5f-adc9-8f7429cdb3f0",
       "title": "Director, International Advocacy and Diplomacy",
       "organization": "Opportunity Green",
@@ -8922,41 +8886,6 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": "2027-01-29",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "43039521-2757-4548-9a2b-683dd26fe744",
-      "title": "Ornithologist, Bird Ecologist, Trainer",
-      "organization": "Wildlife Acoustics Australia (Faunatech)",
-      "organization_url": "https://theflyway.work/explore?q=Wildlife%20Acoustics%20Australia%20(Faunatech)",
-      "summary": "Faunatech helps customers use sound recordings to study birds and other wildlife. This casual role connects ecological expertise with the people learning to use monitoring tools.",
-      "location": "Australia",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/43039521-2757-4548-9a2b-683dd26fe744",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Nature & Biodiversity",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-22",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "climate-and-energy"

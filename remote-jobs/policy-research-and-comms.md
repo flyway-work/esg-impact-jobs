@@ -1,6 +1,6 @@
 # Remote Jobs — Policy, Impact Research, Communications & Data
 
-> Auto-updated daily · Last synced: **2026-12-23** (UTC) · **122** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-24** (UTC) · **121** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/remote-research)**
 
 Remote roles across climate & impact policy, empirical research, science/grant communications, data analysis, and software/technology for impact.
@@ -74,7 +74,6 @@ Remote roles across climate & impact policy, empirical research, science/grant c
 | [**Fundraising Manager - Marine Conservation Programs**](https://theflyway.work/jobs/a63fbc96-ae05-46f1-84db-b05463d945ec) | [Global Fishing Watch](https://theflyway.work/explore?q=Global%20Fishing%20Watch) | Policy & Programs | Not specified | Full-time, Employee, Open-ended, Existing work authorization required | USD 90,000–105,000/year · EUR 55,000–65,000/year · GBP 55,000–65,000/year | English |
 | [**Fundraising Manager - Science & Tech Innovation**](https://theflyway.work/jobs/cd421d36-8f52-48a5-8d02-901335597cd0) | [Global Fishing Watch](https://theflyway.work/explore?q=Global%20Fishing%20Watch) | Policy & Programs | Not specified | Full-time, Employee, Open-ended, Existing work authorization required | USD 90,000–105,000/year · EUR 55,000–65,000/year · GBP 55,000–65,000/year | English |
 | [**Southeast Asia SDG Programme Operations Intern**](https://theflyway.work/jobs/efc4fd0f-0f41-4d5c-8d6a-140b784d0b55) | [Socialmatch](https://theflyway.work/explore?q=Socialmatch) | Policy & Programs | Not specified | Internship | JPY 1,500+/hour | English, Japanese |
-| [**Independent review of the 2026 CGIAR projected benefits process**](https://theflyway.work/jobs/4b338f65-5c6d-4d56-8654-94c8a949b50d) | [CGIAR System Organization](https://theflyway.work/explore?q=CGIAR%20System%20Organization) | Impact Research | Not specified | Independent consultant, Short-term | — | English |
 | [**Strategic Communications Intern**](https://theflyway.work/jobs/1f1b920f-ec83-41f6-9f6e-29d9d93b09bd) | [Impact Santé Afrique](https://theflyway.work/explore?q=Impact%20Sant%C3%A9%20Afrique) | Policy & Programs | Worldwide | Part-time, Internship | — | English, French |
 | [**Diligence Coordinator (Contract Position)**](https://theflyway.work/jobs/6eb20a85-a806-496b-a266-edc02e9bee69) | [Chestnut Carbon](https://theflyway.work/explore?q=Chestnut%20Carbon) | Policy & Programs | Not specified | Contract, Short-term | — | English |
 | [**Trade Ally Manager I**](https://theflyway.work/jobs/12e6b4b7-2c97-4a1b-9cab-8b9a71eea178) | [Energy Solutions - USA](https://theflyway.work/explore?q=Energy%20Solutions%20-%20USA) | Policy & Programs | United States | Existing work authorization required | — | English |
