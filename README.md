@@ -135,6 +135,6 @@ Showing **12** of **247** verified visa-friendly employers (**110** with **159**
 ## Automated Daily Sync & Contributing
 
 - **Daily refresh:** GitHub Actions runs `node scripts/sync.mjs` daily at **01:30 UTC** using public Flyway endpoints (no private credentials) and updates this repository automatically when listings or counts change.
-- **Last synced (UTC):** `2026-12-25T00:04:26Z`
+- **Last synced (UTC):** `2026-12-25T07:54:39Z`
 - **Source & attribution:** All job listings, topic counts, and employer visa evidence are maintained by [**Flyway**](https://theflyway.work). Dataset licensed under [CC BY 4.0](./LICENSE) (please attribute **Flyway — https://theflyway.work** when reusing or citing).
 - **Contribute:** Know an ESG, climate, or social-impact organization that sponsors visas? [Open an Issue with public evidence](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml) or read [CONTRIBUTING.md](./CONTRIBUTING.md).
