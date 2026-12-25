@@ -1,9 +1,9 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-24",
+  "seed_updated_at": "2026-12-25",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
-  "all_visa_friendly_employers_count": 237,
+  "all_visa_friendly_employers_count": 247,
   "verified_with_evidence": [
     {
       "organization": "80,000 Hours",
@@ -3022,7 +3022,7 @@
     },
     {
       "organization": "PATH",
-      "open_jobs_seed": 49,
+      "open_jobs_seed": 46,
       "open_remote_jobs_seed": 8,
       "categories": [
         "International Development",
@@ -3213,16 +3213,6 @@
       ]
     },
     {
-      "organization": "Swedish University of Agricultural Sciences",
-      "open_jobs_seed": 10,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Climate & Environment",
-        "Nature & Biodiversity",
-        "Sustainable Agriculture"
-      ]
-    },
-    {
       "organization": "GiveWell",
       "open_jobs_seed": 9,
       "open_remote_jobs_seed": 9,
@@ -3279,12 +3269,12 @@
       ]
     },
     {
-      "organization": "Rutgers University–New Brunswick",
+      "organization": "Swedish University of Agricultural Sciences",
       "open_jobs_seed": 8,
       "open_remote_jobs_seed": 0,
       "categories": [
-        "其他",
-        "Climate & Environment"
+        "Nature & Biodiversity",
+        "Sustainable Agriculture"
       ]
     },
     {
@@ -3302,6 +3292,15 @@
       "open_remote_jobs_seed": 1,
       "categories": [
         "Nature & Biodiversity"
+      ]
+    },
+    {
+      "organization": "Rutgers University–New Brunswick",
+      "open_jobs_seed": 7,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他",
+        "Climate & Environment"
       ]
     },
     {
@@ -3397,14 +3396,6 @@
       ]
     },
     {
-      "organization": "University of Bern",
-      "open_jobs_seed": 6,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Impact Research"
-      ]
-    },
-    {
       "organization": "Baker Tilly (US)",
       "open_jobs_seed": 5,
       "open_remote_jobs_seed": 4,
@@ -3449,6 +3440,14 @@
       "categories": [
         "Clean Energy",
         "Environmental Compliance"
+      ]
+    },
+    {
+      "organization": "University of Bern",
+      "open_jobs_seed": 5,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Impact Research"
       ]
     },
     {
@@ -3987,14 +3986,6 @@
       ]
     },
     {
-      "organization": "Malaria Consortium",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Public Health"
-      ]
-    },
-    {
       "organization": "MINES Paris – PSL",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 0,
@@ -4143,7 +4134,25 @@
       "categories": []
     },
     {
+      "organization": "Aurora Energy Research",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Biodiversity Research Center, Academia Sinica",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "Brookings Institution",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "California Public Utilities Commission",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4365,6 +4374,12 @@
       "categories": []
     },
     {
+      "organization": "International Institute of Tropical Agriculture (IITA)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "International Medical Corps",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4414,6 +4429,12 @@
     },
     {
       "organization": "LUT University",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Malaria Consortium",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4485,7 +4506,25 @@
       "categories": []
     },
     {
+      "organization": "National Cheng Kung University, Department of Civil Engineering",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "National Taiwan University",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "OPCW - Organisation for the Prohibition of Chemical Weapons",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Orkney Islands Council",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4677,6 +4716,18 @@
       "categories": []
     },
     {
+      "organization": "University College London",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "University of East Anglia",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "University of Lapland",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4702,6 +4753,12 @@
     },
     {
       "organization": "University of Southampton",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "University of Tokyo",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
