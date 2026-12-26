@@ -1,7 +1,7 @@
 {
-  "synced_at_utc": "2026-12-25T07:54:39Z",
+  "synced_at_utc": "2026-12-26T02:03:00Z",
   "source": "https://theflyway.work/topics/remote",
-  "count": 708,
+  "count": 709,
   "jobs": [
     {
       "id": "9ee4097f-df69-441f-be3d-d93847aa0b19",
@@ -8490,6 +8490,80 @@
       "sector": "policy-research-and-comms"
     },
     {
+      "id": "a1b61b3b-7e67-45b5-9ec5-3ce343e0ae41",
+      "title": "NETI Law Clerk Honors Program (Summer 2027)",
+      "organization": "U.S. Environmental Protection Agency",
+      "organization_url": "https://theflyway.work/explore?q=U.S.%20Environmental%20Protection%20Agency",
+      "summary": "This summer clerkship is part of EPA’s environmental enforcement and compliance office, whose work covers federal laws regulating air, water, hazardous waste, pesticides, and toxic substances.",
+      "location": "United States",
+      "work_formats": [
+        "Remote",
+        "Full-time",
+        "Internship"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": "Unpaid",
+      "flyway_url": "https://theflyway.work/jobs/a1b61b3b-7e67-45b5-9ec5-3ce343e0ae41",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Policy & Programs",
+      "visa_sponsorship": "unknown",
+      "visa_friendly": false,
+      "visa_evidence": null,
+      "visa_basis": null,
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": null,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": "2027-01-29",
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "policy-research-and-comms"
+    },
+    {
+      "id": "b0993a2a-0ac0-425a-9488-b88749483b6a",
+      "title": "NETI Student Intern Program (Summer 2027)",
+      "organization": "U.S. Environmental Protection Agency",
+      "organization_url": "https://theflyway.work/explore?q=U.S.%20Environmental%20Protection%20Agency",
+      "summary": "This summer internship sits within EPA’s environmental enforcement and compliance office, which covers federal laws on air, water, pesticides, hazardous waste and other environmental issues.",
+      "location": "United States",
+      "work_formats": [
+        "Remote",
+        "Full-time",
+        "Internship"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": "Unpaid",
+      "flyway_url": "https://theflyway.work/jobs/b0993a2a-0ac0-425a-9488-b88749483b6a",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Policy & Programs",
+      "visa_sponsorship": "unknown",
+      "visa_friendly": false,
+      "visa_evidence": null,
+      "visa_basis": null,
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": null,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": "2027-01-29",
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "policy-research-and-comms"
+    },
+    {
       "id": "bda7415c-4c5d-4bd9-880e-6afdd1d56292",
       "title": "Ag Conservation Technician - Engineering Assistance",
       "organization": "Pennsylvania Association of Conservation Districts",
@@ -11335,42 +11409,6 @@
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "international-development-and-impact"
-    },
-    {
-      "id": "c7b358af-46a7-4406-a375-da24d1301148",
-      "title": "Product Manager, Weather Data Systems",
-      "organization": "Precision Development",
-      "organization_url": "https://theflyway.work/explore?q=Precision%20Development",
-      "summary": "Smallholder farmers need useful forecasts in time to act on them. Precision Development’s weather initiative connects forecast science with the practical needs of delivering advice at scale.",
-      "location": "India",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/c7b358af-46a7-4406-a375-da24d1301148",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": "Candidates must have existing authorization to work in India",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-25",
-      "deadline_at": "2026-12-25T11:30:00+00:00",
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
     },
     {
       "id": "d47c924a-ab3f-41ee-8fa9-3190d8a69104",

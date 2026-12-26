@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-25T07:54:39Z",
+  "synced_at_utc": "2026-12-26T02:03:00Z",
   "sector": "climate-and-energy",
   "title": "Climate, Energy, Nature & Environment",
   "source": "https://theflyway.work/topics/climate",
-  "count": 298,
+  "count": 297,
   "jobs": [
     {
       "id": "9ee4097f-df69-441f-be3d-d93847aa0b19",
@@ -5077,42 +5077,6 @@
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "c7b358af-46a7-4406-a375-da24d1301148",
-      "title": "Product Manager, Weather Data Systems",
-      "organization": "Precision Development",
-      "organization_url": "https://theflyway.work/explore?q=Precision%20Development",
-      "summary": "Smallholder farmers need useful forecasts in time to act on them. Precision Development’s weather initiative connects forecast science with the practical needs of delivering advice at scale.",
-      "location": "India",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/c7b358af-46a7-4406-a375-da24d1301148",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": "Candidates must have existing authorization to work in India",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-25",
-      "deadline_at": "2026-12-25T11:30:00+00:00",
       "deadline_policy": null,
       "sector": "climate-and-energy"
     },

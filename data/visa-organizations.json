@@ -1,10 +1,10 @@
 {
-  "synced_at_utc": "2026-12-25T07:54:39Z",
+  "synced_at_utc": "2026-12-26T02:03:00Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 110,
   "total_evidence_quotes": 159,
-  "all_visa_friendly_employers_count": 247,
+  "all_visa_friendly_employers_count": 253,
   "verified_with_evidence": [
     {
       "organization": "Penn State",
@@ -363,34 +363,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "McGill University",
-      "countries": [
-        "CA"
-      ],
-      "support_types": [
-        "Employer handles work-permit processing"
-      ],
-      "latest_checked_at": "2026-11-24",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 6,
-      "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": false,
-      "flyway_url": "https://theflyway.work/explore?q=McGill%20University",
-      "evidence": [
-        {
-          "country": "CA",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "employer_policy",
-          "role": null,
-          "quote": "Immigration Services will assist in securing work permits for tenure-stream and tenured academic and librarian staff",
-          "checked_at": "2026-11-24",
-          "source_url": "https://www.mcgill.ca/apo/immigration/tenure-stream-contract-academic-staff"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "IDinsight",
       "countries": [
         "IN"
@@ -424,6 +396,34 @@
           "quote": "will support successful candidates to secure work authorization in India",
           "checked_at": "2026-11-26",
           "source_url": "https://www.idinsight.org/wp-content/uploads/2022/05/IDinsight-India_Director_May-2022.pdf"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "McGill University",
+      "countries": [
+        "CA"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 5,
+      "active_remote_jobs_on_flyway": 0,
+      "has_dedicated_flyway_page": false,
+      "flyway_url": "https://theflyway.work/explore?q=McGill%20University",
+      "evidence": [
+        {
+          "country": "CA",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "Immigration Services will assist in securing work permits for tenure-stream and tenured academic and librarian staff",
+          "checked_at": "2026-11-24",
+          "source_url": "https://www.mcgill.ca/apo/immigration/tenure-stream-contract-academic-staff"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -4143,19 +4143,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "International Union for Conservation of Nature",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 6,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Nature & Biodiversity"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=International%20Union%20for%20Conservation%20of%20Nature",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "IRC - International Rescue Committee",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 6,
@@ -4185,23 +4172,6 @@
         "Public Health"
       ],
       "flyway_url": "https://theflyway.work/organizations/johns-hopkins-university",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "McGill University",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 6,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": true,
-      "countries_with_evidence": [
-        "CA"
-      ],
-      "categories": [
-        "AI Safety",
-        "Environmental Science",
-        "Global Health"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=McGill%20University",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4278,6 +4248,36 @@
         "International Development"
       ],
       "flyway_url": "https://theflyway.work/organizations/idinsight",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "International Union for Conservation of Nature",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 5,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Nature & Biodiversity"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=International%20Union%20for%20Conservation%20of%20Nature",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "McGill University",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 5,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": true,
+      "countries_with_evidence": [
+        "CA"
+      ],
+      "categories": [
+        "AI Safety",
+        "Environmental Science",
+        "Global Health"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=McGill%20University",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4442,21 +4442,6 @@
         "International Development"
       ],
       "flyway_url": "https://theflyway.work/explore?q=People%20in%20Need",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Precision Development",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 4,
-      "active_remote_jobs_on_flyway": 1,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "International Development",
-        "Climate & Environment",
-        "Sustainable Agriculture"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=Precision%20Development",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4857,19 +4842,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Interpol",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 2,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Policy & Programs"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=Interpol",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Kairos",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 2,
@@ -5038,6 +5010,19 @@
         "Policy & Programs"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Anthropic",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Biodiversity Research Center, Academia Sinica",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Nature & Biodiversity"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Biodiversity%20Research%20Center%2C%20Academia%20Sinica",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -5225,6 +5210,19 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Interpol",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Policy & Programs"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Interpol",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Kraft Heinz",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 1,
@@ -5341,6 +5339,19 @@
         "International Development"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Population%20Services%20International",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Precision Development",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "International Development"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Precision%20Development",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -5519,17 +5530,6 @@
     },
     {
       "organization": "Aurora Energy Research",
-      "currently_hiring": false,
-      "active_open_jobs_on_flyway": 0,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [],
-      "flyway_url": "https://theflyway.work/topics/visa-friendly",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Biodiversity Research Center, Academia Sinica",
       "currently_hiring": false,
       "active_open_jobs_on_flyway": 0,
       "active_remote_jobs_on_flyway": 0,
@@ -5916,6 +5916,17 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "INES-Ruhengeri (Institute of Applied Sciences)",
+      "currently_hiring": false,
+      "active_open_jobs_on_flyway": 0,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [],
+      "flyway_url": "https://theflyway.work/topics/visa-friendly",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Institut Pasteur",
       "currently_hiring": false,
       "active_open_jobs_on_flyway": 0,
@@ -6200,6 +6211,28 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "National Taipei University",
+      "currently_hiring": false,
+      "active_open_jobs_on_flyway": 0,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [],
+      "flyway_url": "https://theflyway.work/topics/visa-friendly",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "National Taiwan Normal University",
+      "currently_hiring": false,
+      "active_open_jobs_on_flyway": 0,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [],
+      "flyway_url": "https://theflyway.work/topics/visa-friendly",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "National Taiwan University",
       "currently_hiring": false,
       "active_open_jobs_on_flyway": 0,
@@ -6444,6 +6477,17 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Teagasc (Agriculture and Food Development Authority)",
+      "currently_hiring": false,
+      "active_open_jobs_on_flyway": 0,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [],
+      "flyway_url": "https://theflyway.work/topics/visa-friendly",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Technische Universität Darmstadt",
       "currently_hiring": false,
       "active_open_jobs_on_flyway": 0,
@@ -6467,6 +6511,17 @@
     },
     {
       "organization": "The University of Melbourne",
+      "currently_hiring": false,
+      "active_open_jobs_on_flyway": 0,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [],
+      "flyway_url": "https://theflyway.work/topics/visa-friendly",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Tohoku University",
       "currently_hiring": false,
       "active_open_jobs_on_flyway": 0,
       "active_remote_jobs_on_flyway": 0,
@@ -6728,6 +6783,17 @@
       "countries_with_evidence": [
         "GB"
       ],
+      "categories": [],
+      "flyway_url": "https://theflyway.work/topics/visa-friendly",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Western Sydney University",
+      "currently_hiring": false,
+      "active_open_jobs_on_flyway": 0,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
       "categories": [],
       "flyway_url": "https://theflyway.work/topics/visa-friendly",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"

@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-25T07:54:39Z",
+  "synced_at_utc": "2026-12-26T02:03:00Z",
   "sector": "policy-research-and-comms",
   "title": "Policy, Impact Research, Communications & Data",
   "source": "https://theflyway.work/topics/remote-research",
-  "count": 121,
+  "count": 123,
   "jobs": [
     {
       "id": "f7d2ac0d-0f61-47f4-ae0d-9c938004b66f",
@@ -1798,6 +1798,80 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "policy-research-and-comms"
+    },
+    {
+      "id": "a1b61b3b-7e67-45b5-9ec5-3ce343e0ae41",
+      "title": "NETI Law Clerk Honors Program (Summer 2027)",
+      "organization": "U.S. Environmental Protection Agency",
+      "organization_url": "https://theflyway.work/explore?q=U.S.%20Environmental%20Protection%20Agency",
+      "summary": "This summer clerkship is part of EPA’s environmental enforcement and compliance office, whose work covers federal laws regulating air, water, hazardous waste, pesticides, and toxic substances.",
+      "location": "United States",
+      "work_formats": [
+        "Remote",
+        "Full-time",
+        "Internship"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": "Unpaid",
+      "flyway_url": "https://theflyway.work/jobs/a1b61b3b-7e67-45b5-9ec5-3ce343e0ae41",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Policy & Programs",
+      "visa_sponsorship": "unknown",
+      "visa_friendly": false,
+      "visa_evidence": null,
+      "visa_basis": null,
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": null,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": "2027-01-29",
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "policy-research-and-comms"
+    },
+    {
+      "id": "b0993a2a-0ac0-425a-9488-b88749483b6a",
+      "title": "NETI Student Intern Program (Summer 2027)",
+      "organization": "U.S. Environmental Protection Agency",
+      "organization_url": "https://theflyway.work/explore?q=U.S.%20Environmental%20Protection%20Agency",
+      "summary": "This summer internship sits within EPA’s environmental enforcement and compliance office, which covers federal laws on air, water, pesticides, hazardous waste and other environmental issues.",
+      "location": "United States",
+      "work_formats": [
+        "Remote",
+        "Full-time",
+        "Internship"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": "Unpaid",
+      "flyway_url": "https://theflyway.work/jobs/b0993a2a-0ac0-425a-9488-b88749483b6a",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Policy & Programs",
+      "visa_sponsorship": "unknown",
+      "visa_friendly": false,
+      "visa_evidence": null,
+      "visa_basis": null,
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": null,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": "2027-01-29",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "policy-research-and-comms"

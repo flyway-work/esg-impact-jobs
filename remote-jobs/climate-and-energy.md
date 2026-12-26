@@ -1,6 +1,6 @@
 # Remote Jobs — Climate, Energy, Nature & Environment
 
-> Auto-updated daily · Last synced: **2026-12-25** (UTC) · **298** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-26** (UTC) · **297** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/climate)**
 
 Remote roles across climate science, clean energy, carbon markets, biodiversity, conservation, circular economy, sustainable agriculture, and water.
@@ -148,7 +148,6 @@ Remote roles across climate science, clean energy, carbon markets, biodiversity,
 | [**Manager, Economist**](https://theflyway.work/jobs/fc91059b-4213-4d18-a930-6db850ec0360) | [Environmental Defense Fund](https://theflyway.work/organizations/environmental-defense-fund) | Climate Economics | United States | Full-time | — | See listing |
 | [**Prevailing Wage & Apprenticeship Project Manager**](https://theflyway.work/jobs/c3515887-1ffa-46eb-8642-9c79561beecd) | [Baker Tilly](https://theflyway.work/organizations/baker-tilly) | Climate Finance | United States | Full-time | — | See listing |
 | [**Prevailing Wage & Apprenticeship Project Manager – California DIR**](https://theflyway.work/jobs/cc7ac2b6-b2d6-4a4b-8510-f9e043940b6b) | [Baker Tilly](https://theflyway.work/organizations/baker-tilly) | Climate Finance | United States | Full-time | — | See listing |
-| [**Product Manager, Weather Data Systems**](https://theflyway.work/jobs/c7b358af-46a7-4406-a375-da24d1301148) | [Precision Development](https://theflyway.work/explore?q=Precision%20Development) | Climate & Environment | India | Full-time, Existing work authorization required | — | English |
 | [**Human Dimensions Research Manager (SME II) - Temp**](https://theflyway.work/jobs/94ca72a4-5692-4ace-a7de-84235f55ad94) | [FedWriters, Inc.](https://theflyway.work/explore?q=FedWriters%2C%20Inc.) | Conservation | United States | Full-time | USD 102,000–108,000 | See listing |
 | [**NOAA WPO Precipitation Prediction Grand Challenge (PPGC) Senior Science Advisor (Chief Scientist)**](https://theflyway.work/jobs/ae2115ec-20d2-44bb-a929-2e10af81cde1) | [FedWriters, Inc.](https://theflyway.work/explore?q=FedWriters%2C%20Inc.) | Climate & Energy | United States | Full-time | USD 106,918.86–121,929.60 | See listing |
 | [**Associate Public Funding Officer, Pacific**](https://theflyway.work/jobs/d5a8d8fd-35e9-4a29-89a4-602e8fc5453d) | [National Forest Foundation](https://theflyway.work/explore?q=National%20Forest%20Foundation) | Conservation | United States | Full-time | USD 75,000 · USD 97,500 | English |

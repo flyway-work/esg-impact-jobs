@@ -1,9 +1,9 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-25",
+  "seed_updated_at": "2026-12-26",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
-  "all_visa_friendly_employers_count": 247,
+  "all_visa_friendly_employers_count": 253,
   "verified_with_evidence": [
     {
       "organization": "80,000 Hours",
@@ -3352,29 +3352,11 @@
       ]
     },
     {
-      "organization": "International Union for Conservation of Nature",
-      "open_jobs_seed": 6,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Nature & Biodiversity"
-      ]
-    },
-    {
       "organization": "IRC - International Rescue Committee",
       "open_jobs_seed": 6,
       "open_remote_jobs_seed": 0,
       "categories": [
         "Policy & Programs"
-      ]
-    },
-    {
-      "organization": "McGill University",
-      "open_jobs_seed": 6,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "AI Safety",
-        "Environmental Science",
-        "Global Health"
       ]
     },
     {
@@ -3403,6 +3385,24 @@
         "Sustainable Finance",
         "其他",
         "Climate Finance"
+      ]
+    },
+    {
+      "organization": "International Union for Conservation of Nature",
+      "open_jobs_seed": 5,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Nature & Biodiversity"
+      ]
+    },
+    {
+      "organization": "McGill University",
+      "open_jobs_seed": 5,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "AI Safety",
+        "Environmental Science",
+        "Global Health"
       ]
     },
     {
@@ -3498,16 +3498,6 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "International Development"
-      ]
-    },
-    {
-      "organization": "Precision Development",
-      "open_jobs_seed": 4,
-      "open_remote_jobs_seed": 1,
-      "categories": [
-        "International Development",
-        "Climate & Environment",
-        "Sustainable Agriculture"
       ]
     },
     {
@@ -3750,14 +3740,6 @@
       ]
     },
     {
-      "organization": "Interpol",
-      "open_jobs_seed": 2,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Policy & Programs"
-      ]
-    },
-    {
       "organization": "Kairos",
       "open_jobs_seed": 2,
       "open_remote_jobs_seed": 2,
@@ -3855,6 +3837,14 @@
       "open_remote_jobs_seed": 1,
       "categories": [
         "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Biodiversity Research Center, Academia Sinica",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Nature & Biodiversity"
       ]
     },
     {
@@ -3962,6 +3952,14 @@
       ]
     },
     {
+      "organization": "Interpol",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Policy & Programs"
+      ]
+    },
+    {
       "organization": "Kraft Heinz",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 0,
@@ -4029,6 +4027,14 @@
       "organization": "Population Services International",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 1,
+      "categories": [
+        "International Development"
+      ]
+    },
+    {
+      "organization": "Precision Development",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
       "categories": [
         "International Development"
       ]
@@ -4135,12 +4141,6 @@
     },
     {
       "organization": "Aurora Energy Research",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
-      "organization": "Biodiversity Research Center, Academia Sinica",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4356,6 +4356,12 @@
       "categories": []
     },
     {
+      "organization": "INES-Ruhengeri (Institute of Applied Sciences)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "Institut Pasteur",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4512,6 +4518,18 @@
       "categories": []
     },
     {
+      "organization": "National Taipei University",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "National Taiwan Normal University",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "National Taiwan University",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4644,6 +4662,12 @@
       "categories": []
     },
     {
+      "organization": "Teagasc (Agriculture and Food Development Authority)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "Technische Universität Darmstadt",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4657,6 +4681,12 @@
     },
     {
       "organization": "The University of Melbourne",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Tohoku University",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4789,6 +4819,12 @@
     },
     {
       "organization": "Wellcome Trust",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Western Sydney University",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []

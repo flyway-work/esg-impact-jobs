@@ -1,6 +1,6 @@
 # Remote Jobs — Policy, Impact Research, Communications & Data
 
-> Auto-updated daily · Last synced: **2026-12-25** (UTC) · **121** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-26** (UTC) · **123** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/remote-research)**
 
 Remote roles across climate & impact policy, empirical research, science/grant communications, data analysis, and software/technology for impact.
@@ -55,6 +55,8 @@ Remote roles across climate & impact policy, empirical research, science/grant c
 | [**Program Manager, Global Markets**](https://theflyway.work/jobs/d245a106-8063-4d4e-b141-5f95ffc47a3d) | [Clinton Health Access Initiative](https://theflyway.work/explore?q=Clinton%20Health%20Access%20Initiative) | Policy & Programs | United States | Full-time | — | English |
 | [**Behavioral Researcher & Strategist – Freelance Projects**](https://theflyway.work/jobs/cb5ec7fc-bc4e-4db0-86f6-06899ef6676c) | [Appleseed](https://theflyway.work/explore?q=Appleseed) | Impact Research | Worldwide | Independent consultant | — | English |
 | [**Freelance Researcher**](https://theflyway.work/jobs/f04033b4-d7d2-4d0e-a245-711f913144d5) | [The Fawcett Society](https://theflyway.work/explore?q=The%20Fawcett%20Society) | impact_research | United Kingdom | Contract | GBP 400/day | English |
+| [**NETI Law Clerk Honors Program (Summer 2027)**](https://theflyway.work/jobs/a1b61b3b-7e67-45b5-9ec5-3ce343e0ae41) | [U.S. Environmental Protection Agency](https://theflyway.work/explore?q=U.S.%20Environmental%20Protection%20Agency) | Policy & Programs | United States | Full-time, Internship | Unpaid | English |
+| [**NETI Student Intern Program (Summer 2027)**](https://theflyway.work/jobs/b0993a2a-0ac0-425a-9488-b88749483b6a) | [U.S. Environmental Protection Agency](https://theflyway.work/explore?q=U.S.%20Environmental%20Protection%20Agency) | Policy & Programs | United States | Full-time, Internship | Unpaid | English |
 | [**Senior Venture Builder, Jobtech Alliance**](https://theflyway.work/jobs/cc77a1e9-2bb4-4957-bca7-f9a90a6afda0) | [BFA Global](https://theflyway.work/organizations/bfa-global) | Policy & Programs | Nigeria | Contract, Existing work authorization required, Career-changer friendly | — | English |
 | [**Andes-Amazon Regional Lead (Peru)**](https://theflyway.work/jobs/e6cc8da4-46a9-4b3d-8ca2-d0d5a0325638) | [Dalberg Catalyst](https://theflyway.work/explore?q=Dalberg%20Catalyst) | Policy & Programs | Peru | Full-time, Contract | — | English, Spanish |
 | [**【1/3〆切】JVC広報インターンを募集しています！**](https://theflyway.work/jobs/5b6d9503-3d0d-40b0-8b07-9824e88add37) | [Japan International Volunteer Center](https://theflyway.work/explore?q=Japan%20International%20Volunteer%20Center) | Policy & Programs | Japan | Internship, Career-changer friendly | JPY 10,000/month | Japanese |

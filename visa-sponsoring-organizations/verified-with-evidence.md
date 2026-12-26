@@ -1,6 +1,6 @@
 # Verified Visa-Sponsoring ESG & Impact Organizations (With Evidence)
 
-> Last synced: **2026-12-25** (UTC) · **110** organizations · **159** verbatim evidence quotes  
+> Last synced: **2026-12-26** (UTC) · **110** organizations · **159** verbatim evidence quotes  
 > Browse live visa-friendly openings: **[theflyway.work/topics/visa-friendly](https://theflyway.work/topics/visa-friendly)**
 
 Sorted with organizations actively hiring on Flyway first. For all 159 full quotes and source URLs (including multiple countries per organization), query [`data/visa-organizations.json`](../data/visa-organizations.json).
@@ -19,8 +19,8 @@ Sorted with organizations actively hiring on Flyway first. For all 159 full quot
 | **Trajectory Labs** | US | Work visa sponsorship available | "We sponsor visas, although we cannot successfully sponsor every visa for every role or candidate." | 7 | 2026-11-26 | [View on Flyway](https://theflyway.work/organizations/trajectory-labs) |
 | **Harvard University** | US | Work visa sponsorship available | "The University generally provides visa sponsorship only for researchers and faculty members." | 6 | 2026-11-24 | [View on Flyway](https://theflyway.work/explore?q=Harvard%20University) |
 | **Johns Hopkins University** | US | Work visa sponsorship available | "JHU limits H-1B sponsorship to full-time positions only." | 6 | 2026-11-25 | [View on Flyway](https://theflyway.work/organizations/johns-hopkins-university) |
-| **McGill University** | CA | Employer handles work-permit processing | "Immigration Services will assist in securing work permits for tenure-stream and tenured academic and librarian staff" | 6 | 2026-11-24 | [View on Flyway](https://theflyway.work/explore?q=McGill%20University) |
 | **IDinsight** | IN | Work visa sponsorship available | "IDinsight sponsors work authorization for international workers in our primary regions of work (Africa and Asia)." (+1 more in JSON) | 5 | 2026-11-26 | [View on Flyway](https://theflyway.work/organizations/idinsight) |
+| **McGill University** | CA | Employer handles work-permit processing | "Immigration Services will assist in securing work permits for tenure-stream and tenured academic and librarian staff" | 5 | 2026-11-24 | [View on Flyway](https://theflyway.work/explore?q=McGill%20University) |
 | **One Acre Fund** | BI, CD, KE, MW, ZM | Immigration & visa application assistance | "One Acre Fund can support a work permit for this role." (+4 more in JSON) | 5 | 2026-11-25 | [View on Flyway](https://theflyway.work/organizations/one-acre-fund) |
 | **Tesla** | AU | Work visa sponsorship available | "Automotive Service Technicians, Perth - Hiring at all experience levels, Visa Sponsorship Available" | 5 | 2026-11-26 | [View on Flyway](https://theflyway.work/explore?q=Tesla) |
 | **Carnegie Mellon University** | US | Work visa sponsorship available | "prepares and submits the H-1B application for most departments on campus" | 4 | 2026-11-24 | [View on Flyway](https://theflyway.work/explore?q=Carnegie%20Mellon%20University) |
