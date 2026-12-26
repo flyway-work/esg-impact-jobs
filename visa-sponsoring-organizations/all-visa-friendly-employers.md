@@ -13,8 +13,8 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **SLR Consulting** | 25 | 18 | Employer registry | [View on Flyway](https://theflyway.work/organizations/slr-consulting) |
 | **Google** | 21 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Google) |
 | **Mars** | 21 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Mars) |
-| **Nanyang Technological University** | 20 | 0 | Employer registry | [View on Flyway](https://theflyway.work/organizations/nanyang-technological-university) |
 | **EcoVadis** | 19 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=EcoVadis) |
+| **Nanyang Technological University** | 18 | 0 | Employer registry | [View on Flyway](https://theflyway.work/organizations/nanyang-technological-university) |
 | **GiveDirectly** | 17 | 16 | Employer registry | [View on Flyway](https://theflyway.work/organizations/givedirectly) |
 | **NVIDIA** | 16 | 3 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=NVIDIA) |
 | **Gates Foundation** | 15 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Gates%20Foundation) |
@@ -53,6 +53,7 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **One Acre Fund** | 5 | 2 | Yes (BI, CD, KE, MW, ZM) | [View on Flyway](https://theflyway.work/organizations/one-acre-fund) |
 | **Rutgers, The State University of New Jersey** | 5 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Rutgers%2C%20The%20State%20University%20of%20New%20Jersey) |
 | **Tesla** | 5 | 0 | Yes (AU) | [View on Flyway](https://theflyway.work/explore?q=Tesla) |
+| **University of Michigan** | 5 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/university-of-michigan) |
 | **White Circle** | 5 | 5 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=White%20Circle) |
 | **Carnegie Mellon University** | 4 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Carnegie%20Mellon%20University) |
 | **Clinton Health Access Initiative (CHAI)** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Clinton%20Health%20Access%20Initiative%20(CHAI)) |
@@ -97,7 +98,6 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Transparency International** | 2 | 2 | Yes (DE) | [View on Flyway](https://theflyway.work/explore?q=Transparency%20International) |
 | **UNITAR - United Nations Institute for Training and Research** | 2 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=UNITAR%20-%20United%20Nations%20Institute%20for%20Training%20and%20Research) |
 | **University of California, Los Angeles** | 2 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20California%2C%20Los%20Angeles) |
-| **University of Michigan** | 2 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Michigan) |
 | **Youth Impact** | 2 | 2 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Youth%20Impact) |
 | **Anthropic** | 1 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Anthropic) |
 | **Biodiversity Research Center, Academia Sinica** | 1 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Biodiversity%20Research%20Center%2C%20Academia%20Sinica) |

@@ -26,8 +26,8 @@ Finding climate, ESG, sustainability, research, and international development em
 | **SLR Consulting** | 25 | 18 | Verified employer | [View on Flyway](https://theflyway.work/organizations/slr-consulting) |
 | **Google** | 21 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Google) |
 | **Mars** | 21 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Mars) |
-| **Nanyang Technological University** | 20 | 0 | Verified employer | [View on Flyway](https://theflyway.work/organizations/nanyang-technological-university) |
 | **EcoVadis** | 19 | 4 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=EcoVadis) |
+| **Nanyang Technological University** | 18 | 0 | Verified employer | [View on Flyway](https://theflyway.work/organizations/nanyang-technological-university) |
 | **GiveDirectly** | 17 | 16 | Verified employer | [View on Flyway](https://theflyway.work/organizations/givedirectly) |
 | **NVIDIA** | 16 | 3 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=NVIDIA) |
 | **Gates Foundation** | 15 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Gates%20Foundation) |

@@ -1,7 +1,7 @@
 {
-  "synced_at_utc": "2026-12-26T02:03:00Z",
+  "synced_at_utc": "2026-12-26T07:36:42Z",
   "source": "https://theflyway.work/topics/remote",
-  "count": 709,
+  "count": 708,
   "jobs": [
     {
       "id": "9ee4097f-df69-441f-be3d-d93847aa0b19",
@@ -2442,41 +2442,6 @@
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "climate-and-energy"
-    },
-    {
-      "id": "f4955220-a265-4251-abd8-b2ed25f33cd6",
-      "title": "Sustainability Reporting Specialist (Seasonal)",
-      "organization": "Measurabl",
-      "organization_url": "https://theflyway.work/explore?q=Measurabl",
-      "summary": "Commercial buildings face utility benchmarking requirements that vary by jurisdiction. Measurabl helps property owners use utility and building data to meet those reporting obligations.",
-      "location": "United States",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": "USD 30–35/hour",
-      "flyway_url": "https://theflyway.work/jobs/f4955220-a265-4251-abd8-b2ed25f33cd6",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "ESG & Reporting",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "esg-sustainability-and-finance"
     },
     {
       "id": "76455cd8-bc69-4893-b993-a926531df0e7",

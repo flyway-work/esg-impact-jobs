@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-26T02:03:00Z",
+  "synced_at_utc": "2026-12-26T07:36:42Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 110,
@@ -529,6 +529,34 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "University of Michigan",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Case-by-case / limited visa sponsorship (not guaranteed)"
+      ],
+      "latest_checked_at": "2026-11-24",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 5,
+      "active_remote_jobs_on_flyway": 0,
+      "has_dedicated_flyway_page": true,
+      "flyway_url": "https://theflyway.work/organizations/university-of-michigan",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "case_by_case",
+          "support_type": "Case-by-case / limited visa sponsorship (not guaranteed)",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "the International Center will make a determination, on a case-by-case basis, whether H-1B sponsorship may be appropriate for a given position",
+          "checked_at": "2026-11-24",
+          "source_url": "https://internationalcenter.umich.edu/fsis/nonimmigrant-statuses-processes"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Carnegie Mellon University",
       "countries": [
         "US"
@@ -857,34 +885,6 @@
           "quote": "UCLA will support H-1B status for an individual who has been offered a full-time temporary position",
           "checked_at": "2026-11-25",
           "source_url": "https://internationalcenter.ucla.edu/employment-based/h-1b"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "University of Michigan",
-      "countries": [
-        "US"
-      ],
-      "support_types": [
-        "Case-by-case / limited visa sponsorship (not guaranteed)"
-      ],
-      "latest_checked_at": "2026-11-24",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 2,
-      "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": false,
-      "flyway_url": "https://theflyway.work/explore?q=University%20of%20Michigan",
-      "evidence": [
-        {
-          "country": "US",
-          "outcome": "case_by_case",
-          "support_type": "Case-by-case / limited visa sponsorship (not guaranteed)",
-          "evidence_type": "employer_policy",
-          "role": null,
-          "quote": "the International Center will make a determination, on a case-by-case basis, whether H-1B sponsorship may be appropriate for a given position",
-          "checked_at": "2026-11-24",
-          "source_url": "https://internationalcenter.umich.edu/fsis/nonimmigrant-statuses-processes"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -3742,22 +3742,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Nanyang Technological University",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 20,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Carbon & Energy",
-        "Climate & Environment",
-        "Policy & Programs",
-        "Sustainability"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/nanyang-technological-university",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "EcoVadis",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 19,
@@ -3769,6 +3753,22 @@
         "ESG"
       ],
       "flyway_url": "https://theflyway.work/explore?q=EcoVadis",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Nanyang Technological University",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 18,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Carbon & Energy",
+        "Climate & Environment",
+        "Policy & Programs",
+        "Sustainability"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/nanyang-technological-university",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4343,6 +4343,21 @@
         "Environmental Compliance"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Tesla",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "University of Michigan",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 5,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": true,
+      "countries_with_evidence": [
+        "US"
+      ],
+      "categories": [
+        "Other"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/university-of-michigan",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4966,21 +4981,6 @@
         "Climate & Environment"
       ],
       "flyway_url": "https://theflyway.work/explore?q=University%20of%20California%2C%20Los%20Angeles",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "University of Michigan",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 2,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": true,
-      "countries_with_evidence": [
-        "US"
-      ],
-      "categories": [
-        "Other"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=University%20of%20Michigan",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
