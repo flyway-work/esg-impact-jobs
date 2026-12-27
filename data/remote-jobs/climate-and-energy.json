@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-26T07:36:42Z",
+  "synced_at_utc": "2026-12-27T00:01:07Z",
   "sector": "climate-and-energy",
   "title": "Climate, Energy, Nature & Environment",
   "source": "https://theflyway.work/topics/climate",
-  "count": 297,
+  "count": 300,
   "jobs": [
     {
       "id": "9ee4097f-df69-441f-be3d-d93847aa0b19",
@@ -113,7 +113,7 @@
       "id": "1ae467aa-4e81-4663-8814-196bac37c213",
       "title": "Associate, Lead Exposure",
       "organization": "Clinton Health Access Initiative",
-      "organization_url": "https://theflyway.work/explore?q=Clinton%20Health%20Access%20Initiative",
+      "organization_url": "https://theflyway.work/organizations/clinton-health-access-initiative",
       "summary": "This role sits in CHAI’s program to reduce childhood lead exposure in low- and middle-income countries, where elevated blood lead levels can impair cognitive development.",
       "location": "Not specified",
       "work_formats": [
@@ -215,7 +215,7 @@
       "id": "7cc3eaa2-97df-4c91-8fab-7e4c7fd9bc59",
       "title": "Research Fellow — Theoretical Ecology",
       "organization": "Fairer Fields",
-      "organization_url": "https://theflyway.work/explore?q=Fairer%20Fields",
+      "organization_url": "https://theflyway.work/organizations/fairer-fields",
       "summary": "How predictable are the effects of insecticides on animal populations? Fairer Fields is studying that question to understand how agricultural interventions might affect insect communities and ecosystems.",
       "location": "United States",
       "work_formats": [
@@ -761,7 +761,7 @@
       "id": "9b0edae7-bfaa-4dc8-ab6e-9ab4461f6e55",
       "title": "Consumer Package Group (CPG) Sales Director",
       "organization": "Arva Intelligence",
-      "organization_url": "https://theflyway.work/explore?q=Arva%20Intelligence",
+      "organization_url": "https://theflyway.work/organizations/arva-intelligence",
       "summary": "Arva’s software connects agricultural data with sustainability commitments at large consumer goods companies. This role focuses on existing accounts that span agronomy, commercial, and sustainability teams.",
       "location": "Not specified",
       "work_formats": [
@@ -1048,7 +1048,7 @@
       "id": "3188f818-6e7e-44f9-8d01-b33cfb4bd247",
       "title": "Policy Manager - Chain of Custody (m-f-d)",
       "organization": "FSC International",
-      "organization_url": "https://theflyway.work/explore?q=FSC%20International",
+      "organization_url": "https://theflyway.work/organizations/fsc-international",
       "summary": "The Forest Stewardship Council sets requirements for tracing certified products through supply chains. This role focuses on the quality and consistent application of its chain of custody standards.",
       "location": "Asia-Pacific",
       "work_formats": [
@@ -1187,7 +1187,7 @@
       "id": "52e7edf0-a48c-4b68-8ddf-61a7799c8a7b",
       "title": "Project Lead, K-12 Education (Energize Schools)",
       "organization": "Strategic Energy Innovations",
-      "organization_url": "https://theflyway.work/explore?q=Strategic%20Energy%20Innovations",
+      "organization_url": "https://theflyway.work/organizations/strategic-energy-innovations",
       "summary": "SEI helps schools put climate and clean energy education into practice. This role supports New York educators as climate learning becomes a requirement across public schools.",
       "location": "United States",
       "work_formats": [
@@ -1330,7 +1330,7 @@
       "id": "76455cd8-bc69-4893-b993-a926531df0e7",
       "title": "Lead Climate Action Coordinator (Climate Corps Fellowship)",
       "organization": "Strategic Energy Innovations",
-      "organization_url": "https://theflyway.work/explore?q=Strategic%20Energy%20Innovations",
+      "organization_url": "https://theflyway.work/organizations/strategic-energy-innovations",
       "summary": "The Climate Corps Fellowship helps California community colleges advance climate action. This placement supports a statewide effort to strengthen campus practices and make sustainability reporting more useful.",
       "location": "United States",
       "work_formats": [
@@ -1349,42 +1349,6 @@
       "visa_friendly": false,
       "visa_evidence": null,
       "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "f867bff2-80d5-4a11-bd6c-618dc4717ef1",
-      "title": "Climate Analyst",
-      "organization": "Pulsora",
-      "organization_url": "https://theflyway.work/explore?q=Pulsora",
-      "summary": "Pulsora’s software helps enterprises track sustainability and comply with reporting requirements. This role works between customers and product developers on how the platform handles climate decisions.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": "USD 60,000–70,000/year",
-      "flyway_url": "https://theflyway.work/jobs/f867bff2-80d5-4a11-bd6c-618dc4717ef1",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Carbon & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
       "visa_policy_url": null,
       "open_to_career_changers": false,
       "career_change_evidence": null,
@@ -1474,7 +1438,7 @@
       "id": "b0b87768-7df8-4c31-8594-f41ab13beb95",
       "title": "Analyst (Energy and Climate Modeling)",
       "organization": "Energy Innovation",
-      "organization_url": "https://theflyway.work/explore?q=Energy%20Innovation",
+      "organization_url": "https://theflyway.work/organizations/energy-innovation",
       "summary": "Energy Innovation helps philanthropic organizations decide where climate funding could do the most good. Its research team uses quantitative models to compare energy policies and their potential effects.",
       "location": "United States",
       "work_formats": [
@@ -2302,7 +2266,7 @@
       "id": "59294360-9494-42d9-846d-3820f8f74533",
       "title": "Head of Technical Solutions",
       "organization": "CREW Carbon",
-      "organization_url": "https://theflyway.work/explore?q=CREW%20Carbon",
+      "organization_url": "https://theflyway.work/organizations/crew-carbon",
       "summary": "CREW wants utilities and municipalities to adopt its wastewater treatment technology. This role brings utility requirements into decisions about product development and how equipment fits existing operations.",
       "location": "United States",
       "work_formats": [
@@ -2338,7 +2302,7 @@
       "id": "6d526942-adf4-4913-822c-2d4efb92a8f8",
       "title": "Staff Scientist, Modeling Applications",
       "organization": "[C]Worthy",
-      "organization_url": "https://theflyway.work/explore?q=%5BC%5DWorthy",
+      "organization_url": "https://theflyway.work/organizations/c-worthy",
       "summary": "This C-Worthy role helps address the challenge of measuring carbon removal in a dynamic ocean by making research-grade models useful for real-world decisions.",
       "location": "United States",
       "work_formats": [
@@ -2374,7 +2338,7 @@
       "id": "cb62b16c-ff0e-4bdf-98e8-7a4926969cba",
       "title": "Call Team Volunteer",
       "organization": "Greenpeace UK",
-      "organization_url": "https://theflyway.work/explore?q=Greenpeace%20UK",
+      "organization_url": "https://theflyway.work/organizations/greenpeace-uk",
       "summary": "Greenpeace’s Call Team offers a way to participate for people who find it difficult to campaign in person. Volunteers speak with existing supporters rather than cold-calling.",
       "location": "Not specified",
       "work_formats": [
@@ -2409,7 +2373,7 @@
       "id": "d79829eb-34f6-4422-991e-98ae25733338",
       "title": "Program Officer",
       "organization": "Greenhouse Gas Management Institute",
-      "organization_url": "https://theflyway.work/explore?q=Greenhouse%20Gas%20Management%20Institute",
+      "organization_url": "https://theflyway.work/organizations/greenhouse-gas-management-institute",
       "summary": "The Greenhouse Gas Management Institute helps strengthen how countries measure, report and verify emissions. Its international projects also support greenhouse gas inventories, mitigation planning and climate governance.",
       "location": "Not specified",
       "work_formats": [
@@ -2800,7 +2764,7 @@
       "id": "0b1b72d6-db11-4e9d-8f33-9f9f7a30d4c3",
       "title": "Faculty Member, Course 401: GHG Verification for Inventories and Projects",
       "organization": "Greenhouse Gas Management Institute",
-      "organization_url": "https://theflyway.work/explore?q=Greenhouse%20Gas%20Management%20Institute",
+      "organization_url": "https://theflyway.work/organizations/greenhouse-gas-management-institute",
       "summary": "Help the Greenhouse Gas Management Institute develop professional expertise in greenhouse gas verification. This course covers inventories and projects using ISO 14064 Part 3 as its framework.",
       "location": "Not specified",
       "work_formats": [
@@ -3119,7 +3083,7 @@
       "id": "a0a28167-3d7c-4335-9077-c5e078a4048f",
       "title": "Transformative Technology Lead, South America Fire Fund",
       "organization": "Conservation X Labs",
-      "organization_url": "https://theflyway.work/explore?q=Conservation%20X%20Labs",
+      "organization_url": "https://theflyway.work/organizations/conservation-x-labs",
       "summary": "The South America Fire Fund seeks to prevent fire from driving lasting ecological damage in the Amazon, Pantanal, and Chiquitania. This role shapes its technology effort.",
       "location": "Multiple countries",
       "work_formats": [
@@ -3365,7 +3329,7 @@
       "id": "fe2ba696-0e2f-4f44-8d06-fb494fcf65a4",
       "title": "Research Manager, Electricity Policy",
       "organization": "Clean Prosperity",
-      "organization_url": "https://theflyway.work/explore?q=Clean%20Prosperity",
+      "organization_url": "https://theflyway.work/organizations/clean-prosperity",
       "summary": "Clean Prosperity seeks a path to net-zero emissions that Canadians can afford. This role covers federal and provincial electricity policy, including its links to generation and transportation.",
       "location": "Canada",
       "work_formats": [
@@ -3388,6 +3352,147 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": null,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": null,
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "climate-and-energy"
+    },
+    {
+      "id": "221b3c60-6fe9-42ba-bdc2-9bd2072ef12c",
+      "title": "Senior Protected Areas Policy Advisor",
+      "organization": "Central Coast Indigenous Resource Alliance",
+      "organization_url": "https://theflyway.work/organizations/central-coast-indigenous-resource-alliance",
+      "summary": "Provide senior policy, negotiation and management expertise for Nation-directed Indigenous Protected and Conserved Areas and marine protected areas in British Columbia.",
+      "location": "Canada",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [],
+      "language_requirement": null,
+      "compensation": null,
+      "flyway_url": "https://theflyway.work/jobs/221b3c60-6fe9-42ba-bdc2-9bd2072ef12c",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Nature & Biodiversity",
+      "visa_sponsorship": "local_auth_required",
+      "visa_friendly": false,
+      "visa_evidence": "Legally permitted to work in Canada.",
+      "visa_basis": "job_notice",
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": 5,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": "2027-01-22",
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "climate-and-energy"
+    },
+    {
+      "id": "c802478c-2bb1-42ba-8de9-1c57116e0591",
+      "title": "Program Manager or Director, EC3 Community and Market Insights",
+      "organization": "Building Transparency",
+      "organization_url": "https://theflyway.work/explore?q=Building%20Transparency",
+      "summary": "Grow the EC3 community and translate environmental product and lifecycle data into practical insights for lower-carbon construction decisions across the built environment.",
+      "location": "Worldwide",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": "USD 85,000–120,000/year · USD 120,000–140,000/year",
+      "flyway_url": "https://theflyway.work/jobs/c802478c-2bb1-42ba-8de9-1c57116e0591",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Carbon & Energy",
+      "visa_sponsorship": "unknown",
+      "visa_friendly": false,
+      "visa_evidence": null,
+      "visa_basis": null,
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": null,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": "2027-01-18",
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "climate-and-energy"
+    },
+    {
+      "id": "bdc62397-94f1-4cf8-acbf-0b8cfc5cd97a",
+      "title": "Senior ServiceNow Administrator",
+      "organization": "Verra",
+      "organization_url": "https://theflyway.work/organizations/verra",
+      "summary": "Administer Verra’s ServiceNow customer service and IT service platforms, workflow automation and integrations to support a global climate standards nonprofit.",
+      "location": "Worldwide",
+      "work_formats": [
+        "Remote"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": null,
+      "flyway_url": "https://theflyway.work/jobs/bdc62397-94f1-4cf8-acbf-0b8cfc5cd97a",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Climate & Environment",
+      "visa_sponsorship": "unknown",
+      "visa_friendly": false,
+      "visa_evidence": null,
+      "visa_basis": null,
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": 5,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": null,
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "climate-and-energy"
+    },
+    {
+      "id": "09f20f2e-5399-497d-a634-88e72e0ee6a4",
+      "title": "Part-Time Clean Transportation & Sustainability Associate",
+      "organization": "Catalyst Mobility",
+      "organization_url": "https://theflyway.work/organizations/catalyst-mobility",
+      "summary": "Support Illinois EPA Clean Ports and zero-emission transport research, renewable energy assessments, resilience planning and stakeholder engagement, up to 30 hours weekly.",
+      "location": "United States",
+      "work_formats": [
+        "Remote",
+        "Part-time"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": "USD 26–31/hour",
+      "flyway_url": "https://theflyway.work/jobs/09f20f2e-5399-497d-a634-88e72e0ee6a4",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Climate & Environment",
+      "visa_sponsorship": "unknown",
+      "visa_friendly": false,
+      "visa_evidence": null,
+      "visa_basis": null,
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": 1,
       "remote_scope": "unknown",
       "allowed_work_locations": [],
       "remote_scope_evidence": null,
@@ -3586,7 +3691,7 @@
       "id": "25eb1e69-d2c8-4740-8278-080d092f2985",
       "title": "Sustainable Farming Officer - Northern Ireland",
       "organization": "Nature Friendly Farming Network",
-      "organization_url": "https://theflyway.work/explore?q=Nature%20Friendly%20Farming%20Network",
+      "organization_url": "https://theflyway.work/organizations/nature-friendly-farming-network",
       "summary": "This officer helps farmers across Northern Ireland adopt practices that benefit wildlife and climate resilience. The post connects farmers with local partners and supports Ulster Wildlife’s barn owl conservation.",
       "location": "United Kingdom",
       "work_formats": [
@@ -3624,7 +3729,7 @@
       "id": "e84704f6-207d-4141-8d2a-af9cb77ac536",
       "title": "Country Manager - England",
       "organization": "Nature Friendly Farming Network",
-      "organization_url": "https://theflyway.work/explore?q=Nature%20Friendly%20Farming%20Network",
+      "organization_url": "https://theflyway.work/organizations/nature-friendly-farming-network",
       "summary": "The England lead helps farmers shape policy and adopt practices that support biodiversity. The role links the network’s national strategy to what farmers need on the ground.",
       "location": "United Kingdom",
       "work_formats": [
@@ -3662,7 +3767,7 @@
       "id": "804786ad-9535-4426-b00a-c9f54bd7de93",
       "title": "Junior Technical Manager, Jakarta - Indonesia (12-month contract)",
       "organization": "Smart Freight Centre",
-      "organization_url": "https://theflyway.work/explore?q=Smart%20Freight%20Centre",
+      "organization_url": "https://theflyway.work/organizations/smart-freight-centre",
       "summary": "Indonesia’s freight electrification programme needs evidence about where electric trucks could replace diesel fleets. This role combines field research with quantitative analysis.",
       "location": "Indonesia",
       "work_formats": [
@@ -3809,7 +3914,7 @@
       "id": "17b55ec8-dbbd-47d2-b5dc-be5a20a8ff0c",
       "title": "Indigenous Land Trust Project Coordinator",
       "organization": "Alliance of Canadian Land Trusts",
-      "organization_url": "https://theflyway.work/explore?q=Alliance%20of%20Canadian%20Land%20Trusts",
+      "organization_url": "https://theflyway.work/organizations/alliance-of-canadian-land-trusts",
       "summary": "Indigenous land trusts and the Alliance guide this national conservation initiative. Project partners retain responsibility for strategy, technical decisions and substantive outputs.",
       "location": "Canada",
       "work_formats": [
@@ -3846,7 +3951,7 @@
       "id": "98a40281-f9c0-4759-87e6-0e3fba8ef3cd",
       "title": "Indigenous Conservation Assistant",
       "organization": "Alliance of Canadian Land Trusts",
-      "organization_url": "https://theflyway.work/explore?q=Alliance%20of%20Canadian%20Land%20Trusts",
+      "organization_url": "https://theflyway.work/organizations/alliance-of-canadian-land-trusts",
       "summary": "This youth position offers training and mentoring through a national initiative that helps Indigenous communities advance conservation through land trusts.",
       "location": "Canada",
       "work_formats": [
@@ -3883,7 +3988,7 @@
       "id": "1485ad29-f924-42fa-8a34-b5590356f755",
       "title": "Berater:in für ökologischen Landbau (m/w/d) - Region Niederbayern u. Bayerischer Wald",
       "organization": "Beratung für Naturland",
-      "organization_url": "https://theflyway.work/explore?q=Beratung%20f%C3%BCr%20Naturland",
+      "organization_url": "https://theflyway.work/organizations/beratung-fur-naturland",
       "summary": "The advisory team works with organic livestock producers across Lower Bavaria and the Bavarian Forest, with particular emphasis on dairy herds.",
       "location": "Germany",
       "work_formats": [
@@ -3920,7 +4025,7 @@
       "id": "b130babc-fd32-4051-85dd-ef7e6012f8bc",
       "title": "Berater:in für ökologischen Landbau (m/w/d) - Region Allgäu und Vorarlberg",
       "organization": "Beratung für Naturland",
-      "organization_url": "https://theflyway.work/explore?q=Beratung%20f%C3%BCr%20Naturland",
+      "organization_url": "https://theflyway.work/organizations/beratung-fur-naturland",
       "summary": "Organic cattle and dairy farming in the Allgäu and Vorarlberg is the focus of this advisory role with Naturland’s producer network.",
       "location": "Germany",
       "work_formats": [
@@ -4179,7 +4284,7 @@
       "id": "5df648c3-2b6a-4471-84bf-87e2b815a2ed",
       "title": "Senior Associate - Corporate Development",
       "organization": "Mati Carbon PBC",
-      "organization_url": "https://theflyway.work/explore?q=Mati%20Carbon%20PBC",
+      "organization_url": "https://theflyway.work/organizations/mati-carbon-pbc",
       "summary": "Expanding carbon removal on small farms depends on access to capital. This role connects climate policy and agricultural markets with the company’s financing choices.",
       "location": "India",
       "work_formats": [
@@ -4215,7 +4320,7 @@
       "id": "8e9dd3c8-1f19-4582-ae63-238fd58579fb",
       "title": "Research / Lead / Chief Scientist",
       "organization": "Mati Carbon PBC",
-      "organization_url": "https://theflyway.work/explore?q=Mati%20Carbon%20PBC",
+      "organization_url": "https://theflyway.work/organizations/mati-carbon-pbc",
       "summary": "The scientific case for spreading ground rock on small farms depends on credible evidence about how much carbon stays out of the atmosphere.",
       "location": "Worldwide",
       "work_formats": [
@@ -4359,7 +4464,7 @@
       "id": "1711fcf7-b6a1-4727-9f0b-e8ebf8c326d2",
       "title": "GHG Quantification & Geospatial Software Engineer Project/Product Manager",
       "organization": "Terra Global Capital LLC",
-      "organization_url": "https://theflyway.work/explore?q=Terra%20Global%20Capital%20LLC",
+      "organization_url": "https://theflyway.work/organizations/terra-global-capital-llc",
       "summary": "Terra Global uses satellite imagery and field measurements to quantify emissions reductions and carbon removals from nature-based projects for verification under carbon market standards.",
       "location": "United States",
       "work_formats": [
@@ -4396,7 +4501,7 @@
       "id": "8de67190-a4f8-4bd8-9340-b2a22fe2966c",
       "title": "Local Project Coordinator - Équateur Province, DRC for Gender Outcomes in Jurisdictional REDD+ Program",
       "organization": "Terra Global Capital LLC",
-      "organization_url": "https://theflyway.work/explore?q=Terra%20Global%20Capital%20LLC",
+      "organization_url": "https://theflyway.work/organizations/terra-global-capital-llc",
       "summary": "Terra Global is piloting a way to finance gender outcomes in a forest conservation program in the Democratic Republic of the Congo using the W+ Standard.",
       "location": "Democratic Republic of the Congo",
       "work_formats": [
@@ -4800,7 +4905,7 @@
       "id": "277aa0a7-5f88-4644-b187-e5f86613e474",
       "title": "Project Coordinator Ukraine",
       "organization": "Green.Earth",
-      "organization_url": "https://theflyway.work/explore?q=Green.Earth",
+      "organization_url": "https://theflyway.work/organizations/green-earth",
       "summary": "Green Earth needs a local representative for agricultural carbon projects that help landowners and farmers earn credits through improved land management.",
       "location": "Ukraine",
       "work_formats": [
@@ -4838,7 +4943,7 @@
       "id": "4c388ffb-f0b1-4c5f-adc9-8f7429cdb3f0",
       "title": "Director, International Advocacy and Diplomacy",
       "organization": "Opportunity Green",
-      "organization_url": "https://theflyway.work/explore?q=Opportunity%20Green",
+      "organization_url": "https://theflyway.work/organizations/opportunity-green",
       "summary": "Opportunity Green works with climate-vulnerable countries to give them a stronger voice in international negotiations over emissions from shipping and aviation.",
       "location": "Belgium",
       "work_formats": [
@@ -5084,7 +5189,7 @@
       "id": "94ca72a4-5692-4ace-a7de-84235f55ad94",
       "title": "Human Dimensions Research Manager (SME II) - Temp",
       "organization": "FedWriters, Inc.",
-      "organization_url": "https://theflyway.work/explore?q=FedWriters%2C%20Inc.",
+      "organization_url": "https://theflyway.work/organizations/fedwriters-inc",
       "summary": "NOAA’s ocean acidification research needs to reach the people who can act on it, from coastal managers to tribal communities. This role connects the science with those groups.",
       "location": "United States",
       "work_formats": [
@@ -5118,7 +5223,7 @@
       "id": "ae2115ec-20d2-44bb-a929-2e10af81cde1",
       "title": "NOAA WPO Precipitation Prediction Grand Challenge (PPGC) Senior Science Advisor (Chief Scientist)",
       "organization": "FedWriters, Inc.",
-      "organization_url": "https://theflyway.work/explore?q=FedWriters%2C%20Inc.",
+      "organization_url": "https://theflyway.work/organizations/fedwriters-inc",
       "summary": "NOAA’s Precipitation Prediction Grand Challenge aims to put advances in precipitation research to work in weather forecasting. This position brings together contributors across the agency’s enterprise-wide initiative.",
       "location": "United States",
       "work_formats": [
@@ -5152,7 +5257,7 @@
       "id": "d5a8d8fd-35e9-4a29-89a4-602e8fc5453d",
       "title": "Associate Public Funding Officer, Pacific",
       "organization": "National Forest Foundation",
-      "organization_url": "https://theflyway.work/explore?q=National%20Forest%20Foundation",
+      "organization_url": "https://theflyway.work/organizations/national-forest-foundation",
       "summary": "The National Forest Foundation partners with the US Forest Service to strengthen forests and watersheds. This role focuses on public funding opportunities across the western regions the foundation serves.",
       "location": "United States",
       "work_formats": [
@@ -5224,7 +5329,7 @@
       "id": "cf7124a3-bb79-42a0-a31c-8adefb32a3a1",
       "title": "Alumni and Careers — “Manager” or “Head of”",
       "organization": "New Roots Institute",
-      "organization_url": "https://theflyway.work/explore?q=New%20Roots%20Institute",
+      "organization_url": "https://theflyway.work/organizations/new-roots-institute",
       "summary": "New Roots Institute trains students to challenge factory farming through advocacy. Its alumni and careers team helps past fellows continue that work after the programme ends.",
       "location": "North America",
       "work_formats": [
@@ -6372,7 +6477,7 @@
       "id": "8248ecf3-7728-4ace-abf4-7f124c3e1e2d",
       "title": "Challenge Manager, Accelerated Restoration Grand Challenge",
       "organization": "Conservation X Labs",
-      "organization_url": "https://theflyway.work/explore?q=Conservation%20X%20Labs",
+      "organization_url": "https://theflyway.work/organizations/conservation-x-labs",
       "summary": "Conservation X Labs is running a competition within its South America fire initiative. The challenge seeks approaches that restore burned areas faster so they are less likely to burn again.",
       "location": "United States",
       "work_formats": [
@@ -6480,7 +6585,7 @@
       "id": "4f96a936-d392-4838-bdc7-bbc5818c554e",
       "title": "Lead Project Manager, Equitable Electric Mobility",
       "organization": "Catalyst Mobility",
-      "organization_url": "https://theflyway.work/explore?q=Catalyst%20Mobility",
+      "organization_url": "https://theflyway.work/organizations/catalyst-mobility",
       "summary": "Catalyst Mobility works to make clean transportation more equitable. This role supports a coalition that helps environmental justice organizations influence electric mobility policy and practice.",
       "location": "United States",
       "work_formats": [
@@ -6910,7 +7015,7 @@
       "id": "714aca05-9b8c-44d6-bd51-73895d03b333",
       "title": "Program Officer / Senior Program Officer, Forest Carbon",
       "organization": "Verra",
-      "organization_url": "https://theflyway.work/explore?q=Verra",
+      "organization_url": "https://theflyway.work/organizations/verra",
       "summary": "Verra develops standards that account for emissions reductions and removals from forest projects. This role helps make the methods usable for organisations applying those standards in practice.",
       "location": "Not specified",
       "work_formats": [
@@ -7200,7 +7305,7 @@
       "id": "6ba203d7-59d1-4273-abe3-61d3546639f3",
       "title": "Food Waste Consultant",
       "organization": "KITRO",
-      "organization_url": "https://theflyway.work/explore?q=KITRO",
+      "organization_url": "https://theflyway.work/organizations/kitro",
       "summary": "KITRO helps hospitality and food service clients see where food is being wasted. The role turns the company’s measurement tools into practical changes customers can make in their kitchens.",
       "location": "Germany",
       "work_formats": [
@@ -7346,7 +7451,7 @@
       "id": "f455252e-9120-435b-a33e-381e80cb0a83",
       "title": "Director, River Restoration, Mid-Atlantic Region",
       "organization": "American Rivers",
-      "organization_url": "https://theflyway.work/explore?q=American%20Rivers",
+      "organization_url": "https://theflyway.work/organizations/american-rivers",
       "summary": "American Rivers works with communities and partners to improve rivers for people and wildlife. This director focuses on delivering physical restoration projects across the Mid-Atlantic region.",
       "location": "United States",
       "work_formats": [
@@ -7382,7 +7487,7 @@
       "id": "393248e9-ed83-4f31-be4c-fb9615ea3cb8",
       "title": "Senior Manager, Development Operations (REMOTE)",
       "organization": "Terraformation",
-      "organization_url": "https://theflyway.work/explore?q=Terraformation",
+      "organization_url": "https://theflyway.work/organizations/terraformation",
       "summary": "Terraformation is expanding the funding behind its work through philanthropy and institutional partnerships. This role helps the development team align growing commitments with programme and financial needs.",
       "location": "United States",
       "work_formats": [
@@ -7525,7 +7630,7 @@
       "id": "9729a824-eda7-4e5b-9500-cf78740f8522",
       "title": "Associate Director - Clean Cooling Collaborative",
       "organization": "ClimateWorks Foundation",
-      "organization_url": "https://theflyway.work/explore?q=ClimateWorks%20Foundation",
+      "organization_url": "https://theflyway.work/organizations/climateworks-foundation",
       "summary": "The Clean Cooling Collaborative works to make cooling more efficient and affordable in Southeast Asia. Its priorities include better appliances and access for communities vulnerable to extreme heat.",
       "location": "Asia",
       "work_formats": [
@@ -7560,7 +7665,7 @@
       "id": "99683802-8207-437b-9968-a77b59277c91",
       "title": "Director of Climate and Restoration",
       "organization": "Preferred by Nature",
-      "organization_url": "https://theflyway.work/explore?q=Preferred%20by%20Nature",
+      "organization_url": "https://theflyway.work/organizations/preferred-by-nature",
       "summary": "Preferred by Nature works on sustainable land management and climate-friendly practices. This director joins its Sustainability Certification division and leads the organisation’s shift towards a wider climate and restoration offering.",
       "location": "Not specified",
       "work_formats": [
@@ -7810,7 +7915,7 @@
       "id": "87b343fd-cd30-4bde-94ff-c8358097adf5",
       "title": "Associate Director, Business Development & Strategic Partnerships",
       "organization": "WeaveGrid",
-      "organization_url": "https://theflyway.work/explore?q=WeaveGrid",
+      "organization_url": "https://theflyway.work/organizations/weavegrid",
       "summary": "WeaveGrid builds software that helps the electricity grid accommodate transport electrification. This role covers commercial opportunities with utilities and collaboration with vehicle, battery, and charging companies.",
       "location": "United States",
       "work_formats": [
@@ -7954,7 +8059,7 @@
       "id": "ba79cb0b-785a-4456-b379-8c56de09b537",
       "title": "Manager, Policy and Regulatory Affairs",
       "organization": "WeaveGrid",
-      "organization_url": "https://theflyway.work/explore?q=WeaveGrid",
+      "organization_url": "https://theflyway.work/organizations/weavegrid",
       "summary": "WeaveGrid’s utility customers build managed electric vehicle charging and virtual power plant programmes within regulatory rules. This role tracks the policy environment for assigned regions in the United States.",
       "location": "United States",
       "work_formats": [
@@ -8134,7 +8239,7 @@
       "id": "11069006-1b34-4540-9a9e-5cbb1c7c886c",
       "title": "ESG/Sustainability Consultant 1",
       "organization": "Apex Companies",
-      "organization_url": "https://theflyway.work/explore?q=Apex%20Companies",
+      "organization_url": "https://theflyway.work/organizations/apex-companies",
       "summary": "Apex helps organizations understand and substantiate their environmental and sustainability performance. This early-career role supports corporate reporting that relies on credible data about impacts such as emissions and resource use.",
       "location": "United States",
       "work_formats": [
@@ -8169,7 +8274,7 @@
       "id": "41d54744-0a3a-41a4-ab31-ea85c62af652",
       "title": "ESG/Sustainability Consultant 2",
       "organization": "Apex Companies",
-      "organization_url": "https://theflyway.work/explore?q=Apex%20Companies",
+      "organization_url": "https://theflyway.work/organizations/apex-companies",
       "summary": "Apex helps organizations produce reliable environmental and sustainability information for stakeholders. This role sits in a growing consulting practice that works with corporate data.",
       "location": "United States",
       "work_formats": [
@@ -8204,7 +8309,7 @@
       "id": "e96738a6-4561-4d5e-876c-3d2461b9120b",
       "title": "Account Executive Germany - KITRO, AI Food Waste Solution",
       "organization": "KITRO",
-      "organization_url": "https://theflyway.work/explore?q=KITRO",
+      "organization_url": "https://theflyway.work/organizations/kitro",
       "summary": "KITRO helps hotels, restaurants and canteens measure food waste and find ways to prevent it. This sales role supports the technology company’s expansion into the German market.",
       "location": "Europe",
       "work_formats": [
@@ -8277,7 +8382,7 @@
       "id": "cdb39910-42fc-4dd1-af81-4f69c69214c7",
       "title": "Global Head, Commercialization",
       "organization": "Terraformation",
-      "organization_url": "https://theflyway.work/explore?q=Terraformation",
+      "organization_url": "https://theflyway.work/organizations/terraformation",
       "summary": "Terraformation supports biodiverse forest restoration projects that aim to benefit communities and the climate. This role connects that project portfolio with demand and funding in voluntary carbon markets.",
       "location": "United States",
       "work_formats": [
@@ -8422,7 +8527,7 @@
       "id": "211beb7c-40bf-4a2d-8647-b10644a68a07",
       "title": "Carbon Accountant - Contract Position",
       "organization": "Greenplaces",
-      "organization_url": "https://theflyway.work/explore?q=Greenplaces",
+      "organization_url": "https://theflyway.work/organizations/greenplaces",
       "summary": "Organizations need credible carbon footprints to report their climate impact and decide where to cut emissions. This consulting role supports several clients through that work.",
       "location": "North America",
       "work_formats": [
@@ -8459,7 +8564,7 @@
       "id": "4e83a7fd-81a9-4f70-9de5-e23846037be5",
       "title": "Sustainability Reporting Manager",
       "organization": "Greenplaces",
-      "organization_url": "https://theflyway.work/explore?q=Greenplaces",
+      "organization_url": "https://theflyway.work/organizations/greenplaces",
       "summary": "Greenplaces helps corporate suppliers respond to sustainability reporting requirements from their customers. This role focuses on a portfolio of organizations working across disclosure, ratings and emissions frameworks.",
       "location": "Not specified",
       "work_formats": [
@@ -9113,7 +9218,7 @@
       "id": "a9b8a58e-d2d2-44fe-ab0d-553c18a89b6c",
       "title": "Southeast Regional Director",
       "organization": "American Rivers",
-      "organization_url": "https://theflyway.work/explore?q=American%20Rivers",
+      "organization_url": "https://theflyway.work/organizations/american-rivers",
       "summary": "American Rivers wants healthier and more resilient rivers across the Southeast. This regional director connects the organization’s national conservation strategy with local programs and partners across several states.",
       "location": "United States",
       "work_formats": [
@@ -9185,7 +9290,7 @@
       "id": "10fd60db-a561-4e4b-b82f-18bb96e1ea96",
       "title": "Building Energy Certification Technician",
       "organization": "OEKOPLAN",
-      "organization_url": "https://theflyway.work/explore?q=OEKOPLAN",
+      "organization_url": "https://theflyway.work/organizations/oekoplan",
       "summary": "Building energy specialists use technical documents and site measurements to assess how much energy properties use. This role helps them assemble the information needed for certification and audits.",
       "location": "Czechia",
       "work_formats": [
@@ -9363,7 +9468,7 @@
       "id": "6b8dac0f-b3b4-4c09-a056-09f8b1c09dda",
       "title": "Sustainability & Carbon Analyst (Talent Pool)",
       "organization": "D2B",
-      "organization_url": "https://theflyway.work/explore?q=D2B",
+      "organization_url": "https://theflyway.work/organizations/d2b",
       "summary": "Organizations need reliable emissions records before they can report progress on sustainability. This talent pool is for future analyst opportunities supporting clients with data from multiple sites.",
       "location": "Philippines",
       "work_formats": [
@@ -9399,7 +9504,7 @@
       "id": "f6482f43-928a-4418-ab87-903649d29bc8",
       "title": "Associate Director of Food Service",
       "organization": "EVERY™",
-      "organization_url": "https://theflyway.work/explore?q=EVERY%E2%84%A2",
+      "organization_url": "https://theflyway.work/organizations/every",
       "summary": "Lead the launch of EVERY’s dedicated food service channel for egg proteins made through precision fermentation, bringing its ingredients to restaurants, bakeries, cafés, and institutions.",
       "location": "United States",
       "work_formats": [
@@ -9506,7 +9611,7 @@
       "id": "639063e1-054b-4fb4-8129-5f6fd9e7fd24",
       "title": "Student Communications Assistant",
       "organization": "Stanford Center for Human and Planetary Health",
-      "organization_url": "https://theflyway.work/explore?q=Stanford%20Center%20for%20Human%20and%20Planetary%20Health",
+      "organization_url": "https://theflyway.work/organizations/stanford-center-for-human-and-planetary-health",
       "summary": "Stanford’s Center for Human and Planetary Health connects research on human health with topics including climate, pollution, disease ecology and food systems. This role helps bring that work to wider audiences.",
       "location": "Not specified",
       "work_formats": [
@@ -9541,7 +9646,7 @@
       "id": "3d1a109c-8448-412e-b657-bb9cd80bf115",
       "title": "Associate, Federal & External Affairs, U.S. Climate Alliance",
       "organization": "United Nations Foundation",
-      "organization_url": "https://theflyway.work/explore?q=United%20Nations%20Foundation",
+      "organization_url": "https://theflyway.work/organizations/united-nations-foundation",
       "summary": "The US Climate Alliance helps governors advance state climate and clean energy goals. This position supports coordination across member governments, federal institutions and partner organizations.",
       "location": "United States",
       "work_formats": [
@@ -9577,7 +9682,7 @@
       "id": "35264b7e-5d63-43e4-ba60-3e2363192ff8",
       "title": "Sustainability Specialist",
       "organization": "Preferred by Nature",
-      "organization_url": "https://theflyway.work/explore?q=Preferred%20by%20Nature",
+      "organization_url": "https://theflyway.work/organizations/preferred-by-nature",
       "summary": "Preferred by Nature helps agricultural and forestry producers make their practices more sustainable. This role supports certification in Japan and East Asia, where clients need evidence that they meet relevant standards.",
       "location": "Not specified",
       "work_formats": [
@@ -9720,7 +9825,7 @@
       "id": "75d58581-a1ce-4ef6-b7cf-b889cdc75677",
       "title": "Board of Directors Member",
       "organization": "New Roots Institute",
-      "organization_url": "https://theflyway.work/explore?q=New%20Roots%20Institute",
+      "organization_url": "https://theflyway.work/organizations/new-roots-institute",
       "summary": "New Roots Institute seeks board members to guide a nonprofit dedicated to ending factory farming. The board supports the organization's long-term direction and alignment with its charitable purpose.",
       "location": "North America",
       "work_formats": [
@@ -9755,7 +9860,7 @@
       "id": "478f7848-2349-4605-9da6-7ba1984986ca",
       "title": "Senior Energy Markets Program Manager",
       "organization": "Microsoft",
-      "organization_url": "https://theflyway.work/explore?q=Microsoft",
+      "organization_url": "https://theflyway.work/organizations/microsoft",
       "summary": "Microsoft’s cloud infrastructure depends on power that is available, affordable, and consistent with sustainability goals. This energy markets role supports data center growth across the Americas, especially the central United States.",
       "location": "United States",
       "work_formats": [
@@ -9827,7 +9932,7 @@
       "id": "0203de66-9a61-45bc-abd0-35d43dc7f089",
       "title": "LIFE Clean Energy Transition Expert Evaluator",
       "organization": "European Climate, Infrastructure and Environment Executive Agency",
-      "organization_url": "https://theflyway.work/explore?q=European%20Climate%2C%20Infrastructure%20and%20Environment%20Executive%20Agency",
+      "organization_url": "https://theflyway.work/organizations/european-climate-infrastructure-and-environment-executive-agency",
       "summary": "The EU’s LIFE Clean Energy Transition program funds projects that advance energy efficiency and renewable energy. Its executive agency brings together outside specialists from industry, government, finance, and research.",
       "location": "Not specified",
       "work_formats": [
@@ -9864,7 +9969,7 @@
       "id": "c941b49a-5e7c-4cf6-bd7e-386d625f99cb",
       "title": "Innovation Fund Expert Evaluator or Rapporteur",
       "organization": "European Climate, Infrastructure and Environment Executive Agency",
-      "organization_url": "https://theflyway.work/explore?q=European%20Climate%2C%20Infrastructure%20and%20Environment%20Executive%20Agency",
+      "organization_url": "https://theflyway.work/organizations/european-climate-infrastructure-and-environment-executive-agency",
       "summary": "The European Union’s Innovation Fund supports projects that can help decarbonize energy and industry, including in storage, renewable energy, low-carbon transport, and other sectors.",
       "location": "Not specified",
       "work_formats": [
@@ -10046,7 +10151,7 @@
       "id": "1303631a-3b48-4cf5-9f81-ae8834c2e7a6",
       "title": "Integrity Auditor",
       "organization": "4C Services GmbH",
-      "organization_url": "https://theflyway.work/explore?q=4C%20Services%20GmbH",
+      "organization_url": "https://theflyway.work/organizations/4c-services-gmbh",
       "summary": "4C’s certification program sets social, environmental and economic standards for coffee and cocoa. Its integrity work helps make certified supply chains more accountable and transparent.",
       "location": "Not specified",
       "work_formats": [
@@ -10083,7 +10188,7 @@
       "id": "d112cb2d-ece7-46bb-be28-b2f6e4c59da5",
       "title": "Philanthropic Advisor, East Coast",
       "organization": "Rare",
-      "organization_url": "https://theflyway.work/explore?q=Rare",
+      "organization_url": "https://theflyway.work/organizations/rare",
       "summary": "Help Rare grow philanthropic support for community-led conservation. The organization works with local partners to adopt practices that protect nature, address climate change, and strengthen resilience.",
       "location": "United States",
       "work_formats": [
@@ -10406,7 +10511,7 @@
       "id": "8f27d3be-070d-4f42-bd08-fd4f65a63eec",
       "title": "Senior Data Engineer",
       "organization": "Worldly",
-      "organization_url": "https://theflyway.work/explore?q=Worldly",
+      "organization_url": "https://theflyway.work/organizations/worldly",
       "summary": "Worldly helps businesses understand the sustainability impacts of their supply chains. Its data platforms serve internal teams and inform customers about suppliers, products and compliance.",
       "location": "United States",
       "work_formats": [
@@ -10442,7 +10547,7 @@
       "id": "def42450-ef03-4fcb-8598-bca814357fca",
       "title": "Delivery Manager",
       "organization": "Worldly",
-      "organization_url": "https://theflyway.work/explore?q=Worldly",
+      "organization_url": "https://theflyway.work/organizations/worldly",
       "summary": "Worldly helps brands and manufacturers understand the effects of their supply chains, from supplier performance to compliance. This role supports the product teams that build the platform behind those insights.",
       "location": "Multiple countries",
       "work_formats": [

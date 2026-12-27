@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-26T07:36:42Z",
+  "synced_at_utc": "2026-12-27T00:01:07Z",
   "sector": "unclassified",
   "title": "Awaiting sector classification",
   "source": "https://theflyway.work/topics/remote",
@@ -399,7 +399,7 @@
       "id": "32a6757c-2afc-4115-86f2-ace57e2a9aaa",
       "title": "Philanthropy Manager, Effective Giving",
       "organization": "New Seed (Semilla Nueva)",
-      "organization_url": "https://theflyway.work/explore?q=New%20Seed%20(Semilla%20Nueva)",
+      "organization_url": "https://theflyway.work/organizations/new-seed-semilla-nueva",
       "summary": "Help New Seed connect with funders who assess charitable work through evidence and cost-effectiveness. The organization develops maize varieties to reduce malnutrition and withstand climate shocks.",
       "location": "United States",
       "work_formats": [
@@ -1052,7 +1052,7 @@
       "id": "ec9098ff-1d00-4af0-9e03-9f553c6d91b9",
       "title": "Chief of Staff",
       "organization": "Fairer Fields",
-      "organization_url": "https://theflyway.work/explore?q=Fairer%20Fields",
+      "organization_url": "https://theflyway.work/organizations/fairer-fields",
       "summary": "Work with Fairer Fields’ CEO as the organization expands its programs on animal and human welfare in plant agriculture. Its current focus includes more humane insecticide practices.",
       "location": "United States",
       "work_formats": [
@@ -1926,7 +1926,7 @@
       "id": "3b21ccde-8cc1-43b7-8b5f-6b54e84562a1",
       "title": "Senior Knowledge Graph Engineer",
       "organization": "EcoVadis",
-      "organization_url": "https://theflyway.work/explore?q=EcoVadis",
+      "organization_url": "https://theflyway.work/organizations/ecovadis",
       "summary": "EcoVadis rates companies on environmental, social and ethical risks. This role builds the graph infrastructure that lets its AI tools use information from different sources for sustainability analysis.",
       "location": "Spain",
       "work_formats": [
@@ -1962,7 +1962,7 @@
       "id": "4e6dd0b5-0fb4-4a9a-b36a-c31fb9969479",
       "title": "Senior Knowledge Graph Engineer",
       "organization": "EcoVadis",
-      "organization_url": "https://theflyway.work/explore?q=EcoVadis",
+      "organization_url": "https://theflyway.work/organizations/ecovadis",
       "summary": "EcoVadis uses sustainability data to help businesses assess procurement, decarbonisation and other risks. This engineer supports the knowledge systems that bring that information into its AI products.",
       "location": "Poland",
       "work_formats": [
@@ -2035,7 +2035,7 @@
       "id": "bf4dec7a-0ba4-49a3-bc28-ddd8a122fc43",
       "title": "Senior AI/ML Engineer",
       "organization": "EcoVadis",
-      "organization_url": "https://theflyway.work/explore?q=EcoVadis",
+      "organization_url": "https://theflyway.work/organizations/ecovadis",
       "summary": "EcoVadis provides sustainability ratings for businesses and their supply chains. Its AI Center of Excellence builds reusable capability so different units can apply their data to operational problems.",
       "location": "Spain",
       "work_formats": [
@@ -2071,7 +2071,7 @@
       "id": "ea9f1893-be81-45f9-9341-7cba9536d5c4",
       "title": "Senior AI/ML Engineer",
       "organization": "EcoVadis",
-      "organization_url": "https://theflyway.work/explore?q=EcoVadis",
+      "organization_url": "https://theflyway.work/organizations/ecovadis",
       "summary": "EcoVadis’s AI team builds tools for a business sustainability ratings platform. The role helps the company bring machine learning into applications used to assess environmental, social and ethical risks.",
       "location": "Poland",
       "work_formats": [
@@ -3070,7 +3070,7 @@
       "id": "69720dd3-441a-49c8-92af-50a22d9e9ce6",
       "title": "Senior Grants and Contracts Manager",
       "organization": "Harvard University",
-      "organization_url": "https://theflyway.work/explore?q=Harvard%20University",
+      "organization_url": "https://theflyway.work/organizations/harvard-university",
       "summary": "Work with faculty at Harvard’s public health school to support a research portfolio that spans fields including epidemiology, environmental health, and global health.",
       "location": "United States",
       "work_formats": [
@@ -3285,7 +3285,7 @@
       "id": "a49ac301-613c-414e-8119-96ebbbe082c5",
       "title": "Finance & Administrative Officer",
       "organization": "350.org",
-      "organization_url": "https://theflyway.work/explore?q=350.org",
+      "organization_url": "https://theflyway.work/organizations/350-org",
       "summary": "Manage donor/grant finances, project and proposal budgets, reporting, compliance, contracts and HR administration for 350 Brasil. Remote within Brazil, with occasional travel. Full-time 36-hour consultancy requiring fluent Portuguese and English.",
       "location": "Brazil",
       "work_formats": [
@@ -3720,7 +3720,7 @@
       "id": "08af4f1c-e183-41d8-8f24-6d1e24bc8354",
       "title": "Program Grants Officer",
       "organization": "MiracleFeet",
-      "organization_url": "https://theflyway.work/explore?q=MiracleFeet",
+      "organization_url": "https://theflyway.work/organizations/miraclefeet",
       "summary": "MiracleFeet works with partner organizations to improve access to treatment for children born with clubfoot. This role supports the global nonprofit's international health grant portfolio.",
       "location": "Latin America",
       "work_formats": [

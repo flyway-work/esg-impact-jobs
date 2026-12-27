@@ -1,9 +1,9 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-26",
+  "seed_updated_at": "2026-12-27",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
-  "all_visa_friendly_employers_count": 253,
+  "all_visa_friendly_employers_count": 266,
   "verified_with_evidence": [
     {
       "organization": "80,000 Hours",
@@ -3007,6 +3007,18 @@
       ]
     },
     {
+      "organization": "Nanyang Technological University",
+      "open_jobs_seed": 54,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Carbon & Energy",
+        "Climate & Environment",
+        "Policy & Programs",
+        "Sustainability",
+        "Circular Economy"
+      ]
+    },
+    {
       "organization": "Northeastern University",
       "open_jobs_seed": 50,
       "open_remote_jobs_seed": 6,
@@ -3071,17 +3083,6 @@
       "categories": [
         "其他",
         "International Development"
-      ]
-    },
-    {
-      "organization": "Nanyang Technological University",
-      "open_jobs_seed": 22,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Carbon & Energy",
-        "Climate & Environment",
-        "Policy & Programs",
-        "Sustainability"
       ]
     },
     {
@@ -3199,6 +3200,21 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "Environmental Management"
+      ]
+    },
+    {
+      "organization": "University of Michigan",
+      "open_jobs_seed": 11,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他",
+        "Clean Energy",
+        "Climate Science",
+        "Environmental Communications",
+        "Environmental Policy",
+        "International Development",
+        "Nature & Biodiversity",
+        "Sustainability"
       ]
     },
     {
@@ -3378,6 +3394,14 @@
       ]
     },
     {
+      "organization": "Aberdeenshire Council",
+      "open_jobs_seed": 5,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Circular Economy"
+      ]
+    },
+    {
       "organization": "Baker Tilly (US)",
       "open_jobs_seed": 5,
       "open_remote_jobs_seed": 4,
@@ -3403,15 +3427,6 @@
         "AI Safety",
         "Environmental Science",
         "Global Health"
-      ]
-    },
-    {
-      "organization": "Medair",
-      "open_jobs_seed": 5,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Policy & Programs",
-        "International Development"
       ]
     },
     {
@@ -3451,14 +3466,6 @@
       ]
     },
     {
-      "organization": "White Circle",
-      "open_jobs_seed": 5,
-      "open_remote_jobs_seed": 5,
-      "categories": [
-        "其他"
-      ]
-    },
-    {
       "organization": "Carnegie Mellon University",
       "open_jobs_seed": 4,
       "open_remote_jobs_seed": 0,
@@ -3482,6 +3489,15 @@
       "categories": [
         "Impact Research",
         "其他"
+      ]
+    },
+    {
+      "organization": "Medair",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Policy & Programs",
+        "International Development"
       ]
     },
     {
@@ -3521,6 +3537,14 @@
       ]
     },
     {
+      "organization": "White Circle",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 4,
+      "categories": [
+        "其他"
+      ]
+    },
+    {
       "organization": "Aspen Institute",
       "open_jobs_seed": 3,
       "open_remote_jobs_seed": 2,
@@ -3536,6 +3560,16 @@
       "categories": [
         "ESG & Reporting",
         "其他"
+      ]
+    },
+    {
+      "organization": "Citi",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Sustainable Finance",
+        "Energy Efficiency",
+        "Social Impact"
       ]
     },
     {
@@ -3748,6 +3782,15 @@
       ]
     },
     {
+      "organization": "Landell Mills",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Impact Research",
+        "Policy & Programs"
+      ]
+    },
+    {
       "organization": "LMU Munich",
       "open_jobs_seed": 2,
       "open_remote_jobs_seed": 0,
@@ -3815,11 +3858,12 @@
       ]
     },
     {
-      "organization": "University of Michigan",
+      "organization": "Verra",
       "open_jobs_seed": 2,
-      "open_remote_jobs_seed": 0,
+      "open_remote_jobs_seed": 2,
       "categories": [
-        "其他"
+        "Carbon & Energy",
+        "Climate & Environment"
       ]
     },
     {
@@ -3848,6 +3892,14 @@
       ]
     },
     {
+      "organization": "California Public Utilities Commission",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Policy & Programs"
+      ]
+    },
+    {
       "organization": "CDRI - Coalition for Disaster Resilient Infrastructure",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 0,
@@ -3864,14 +3916,6 @@
       ]
     },
     {
-      "organization": "Citi",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Sustainable Finance"
-      ]
-    },
-    {
       "organization": "École normale supérieure – PSL",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 0,
@@ -3885,14 +3929,6 @@
       "open_remote_jobs_seed": 1,
       "categories": [
         "sustainable_agriculture"
-      ]
-    },
-    {
-      "organization": "Experian",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "其他"
       ]
     },
     {
@@ -3965,14 +4001,6 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "ESG & Reporting"
-      ]
-    },
-    {
-      "organization": "Landell Mills",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Impact Research"
       ]
     },
     {
@@ -4096,20 +4124,6 @@
       ]
     },
     {
-      "organization": "Verra",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 1,
-      "categories": [
-        "Carbon & Energy"
-      ]
-    },
-    {
-      "organization": "Aberdeenshire Council",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
       "organization": "Action contre la Faim France",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4147,12 +4161,6 @@
     },
     {
       "organization": "Brookings Institution",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
-      "organization": "California Public Utilities Commission",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4212,6 +4220,12 @@
       "categories": []
     },
     {
+      "organization": "Commonwealth Scientific and Industrial Research Organisation (CSIRO)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "Conservation X Labs Inc",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4249,6 +4263,12 @@
     },
     {
       "organization": "EUROCONTROL - Supporting European Aviation",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Experian",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4297,6 +4317,12 @@
     },
     {
       "organization": "Glasgow City Council",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Global Change Data Lab",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4368,6 +4394,12 @@
       "categories": []
     },
     {
+      "organization": "Institute of Science Tokyo",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "International Centre for Migration Policy Development (ICMPD)",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4429,6 +4461,12 @@
     },
     {
       "organization": "London School of Hygiene & Tropical Medicine",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Lund University",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4512,6 +4550,12 @@
       "categories": []
     },
     {
+      "organization": "National Central University",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "National Cheng Kung University, Department of Civil Engineering",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4531,6 +4575,12 @@
     },
     {
       "organization": "National Taiwan University",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "North Carolina Cooperative Extension (NC State Extension)",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4638,6 +4688,18 @@
       "categories": []
     },
     {
+      "organization": "Smithsonian Environmental Research Center (SERC)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Smithsonian's National Zoo and Conservation Biology Institute",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "Somerset Council",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4674,6 +4736,12 @@
       "categories": []
     },
     {
+      "organization": "The Lutheran World Federation",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "The Recycling Partnership",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4687,6 +4755,12 @@
     },
     {
       "organization": "Tohoku University",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Tzu Chi University",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4770,6 +4844,12 @@
       "categories": []
     },
     {
+      "organization": "University of Mauritius",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "University of Oslo",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4794,6 +4874,12 @@
       "categories": []
     },
     {
+      "organization": "University of Vermont",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "UNOPS",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4801,6 +4887,12 @@
     },
     {
       "organization": "UNOPS - United Nations Office for Project Services",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Uppsala University",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []

@@ -1,15 +1,15 @@
 {
-  "synced_at_utc": "2026-12-26T07:36:42Z",
+  "synced_at_utc": "2026-12-27T00:01:07Z",
   "sector": "international-development-and-impact",
   "title": "International Development, Global Health & Social Impact",
   "source": "https://theflyway.work/topics/international-development",
-  "count": 105,
+  "count": 106,
   "jobs": [
     {
       "id": "6e8981b6-e884-4393-ba30-89c018d15534",
       "title": "Senior Manager, Financial Planning and Analysis (FP&A)",
       "organization": "Spark Microgrants",
-      "organization_url": "https://theflyway.work/explore?q=Spark%20Microgrants",
+      "organization_url": "https://theflyway.work/organizations/spark-microgrants",
       "summary": "Spark needs to show donors how funding translates into outcomes for rural communities as it builds new partnerships across sub-Saharan Africa.",
       "location": "United States",
       "work_formats": [
@@ -332,7 +332,7 @@
       "id": "3c6188af-233a-430f-8a36-68f49032af32",
       "title": "Civil Society Operational Environment Analysis: India",
       "organization": "Transparency International",
-      "organization_url": "https://theflyway.work/explore?q=Transparency%20International",
+      "organization_url": "https://theflyway.work/organizations/transparency-international",
       "summary": "Transparency International wants a clearer picture of how civil society organisations can operate in India. The assessment will examine the conditions that shape their independence, funding, and participation.",
       "location": "Not specified",
       "work_formats": [
@@ -925,7 +925,7 @@
       "id": "ca688686-193c-4439-8926-ce3fc784c366",
       "title": "Country Operations Technical Project Advisor I",
       "organization": "Population Services International",
-      "organization_url": "https://theflyway.work/explore?q=Population%20Services%20International",
+      "organization_url": "https://theflyway.work/organizations/population-services-international",
       "summary": "PSI’s Delivering Innovation in Self-Care project works with health ministries and provider networks to make contraceptive self-care more accessible and give women more control over their health.",
       "location": "Multiple countries",
       "work_formats": [
@@ -1100,6 +1100,40 @@
       "sector": "international-development-and-impact"
     },
     {
+      "id": "96419588-57fd-4510-b958-ae27f4bf3936",
+      "title": "Senior Administrator",
+      "organization": "Central Coast Indigenous Resource Alliance",
+      "organization_url": "https://theflyway.work/organizations/central-coast-indigenous-resource-alliance",
+      "summary": "Lead governance and administrative support for the four Central Coast Nations and a marine stewardship alliance.",
+      "location": "Canada",
+      "work_formats": [
+        "Remote",
+        "Full-time"
+      ],
+      "languages": [],
+      "language_requirement": null,
+      "compensation": null,
+      "flyway_url": "https://theflyway.work/jobs/96419588-57fd-4510-b958-ae27f4bf3936",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Social Impact",
+      "visa_sponsorship": "local_auth_required",
+      "visa_friendly": false,
+      "visa_evidence": "Legally permitted to work in Canada.",
+      "visa_basis": "job_notice",
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": 5,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": "2027-01-10",
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "international-development-and-impact"
+    },
+    {
       "id": "8feef007-d846-4a49-a005-9b5e52207f12",
       "title": "Adviser – Business Process Improvements and Data Analytics",
       "organization": "Prospera Indonesia",
@@ -1176,7 +1210,7 @@
       "id": "2b7a9108-946f-4e14-827a-d51200c08ff8",
       "title": "Public Health Program Associate, Georgia Memory Net",
       "organization": "Emory University",
-      "organization_url": "https://theflyway.work/explore?q=Emory%20University",
+      "organization_url": "https://theflyway.work/organizations/emory-university",
       "summary": "This Emory role supports Georgia Memory Net, a statewide program that helps people receive earlier, more accurate dementia diagnoses and provides support to patients and caregivers.",
       "location": "United States",
       "work_formats": [
@@ -1284,7 +1318,7 @@
       "id": "1ec62ac4-53f6-4ec3-952b-85563263ca04",
       "title": "Tele Supporter",
       "organization": "Noora Health Bangladesh",
-      "organization_url": "https://theflyway.work/explore?q=Noora%20Health%20Bangladesh",
+      "organization_url": "https://theflyway.work/organizations/noora-health-bangladesh",
       "summary": "Noora Health Bangladesh's mobile Care Companion program helps families care for patients. Its health education covers pregnancy, newborn care, chronic conditions, and recovery after surgery.",
       "location": "Bangladesh",
       "work_formats": [
@@ -1321,7 +1355,7 @@
       "id": "21095c94-3937-40e6-8c5f-e3ec91d79508",
       "title": "Field Officer - Sirajganj",
       "organization": "Noora Health Bangladesh",
-      "organization_url": "https://theflyway.work/explore?q=Noora%20Health%20Bangladesh",
+      "organization_url": "https://theflyway.work/organizations/noora-health-bangladesh",
       "summary": "Noora Health helps family caregivers learn the skills they need to support patients. This role works with public health facilities to make caregiver education a regular part of care.",
       "location": "Bangladesh",
       "work_formats": [
@@ -1941,7 +1975,7 @@
       "id": "528dc32d-9522-402f-a109-0b2e05bcb59f",
       "title": "Social Media Manager to Promote Sustainability and Animal Welfare (India)",
       "organization": "Lever Foundation",
-      "organization_url": "https://theflyway.work/explore?q=Lever%20Foundation",
+      "organization_url": "https://theflyway.work/organizations/lever-foundation",
       "summary": "Lever Foundation works on animal welfare and sustainability in Asia’s food supply chains. This role helps communicate those issues to wider audiences through the foundation’s online channels.",
       "location": "India",
       "work_formats": [
@@ -2196,7 +2230,7 @@
       "id": "759d96b6-5927-4fe9-b9e9-2efefed7160a",
       "title": "Digital Systems Officer",
       "organization": "MiracleFeet",
-      "organization_url": "https://theflyway.work/explore?q=MiracleFeet",
+      "organization_url": "https://theflyway.work/organizations/miraclefeet",
       "summary": "MiracleFeet works to make quality clubfoot treatment available to children. This role sits within the technical team supporting the clinics and partner organisations that deliver care.",
       "location": "Not specified",
       "work_formats": [
@@ -2230,7 +2264,7 @@
       "id": "4601a089-f878-42b3-b5cc-441fbd9bec40",
       "title": "Social Media Manager to Promote Sustainability and Animal Welfare (Vietnam)",
       "organization": "Lever Foundation",
-      "organization_url": "https://theflyway.work/explore?q=Lever%20Foundation",
+      "organization_url": "https://theflyway.work/organizations/lever-foundation",
       "summary": "Lever Foundation works to improve animal welfare and sustainability across Asia’s food supply chains. This role helps bring those issues to wider audiences through its digital channels.",
       "location": "Vietnam",
       "work_formats": [
@@ -2773,7 +2807,7 @@
       "id": "fe69807b-4e78-4bb0-80b9-9778b35f929c",
       "title": "Manager, Business Development Operations",
       "organization": "Living Goods",
-      "organization_url": "https://theflyway.work/explore?q=Living%20Goods",
+      "organization_url": "https://theflyway.work/organizations/living-goods",
       "summary": "Living Goods works with African governments to make community healthcare reliable and affordable at scale. This role supports the fundraising team behind a strategy focused on government-led systems.",
       "location": "United Kingdom",
       "work_formats": [
@@ -3460,7 +3494,7 @@
       "id": "08cf2db2-3366-4a7e-92d6-55ef50001989",
       "title": "Sr. Director/Director, Health Financing",
       "organization": "ThinkWell",
-      "organization_url": "https://theflyway.work/explore?q=ThinkWell",
+      "organization_url": "https://theflyway.work/organizations/thinkwell",
       "summary": "ThinkWell’s health financing work is adapting as countries move from traditional donor funding toward domestic resources and blended approaches. The role sets direction for a worldwide portfolio and reports to the CEO.",
       "location": "Worldwide",
       "work_formats": [
@@ -3495,7 +3529,7 @@
       "id": "82c3f703-f655-4bde-bfd1-6ae7b8e6cdd5",
       "title": "Colombia Health Regulatory Expert (Consultant)",
       "organization": "ThinkWell",
-      "organization_url": "https://theflyway.work/explore?q=ThinkWell",
+      "organization_url": "https://theflyway.work/organizations/thinkwell",
       "summary": "This ThinkWell consultancy contributes to a white paper on changes to Colombia’s health regulation, including proposed reforms to the national food and drug oversight agency.",
       "location": "Colombia",
       "work_formats": [
