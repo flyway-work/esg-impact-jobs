@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-27T00:01:07Z",
+  "synced_at_utc": "2026-12-27T07:35:32Z",
   "sector": "climate-and-energy",
   "title": "Climate, Energy, Nature & Environment",
   "source": "https://theflyway.work/topics/climate",
@@ -3805,7 +3805,7 @@
       "organization": "BFA Global",
       "organization_url": "https://theflyway.work/organizations/bfa-global",
       "summary": "Early-stage businesses tackling climate risks often need support between prototype testing and expansion. This role covers both stages of the Adaptation SMEs Innovation Facility.",
-      "location": "Not specified",
+      "location": "Asia",
       "work_formats": [
         "Remote",
         "Full-time",
@@ -3827,9 +3827,11 @@
       "open_to_career_changers": true,
       "career_change_evidence": "Former entrepreneurs and professionals with transferable skills are encouraged to apply.",
       "experience_min_years": 8,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "Asia"
+      ],
+      "remote_scope_evidence": "Candidates must be based in Asia and have the right to work in their country of residence.",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,

@@ -1,7 +1,7 @@
 {
-  "synced_at_utc": "2026-12-27T00:01:07Z",
+  "synced_at_utc": "2026-12-27T07:35:32Z",
   "source": "https://theflyway.work/topics/remote",
-  "count": 712,
+  "count": 713,
   "jobs": [
     {
       "id": "9ee4097f-df69-441f-be3d-d93847aa0b19",
@@ -8419,6 +8419,42 @@
       "sector": "policy-research-and-comms"
     },
     {
+      "id": "05010f2e-a717-4b29-9335-304e9d05fb27",
+      "title": "General Counsel Law Student Intern Program (Summer 2027)",
+      "organization": "U.S. Department of Energy Office of the General Counsel",
+      "organization_url": "https://theflyway.work/explore?q=U.S.%20Department%20of%20Energy%20Office%20of%20the%20General%20Counsel",
+      "summary": "This Department of Energy internship introduces law students to energy and environmental law alongside the wider legal work of a federal agency.",
+      "location": "Not specified",
+      "work_formats": [
+        "Remote",
+        "Internship"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": "Unpaid",
+      "flyway_url": "https://theflyway.work/jobs/05010f2e-a717-4b29-9335-304e9d05fb27",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Policy & Programs",
+      "visa_sponsorship": "unknown",
+      "visa_friendly": false,
+      "visa_evidence": null,
+      "visa_basis": null,
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": null,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": "2027-02-15",
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "policy-research-and-comms"
+    },
+    {
       "id": "221b3c60-6fe9-42ba-bdc2-9bd2072ef12c",
       "title": "Senior Protected Areas Policy Advisor",
       "organization": "Central Coast Indigenous Resource Alliance",
@@ -9006,7 +9042,7 @@
       "organization": "BFA Global",
       "organization_url": "https://theflyway.work/organizations/bfa-global",
       "summary": "Early-stage businesses tackling climate risks often need support between prototype testing and expansion. This role covers both stages of the Adaptation SMEs Innovation Facility.",
-      "location": "Not specified",
+      "location": "Asia",
       "work_formats": [
         "Remote",
         "Full-time",
@@ -9028,9 +9064,11 @@
       "open_to_career_changers": true,
       "career_change_evidence": "Former entrepreneurs and professionals with transferable skills are encouraged to apply.",
       "experience_min_years": 8,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "Asia"
+      ],
+      "remote_scope_evidence": "Candidates must be based in Asia and have the right to work in their country of residence.",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,

@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-27T00:01:07Z",
+  "synced_at_utc": "2026-12-27T07:35:32Z",
   "sector": "policy-research-and-comms",
   "title": "Policy, Impact Research, Communications & Data",
   "source": "https://theflyway.work/topics/remote-research",
-  "count": 123,
+  "count": 124,
   "jobs": [
     {
       "id": "f7d2ac0d-0f61-47f4-ae0d-9c938004b66f",
@@ -1798,6 +1798,42 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
+      "deadline_at": null,
+      "deadline_policy": null,
+      "sector": "policy-research-and-comms"
+    },
+    {
+      "id": "05010f2e-a717-4b29-9335-304e9d05fb27",
+      "title": "General Counsel Law Student Intern Program (Summer 2027)",
+      "organization": "U.S. Department of Energy Office of the General Counsel",
+      "organization_url": "https://theflyway.work/explore?q=U.S.%20Department%20of%20Energy%20Office%20of%20the%20General%20Counsel",
+      "summary": "This Department of Energy internship introduces law students to energy and environmental law alongside the wider legal work of a federal agency.",
+      "location": "Not specified",
+      "work_formats": [
+        "Remote",
+        "Internship"
+      ],
+      "languages": [
+        "English"
+      ],
+      "language_requirement": "English",
+      "compensation": "Unpaid",
+      "flyway_url": "https://theflyway.work/jobs/05010f2e-a717-4b29-9335-304e9d05fb27",
+      "source": "Flyway (https://theflyway.work)",
+      "category": "Policy & Programs",
+      "visa_sponsorship": "unknown",
+      "visa_friendly": false,
+      "visa_evidence": null,
+      "visa_basis": null,
+      "visa_policy_url": null,
+      "open_to_career_changers": false,
+      "career_change_evidence": null,
+      "experience_min_years": null,
+      "remote_scope": "unknown",
+      "allowed_work_locations": [],
+      "remote_scope_evidence": null,
+      "onsite_requirement": null,
+      "deadline": "2027-02-15",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "policy-research-and-comms"

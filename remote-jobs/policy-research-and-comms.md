@@ -1,6 +1,6 @@
 # Remote Jobs — Policy, Impact Research, Communications & Data
 
-> Auto-updated daily · Last synced: **2026-12-27** (UTC) · **123** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-27** (UTC) · **124** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/remote-research)**
 
 Remote roles across climate & impact policy, empirical research, science/grant communications, data analysis, and software/technology for impact.
@@ -55,6 +55,7 @@ Remote roles across climate & impact policy, empirical research, science/grant c
 | [**Program Manager, Global Markets**](https://theflyway.work/jobs/d245a106-8063-4d4e-b141-5f95ffc47a3d) | [Clinton Health Access Initiative](https://theflyway.work/organizations/clinton-health-access-initiative) | Policy & Programs | United States | Full-time | — | English |
 | [**Behavioral Researcher & Strategist – Freelance Projects**](https://theflyway.work/jobs/cb5ec7fc-bc4e-4db0-86f6-06899ef6676c) | [Appleseed](https://theflyway.work/organizations/appleseed) | Impact Research | Worldwide | Independent consultant | — | English |
 | [**Freelance Researcher**](https://theflyway.work/jobs/f04033b4-d7d2-4d0e-a245-711f913144d5) | [The Fawcett Society](https://theflyway.work/organizations/the-fawcett-society) | impact_research | United Kingdom | Contract | GBP 400/day | English |
+| [**General Counsel Law Student Intern Program (Summer 2027)**](https://theflyway.work/jobs/05010f2e-a717-4b29-9335-304e9d05fb27) | [U.S. Department of Energy Office of the General Counsel](https://theflyway.work/explore?q=U.S.%20Department%20of%20Energy%20Office%20of%20the%20General%20Counsel) | Policy & Programs | Not specified | Internship | Unpaid | English |
 | [**Part-time Temporary Philanthropy Associate**](https://theflyway.work/jobs/3952293f-e488-4703-b818-8852945419fa) | [Catalyst Mobility](https://theflyway.work/organizations/catalyst-mobility) | Policy & Programs | United States | Part-time | USD 31–38/hour | English |
 | [**NETI Law Clerk Honors Program (Summer 2027)**](https://theflyway.work/jobs/a1b61b3b-7e67-45b5-9ec5-3ce343e0ae41) | [U.S. Environmental Protection Agency](https://theflyway.work/organizations/u-s-environmental-protection-agency) | Policy & Programs | United States | Full-time, Internship | Unpaid | English |
 | [**NETI Student Intern Program (Summer 2027)**](https://theflyway.work/jobs/b0993a2a-0ac0-425a-9488-b88749483b6a) | [U.S. Environmental Protection Agency](https://theflyway.work/organizations/u-s-environmental-protection-agency) | Policy & Programs | United States | Full-time, Internship | Unpaid | English |
