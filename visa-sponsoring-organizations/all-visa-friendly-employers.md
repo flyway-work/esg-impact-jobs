@@ -1,6 +1,6 @@
 # All Verified Visa-Friendly ESG & Impact Employers (266)
 
-> Last synced: **2026-12-27** (UTC) · Powered by **[Flyway](https://theflyway.work/topics/visa-friendly)**
+> Last synced: **2026-12-28** (UTC) · Powered by **[Flyway](https://theflyway.work/topics/visa-friendly)**
 
 Every employer below is verified as visa-friendly in Flyway's employer registry (documented work-visa sponsorship, permit processing, or immigration facilitation for eligible appointments).
 
@@ -41,7 +41,6 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **IDinsight** | 5 | 4 | Yes (IN) | [View on Flyway](https://theflyway.work/organizations/idinsight) |
 | **International Union for Conservation of Nature** | 5 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Union%20for%20Conservation%20of%20Nature) |
 | **McGill University** | 5 | 0 | Yes (CA) | [View on Flyway](https://theflyway.work/explore?q=McGill%20University) |
-| **One Acre Fund** | 5 | 2 | Yes (BI, CD, KE, MW, ZM) | [View on Flyway](https://theflyway.work/organizations/one-acre-fund) |
 | **Tesla** | 5 | 0 | Yes (AU) | [View on Flyway](https://theflyway.work/explore?q=Tesla) |
 | **University of Michigan** | 5 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/university-of-michigan) |
 | **Carnegie Mellon University** | 4 | 0 | Yes (US) | [View on Flyway](https://theflyway.work/explore?q=Carnegie%20Mellon%20University) |
@@ -51,6 +50,7 @@ Every employer below is verified as visa-friendly in Flyway's employer registry 
 | **Harvard University** | 4 | 1 | Yes (US) | [View on Flyway](https://theflyway.work/organizations/harvard-university) |
 | **International Food Policy Research Institute (IFPRI)** | 4 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=International%20Food%20Policy%20Research%20Institute%20(IFPRI)) |
 | **Medair** | 4 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=Medair) |
+| **One Acre Fund** | 4 | 2 | Yes (BI, CD, KE, MW, ZM) | [View on Flyway](https://theflyway.work/organizations/one-acre-fund) |
 | **ŌURA** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=%C5%8CURA) |
 | **People in Need** | 4 | 0 | Employer registry | [View on Flyway](https://theflyway.work/explore?q=People%20in%20Need) |
 | **Voltus** | 4 | 4 | Employer registry | [View on Flyway](https://theflyway.work/organizations/voltus) |

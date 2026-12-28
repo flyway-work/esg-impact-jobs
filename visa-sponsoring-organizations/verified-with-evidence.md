@@ -1,6 +1,6 @@
 # Verified Visa-Sponsoring ESG & Impact Organizations (With Evidence)
 
-> Last synced: **2026-12-27** (UTC) · **110** organizations · **159** verbatim evidence quotes  
+> Last synced: **2026-12-28** (UTC) · **110** organizations · **159** verbatim evidence quotes  
 > Browse live visa-friendly openings: **[theflyway.work/topics/visa-friendly](https://theflyway.work/topics/visa-friendly)**
 
 Sorted with organizations actively hiring on Flyway first. For all 159 full quotes and source URLs (including multiple countries per organization), query [`data/visa-organizations.json`](../data/visa-organizations.json).
@@ -18,11 +18,11 @@ Sorted with organizations actively hiring on Flyway first. For all 159 full quot
 | **Johns Hopkins University** | US | Work visa sponsorship available | "JHU limits H-1B sponsorship to full-time positions only." | 6 | 2026-11-25 | [View on Flyway](https://theflyway.work/organizations/johns-hopkins-university) |
 | **IDinsight** | IN | Work visa sponsorship available | "IDinsight sponsors work authorization for international workers in our primary regions of work (Africa and Asia)." (+1 more in JSON) | 5 | 2026-11-26 | [View on Flyway](https://theflyway.work/organizations/idinsight) |
 | **McGill University** | CA | Employer handles work-permit processing | "Immigration Services will assist in securing work permits for tenure-stream and tenured academic and librarian staff" | 5 | 2026-11-24 | [View on Flyway](https://theflyway.work/explore?q=McGill%20University) |
-| **One Acre Fund** | BI, CD, KE, MW, ZM | Immigration & visa application assistance | "One Acre Fund can support a work permit for this role." (+4 more in JSON) | 5 | 2026-11-25 | [View on Flyway](https://theflyway.work/organizations/one-acre-fund) |
 | **Tesla** | AU | Work visa sponsorship available | "Automotive Service Technicians, Perth - Hiring at all experience levels, Visa Sponsorship Available" | 5 | 2026-11-26 | [View on Flyway](https://theflyway.work/explore?q=Tesla) |
 | **University of Michigan** | US | Case-by-case / limited visa sponsorship (not guaranteed) | "the International Center will make a determination, on a case-by-case basis, whether H-1B sponsorship may be appropriate for a given position" | 5 | 2026-11-24 | [View on Flyway](https://theflyway.work/organizations/university-of-michigan) |
 | **Carnegie Mellon University** | US | Work visa sponsorship available | "prepares and submits the H-1B application for most departments on campus" | 4 | 2026-11-24 | [View on Flyway](https://theflyway.work/explore?q=Carnegie%20Mellon%20University) |
 | **Harvard University** | US | Work visa sponsorship available | "The University generally provides visa sponsorship only for researchers and faculty members." | 4 | 2026-11-24 | [View on Flyway](https://theflyway.work/organizations/harvard-university) |
+| **One Acre Fund** | BI, CD, KE, MW, ZM | Immigration & visa application assistance | "One Acre Fund can support a work permit for this role." (+4 more in JSON) | 4 | 2026-11-25 | [View on Flyway](https://theflyway.work/organizations/one-acre-fund) |
 | **Atlassian** | AU | Employer handles work-permit processing | "We’ll arrange work VISAs for those hired as well as their partners" | 3 | 2026-11-26 | [View on Flyway](https://theflyway.work/explore?q=Atlassian) |
 | **Michigan State University** | US | Work visa sponsorship available | "OISS prepares the H-1B petition." | 3 | 2026-11-25 | [View on Flyway](https://theflyway.work/organizations/michigan-state-university) |
 | **Texas A&M University** | US | Work visa sponsorship available | "Sponsorship for nonimmigrant statuses (H-1B, O-1, TN, E-3) is based on the position and at the discretion of the hiring unit." | 3 | 2026-11-25 | [View on Flyway](https://theflyway.work/organizations/texas-a-and-m-university) |

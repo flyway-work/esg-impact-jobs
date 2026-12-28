@@ -1,6 +1,6 @@
 # Remote Jobs — Policy, Impact Research, Communications & Data
 
-> Auto-updated daily · Last synced: **2026-12-27** (UTC) · **124** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-28** (UTC) · **124** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/remote-research)**
 
 Remote roles across climate & impact policy, empirical research, science/grant communications, data analysis, and software/technology for impact.
@@ -16,7 +16,7 @@ Remote roles across climate & impact policy, empirical research, science/grant c
 | [**Forward Deployed Engineer Lead**](https://theflyway.work/jobs/97ecad46-ff3d-4276-ad68-1ce46baa5e1a) | [The Agency Fund](https://theflyway.work/organizations/the-agency-fund) | Policy & Programs | Worldwide | Full-time | — | English |
 | [**Forward Deployed Engineer (India-based)**](https://theflyway.work/jobs/fb3f4058-5069-420b-8747-a1b5a2730736) | [The Agency Fund](https://theflyway.work/organizations/the-agency-fund) | Policy & Programs | India | Full-time | — | English |
 | [**Senior Associate, Grant Proposals & Fund Development**](https://theflyway.work/jobs/2ff1b6d9-da1d-42e3-9c18-1b3a9b420b28) | [Global Impact](https://theflyway.work/organizations/global-impact) | Policy & Programs | United States | Full-time, No sponsorship | USD 62,000–72,000 | English |
-| [**Senior Research Manager, Emergency Cash (Remote)**](https://theflyway.work/jobs/8eb45768-f8a8-476b-b9cf-fbbb524dfcc9) | [GiveDirectly](https://theflyway.work/organizations/givedirectly) | Impact Research | Not specified | Remote | GBP 77,600 | English |
+| [**Senior Research Manager, Emergency Cash (Remote)**](https://theflyway.work/jobs/8eb45768-f8a8-476b-b9cf-fbbb524dfcc9) | [GiveDirectly](https://theflyway.work/organizations/givedirectly) | Impact Research | Multiple countries | Remote | GBP 77,600 | English |
 | [**Data, Systems & Operations Associate**](https://theflyway.work/jobs/5343bad2-05ea-4123-baf7-a778a0bd494a) | [Youth Impact](https://theflyway.work/explore?q=Youth%20Impact) | Policy & Programs | Not specified | Contract, Existing work authorization required | — | English |
 | [**End-of-project evaluation: Strengthening EU Collaboration to Uncover and Resist Emerging Corruption (SECURE) project**](https://theflyway.work/jobs/3e4a5b6f-a57d-484e-80a5-3b1d7f4969d3) | [Transparency International](https://theflyway.work/organizations/transparency-international) | Impact Research | Not specified | Independent consultant | EUR 20,000 | English |
 | [**Senior Development Manager**](https://theflyway.work/jobs/dbd95e45-8738-40e9-abd5-d71184ff6fb7) | [Educate!](https://theflyway.work/explore?q=Educate!) | Policy & Programs | Not specified | Contract, Existing work authorization required | — | English |

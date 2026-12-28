@@ -1,6 +1,6 @@
 # Remote Jobs — Awaiting sector classification
 
-> Auto-updated daily · Last synced: **2026-12-27** (UTC) · **122** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-28** (UTC) · **122** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/remote)**
 
 These open roles have no supported thematic classification yet.
@@ -102,7 +102,7 @@ These open roles have no supported thematic classification yet.
 | [**Finance & Administrative Officer**](https://theflyway.work/jobs/a49ac301-613c-414e-8119-96ebbbe082c5) | [350.org](https://theflyway.work/organizations/350-org) | Unclassified | Brazil | Full-time, Contract | BRL 224,712.36/year | English, Portuguese |
 | [**Workforce Development & Education Manager**](https://theflyway.work/jobs/6742df78-11a5-4ec4-8875-91d6cd518e1a) | [OpenAI](https://theflyway.work/explore?q=OpenAI) | Unclassified | United States | Remote | — | English |
 | [**Reference Scenario Lead**](https://theflyway.work/jobs/154fb9fe-6ffc-41e2-b8f0-c3c342d0b41d) | [Reflective](https://theflyway.work/explore?q=Reflective) | Unclassified | Worldwide | Full-time, Conditional sponsorship | USD 130,000–190,000/year | English |
-| [**Scientist, Plume Modeling and Forecasting**](https://theflyway.work/jobs/b56905c4-8943-4a99-9eb3-73157a426b85) | [Reflective](https://theflyway.work/explore?q=Reflective) | Unclassified | United States | Full-time, Conditional sponsorship, Career-changer friendly | USD 130,000–160,000/year | English |
+| [**Scientist, Plume Modeling and Forecasting**](https://theflyway.work/jobs/b56905c4-8943-4a99-9eb3-73157a426b85) | [Reflective](https://theflyway.work/explore?q=Reflective) | Unclassified | Worldwide | Full-time, Conditional sponsorship, Career-changer friendly | USD 130,000–160,000/year | English |
 | [**Director of Special Projects**](https://theflyway.work/jobs/e9f9f9c2-064a-420a-bbdb-1a9b162fbcd0) | [Raising The Village](https://theflyway.work/explore?q=Raising%20The%20Village) | Unclassified | Not specified | Full-time, Open-ended | — | English |
 | [**Philanthropy Team Captain**](https://theflyway.work/jobs/78ad286d-7c94-4f8c-b13d-8e2fa19c8613) | [Prevail Fund](https://theflyway.work/explore?q=Prevail%20Fund) | Unclassified | Not specified | Full-time, Open-ended | — | English |
 | [**Solution Architect, Local Government AI**](https://theflyway.work/jobs/45341a7a-5bfd-42d2-a0d5-b2e3d4f568aa) | [NVIDIA](https://theflyway.work/explore?q=NVIDIA) | Unclassified | Multiple countries | Full-time | — | English |

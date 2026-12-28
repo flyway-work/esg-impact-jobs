@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-27T07:35:32Z",
+  "synced_at_utc": "2026-12-28T08:35:58Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 110,
@@ -335,78 +335,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "One Acre Fund",
-      "countries": [
-        "BI",
-        "CD",
-        "KE",
-        "MW",
-        "ZM"
-      ],
-      "support_types": [
-        "Immigration & visa application assistance"
-      ],
-      "latest_checked_at": "2026-11-25",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 5,
-      "active_remote_jobs_on_flyway": 2,
-      "has_dedicated_flyway_page": true,
-      "flyway_url": "https://theflyway.work/organizations/one-acre-fund",
-      "evidence": [
-        {
-          "country": "BI",
-          "outcome": "facilitation_only",
-          "support_type": "Immigration & visa application assistance",
-          "evidence_type": "exact_vacancy",
-          "role": "Program Expansion Associate (Fixed-term)",
-          "quote": "One Acre Fund can support a work permit for this role.",
-          "checked_at": "2026-11-25",
-          "source_url": "https://oneacrefund.org/vacancies/program-expansion-associate-fixed-term"
-        },
-        {
-          "country": "CD",
-          "outcome": "facilitation_only",
-          "support_type": "Immigration & visa application assistance",
-          "evidence_type": "exact_vacancy",
-          "role": "DRC People Operations & Safety Associate",
-          "quote": "One Acre Fund can support a work permit for this role.",
-          "checked_at": "2026-11-25",
-          "source_url": "https://oneacrefund.org/vacancies/drc-people-operations-safety-associate-fixed-term"
-        },
-        {
-          "country": "KE",
-          "outcome": "facilitation_only",
-          "support_type": "Immigration & visa application assistance",
-          "evidence_type": "exact_vacancy",
-          "role": "Tupande Research and Evaluations Lead (8222538)",
-          "quote": "One Acre Fund can support a work permit for this role.",
-          "checked_at": "2026-11-25",
-          "source_url": "https://oneacrefund.org/vacancies/tupande-research-and-evaluations-lead?gh_jid=8222538"
-        },
-        {
-          "country": "MW",
-          "outcome": "facilitation_only",
-          "support_type": "Immigration & visa application assistance",
-          "evidence_type": "exact_vacancy",
-          "role": "Program Expansion Associate (Fixed-term)",
-          "quote": "One Acre Fund can support a work permit for this role.",
-          "checked_at": "2026-11-25",
-          "source_url": "https://oneacrefund.org/vacancies/program-expansion-associate-fixed-term"
-        },
-        {
-          "country": "ZM",
-          "outcome": "facilitation_only",
-          "support_type": "Immigration & visa application assistance",
-          "evidence_type": "exact_vacancy",
-          "role": "Program Expansion Associate (Fixed-term)",
-          "quote": "One Acre Fund can support a work permit for this role.",
-          "checked_at": "2026-11-25",
-          "source_url": "https://oneacrefund.org/vacancies/program-expansion-associate-fixed-term"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Tesla",
       "countries": [
         "AU"
@@ -514,6 +442,78 @@
           "quote": "The University generally provides visa sponsorship only for researchers and faculty members.",
           "checked_at": "2026-11-24",
           "source_url": "https://www.hio.harvard.edu/visas-immigration/administrators/sponsorship"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "One Acre Fund",
+      "countries": [
+        "BI",
+        "CD",
+        "KE",
+        "MW",
+        "ZM"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 4,
+      "active_remote_jobs_on_flyway": 2,
+      "has_dedicated_flyway_page": true,
+      "flyway_url": "https://theflyway.work/organizations/one-acre-fund",
+      "evidence": [
+        {
+          "country": "BI",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "Program Expansion Associate (Fixed-term)",
+          "quote": "One Acre Fund can support a work permit for this role.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://oneacrefund.org/vacancies/program-expansion-associate-fixed-term"
+        },
+        {
+          "country": "CD",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "DRC People Operations & Safety Associate",
+          "quote": "One Acre Fund can support a work permit for this role.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://oneacrefund.org/vacancies/drc-people-operations-safety-associate-fixed-term"
+        },
+        {
+          "country": "KE",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "Tupande Research and Evaluations Lead (8222538)",
+          "quote": "One Acre Fund can support a work permit for this role.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://oneacrefund.org/vacancies/tupande-research-and-evaluations-lead?gh_jid=8222538"
+        },
+        {
+          "country": "MW",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "Program Expansion Associate (Fixed-term)",
+          "quote": "One Acre Fund can support a work permit for this role.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://oneacrefund.org/vacancies/program-expansion-associate-fixed-term"
+        },
+        {
+          "country": "ZM",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "exact_vacancy",
+          "role": "Program Expansion Associate (Fixed-term)",
+          "quote": "One Acre Fund can support a work permit for this role.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://oneacrefund.org/vacancies/program-expansion-associate-fixed-term"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -4159,28 +4159,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "One Acre Fund",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 5,
-      "active_remote_jobs_on_flyway": 2,
-      "has_verbatim_evidence_record": true,
-      "countries_with_evidence": [
-        "BI",
-        "CD",
-        "KE",
-        "MW",
-        "ZM"
-      ],
-      "categories": [
-        "Policy & Programs",
-        "sustainability",
-        "Sustainable Agriculture",
-        "Other"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/one-acre-fund",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Tesla",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 5,
@@ -4320,6 +4298,28 @@
         "International Development"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Medair",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "One Acre Fund",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 4,
+      "active_remote_jobs_on_flyway": 2,
+      "has_verbatim_evidence_record": true,
+      "countries_with_evidence": [
+        "BI",
+        "CD",
+        "KE",
+        "MW",
+        "ZM"
+      ],
+      "categories": [
+        "Policy & Programs",
+        "sustainability",
+        "Sustainable Agriculture",
+        "Other"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/one-acre-fund",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {

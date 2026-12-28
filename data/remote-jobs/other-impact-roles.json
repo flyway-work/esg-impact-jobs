@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-27T07:35:32Z",
+  "synced_at_utc": "2026-12-28T08:35:58Z",
   "sector": "other-impact-roles",
   "title": "Operations, Program Delivery & Cross-Cutting Impact Roles",
   "source": "https://theflyway.work/topics/remote-project-operations",
@@ -31,9 +31,13 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "South Africa",
+        "Philippines",
+        "India"
+      ],
+      "remote_scope_evidence": "Location: Remote from South Africa, Philippines or India",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -80,7 +84,7 @@
       "organization": "Outcapped",
       "organization_url": "https://theflyway.work/explore?q=Outcapped",
       "summary": "Outcapped handles back-office work for startups pursuing missions in areas such as global development and AI safety. This role supports the agency’s day-to-day work with clients.",
-      "location": "Not specified",
+      "location": "Worldwide",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -101,9 +105,9 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": 1,
-      "remote_scope": "unknown",
+      "remote_scope": "worldwide",
       "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope_evidence": "Remote-first: Work from anywhere with 3–4 hours overlap with CEST (9 AM to 6 PM) and 3–4 hours overlap with Pacific time three days per week.",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -116,7 +120,7 @@
       "organization": "Outcapped",
       "organization_url": "https://theflyway.work/explore?q=Outcapped",
       "summary": "Outcapped provides part-time leadership to organizations that need help running operations without building a full internal team. This role combines hands-on delivery with responsibility for several client engagements.",
-      "location": "Not specified",
+      "location": "Worldwide",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -137,9 +141,9 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": 6,
-      "remote_scope": "unknown",
+      "remote_scope": "worldwide",
       "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope_evidence": "Remote-first: Work from anywhere with 3–4 hours overlap with CEST (9 AM to 6 PM) and 3–4 hours overlap with Pacific time three days per week.",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,

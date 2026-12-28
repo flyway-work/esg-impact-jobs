@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-27T07:35:32Z",
+  "synced_at_utc": "2026-12-28T08:35:58Z",
   "sector": "esg-sustainability-and-finance",
   "title": "ESG, Corporate Sustainability & Sustainable Finance",
   "source": "https://theflyway.work/topics/esg-sustainability",
@@ -32,9 +32,11 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "United Kingdom"
+      ],
+      "remote_scope_evidence": "Although ideally based in Manchester, we are open to candidates across the UK and can consider remote working for those not located near an SLR office.",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -141,9 +143,11 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "India"
+      ],
+      "remote_scope_evidence": "To help our teams work together effectively, this role requires you to be located in India.",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -212,9 +216,11 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "Greater New York City region (New York, New Jersey or Connecticut)"
+      ],
+      "remote_scope_evidence": "While our team operates remotely, candidates must be based in the greater New York City region, including New York, New Jersey or Connecticut.",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -424,9 +430,11 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": 10,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "Lower 48 United States near a major airport"
+      ],
+      "remote_scope_evidence": "Location: The location for this position is flexible throughout the lower 48 states and requires candidates to be in close proximity to a major airport.",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -1018,9 +1026,11 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": 8,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "United States"
+      ],
+      "remote_scope_evidence": "Remote role within the United States; Eastern Standard Hours.",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -1197,9 +1207,11 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": 5,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "United States"
+      ],
+      "remote_scope_evidence": "Remote role within the United States; Eastern Standard Hours.",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -1411,9 +1423,11 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": 9,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "Contiguous United States"
+      ],
+      "remote_scope_evidence": "Location: Remote-based in the contiguous United States, or our Washington, DC office",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -1447,9 +1461,12 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "United States",
+        "Europe"
+      ],
+      "remote_scope_evidence": "Remote – US, Europe",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -1591,9 +1608,11 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "Canada"
+      ],
+      "remote_scope_evidence": "Location: Remote/Canada",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -1663,9 +1682,11 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "Europe"
+      ],
+      "remote_scope_evidence": "Location: Remote/Europe",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -1735,9 +1756,11 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "Canada"
+      ],
+      "remote_scope_evidence": "Location: Remote/Canada",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -1771,9 +1794,11 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "Europe"
+      ],
+      "remote_scope_evidence": "Location: Remote/Europe",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -1880,9 +1905,11 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "Mexico"
+      ],
+      "remote_scope_evidence": "Mexico Remote (Monterrey, Guadalajara or Mexico City preferred).",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -1917,9 +1944,11 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "Mexico"
+      ],
+      "remote_scope_evidence": "Mexico Remote (Monterrey, Guadalajara or Mexico City preferred).",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -2062,9 +2091,11 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
+      "remote_scope": "restricted",
+      "allowed_work_locations": [
+        "United Kingdom"
+      ],
+      "remote_scope_evidence": "Remote-First | UK based",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
