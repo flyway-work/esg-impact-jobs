@@ -1,7 +1,7 @@
 # Verified Visa-Sponsoring ESG & Impact Organizations
 
-> Curated & verified by [Flyway](https://theflyway.work/topics/visa-friendly) · Last synced: **2026-12-28** (UTC)  
-> **110** organizations with **159** verbatim policy/vacancy quotes · **266** total verified visa-friendly employers on Flyway
+> Curated & verified by [Flyway](https://theflyway.work/topics/visa-friendly) · Last synced: **2026-12-29** (UTC)  
+> **110** organizations with **159** verbatim policy/vacancy quotes · **280** total verified visa-friendly employers on Flyway
 
 Finding climate, ESG, sustainability, research, and international development employers that genuinely sponsor work visas or assist with work permits is notoriously hard. This directory compiles **source-backed evidence** collected by [Flyway](https://theflyway.work) from official employer policies and reviewed job postings.
 
@@ -12,7 +12,7 @@ Finding climate, ESG, sustainability, research, and international development em
 | File | Description | Coverage |
 | --- | --- | --- |
 | [**Verified Organizations with Verbatim Evidence**](./verified-with-evidence.md) | Country-by-country table with exact policy/posting quotes, support type, verification date & Flyway jobs link | **110** orgs · **159** quotes |
-| [**All Visa-Friendly ESG & Impact Employers (A–Z)**](./all-visa-friendly-employers.md) | Complete Flyway index of verified visa-friendly employers with live open-job counts | **266** employers |
+| [**All Visa-Friendly ESG & Impact Employers (A–Z)**](./all-visa-friendly-employers.md) | Complete Flyway index of verified visa-friendly employers with live open-job counts | **280** employers |
 | [**Structured JSON / CSV for AI Agents**](../data/visa-organizations.json) | Filter by country code, sponsorship type, or open-job count programmatically | JSON + CSV |
 
 ## Highlights — Visa-Friendly Employers Currently Hiring on Flyway
@@ -29,7 +29,7 @@ Finding climate, ESG, sustainability, research, and international development em
 | **Nanyang Technological University** | 18 | 0 | Verified employer | [View on Flyway](https://theflyway.work/organizations/nanyang-technological-university) |
 | **GiveDirectly** | 17 | 16 | Verified employer | [View on Flyway](https://theflyway.work/organizations/givedirectly) |
 | **NVIDIA** | 16 | 3 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=NVIDIA) |
-| **Gates Foundation** | 15 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Gates%20Foundation) |
+| **Gates Foundation** | 14 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Gates%20Foundation) |
 | **L’Oréal** | 13 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=L%E2%80%99Or%C3%A9al) |
 | **University of Georgia** | 13 | 1 | US | [View on Flyway](https://theflyway.work/organizations/university-of-georgia) |
 | **PATH** | 11 | 8 | Verified employer | [View on Flyway](https://theflyway.work/organizations/path) |

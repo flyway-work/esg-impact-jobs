@@ -1,9 +1,9 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-27",
+  "seed_updated_at": "2026-12-29",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
-  "all_visa_friendly_employers_count": 266,
+  "all_visa_friendly_employers_count": 280,
   "verified_with_evidence": [
     {
       "organization": "80,000 Hours",
@@ -3159,19 +3159,10 @@
     },
     {
       "organization": "Gates Foundation",
-      "open_jobs_seed": 15,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "International Development"
-      ]
-    },
-    {
-      "organization": "University of North Carolina at Chapel Hill",
       "open_jobs_seed": 14,
       "open_remote_jobs_seed": 0,
       "categories": [
-        "Environment & Sustainability",
-        "Public Health"
+        "International Development"
       ]
     },
     {
@@ -3200,6 +3191,15 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "Environmental Management"
+      ]
+    },
+    {
+      "organization": "University of North Carolina at Chapel Hill",
+      "open_jobs_seed": 13,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Environment & Sustainability",
+        "Public Health"
       ]
     },
     {
@@ -3430,14 +3430,11 @@
       ]
     },
     {
-      "organization": "One Acre Fund",
+      "organization": "National Institute of Environmental Health Sciences (NIEHS)",
       "open_jobs_seed": 5,
-      "open_remote_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
       "categories": [
-        "Policy & Programs",
-        "sustainability",
-        "Sustainable Agriculture",
-        "其他"
+        "Climate & Environment"
       ]
     },
     {
@@ -3498,6 +3495,16 @@
       "categories": [
         "Policy & Programs",
         "International Development"
+      ]
+    },
+    {
+      "organization": "One Acre Fund",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "Policy & Programs",
+        "Sustainable Agriculture",
+        "其他"
       ]
     },
     {
@@ -3799,6 +3806,15 @@
       ]
     },
     {
+      "organization": "Montclair State University",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Carbon & Energy",
+        "Nature & Biodiversity"
+      ]
+    },
+    {
       "organization": "Pacific Community (SPC)",
       "open_jobs_seed": 2,
       "open_remote_jobs_seed": 0,
@@ -4012,6 +4028,14 @@
       ]
     },
     {
+      "organization": "Manchester City Council",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Nature & Biodiversity"
+      ]
+    },
+    {
       "organization": "MINES Paris – PSL",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 0,
@@ -4025,6 +4049,14 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "其他"
+      ]
+    },
+    {
+      "organization": "Moray Council",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Carbon & Energy"
       ]
     },
     {
@@ -4160,6 +4192,12 @@
       "categories": []
     },
     {
+      "organization": "Boise State University – Intermountain Bird Observatory",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "Brookings Institution",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4269,6 +4307,12 @@
     },
     {
       "organization": "Experian",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Falkland Islands Government",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4448,6 +4492,12 @@
       "categories": []
     },
     {
+      "organization": "Kyoto University",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "Lead Exposure Elimination Project (LEEP)",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4484,12 +4534,6 @@
       "categories": []
     },
     {
-      "organization": "Manchester City Council",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
       "organization": "Médecins du Monde",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4514,19 +4558,13 @@
       "categories": []
     },
     {
-      "organization": "Montclair State University",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
       "organization": "Monterey Bay Aquarium",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
     },
     {
-      "organization": "Moray Council",
+      "organization": "Morgan State University – Patuxent Environmental and Aquatic Research Laboratory",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4557,6 +4595,12 @@
     },
     {
       "organization": "National Cheng Kung University, Department of Civil Engineering",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "National Research Council Canada",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4760,6 +4804,12 @@
       "categories": []
     },
     {
+      "organization": "Turun ammattikorkeakoulu Oy",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "Tzu Chi University",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4826,6 +4876,12 @@
       "categories": []
     },
     {
+      "organization": "University of California, Davis",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "University of East Anglia",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4850,6 +4906,12 @@
       "categories": []
     },
     {
+      "organization": "University of New Hampshire – Shoals Marine Laboratory",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "University of Oslo",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4868,6 +4930,12 @@
       "categories": []
     },
     {
+      "organization": "University of Tasmania",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "University of Tokyo",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4875,6 +4943,18 @@
     },
     {
       "organization": "University of Vermont",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "University of Victoria – Accelerating Community Energy Transformation",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "University of Wisconsin–Madison",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4899,6 +4979,18 @@
     },
     {
       "organization": "UPSIDE Foods",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Virginia Tech",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Voluntary Service Overseas (VSO)",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []

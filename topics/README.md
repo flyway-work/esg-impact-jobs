@@ -1,6 +1,6 @@
 # Flyway ESG, Climate & Impact Topic Directory
 
-> Auto-updated daily from [theflyway.work](https://theflyway.work) · Last synced: **2026-12-28** (UTC)
+> Auto-updated daily from [theflyway.work](https://theflyway.work) · Last synced: **2026-12-29** (UTC)
 
 Browse Flyway's curated, live-filtered topic collections, applicant regions, working languages, hiring organizations, and career guides. Every link opens a live, totally free collection on **[theflyway.work](https://theflyway.work)**.
 
@@ -33,10 +33,10 @@ Browse Flyway's curated, live-filtered topic collections, applicant regions, wor
 
 ## Live Catalog Snapshot
 
-- Open topic-eligible jobs: 1573
-- Fully remote share: 45.3% (712 remote; 24 explicitly worldwide)
-- Contract & fixed-term share: 34.5% (542); part-time share: 37.6% (592)
-- Non-English working-language share: 19.8% (311 notices across 9 active language hubs)
+- Open topic-eligible jobs: 1570
+- Fully remote share: 45.4% (712 remote; 24 explicitly worldwide)
+- Contract & fixed-term share: 34.4% (540); part-time share: 37.6% (591)
+- Non-English working-language share: 19.6% (308 notices across 9 active language hubs)
 - Active location pages: 6 world regions, 44 countries and territories, 2 major hiring cities
 - Active regional & topic combinations: 17
 - Active working-language pages: 9
@@ -44,4 +44,4 @@ Browse Flyway's curated, live-filtered topic collections, applicant regions, wor
 - Active topic collections: 72
 - Regional & format career guides: 10
 - Median annualized pay (disclosed convertible roles): US$87,500 (n = 209)
-- Catalog snapshot refreshed (UTC): 2026-12-28T07:00:29.770703+00:00
+- Catalog snapshot refreshed (UTC): 2026-12-28T19:00:33.105004+00:00
