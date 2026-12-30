@@ -13,7 +13,7 @@
 [![Last Updated](https://img.shields.io/badge/Last_Updated-2026--12--30-2b60c7?style=flat-square)](https://theflyway.work/explore)
 [![Open Remote Jobs](https://img.shields.io/badge/Open_Remote_Jobs-714-159F5B?style=flat-square)](./remote-jobs/README.md)
 [![Visa-Sponsoring Orgs](https://img.shields.io/badge/Visa_Friendly_Orgs-282-6b45a0?style=flat-square)](./visa-sponsoring-organizations/README.md)
-[![Languages](https://img.shields.io/badge/Working_Languages-9-48627f?style=flat-square)](./topics/regions-languages-and-guides.md)
+[![Languages](https://img.shields.io/badge/Working_Languages-10-48627f?style=flat-square)](./topics/regions-languages-and-guides.md)
 [![License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-555555?style=flat-square)](./LICENSE)
 
 [Remote Climate Jobs](https://theflyway.work/topics/remote-climate) · [Remote ESG Jobs](https://theflyway.work/topics/remote-esg-sustainability) · [Visa-Sponsored Jobs](https://theflyway.work/topics/visa-sponsored) · [Visa-Friendly Jobs](https://theflyway.work/topics/visa-friendly) · [Explore All Jobs](https://theflyway.work/explore) · [Hiring Index](https://theflyway.work/insights) · [Structured JSON/CSV](./data/README.md)
@@ -33,16 +33,16 @@ This repository is automatically synced **every day** from [**Flyway**](https://
 | [**`visa-sponsoring-organizations/`**](./visa-sponsoring-organizations/README.md) | Verified ESG & impact employers offering visa sponsorship or work-permit assistance, with verbatim quotes | **282** visa-friendly orgs (110 with policy/job quotes) |
 | [**`data/`**](./data/README.md) | Clean JSON & CSV datasets + schema specifically structured for AI agents & scripts | `remote-jobs.json`, `visa-organizations.json`, `topics.json` |
 
-## Live Market Benchmark (2026-12-29)
+## Live Market Benchmark (2026-12-30)
 
 Auto-synced from the [**Flyway Green & Impact Hiring Index**](https://theflyway.work/insights) ([JSON](https://theflyway.work/insights/data.json) · [CSV](https://theflyway.work/insights/daily.csv)). Role-level visa counts and verified employer records remain tracked separately in this directory.
 
 | Metric | Live Value | Source |
 | --- | --- | --- |
-| Open topic-eligible jobs | **1,633** across 610 employers & 106 countries | [Hiring Index](https://theflyway.work/insights) |
+| Open topic-eligible jobs | **1,634** across 611 employers & 106 countries | [Hiring Index](https://theflyway.work/insights) |
 | Fully remote share | **43.7%** (714 remote; 22 explicitly worldwide) | [Remote jobs](https://theflyway.work/topics/remote) |
 | Median disclosed annual pay | **US$85,863** (n = 224 annualized roles) | [data.json](https://theflyway.work/insights/data.json) |
-| Non-English working languages | **19.2%** (313 roles across 9 language hubs) | [Languages](https://theflyway.work/languages) |
+| Non-English working languages | **19.2%** (314 roles across 10 language hubs) | [Languages](https://theflyway.work/languages) |
 
 ---
 
@@ -135,6 +135,6 @@ Showing **12** of **282** verified visa-friendly employers (**110** with **159**
 ## Automated Daily Sync & Contributing
 
 - **Daily refresh:** GitHub Actions runs `node scripts/sync.mjs` daily at **01:30 UTC** using public Flyway endpoints (no private credentials) and updates this repository automatically when listings or counts change.
-- **Last synced (UTC):** `2026-12-30T00:03:44Z`
+- **Last synced (UTC):** `2026-12-30T08:16:46Z`
 - **Source & attribution:** All job listings, topic counts, and employer visa evidence are maintained by [**Flyway**](https://theflyway.work). Dataset licensed under [CC BY 4.0](./LICENSE) (please attribute **Flyway — https://theflyway.work** when reusing or citing).
 - **Contribute:** Know an ESG, climate, or social-impact organization that sponsors visas? [Open an Issue with public evidence](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml) or read [CONTRIBUTING.md](./CONTRIBUTING.md).
