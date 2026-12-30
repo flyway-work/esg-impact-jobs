@@ -1,7 +1,7 @@
 # Verified Visa-Sponsoring ESG & Impact Organizations
 
-> Curated & verified by [Flyway](https://theflyway.work/topics/visa-friendly) · Last synced: **2026-12-29** (UTC)  
-> **110** organizations with **159** verbatim policy/vacancy quotes · **280** total verified visa-friendly employers on Flyway
+> Curated & verified by [Flyway](https://theflyway.work/topics/visa-friendly) · Last synced: **2026-12-30** (UTC)  
+> **110** organizations with **159** verbatim policy/vacancy quotes · **282** total verified visa-friendly employers on Flyway
 
 Finding climate, ESG, sustainability, research, and international development employers that genuinely sponsor work visas or assist with work permits is notoriously hard. This directory compiles **source-backed evidence** collected by [Flyway](https://theflyway.work) from official employer policies and reviewed job postings.
 
@@ -12,7 +12,7 @@ Finding climate, ESG, sustainability, research, and international development em
 | File | Description | Coverage |
 | --- | --- | --- |
 | [**Verified Organizations with Verbatim Evidence**](./verified-with-evidence.md) | Country-by-country table with exact policy/posting quotes, support type, verification date & Flyway jobs link | **110** orgs · **159** quotes |
-| [**All Visa-Friendly ESG & Impact Employers (A–Z)**](./all-visa-friendly-employers.md) | Complete Flyway index of verified visa-friendly employers with live open-job counts | **280** employers |
+| [**All Visa-Friendly ESG & Impact Employers (A–Z)**](./all-visa-friendly-employers.md) | Complete Flyway index of verified visa-friendly employers with live open-job counts | **282** employers |
 | [**Structured JSON / CSV for AI Agents**](../data/visa-organizations.json) | Filter by country code, sponsorship type, or open-job count programmatically | JSON + CSV |
 
 ## Highlights — Visa-Friendly Employers Currently Hiring on Flyway
@@ -38,6 +38,6 @@ Finding climate, ESG, sustainability, research, and international development em
 | **Clean Air Task Force** | 8 | 8 | Verified employer | [View on Flyway](https://theflyway.work/organizations/clean-air-task-force) |
 | **Last Mile Health** | 8 | 1 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Last%20Mile%20Health) |
 | **Rutgers, The State University of New Jersey** | 8 | 0 | Verified employer | [View on Flyway](https://theflyway.work/organizations/rutgers-the-state-university-of-new-jersey) |
-| **Swedish University of Agricultural Sciences** | 8 | 0 | SE | [View on Flyway](https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences) |
+| **University of Washington** | 8 | 1 | US | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Washington) |
 
 Know an ESG, climate, or social-impact organization with public visa-sponsorship evidence? [Submit an organization via Issue](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml).

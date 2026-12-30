@@ -1,10 +1,10 @@
 {
-  "synced_at_utc": "2026-12-29T00:01:05Z",
+  "synced_at_utc": "2026-12-30T00:03:44Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 110,
   "total_evidence_quotes": 159,
-  "all_visa_friendly_employers_count": 280,
+  "all_visa_friendly_employers_count": 282,
   "verified_with_evidence": [
     {
       "organization": "Penn State",
@@ -129,34 +129,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Swedish University of Agricultural Sciences",
-      "countries": [
-        "SE"
-      ],
-      "support_types": [
-        "Employer handles work-permit processing"
-      ],
-      "latest_checked_at": "2026-11-26",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 8,
-      "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": false,
-      "flyway_url": "https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences",
-      "evidence": [
-        {
-          "country": "SE",
-          "outcome": "permit_processing",
-          "support_type": "Employer handles work-permit processing",
-          "evidence_type": "employer_policy",
-          "role": "Covered SLU employees in Sweden",
-          "quote": "When the documentation is complete, the HR Administrator will register the application online at the Migration Agency website.",
-          "checked_at": "2026-11-26",
-          "source_url": "https://internt.slu.se/en/targeted-info/administrativa-roller/personalrollen-personalregistreringsrollen/work-and-residence-permit/"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "University of Washington",
       "countries": [
         "US"
@@ -264,6 +236,34 @@
           "quote": "JHU limits H-1B sponsorship to full-time positions only.",
           "checked_at": "2026-11-25",
           "source_url": "https://ois.jhu.edu/department-administrators/h-1b-employees/h-1b-process-and-obligations-of-sponsorship/"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Swedish University of Agricultural Sciences",
+      "countries": [
+        "SE"
+      ],
+      "support_types": [
+        "Employer handles work-permit processing"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 6,
+      "active_remote_jobs_on_flyway": 0,
+      "has_dedicated_flyway_page": false,
+      "flyway_url": "https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences",
+      "evidence": [
+        {
+          "country": "SE",
+          "outcome": "permit_processing",
+          "support_type": "Employer handles work-permit processing",
+          "evidence_type": "employer_policy",
+          "role": "Covered SLU employees in Sweden",
+          "quote": "When the documentation is complete, the HR Administrator will register the application online at the Migration Agency website.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://internt.slu.se/en/targeted-info/administrativa-roller/personalrollen-personalregistreringsrollen/work-and-residence-permit/"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -1035,6 +1035,34 @@
           "quote": "visa sponsorship support varies by position and department",
           "checked_at": "2026-11-25",
           "source_url": "https://www.llnl.gov/join-our-team/careers/student-internship-veteran-programs"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "London School of Hygiene & Tropical Medicine",
+      "countries": [
+        "GB"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-26",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 0,
+      "has_dedicated_flyway_page": true,
+      "flyway_url": "https://theflyway.work/organizations/london-school-of-hygiene-and-tropical-medicine",
+      "evidence": [
+        {
+          "country": "GB",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "exact_vacancy",
+          "role": "Press Officer x2, CEN-COMMS-2026-01, historical closed recruitment",
+          "quote": "only applicants under certain circumstances may qualify for sponsorship for this role.",
+          "checked_at": "2026-11-26",
+          "source_url": "https://jobs.lshtm.ac.uk/Upload/vacancies/files/7375/CEN-COMMS-2026-01-%20JD%20-%20revised.pdf"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -2088,34 +2116,6 @@
           "quote": "LSE will ordinarily consider Skilled Worker visa sponsorship for Professional Services roles at Band 6 and above",
           "checked_at": "2026-11-25",
           "source_url": "https://info.lse.ac.uk/staff/services/Policies-and-procedures/Assets/Documents/recSkiWorVis.pdf"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "London School of Hygiene & Tropical Medicine",
-      "countries": [
-        "GB"
-      ],
-      "support_types": [
-        "Work visa sponsorship available"
-      ],
-      "latest_checked_at": "2026-11-26",
-      "currently_hiring": false,
-      "active_open_jobs_on_flyway": 0,
-      "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": false,
-      "flyway_url": "https://theflyway.work/topics/visa-friendly",
-      "evidence": [
-        {
-          "country": "GB",
-          "outcome": "sponsor_available",
-          "support_type": "Work visa sponsorship available",
-          "evidence_type": "exact_vacancy",
-          "role": "Press Officer x2, CEN-COMMS-2026-01, historical closed recruitment",
-          "quote": "only applicants under certain circumstances may qualify for sponsorship for this role.",
-          "checked_at": "2026-11-26",
-          "source_url": "https://jobs.lshtm.ac.uk/Upload/vacancies/files/7375/CEN-COMMS-2026-01-%20JD%20-%20revised.pdf"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -3918,22 +3918,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Swedish University of Agricultural Sciences",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 8,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": true,
-      "countries_with_evidence": [
-        "SE"
-      ],
-      "categories": [
-        "Nature & Biodiversity",
-        "Sustainable Agriculture"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "University of Washington",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 8,
@@ -3947,6 +3931,20 @@
         "Public Health"
       ],
       "flyway_url": "https://theflyway.work/explore?q=University%20of%20Washington",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "National Institute of Environmental Health Sciences (NIEHS)",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 7,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Climate & Environment",
+        "Other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=National%20Institute%20of%20Environmental%20Health%20Sciences%20(NIEHS)",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4083,6 +4081,22 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Swedish University of Agricultural Sciences",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 6,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": true,
+      "countries_with_evidence": [
+        "SE"
+      ],
+      "categories": [
+        "Nature & Biodiversity",
+        "Sustainable Agriculture"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Swedish%20University%20of%20Agricultural%20Sciences",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Teach For All",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 6,
@@ -4156,19 +4170,6 @@
         "Global Health"
       ],
       "flyway_url": "https://theflyway.work/explore?q=McGill%20University",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "National Institute of Environmental Health Sciences (NIEHS)",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 5,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Climate & Environment"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=National%20Institute%20of%20Environmental%20Health%20Sciences%20(NIEHS)",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4405,21 +4406,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Citi",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 3,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Sustainable Finance",
-        "Energy Efficiency",
-        "Social Impact"
-      ],
-      "flyway_url": "https://theflyway.work/explore?q=Citi",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Cohere",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 3,
@@ -4606,19 +4592,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Aberdeenshire Council",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 2,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Circular Economy"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/aberdeenshire-council",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Apollo Research",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 2,
@@ -4642,6 +4615,20 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Center%20for%20Strategic%20and%20International%20Studies",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Citi",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Sustainable Finance",
+        "Energy Efficiency"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Citi",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4759,6 +4746,25 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Linköpings Universitet",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "clean_energy",
+        "Climate & Environment",
+        "climate_environment",
+        "esg",
+        "impact_research",
+        "other",
+        "sustainability"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/linkopings-universitet",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "LMU Munich",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 2,
@@ -4783,6 +4789,19 @@
         "Nature & Biodiversity"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Montclair%20State%20University",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Otago Regional Council",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Policy & Programs"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Otago%20Regional%20Council",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4968,6 +4987,19 @@
         "Policy & Programs"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Youth%20Impact",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Aberdeenshire Council",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Circular Economy"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/aberdeenshire-council",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -5282,6 +5314,22 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "London School of Hygiene & Tropical Medicine",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": true,
+      "countries_with_evidence": [
+        "GB"
+      ],
+      "categories": [
+        "Climate & Environment",
+        "International Development"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/london-school-of-hygiene-and-tropical-medicine",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Manchester City Council",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 1,
@@ -5374,6 +5422,19 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/explore?q=OpenAI",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Örebro Universitet",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=%C3%96rebro%20Universitet",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -6173,19 +6234,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "London School of Hygiene & Tropical Medicine",
-      "currently_hiring": false,
-      "active_open_jobs_on_flyway": 0,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": true,
-      "countries_with_evidence": [
-        "GB"
-      ],
-      "categories": [],
-      "flyway_url": "https://theflyway.work/topics/visa-friendly",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Lund University",
       "currently_hiring": false,
       "active_open_jobs_on_flyway": 0,
@@ -6421,17 +6469,6 @@
     },
     {
       "organization": "OSCE - Organization for Security and Co-operation in Europe",
-      "currently_hiring": false,
-      "active_open_jobs_on_flyway": 0,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [],
-      "flyway_url": "https://theflyway.work/topics/visa-friendly",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Otago Regional Council",
       "currently_hiring": false,
       "active_open_jobs_on_flyway": 0,
       "active_remote_jobs_on_flyway": 0,

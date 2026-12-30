@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-29T00:01:05Z",
+  "synced_at_utc": "2026-12-30T00:03:44Z",
   "sector": "international-development-and-impact",
   "title": "International Development, Global Health & Social Impact",
   "source": "https://theflyway.work/topics/international-development",
-  "count": 105,
+  "count": 103,
   "jobs": [
     {
       "id": "6e8981b6-e884-4393-ba30-89c018d15534",
@@ -1988,43 +1988,6 @@
       "sector": "international-development-and-impact"
     },
     {
-      "id": "1a585135-19bc-425d-8f37-f0f0499a6fb0",
-      "title": "Human Resources Consultant",
-      "organization": "Inter-Parliamentary Union",
-      "organization_url": "https://theflyway.work/explore?q=Inter-Parliamentary%20Union",
-      "summary": "The Inter-Parliamentary Union hires an external consultant to help its staff recruitment run promptly and fairly. Assignments depend on the hiring needs of the secretariat.",
-      "location": "Worldwide",
-      "work_formats": [
-        "Remote",
-        "Independent consultant"
-      ],
-      "languages": [
-        "English",
-        "French"
-      ],
-      "language_requirement": "English + French",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/1a585135-19bc-425d-8f37-f0f0499a6fb0",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "International Development",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 5,
-      "remote_scope": "worldwide",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": "The consultancy may be performed remotely from any location. However, preference will be given to candidates based in Geneva or surrounding area.",
-      "onsite_requirement": null,
-      "deadline": "2026-12-29",
-      "deadline_at": "2026-12-29T12:00:00+00:00",
-      "deadline_policy": null,
-      "sector": "international-development-and-impact"
-    },
-    {
       "id": "27481f4b-b335-4482-a118-2eb15f4fc392",
       "title": "Scientific Communications and Content Assistant",
       "organization": "Humane Slaughter Association",
@@ -2715,42 +2678,6 @@
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "international-development-and-impact"
-    },
-    {
-      "id": "0c63934e-4aa5-42c8-979f-4281b2afd670",
-      "title": "Executive Assistant & Operations Coordinator",
-      "organization": "Harpswell",
-      "organization_url": "https://theflyway.work/explore?q=Harpswell",
-      "summary": "Harpswell has a small team working across countries, with offices in Phnom Penh. This role helps the executive director stay connected to the people and decisions that need attention.",
-      "location": "Not specified",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/0c63934e-4aa5-42c8-979f-4281b2afd670",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "International Development",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-29",
-      "deadline_at": "2026-12-29T10:00:00+00:00",
       "deadline_policy": null,
       "sector": "international-development-and-impact"
     },

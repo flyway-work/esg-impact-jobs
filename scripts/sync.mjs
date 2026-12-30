@@ -210,7 +210,9 @@ function parseCardsFromTopicHtml(html) {
 
   // Detect max page number visible in pagination
   const pageNums = [...html.matchAll(/\?page=(\d+)/g)].map(m => Number(m[1]));
-  const hasNext = /rel="next"|aria-label="Next page"|>Next</i.test(html);
+  const hasNext = /<(?:a|link)\b[^>]*(?:rel="next"|aria-label="Next page")[^>]*>/i.test(html)
+    || [...html.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi)].some(([, attrs, content]) =>
+      /\bhref="[^"]*\?page=\d+[^"]*"/i.test(attrs) && /(?:^|>)\s*Next\s*(?:<|$)/i.test(content));
   const maxPageSeen = pageNums.length ? Math.max(...pageNums) : 1;
 
   return { jobs, maxPageSeen, hasNext };
@@ -234,8 +236,9 @@ async function fetchAllTopicJobs(topicSlug, maxPagesCap = 50) {
         added++;
       }
     }
+    if (added === 0) throw Error('Incomplete pagination: ' + url);
     if (!hasNext && page >= maxPageSeen) break;
-    if (added === 0 || page >= maxPagesCap) throw Error('Incomplete pagination: ' + url);
+    if (page >= maxPagesCap) throw Error('Incomplete pagination: ' + url);
     page++;
     await new Promise(r => setTimeout(r, 120));
   }

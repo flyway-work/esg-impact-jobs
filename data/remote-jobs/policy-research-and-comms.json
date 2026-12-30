@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-29T00:01:05Z",
+  "synced_at_utc": "2026-12-30T00:03:44Z",
   "sector": "policy-research-and-comms",
   "title": "Policy, Impact Research, Communications & Data",
   "source": "https://theflyway.work/topics/remote-research",
-  "count": 124,
+  "count": 122,
   "jobs": [
     {
       "id": "f7d2ac0d-0f61-47f4-ae0d-9c938004b66f",
@@ -2469,43 +2469,6 @@
       "sector": "policy-research-and-comms"
     },
     {
-      "id": "1c1b46a2-3f08-45c4-81c8-ce4cf64f9f63",
-      "title": "Addressing Root Causes (ARC) Outcomes Analysis Study",
-      "organization": "Global Fund for Children",
-      "organization_url": "https://theflyway.work/explore?q=Global%20Fund%20for%20Children",
-      "summary": "Global Fund for Children backs community-led efforts to address the causes of child exploitation in South Asia. This study examines what has changed through the initiative.",
-      "location": "Not specified",
-      "work_formats": [
-        "Remote",
-        "Independent consultant",
-        "Short-term"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/1c1b46a2-3f08-45c4-81c8-ce4cf64f9f63",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Impact Research",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 5,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-28",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
-    },
-    {
       "id": "53cf7068-43c3-44c7-8fa8-a438ffeaf2d4",
       "title": "学生インターン",
       "organization": "Cross Fields",
@@ -2689,44 +2652,6 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "policy-research-and-comms"
-    },
-    {
-      "id": "1f1b920f-ec83-41f6-9f6e-29d9d93b09bd",
-      "title": "Strategic Communications Intern",
-      "organization": "Impact Santé Afrique",
-      "organization_url": "https://theflyway.work/explore?q=Impact%20Sant%C3%A9%20Afrique",
-      "summary": "Impact Santé Afrique is a women-led African nonprofit focused on malaria. Its communications work supports health advocacy, accountability and community engagement across its partner networks.",
-      "location": "Worldwide",
-      "work_formats": [
-        "Remote",
-        "Part-time",
-        "Internship"
-      ],
-      "languages": [
-        "English",
-        "French"
-      ],
-      "language_requirement": "English or French",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/1f1b920f-ec83-41f6-9f6e-29d9d93b09bd",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Policy & Programs",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "worldwide",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": "Remote, from any country",
-      "onsite_requirement": null,
-      "deadline": "2026-12-28",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "policy-research-and-comms"

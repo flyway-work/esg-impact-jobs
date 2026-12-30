@@ -1,9 +1,9 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-29",
+  "seed_updated_at": "2026-12-30",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
-  "all_visa_friendly_employers_count": 280,
+  "all_visa_friendly_employers_count": 282,
   "verified_with_evidence": [
     {
       "organization": "80,000 Hours",
@@ -3086,6 +3086,20 @@
       ]
     },
     {
+      "organization": "Linköpings Universitet",
+      "open_jobs_seed": 23,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "clean_energy",
+        "Climate & Environment",
+        "climate_environment",
+        "esg",
+        "impact_research",
+        "other",
+        "sustainability"
+      ]
+    },
+    {
       "organization": "Google",
       "open_jobs_seed": 21,
       "open_remote_jobs_seed": 0,
@@ -3285,21 +3299,21 @@
       ]
     },
     {
-      "organization": "Swedish University of Agricultural Sciences",
-      "open_jobs_seed": 8,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Nature & Biodiversity",
-        "Sustainable Agriculture"
-      ]
-    },
-    {
       "organization": "University of Washington",
       "open_jobs_seed": 8,
       "open_remote_jobs_seed": 1,
       "categories": [
         "其他",
         "Public Health"
+      ]
+    },
+    {
+      "organization": "National Institute of Environmental Health Sciences (NIEHS)",
+      "open_jobs_seed": 7,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate & Environment",
+        "Other"
       ]
     },
     {
@@ -3376,6 +3390,15 @@
       ]
     },
     {
+      "organization": "London School of Hygiene & Tropical Medicine",
+      "open_jobs_seed": 6,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate & Environment",
+        "International Development"
+      ]
+    },
+    {
       "organization": "Right To Play",
       "open_jobs_seed": 6,
       "open_remote_jobs_seed": 1,
@@ -3385,20 +3408,21 @@
       ]
     },
     {
+      "organization": "Swedish University of Agricultural Sciences",
+      "open_jobs_seed": 6,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Nature & Biodiversity",
+        "Sustainable Agriculture"
+      ]
+    },
+    {
       "organization": "Teach For All",
       "open_jobs_seed": 6,
       "open_remote_jobs_seed": 6,
       "categories": [
         "International Development",
         "Policy & Programs"
-      ]
-    },
-    {
-      "organization": "Aberdeenshire Council",
-      "open_jobs_seed": 5,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Circular Economy"
       ]
     },
     {
@@ -3430,14 +3454,6 @@
       ]
     },
     {
-      "organization": "National Institute of Environmental Health Sciences (NIEHS)",
-      "open_jobs_seed": 5,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Climate & Environment"
-      ]
-    },
-    {
       "organization": "Rutgers, The State University of New Jersey",
       "open_jobs_seed": 5,
       "open_remote_jobs_seed": 0,
@@ -3460,6 +3476,14 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "Impact Research"
+      ]
+    },
+    {
+      "organization": "Aberdeenshire Council",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Circular Economy"
       ]
     },
     {
@@ -3567,16 +3591,6 @@
       "categories": [
         "ESG & Reporting",
         "其他"
-      ]
-    },
-    {
-      "organization": "Citi",
-      "open_jobs_seed": 3,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Sustainable Finance",
-        "Energy Efficiency",
-        "Social Impact"
       ]
     },
     {
@@ -3737,6 +3751,15 @@
       ]
     },
     {
+      "organization": "Citi",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Sustainable Finance",
+        "Energy Efficiency"
+      ]
+    },
+    {
       "organization": "Climeworks",
       "open_jobs_seed": 2,
       "open_remote_jobs_seed": 0,
@@ -3812,6 +3835,14 @@
       "categories": [
         "Carbon & Energy",
         "Nature & Biodiversity"
+      ]
+    },
+    {
+      "organization": "Otago Regional Council",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Policy & Programs"
       ]
     },
     {
@@ -4073,6 +4104,14 @@
       "open_remote_jobs_seed": 1,
       "categories": [
         "其他"
+      ]
+    },
+    {
+      "organization": "Örebro Universitet",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
       ]
     },
     {
@@ -4510,12 +4549,6 @@
       "categories": []
     },
     {
-      "organization": "London School of Hygiene & Tropical Medicine",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
       "organization": "Lund University",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4643,12 +4676,6 @@
     },
     {
       "organization": "OSCE - Organization for Security and Co-operation in Europe",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
-      "organization": "Otago Regional Council",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []

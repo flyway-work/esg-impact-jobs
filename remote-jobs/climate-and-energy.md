@@ -1,6 +1,6 @@
 # Remote Jobs — Climate, Energy, Nature & Environment
 
-> Auto-updated daily · Last synced: **2026-12-29** (UTC) · **300** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-30** (UTC) · **306** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/climate)**
 
 Remote roles across climate science, clean energy, carbon markets, biodiversity, conservation, circular economy, sustainable agriculture, and water.
@@ -101,6 +101,12 @@ Remote roles across climate science, clean energy, carbon markets, biodiversity,
 | [**Senior Software Engineer (Home Energy)**](https://theflyway.work/jobs/2b1eb61b-df77-4bea-92ca-e43c67884846) | [Enode](https://theflyway.work/organizations/enode) | Climate & Energy | Europe | Full-time | — | English |
 | [**Engineering Manager**](https://theflyway.work/jobs/4e34ad66-1c79-456c-8e09-5de9f935c439) | [Enode](https://theflyway.work/organizations/enode) | Climate & Energy | Europe | Full-time | — | English |
 | [**Research Manager, Electricity Policy**](https://theflyway.work/jobs/fe2ba696-0e2f-4f44-8d06-fb494fcf65a4) | [Clean Prosperity](https://theflyway.work/organizations/clean-prosperity) | Carbon & Energy | Canada | Full-time | — | English |
+| [**Research and Policy Officer**](https://theflyway.work/jobs/1947f5aa-0c8d-47e5-b2fc-92ddbd716bfc) | [National Energy Action](https://theflyway.work/explore?q=National%20Energy%20Action) | Carbon & Energy | United Kingdom | Full-time, Open-ended, Existing work authorization required | GBP 36,172–41,143/year | See listing |
+| [**International Expert to support the Preparation of MRC Annual Report 2026**](https://theflyway.work/jobs/a748a208-2eaa-45e4-8616-5dae95d6e863) | [Mekong River Commission](https://theflyway.work/explore?q=Mekong%20River%20Commission) | Water & Sanitation | Not specified | Contract, Short-term | — | English |
+| [**Senior Program Manager, Soil Health**](https://theflyway.work/jobs/1465e1db-e107-4fb2-abf0-147362cec4cd) | [Greenbelt Foundation](https://theflyway.work/explore?q=Greenbelt%20Foundation) | Nature & Biodiversity | Canada | Full-time | CAD 85,000–100,000/year | See listing |
+| [**Biodiversity Training Coordinator**](https://theflyway.work/jobs/5fe2b079-91e6-4292-928e-7299b74abdaf) | [Field Studies Council](https://theflyway.work/organizations/field-studies-council) | Nature & Biodiversity | United Kingdom | Full-time, Open-ended | GBP 26,828/year | See listing |
+| [**Senior Aquatic Biologist**](https://theflyway.work/jobs/065fae4b-5697-4b76-a7af-2a829b38abae) | [EDI Environmental Dynamics Inc.](https://theflyway.work/organizations/edi-environmental-dynamics-inc) | Nature & Biodiversity | Canada | Full-time, Open-ended | — | See listing |
+| [**Water Quality Specialist**](https://theflyway.work/jobs/84e8635e-901a-4731-9dd8-9b157400458a) | [EDI Environmental Dynamics Inc.](https://theflyway.work/organizations/edi-environmental-dynamics-inc) | Water & Sanitation | Canada | Full-time, Open-ended | — | See listing |
 | [**Senior Protected Areas Policy Advisor**](https://theflyway.work/jobs/221b3c60-6fe9-42ba-bdc2-9bd2072ef12c) | [Central Coast Indigenous Resource Alliance](https://theflyway.work/organizations/central-coast-indigenous-resource-alliance) | Nature & Biodiversity | Canada | Full-time, Existing work authorization required | — | See listing |
 | [**Program Manager or Director, EC3 Community and Market Insights**](https://theflyway.work/jobs/c802478c-2bb1-42ba-8de9-1c57116e0591) | [Building Transparency](https://theflyway.work/explore?q=Building%20Transparency) | Carbon & Energy | Worldwide | Full-time | USD 85,000–120,000/year · USD 120,000–140,000/year | English |
 | [**Senior ServiceNow Administrator**](https://theflyway.work/jobs/bdc62397-94f1-4cf8-acbf-0b8cfc5cd97a) | [Verra](https://theflyway.work/organizations/verra) | Climate & Environment | Worldwide | Remote | — | English |

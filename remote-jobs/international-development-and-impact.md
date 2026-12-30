@@ -1,6 +1,6 @@
 # Remote Jobs — International Development, Global Health & Social Impact
 
-> Auto-updated daily · Last synced: **2026-12-29** (UTC) · **105** open remote roles  
+> Auto-updated daily · Last synced: **2026-12-30** (UTC) · **103** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/international-development)**
 
 Remote roles across international development, humanitarian response, global health, human rights, education, and social-impact nonprofits.
@@ -58,7 +58,6 @@ Remote roles across international development, humanitarian response, global hea
 | [**Senior Philanthropy Officer**](https://theflyway.work/jobs/c2740c7e-8978-40ed-9026-3c3952c33ddb) | [Evidence Action](https://theflyway.work/organizations/evidence-action) | International Development | United States | Full-time, Existing work authorization required | — | See listing |
 | [**Associate, Program Finance**](https://theflyway.work/jobs/b1f0b35f-c422-4708-9f90-d1cfe11840a0) | [Evidence Action](https://theflyway.work/organizations/evidence-action) | International Development | United States | Full-time, Existing work authorization required | — | See listing |
 | [**Trustee**](https://theflyway.work/jobs/9c320313-f95b-4c21-99d9-0393d169a6b8) | [Institute for Human Rights and Business](https://theflyway.work/explore?q=Institute%20for%20Human%20Rights%20and%20Business) | Human Rights | Worldwide | Remote | Unpaid | See listing |
-| [**Human Resources Consultant**](https://theflyway.work/jobs/1a585135-19bc-425d-8f37-f0f0499a6fb0) | [Inter-Parliamentary Union](https://theflyway.work/explore?q=Inter-Parliamentary%20Union) | International Development | Worldwide | Independent consultant | — | English, French |
 | [**Scientific Communications and Content Assistant**](https://theflyway.work/jobs/27481f4b-b335-4482-a118-2eb15f4fc392) | [Humane Slaughter Association](https://theflyway.work/explore?q=Humane%20Slaughter%20Association) | Animal Welfare | United Kingdom | Full-time, Open-ended, Existing work authorization required | GBP 25,754–30,986 | See listing |
 | [**Head of Monitoring, Evaluation and Learning**](https://theflyway.work/jobs/3cb3a8b8-cd05-426b-8591-f7390b8a34ec) | [Ansh](https://theflyway.work/explore?q=Ansh) | Global Health | India | Full-time | INR 30,00,000/year | English |
 | [**Director of Development**](https://theflyway.work/jobs/6012e6af-30b5-48a5-b85f-984b21087db6) | [Imagine Worldwide](https://theflyway.work/explore?q=Imagine%20Worldwide) | Education and International Development | United States | Remote | — | See listing |
@@ -76,7 +75,6 @@ Remote roles across international development, humanitarian response, global hea
 | [**Review and Translation Program Project Manager Intern**](https://theflyway.work/jobs/4f976fef-e6c3-4957-ac18-156f69c765da) | [Kiva.org](https://theflyway.work/explore?q=Kiva.org) | Development & Humanitarian | United States | Part-time, Internship, Short-term, Existing work authorization required | USD 800/month | English |
 | [**Associate Director of Program Finance (Remote, US)**](https://theflyway.work/jobs/dbfd8960-6ce3-4105-958c-313cf0e3e610) | [charity: water](https://theflyway.work/organizations/charity-water) | International Development | United States | Full-time, Existing work authorization required | USD 108,500–115,000/year | English, French |
 | [**Fund Director, AI & Economic Mobility**](https://theflyway.work/jobs/5e7dd138-b143-4377-983b-632d5b9ba85f) | [GitLab Foundation](https://theflyway.work/explore?q=GitLab%20Foundation) | International Development | United States | No sponsorship | USD 150,000–175,000/year | English |
-| [**Executive Assistant & Operations Coordinator**](https://theflyway.work/jobs/0c63934e-4aa5-42c8-979f-4281b2afd670) | [Harpswell](https://theflyway.work/explore?q=Harpswell) | International Development | Not specified | Full-time | — | English |
 | [**Project Consultant: Financial Model for Income Share Agreements and Loans**](https://theflyway.work/jobs/4643432d-1672-4261-8609-e9d9ca7a028d) | [Labor Mobility Partnerships](https://theflyway.work/explore?q=Labor%20Mobility%20Partnerships) | International Development | Not specified | Independent consultant | — | English, Spanish |
 | [**生成AI活用・業務改善担当**](https://theflyway.work/jobs/818459c2-a48f-4696-b3f3-b632fbb55321) | [Musubie](https://theflyway.work/explore?q=Musubie) | Social Impact | Japan | Contract | JPY 350,000–480,000/month | Japanese |
 | [**Director, Programs and Community Development**](https://theflyway.work/jobs/6ff97157-c933-44ec-a1c4-7c0b76650897) | [Digital Moment](https://theflyway.work/explore?q=Digital%20Moment) | Social Impact | Canada | Full-time, Open-ended | — | English |
