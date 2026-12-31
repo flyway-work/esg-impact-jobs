@@ -1,7 +1,7 @@
 # Verified Visa-Sponsoring ESG & Impact Organizations
 
-> Curated & verified by [Flyway](https://theflyway.work/topics/visa-friendly) · Last synced: **2026-12-30** (UTC)  
-> **110** organizations with **159** verbatim policy/vacancy quotes · **282** total verified visa-friendly employers on Flyway
+> Curated & verified by [Flyway](https://theflyway.work/topics/visa-friendly) · Last synced: **2026-12-31** (UTC)  
+> **110** organizations with **159** verbatim policy/vacancy quotes · **299** total verified visa-friendly employers on Flyway
 
 Finding climate, ESG, sustainability, research, and international development employers that genuinely sponsor work visas or assist with work permits is notoriously hard. This directory compiles **source-backed evidence** collected by [Flyway](https://theflyway.work) from official employer policies and reviewed job postings.
 
@@ -12,7 +12,7 @@ Finding climate, ESG, sustainability, research, and international development em
 | File | Description | Coverage |
 | --- | --- | --- |
 | [**Verified Organizations with Verbatim Evidence**](./verified-with-evidence.md) | Country-by-country table with exact policy/posting quotes, support type, verification date & Flyway jobs link | **110** orgs · **159** quotes |
-| [**All Visa-Friendly ESG & Impact Employers (A–Z)**](./all-visa-friendly-employers.md) | Complete Flyway index of verified visa-friendly employers with live open-job counts | **282** employers |
+| [**All Visa-Friendly ESG & Impact Employers (A–Z)**](./all-visa-friendly-employers.md) | Complete Flyway index of verified visa-friendly employers with live open-job counts | **299** employers |
 | [**Structured JSON / CSV for AI Agents**](../data/visa-organizations.json) | Filter by country code, sponsorship type, or open-job count programmatically | JSON + CSV |
 
 ## Highlights — Visa-Friendly Employers Currently Hiring on Flyway
@@ -20,24 +20,24 @@ Finding climate, ESG, sustainability, research, and international development em
 | Organization | Open Jobs on Flyway | Remote Jobs | Evidence Countries | Live Flyway Page |
 | --- | ---: | ---: | --- | --- |
 | **Penn State** | 150 | 7 | US | [View on Flyway](https://theflyway.work/organizations/penn-state) |
-| **ERM** | 96 | 4 | Verified employer | [View on Flyway](https://theflyway.work/organizations/erm) |
+| **ERM** | 95 | 4 | Verified employer | [View on Flyway](https://theflyway.work/organizations/erm) |
 | **Northeastern University** | 42 | 5 | US | [View on Flyway](https://theflyway.work/organizations/northeastern-university) |
 | **Solidarités International** | 30 | 0 | Verified employer | [View on Flyway](https://theflyway.work/organizations/solidarites-international) |
 | **SLR Consulting** | 25 | 18 | Verified employer | [View on Flyway](https://theflyway.work/organizations/slr-consulting) |
 | **Google** | 21 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Google) |
 | **Mars** | 21 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Mars) |
+| **Central Queensland Hospital and Health Service** | 19 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Central%20Queensland%20Hospital%20and%20Health%20Service) |
 | **Nanyang Technological University** | 18 | 0 | Verified employer | [View on Flyway](https://theflyway.work/organizations/nanyang-technological-university) |
 | **GiveDirectly** | 17 | 16 | Verified employer | [View on Flyway](https://theflyway.work/organizations/givedirectly) |
 | **NVIDIA** | 16 | 3 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=NVIDIA) |
 | **Gates Foundation** | 14 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Gates%20Foundation) |
 | **L’Oréal** | 13 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=L%E2%80%99Or%C3%A9al) |
 | **University of Georgia** | 13 | 1 | US | [View on Flyway](https://theflyway.work/organizations/university-of-georgia) |
+| **Mittuniversitetet** | 12 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Mittuniversitetet) |
 | **PATH** | 11 | 8 | Verified employer | [View on Flyway](https://theflyway.work/organizations/path) |
 | **Evidence Action** | 10 | 10 | Verified employer | [View on Flyway](https://theflyway.work/organizations/evidence-action) |
 | **GiveWell** | 9 | 9 | Verified employer | [View on Flyway](https://theflyway.work/organizations/givewell) |
 | **Clean Air Task Force** | 8 | 8 | Verified employer | [View on Flyway](https://theflyway.work/organizations/clean-air-task-force) |
 | **Last Mile Health** | 8 | 1 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Last%20Mile%20Health) |
-| **Rutgers, The State University of New Jersey** | 8 | 0 | Verified employer | [View on Flyway](https://theflyway.work/organizations/rutgers-the-state-university-of-new-jersey) |
-| **University of Washington** | 8 | 1 | US | [View on Flyway](https://theflyway.work/explore?q=University%20of%20Washington) |
 
 Know an ESG, climate, or social-impact organization with public visa-sponsorship evidence? [Submit an organization via Issue](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml).

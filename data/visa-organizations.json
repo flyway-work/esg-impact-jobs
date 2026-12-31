@@ -1,10 +1,10 @@
 {
-  "synced_at_utc": "2026-12-30T08:16:46Z",
+  "synced_at_utc": "2026-12-31T00:05:12Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 110,
   "total_evidence_quotes": 159,
-  "all_visa_friendly_employers_count": 282,
+  "all_visa_friendly_employers_count": 299,
   "verified_with_evidence": [
     {
       "organization": "Penn State",
@@ -3636,7 +3636,7 @@
     {
       "organization": "ERM",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 96,
+      "active_open_jobs_on_flyway": 95,
       "active_remote_jobs_on_flyway": 4,
       "has_verbatim_evidence_record": false,
       "countries_with_evidence": [],
@@ -3742,6 +3742,19 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Central Queensland Hospital and Health Service",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 19,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Central%20Queensland%20Hospital%20and%20Health%20Service",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Nanyang Technological University",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 18,
@@ -3832,6 +3845,20 @@
         "Nature & Biodiversity"
       ],
       "flyway_url": "https://theflyway.work/organizations/university-of-georgia",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Mittuniversitetet",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 12,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "other",
+        "policy"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Mittuniversitetet",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4336,6 +4363,19 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Örebro Universitet",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 4,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=%C3%96rebro%20Universitet",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "ŌURA",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 4,
@@ -4403,6 +4443,19 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Atlassian",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Blackpool and the Fylde College",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 3,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Blackpool%20and%20the%20Fylde%20College",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4589,6 +4642,19 @@
         "Sustainable Transport"
       ],
       "flyway_url": "https://theflyway.work/explore?q=University%20of%20Twente",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Anglo European School",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Anglo%20European%20School",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4792,6 +4858,32 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Moreton School",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Moreton%20School",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "New College Durham",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=New%20College%20Durham",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Otago Regional Council",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 2,
@@ -4802,6 +4894,19 @@
         "Policy & Programs"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Otago%20Regional%20Council",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Outwood Academy City",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Outwood%20Academy%20City",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4818,6 +4923,19 @@
         "Fisheries"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Pacific%20Community%20(SPC)",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Princes Risborough School",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Princes%20Risborough%20School",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4918,6 +5036,19 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Townsville Hospital and Health Service",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Townsville%20Hospital%20and%20Health%20Service",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Transparency International",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 2,
@@ -4973,6 +5104,19 @@
         "Climate & Environment"
       ],
       "flyway_url": "https://theflyway.work/organizations/verra",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Whitmore High School",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Whitmore%20High%20School",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -5081,6 +5225,19 @@
         "Policy & Programs"
       ],
       "flyway_url": "https://theflyway.work/explore?q=CHAI%20-%20Clinton%20Health%20Access%20Initiative",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Circio AB",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Circio%20AB",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -5217,6 +5374,19 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Gloucestershire College",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Gloucestershire%20College",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Greenpeace UK",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 1,
@@ -5227,6 +5397,19 @@
         "Environmental Communications"
       ],
       "flyway_url": "https://theflyway.work/organizations/greenpeace-uk",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Hartsdown Academy",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Hartsdown%20Academy",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -5330,6 +5513,19 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Loughborough College",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Loughborough%20College",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Manchester City Council",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 1,
@@ -5425,7 +5621,7 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Örebro Universitet",
+      "organization": "Outwood Academy Acklam",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 1,
       "active_remote_jobs_on_flyway": 0,
@@ -5434,7 +5630,7 @@
       "categories": [
         "other"
       ],
-      "flyway_url": "https://theflyway.work/explore?q=%C3%96rebro%20Universitet",
+      "flyway_url": "https://theflyway.work/explore?q=Outwood%20Academy%20Acklam",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -5513,6 +5709,19 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Sesame%20Workshop",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Sir William Ramsay School",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "other"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Sir%20William%20Ramsay%20School",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -5802,6 +6011,17 @@
     },
     {
       "organization": "Conservation X Labs Inc",
+      "currently_hiring": false,
+      "active_open_jobs_on_flyway": 0,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [],
+      "flyway_url": "https://theflyway.work/topics/visa-friendly",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Croydon College",
       "currently_hiring": false,
       "active_open_jobs_on_flyway": 0,
       "active_remote_jobs_on_flyway": 0,

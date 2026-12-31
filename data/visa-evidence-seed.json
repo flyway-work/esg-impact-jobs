@@ -1,9 +1,9 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-30",
+  "seed_updated_at": "2026-12-31",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
-  "all_visa_friendly_employers_count": 282,
+  "all_visa_friendly_employers_count": 299,
   "verified_with_evidence": [
     {
       "organization": "80,000 Hours",
@@ -2989,7 +2989,7 @@
     },
     {
       "organization": "ERM",
-      "open_jobs_seed": 96,
+      "open_jobs_seed": 95,
       "open_remote_jobs_seed": 4,
       "categories": [
         "Circular Economy",
@@ -3016,6 +3016,20 @@
         "Policy & Programs",
         "Sustainability",
         "Circular Economy"
+      ]
+    },
+    {
+      "organization": "Linköpings Universitet",
+      "open_jobs_seed": 52,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "clean_energy",
+        "Climate & Environment",
+        "climate_environment",
+        "esg",
+        "impact_research",
+        "other",
+        "sustainability"
       ]
     },
     {
@@ -3086,20 +3100,6 @@
       ]
     },
     {
-      "organization": "Linköpings Universitet",
-      "open_jobs_seed": 23,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "clean_energy",
-        "Climate & Environment",
-        "climate_environment",
-        "esg",
-        "impact_research",
-        "other",
-        "sustainability"
-      ]
-    },
-    {
       "organization": "Google",
       "open_jobs_seed": 21,
       "open_remote_jobs_seed": 0,
@@ -3115,6 +3115,14 @@
       "categories": [
         "Climate Policy",
         "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Central Queensland Hospital and Health Service",
+      "open_jobs_seed": 19,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
       ]
     },
     {
@@ -3214,6 +3222,15 @@
       "categories": [
         "Environment & Sustainability",
         "Public Health"
+      ]
+    },
+    {
+      "organization": "Mittuniversitetet",
+      "open_jobs_seed": 12,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other",
+        "policy"
       ]
     },
     {
@@ -3532,6 +3549,14 @@
       ]
     },
     {
+      "organization": "Örebro Universitet",
+      "open_jobs_seed": 4,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
+      ]
+    },
+    {
       "organization": "ŌURA",
       "open_jobs_seed": 4,
       "open_remote_jobs_seed": 4,
@@ -3591,6 +3616,14 @@
       "categories": [
         "ESG & Reporting",
         "其他"
+      ]
+    },
+    {
+      "organization": "Blackpool and the Fylde College",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
       ]
     },
     {
@@ -3735,6 +3768,14 @@
       ]
     },
     {
+      "organization": "Anglo European School",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
+      ]
+    },
+    {
       "organization": "Apollo Research",
       "open_jobs_seed": 2,
       "open_remote_jobs_seed": 2,
@@ -3838,6 +3879,22 @@
       ]
     },
     {
+      "organization": "Moreton School",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "organization": "New College Durham",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
+      ]
+    },
+    {
       "organization": "Otago Regional Council",
       "open_jobs_seed": 2,
       "open_remote_jobs_seed": 0,
@@ -3846,11 +3903,27 @@
       ]
     },
     {
+      "organization": "Outwood Academy City",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
+      ]
+    },
+    {
       "organization": "Pacific Community (SPC)",
       "open_jobs_seed": 2,
       "open_remote_jobs_seed": 0,
       "categories": [
         "Fisheries"
+      ]
+    },
+    {
+      "organization": "Princes Risborough School",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
       ]
     },
     {
@@ -3877,6 +3950,14 @@
       "categories": [
         "Animal Welfare",
         "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Townsville Hospital and Health Service",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
       ]
     },
     {
@@ -3911,6 +3992,14 @@
       "categories": [
         "Carbon & Energy",
         "Climate & Environment"
+      ]
+    },
+    {
+      "organization": "Whitmore High School",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
       ]
     },
     {
@@ -3960,6 +4049,14 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "Circio AB",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
       ]
     },
     {
@@ -4019,11 +4116,27 @@
       ]
     },
     {
+      "organization": "Gloucestershire College",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
+      ]
+    },
+    {
       "organization": "Greenpeace UK",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 1,
       "categories": [
         "Environmental Communications"
+      ]
+    },
+    {
+      "organization": "Hartsdown Academy",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
       ]
     },
     {
@@ -4056,6 +4169,14 @@
       "open_remote_jobs_seed": 1,
       "categories": [
         "Environmental Health"
+      ]
+    },
+    {
+      "organization": "Loughborough College",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
       ]
     },
     {
@@ -4107,7 +4228,7 @@
       ]
     },
     {
-      "organization": "Örebro Universitet",
+      "organization": "Outwood Academy Acklam",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 0,
       "categories": [
@@ -4152,6 +4273,14 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "其他"
+      ]
+    },
+    {
+      "organization": "Sir William Ramsay School",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
       ]
     },
     {
@@ -4304,6 +4433,12 @@
     },
     {
       "organization": "Conservation X Labs Inc",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "Croydon College",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
