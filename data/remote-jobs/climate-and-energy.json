@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-31T00:05:12Z",
+  "synced_at_utc": "2026-12-31T08:19:21Z",
   "sector": "climate-and-energy",
   "title": "Climate, Energy, Nature & Environment",
   "source": "https://theflyway.work/topics/climate",
@@ -86,10 +86,9 @@
         "Remote"
       ],
       "languages": [
-        "English",
-        "Portuguese"
+        "Multilingual"
       ],
-      "language_requirement": "English + Portuguese",
+      "language_requirement": "Multilingual",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/0d165b87-feaf-4392-a2c7-aedcc4bbe9a3",
       "source": "Flyway (https://theflyway.work)",
@@ -122,7 +121,7 @@
       "organization": "Clinton Health Access Initiative",
       "organization_url": "https://theflyway.work/organizations/clinton-health-access-initiative",
       "summary": "This role sits in CHAI’s program to reduce childhood lead exposure in low- and middle-income countries, where elevated blood lead levels can impair cognitive development.",
-      "location": "Not specified",
+      "location": "Senior",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -235,7 +234,7 @@
       ],
       "languages": [],
       "language_requirement": null,
-      "compensation": "USD 79,000–92,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/7cc3eaa2-97df-4c91-8fab-7e4c7fd9bc59",
       "source": "Flyway (https://theflyway.work)",
       "category": "Biodiversity",
@@ -340,7 +339,7 @@
       ],
       "languages": [],
       "language_requirement": null,
-      "compensation": "USD 150,000–170,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/8524d828-b2a1-42ad-91b3-139adaba2ebe",
       "source": "Flyway (https://theflyway.work)",
       "category": "Nature & Biodiversity",
@@ -376,7 +375,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "EUR 108,793+",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/2ad1a1ed-9a8d-45d6-b82a-4ddaaa3c255b",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -414,7 +413,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 87,000–100,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/df97d05c-21f2-4b53-aa81-3fcc7bc9e49f",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -453,7 +452,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 75,000–100,000/year · USD 90,000–120,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/5c5ddb9e-ecc7-4c55-9ff0-bc1b3b53e222",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -489,7 +488,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 75,000–100,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/e06d8268-cde9-43ff-9689-b70bf0293038",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -525,7 +524,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 75,000–100,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/066875cb-7510-49f8-8522-c9d6462115d3",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -563,7 +562,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 75,000–100,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/7738b8cd-84b4-4446-ab73-b32c51f97dbd",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -601,7 +600,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 75,000–100,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/8b0394aa-a2a4-406c-b9fb-addf42245860",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -639,7 +638,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 75,000–100,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/bb773a70-b85c-4c55-846c-bf1bce451490",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -677,7 +676,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 75,000–100,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/c4079d3c-0e35-43ed-866b-2dd234059889",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -715,7 +714,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 75,000–100,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/d7ae59d1-a0ab-4bf5-92c4-e84eb427249b",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -754,7 +753,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 85,000–120,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/32c80fba-b4c1-4fd5-8659-ab7c09be3537",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -781,7 +780,7 @@
       "organization": "Arva Intelligence",
       "organization_url": "https://theflyway.work/organizations/arva-intelligence",
       "summary": "Arva’s software connects agricultural data with sustainability commitments at large consumer goods companies. This role focuses on existing accounts that span agronomy, commercial, and sustainability teams.",
-      "location": "Not specified",
+      "location": "Director",
       "work_formats": [
         "Remote"
       ],
@@ -789,7 +788,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 130,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/9b0edae7-bfaa-4dc8-ab6e-9ab4461f6e55",
       "source": "Flyway (https://theflyway.work)",
       "category": "Sustainable Agriculture",
@@ -825,7 +824,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 75,000–100,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/9f1c849d-9a5a-4e27-b68f-7be7d0f50915",
       "source": "Flyway (https://theflyway.work)",
       "category": "Environmental Sustainability",
@@ -854,7 +853,7 @@
       "organization": "Pure Earth",
       "organization_url": "https://theflyway.work/organizations/pure-earth",
       "summary": "Pure Earth works with governments to prevent exposure to lead and other toxic substances. This position supports country teams across its growing Africa portfolio.",
-      "location": "Not specified",
+      "location": "Mid level",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -898,7 +897,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 65,000–80,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/60162310-3650-4c79-89ce-3f183137b592",
       "source": "Flyway (https://theflyway.work)",
       "category": "Energy",
@@ -934,10 +933,9 @@
         "Full-time"
       ],
       "languages": [
-        "English",
-        "German"
+        "Multilingual"
       ],
-      "language_requirement": "English + German",
+      "language_requirement": "Multilingual",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/71ec5ef5-9857-4a0b-94f4-0ef23bf54040",
       "source": "Flyway (https://theflyway.work)",
@@ -974,7 +972,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 98,000–120,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/40153d20-18a2-4171-9d24-9b3003e21189",
       "source": "Flyway (https://theflyway.work)",
       "category": "Energy & Clean Tech",
@@ -1013,7 +1011,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 95,000–100,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/9dfc6a54-7462-413c-ad1e-2c01c6447d8d",
       "source": "Flyway (https://theflyway.work)",
       "category": "Energy & Clean Tech",
@@ -1052,7 +1050,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 71,000–88,700/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/5ad56b81-e5d9-4b90-8579-c065e390d8ff",
       "source": "Flyway (https://theflyway.work)",
       "category": "Conservation & Biodiversity",
@@ -1153,14 +1151,14 @@
       "organization": "Purpose PBC",
       "organization_url": "https://theflyway.work/organizations/purpose-pbc",
       "summary": "Purpose is examining how public and political demand shapes changes in the built environment. This role contributes perspectives from the UK, Germany and Poland to wider strategic research.",
-      "location": "Not specified",
+      "location": "Senior",
       "work_formats": [
         "Remote",
         "Contract"
       ],
       "languages": [],
       "language_requirement": null,
-      "compensation": "EUR 7,000–9,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/60c6db0c-3073-401a-811d-054b87f8576a",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -1230,7 +1228,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 80,000–85,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/52e7edf0-a48c-4b68-8ddf-61a7799c8a7b",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -1260,7 +1258,7 @@
       "organization": "Gravity Climate",
       "organization_url": "https://theflyway.work/organizations/gravity-climate",
       "summary": "Gravity’s carbon and energy management software reaches businesses through consulting and advisory firms. This role focuses on making those partner channels a larger source of revenue.",
-      "location": "Not specified",
+      "location": "Senior",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -1377,7 +1375,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 3,900/month",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/76455cd8-bc69-4893-b993-a926531df0e7",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -1406,7 +1404,7 @@
       "organization": "Gravity Climate",
       "organization_url": "https://theflyway.work/organizations/gravity-climate",
       "summary": "Gravity helps industrial businesses and their suppliers reduce their carbon footprint. The strategist supports customers as they move from establishing what they emit toward taking practical action.",
-      "location": "Not specified",
+      "location": "Mid level",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -1993,7 +1991,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 28–35/hour",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/d6d12052-48b7-4afe-972a-2b6d25c1acbb",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -2327,7 +2325,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 150,000–200,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/59294360-9494-42d9-846d-3820f8f74533",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -2390,7 +2388,7 @@
       "organization": "Greenpeace UK",
       "organization_url": "https://theflyway.work/organizations/greenpeace-uk",
       "summary": "Greenpeace’s Call Team offers a way to participate for people who find it difficult to campaign in person. Volunteers speak with existing supporters rather than cold-calling.",
-      "location": "Not specified",
+      "location": "Entry level",
       "work_formats": [
         "Remote"
       ],
@@ -2425,7 +2423,7 @@
       "organization": "Greenhouse Gas Management Institute",
       "organization_url": "https://theflyway.work/organizations/greenhouse-gas-management-institute",
       "summary": "The Greenhouse Gas Management Institute helps strengthen how countries measure, report and verify emissions. Its international projects also support greenhouse gas inventories, mitigation planning and climate governance.",
-      "location": "Not specified",
+      "location": "Mid level",
       "work_formats": [
         "Remote"
       ],
@@ -2696,7 +2694,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 120,000–150,000/year · USD 130,000–160,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/283b82fd-a429-4f50-ae61-e7b75f49ff1a",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -2731,7 +2729,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 86,000–105,000/year · USD 103,000–125,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/bd71ce61-2ac2-4b36-8d6a-1d457626f9ae",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -2766,7 +2764,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 120,000–150,000/year · USD 130,000–160,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/e2d744b8-12aa-4214-b85b-d0e051651fb7",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -2799,11 +2797,10 @@
         "Part-time"
       ],
       "languages": [
-        "English",
-        "Spanish"
+        "Multilingual"
       ],
-      "language_requirement": "English + Spanish",
-      "compensation": "USD 20,000",
+      "language_requirement": "Multilingual",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/6f13a713-6780-4890-8ab6-ca0405e0337f",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Sustainability",
@@ -2832,7 +2829,7 @@
       "organization": "Greenhouse Gas Management Institute",
       "organization_url": "https://theflyway.work/organizations/greenhouse-gas-management-institute",
       "summary": "Help the Greenhouse Gas Management Institute develop professional expertise in greenhouse gas verification. This course covers inventories and projects using ISO 14064 Part 3 as its framework.",
-      "location": "Not specified",
+      "location": "See Flyway listing",
       "work_formats": [
         "Remote",
         "Part-time"
@@ -3020,7 +3017,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "EUR 90,661–108,793/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/0d356414-76af-4b39-a581-b7bf326e5ecf",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -3058,7 +3055,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 184,000–220,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/93a900b8-4232-4ca4-9f66-64298f5774f9",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -3097,7 +3094,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 235,401–294,252/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/c1ec7c9c-1e54-43ea-9341-56ce40f30742",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -3135,7 +3132,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "EUR 173,263–238,237/year · GBP 123,779–163,973/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/c832ca19-3a0c-47d8-9595-9ff7f9740060",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -3171,7 +3168,7 @@
       ],
       "languages": [],
       "language_requirement": null,
-      "compensation": "USD 104,000–139,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/a0a28167-3d7c-4335-9077-c5e078a4048f",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -3275,7 +3272,7 @@
       "organization": "Enveritas",
       "organization_url": "https://theflyway.work/organizations/enveritas",
       "summary": "Enveritas helps improve the livelihoods of smallholder coffee farmers. This engineering position supports work related to EU deforestation rules, using farm information to assess whether coffee sourcing meets those standards.",
-      "location": "Not specified",
+      "location": "Mid level",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -3284,7 +3281,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 135,000–155,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/b14941db-4c7c-4fcd-af89-750afc1ba45c",
       "source": "Flyway (https://theflyway.work)",
       "category": "Agriculture & Food",
@@ -3471,7 +3468,7 @@
       ],
       "languages": [],
       "language_requirement": null,
-      "compensation": "GBP 36,172–41,143/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/1947f5aa-0c8d-47e5-b2fc-92ddbd716bfc",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -3498,7 +3495,7 @@
       "organization": "Mekong River Commission",
       "organization_url": "https://theflyway.work/explore?q=Mekong%20River%20Commission",
       "summary": "Draft, analyse and finalise the MRC annual report on its regional sustainable water resources programme, strategic plan and basin development strategy.",
-      "location": "Not specified",
+      "location": "Mid level",
       "work_formats": [
         "Remote",
         "Contract",
@@ -3542,7 +3539,7 @@
       ],
       "languages": [],
       "language_requirement": null,
-      "compensation": "CAD 85,000–100,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/1465e1db-e107-4fb2-abf0-147362cec4cd",
       "source": "Flyway (https://theflyway.work)",
       "category": "Nature & Biodiversity",
@@ -3577,7 +3574,7 @@
       ],
       "languages": [],
       "language_requirement": null,
-      "compensation": "GBP 26,828/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/5fe2b079-91e6-4292-928e-7299b74abdaf",
       "source": "Flyway (https://theflyway.work)",
       "category": "Nature & Biodiversity",
@@ -3719,7 +3716,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 85,000–120,000/year · USD 120,000–140,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/c802478c-2bb1-42ba-8de9-1c57116e0591",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -3793,7 +3790,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 26–31/hour",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/09f20f2e-5399-497d-a634-88e72e0ee6a4",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -3863,10 +3860,9 @@
         "Remote"
       ],
       "languages": [
-        "English",
-        "Malay"
+        "Multilingual"
       ],
-      "language_requirement": "English + Malay",
+      "language_requirement": "Multilingual",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/eb753df9-c648-4a88-87ee-a802aec162f0",
       "source": "Flyway (https://theflyway.work)",
@@ -3976,7 +3972,7 @@
       "organization": "OpenSC",
       "organization_url": "https://theflyway.work/explore?q=OpenSC",
       "summary": "OpenSC helps food companies verify sustainable and ethical production using evidence from their suppliers. This senior engineering role connects those records to the platform.",
-      "location": "Not specified",
+      "location": "Mid level",
       "work_formats": [
         "Remote",
         "Full-time",
@@ -4025,7 +4021,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "GBP 24,000/year · GBP 30,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/25eb1e69-d2c8-4740-8278-080d092f2985",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -4065,7 +4061,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "GBP 37,500/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/e84704f6-207d-4141-8d2a-af9cb77ac536",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -4714,7 +4710,7 @@
       "organization": "SEED Madagascar",
       "organization_url": "https://theflyway.work/explore?q=SEED%20Madagascar",
       "summary": "Help international readers understand how communities in southeast Madagascar work with SEED on conservation, sustainable livelihoods, health and education through the charity’s website.",
-      "location": "Not specified",
+      "location": "Entry level",
       "work_formats": [
         "Remote"
       ],
@@ -4868,11 +4864,9 @@
         "Independent consultant"
       ],
       "languages": [
-        "English",
-        "French",
-        "Lingala"
+        "Multilingual"
       ],
-      "language_requirement": "English + French + Lingala",
+      "language_requirement": "Multilingual",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/8de67190-a4f8-4bd8-9340-b2a22fe2966c",
       "source": "Flyway (https://theflyway.work)",
@@ -5104,7 +5098,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "GBP 28,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/785110ad-cf23-43e6-929b-39b5f5d090ce",
       "source": "Flyway (https://theflyway.work)",
       "category": "Nature & Biodiversity",
@@ -5286,11 +5280,9 @@
         "Full-time"
       ],
       "languages": [
-        "English",
-        "Russian",
-        "Ukrainian"
+        "Multilingual"
       ],
-      "language_requirement": "English + Russian + Ukrainian",
+      "language_requirement": "Multilingual",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/277aa0a7-5f88-4644-b187-e5f86613e474",
       "source": "Flyway (https://theflyway.work)",
@@ -5331,7 +5323,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "GBP 80,000 · EUR 6,437.75",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/4c388ffb-f0b1-4c5f-adc9-8f7429cdb3f0",
       "source": "Flyway (https://theflyway.work)",
       "category": "climate_change",
@@ -5436,10 +5428,9 @@
         "Part-time"
       ],
       "languages": [
-        "English",
-        "Spanish"
+        "Multilingual"
       ],
-      "language_requirement": "English or Spanish",
+      "language_requirement": "Multilingual",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/7731f86c-b3b7-402f-97da-20c8b68d35e8",
       "source": "Flyway (https://theflyway.work)",
@@ -5581,7 +5572,7 @@
       ],
       "languages": [],
       "language_requirement": null,
-      "compensation": "USD 102,000–108,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/94ca72a4-5692-4ace-a7de-84235f55ad94",
       "source": "Flyway (https://theflyway.work)",
       "category": "Conservation",
@@ -5615,7 +5606,7 @@
       ],
       "languages": [],
       "language_requirement": null,
-      "compensation": "USD 106,918.86–121,929.60",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/ae2115ec-20d2-44bb-a929-2e10af81cde1",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -5651,7 +5642,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 75,000 · USD 97,500",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/d5a8d8fd-35e9-4a29-89a4-602e8fc5453d",
       "source": "Flyway (https://theflyway.work)",
       "category": "Conservation",
@@ -5682,7 +5673,7 @@
       "organization": "Lead Exposure Elimination Project",
       "organization_url": "https://theflyway.work/explore?q=Lead%20Exposure%20Elimination%20Project",
       "summary": "The Lead Exposure Elimination Project aims to prevent childhood lead poisoning by replacing lead in paint. This role focuses on its programmes in Anglophone Africa.",
-      "location": "Not specified",
+      "location": "Senior",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -5691,7 +5682,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "GBP 58,820 · EUR 60,962",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/cedc4304-c2ca-44c8-a516-478260613d3d",
       "source": "Flyway (https://theflyway.work)",
       "category": "Environmental Health",
@@ -5857,7 +5848,7 @@
       "organization": "Pula",
       "organization_url": "https://theflyway.work/organizations/pula",
       "summary": "Pula builds farmer registries used by governments for services such as subsidy distribution and farmer identification. Much of the information is collected by phone in areas with poor network coverage.",
-      "location": "Not specified",
+      "location": "Director",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -5902,7 +5893,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "GBP 30,343.20–33,614.40/year · GBP 37,929–42,018/year · GBP 2,924/year · GBP 3,655/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/30aeb01c-15d9-46d1-aef7-a71d4a4263fb",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -6010,7 +6001,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 165,000–200,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/950b6715-5a58-4976-9807-b590834134c1",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -6263,7 +6254,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 18.40/hour",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/1cec0807-f8b8-42c0-92b7-f7f21de75d31",
       "source": "Flyway (https://theflyway.work)",
       "category": "Sustainable Agriculture",
@@ -6298,7 +6289,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 120,000–140,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/13b4a579-0659-421d-9750-dc16697688f1",
       "source": "Flyway (https://theflyway.work)",
       "category": "Nature & Biodiversity",
@@ -6331,7 +6322,7 @@
       ],
       "languages": [],
       "language_requirement": null,
-      "compensation": "USD 120,000–140,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/b50d61b7-dc09-4209-b682-c028ed3a00ca",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -6366,10 +6357,9 @@
         "Open-ended"
       ],
       "languages": [
-        "English",
-        "Swahili"
+        "Multilingual"
       ],
-      "language_requirement": "English + Swahili",
+      "language_requirement": "Multilingual",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/de090f31-ea7a-4519-9129-f53e266f3cfb",
       "source": "Flyway (https://theflyway.work)",
@@ -6405,7 +6395,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 200,000–240,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/12361250-0951-4c98-ae40-287d21f4049d",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -6443,7 +6433,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 142,600–164,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/e149a850-9589-48a5-9052-bd5112cbb054",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -6660,7 +6650,7 @@
       "organization": "Center for Biological Diversity",
       "organization_url": "https://theflyway.work/organizations/center-for-biological-diversity",
       "summary": "The Center for Biological Diversity’s Florida and Caribbean team addresses environmental issues including endangered species, land use and wetland protection. This clerkship works primarily with regional attorneys.",
-      "location": "Not specified",
+      "location": "See Flyway listing",
       "work_formats": [
         "Remote"
       ],
@@ -6731,7 +6721,7 @@
       "organization": "Center for Biological Diversity",
       "organization_url": "https://theflyway.work/organizations/center-for-biological-diversity",
       "summary": "The Center for Biological Diversity’s regional attorneys work on conservation issues across Florida and the Caribbean. This clerkship supports public-interest environmental work on climate, pollution and natural resources.",
-      "location": "Not specified",
+      "location": "See Flyway listing",
       "work_formats": [
         "Remote"
       ],
@@ -6892,7 +6882,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 75,000–112,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/8248ecf3-7728-4ace-abf4-7f124c3e1e2d",
       "source": "Flyway (https://theflyway.work)",
       "category": "Biodiversity & Conservation",
@@ -6955,7 +6945,7 @@
       "organization": "Food & Water Watch",
       "organization_url": "https://theflyway.work/organizations/food-and-water-watch",
       "summary": "Food & Water Watch uses legal advocacy to advance social and environmental justice. Its summer intern works alongside staff attorneys, outside counsel and allies on that mission.",
-      "location": "Not specified",
+      "location": "Entry level",
       "work_formats": [
         "Remote",
         "Internship"
@@ -6999,7 +6989,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 93,500–106,700/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/4f96a936-d392-4838-bdc7-bbc5818c554e",
       "source": "Flyway (https://theflyway.work)",
       "category": "Sustainable Transportation",
@@ -7036,7 +7026,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 159,000–195,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/557a9284-7e89-44d4-a93c-b09192dab2c5",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -7073,7 +7063,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 133,000–163,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/8e859a5e-02f1-4b8b-8053-6f423bfdd853",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -7109,7 +7099,7 @@
       ],
       "languages": [],
       "language_requirement": null,
-      "compensation": "USD 85,500–92,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/67d1addd-c944-4d54-b4f3-a383657d84df",
       "source": "Flyway (https://theflyway.work)",
       "category": "Water & Sanitation",
@@ -7143,7 +7133,7 @@
       ],
       "languages": [],
       "language_requirement": null,
-      "compensation": "USD 85,500–92,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/e2ab0623-817e-4ecc-a514-6102a42d79bd",
       "source": "Flyway (https://theflyway.work)",
       "category": "Water & Sanitation",
@@ -7178,7 +7168,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 170,000–205,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/0c71093f-0aa6-4ef8-b7d3-4d788cb52c2f",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -7216,7 +7206,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 113,000–117,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/3ed695a3-9b1c-42be-98f7-ca05bc392ddb",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -7252,7 +7242,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 90,000–115,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/0cdad92a-0863-45ff-9aca-16978f880c78",
       "source": "Flyway (https://theflyway.work)",
       "category": "Nature & Biodiversity",
@@ -7287,7 +7277,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 110,000–135,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/3b0c0875-8d5a-4e1f-bacc-d12a9195ce38",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -7324,7 +7314,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 85,000–115,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/a0040f2e-2366-4d03-9d53-55daff73794b",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -7361,7 +7351,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 130,000–170,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/d1a3a9dc-2698-4002-b0fe-152bfbb963c9",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -7427,7 +7417,7 @@
       "organization": "Verra",
       "organization_url": "https://theflyway.work/organizations/verra",
       "summary": "Verra develops standards that account for emissions reductions and removals from forest projects. This role helps make the methods usable for organisations applying those standards in practice.",
-      "location": "Not specified",
+      "location": "Senior",
       "work_formats": [
         "Remote",
         "Full-time",
@@ -7472,7 +7462,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 80,000–105,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/1387ce73-6c5b-466c-9bea-17bce74f6499",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -7509,7 +7499,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 75,000–95,000 · USD 95,000–140,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/6fb83037-e66c-4d2c-a78d-bf134e465179",
       "source": "Flyway (https://theflyway.work)",
       "category": "Environment & Conservation",
@@ -7552,7 +7542,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 29.55–32.64/hour",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/f7b24520-c286-45aa-90e8-37eef9cba5af",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -7587,7 +7577,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 160,000–180,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/9f0c9c1e-5396-4ea9-9fbf-55a8c9d57410",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -7732,11 +7722,10 @@
         "Open-ended"
       ],
       "languages": [
-        "English",
-        "German"
+        "Multilingual"
       ],
-      "language_requirement": "English or German",
-      "compensation": "EUR 35,000–40,000/year",
+      "language_requirement": "Multilingual",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/6ba203d7-59d1-4273-abe3-61d3546639f3",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -7810,7 +7799,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 48,900–52,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/93082b15-a353-45ba-9e34-7edac028090a",
       "source": "Flyway (https://theflyway.work)",
       "category": "Environmental Governance",
@@ -7885,7 +7874,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 77,100–86,799/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/f455252e-9120-435b-a33e-381e80cb0a83",
       "source": "Flyway (https://theflyway.work)",
       "category": "Conservation",
@@ -7923,7 +7912,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 100,000–120,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/393248e9-ed83-4f31-be4c-fb9615ea3cb8",
       "source": "Flyway (https://theflyway.work)",
       "category": "Conservation",
@@ -7961,7 +7950,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 52,000–68,100/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/b542c8c5-6b2e-4d4c-8f1c-c7b0d6fa1b1e",
       "source": "Flyway (https://theflyway.work)",
       "category": "Environmental Governance",
@@ -8141,7 +8130,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 200,000–260,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/2bb9294f-f6e5-46fc-9002-081b4200c5b3",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -8177,7 +8166,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 200,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/c498d20d-a734-4213-9571-1b10f4d51905",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -8213,7 +8202,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 188,500–205,400",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/5a92cd3e-213c-4728-8a96-69625de0a83b",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -8249,7 +8238,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 180,000–200,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/6f922b55-2855-4d1e-83fb-80227b4272c6",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -8285,7 +8274,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 188,500–205,400",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/90307b3a-7826-4d87-aa31-24a0b9aa5217",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -8319,7 +8308,7 @@
       ],
       "languages": [],
       "language_requirement": null,
-      "compensation": "USD 78,970–88,261/year · SGD 102,000–114,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/8205328a-7b32-41f1-89d1-a289ad65091b",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -8355,7 +8344,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 135,200–169,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/87b343fd-cd30-4bde-94ff-c8358097adf5",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -8430,7 +8419,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "EUR 77 · EUR 110",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/a8b84013-cd65-46b4-b55e-6ad691f139d8",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -8468,7 +8457,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "EUR 40,000–55,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/89ca2deb-67a9-41c5-a010-82066050977a",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -8504,7 +8493,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 110,000–156,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/ba79cb0b-785a-4456-b379-8c56de09b537",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -8603,7 +8592,7 @@
       "organization": "Relae",
       "organization_url": "https://theflyway.work/organizations/relae",
       "summary": "Relae advises organizations making decisions about carbon projects. It needs specialists who can evaluate whether individual projects are credible within their local policy and operating context.",
-      "location": "Not specified",
+      "location": "Mid level",
       "work_formats": [
         "Remote",
         "Contract"
@@ -8751,10 +8740,9 @@
         "Full-time"
       ],
       "languages": [
-        "English",
-        "German"
+        "Multilingual"
       ],
-      "language_requirement": "English + German",
+      "language_requirement": "Multilingual",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/e96738a6-4561-4d5e-876c-3d2461b9120b",
       "source": "Flyway (https://theflyway.work)",
@@ -8782,7 +8770,7 @@
       "organization": "Branch Institute",
       "organization_url": "https://theflyway.work/explore?q=Branch%20Institute",
       "summary": "Branch Institute turns ecological research into public action, education and policy for restoration. This fundraising role helps a young foundation find the support it needs to grow.",
-      "location": "Not specified",
+      "location": "Senior",
       "work_formats": [
         "Remote",
         "Part-time"
@@ -8861,11 +8849,9 @@
         "Contract"
       ],
       "languages": [
-        "English",
-        "Portuguese",
-        "Spanish"
+        "Multilingual"
       ],
-      "language_requirement": "English + Portuguese + Spanish",
+      "language_requirement": "Multilingual",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/895ba96e-9037-48d7-8336-c3a1193f7b07",
       "source": "Flyway (https://theflyway.work)",
@@ -8901,7 +8887,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 133,000–168,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/e3ed0bbc-61be-481c-b0e7-81e171fe241c",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -8936,7 +8922,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 133,000–163,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/f91c0c64-f7d4-4247-bb3b-12461f94981c",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -9002,7 +8988,7 @@
       "organization": "Greenplaces",
       "organization_url": "https://theflyway.work/organizations/greenplaces",
       "summary": "Greenplaces helps corporate suppliers respond to sustainability reporting requirements from their customers. This role focuses on a portfolio of organizations working across disclosure, ratings and emissions frameworks.",
-      "location": "Not specified",
+      "location": "Mid level",
       "work_formats": [
         "Remote"
       ],
@@ -9043,10 +9029,9 @@
         "Full-time"
       ],
       "languages": [
-        "English",
-        "Portuguese"
+        "Multilingual"
       ],
-      "language_requirement": "English or Portuguese",
+      "language_requirement": "Multilingual",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/0117e74d-6466-45ef-96d0-ca942c5b2fe2",
       "source": "Flyway (https://theflyway.work)",
@@ -9081,11 +9066,9 @@
         "Remote"
       ],
       "languages": [
-        "English",
-        "Portuguese",
-        "Spanish"
+        "Multilingual"
       ],
-      "language_requirement": "English + Portuguese + Spanish",
+      "language_requirement": "Multilingual",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/727b7365-317f-4dc3-a92f-f072b79aacd4",
       "source": "Flyway (https://theflyway.work)",
@@ -9122,7 +9105,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 128,000–148,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/50b7c7de-3026-4901-be8c-62a9bd51e9c3",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -9149,18 +9132,16 @@
       "organization": "OpenEarth Foundation",
       "organization_url": "https://theflyway.work/organizations/openearth-foundation",
       "summary": "The product design team works with engineers and data specialists to turn complex information into tools people can use. The designer collaborates with colleagues and external partners.",
-      "location": "Not specified",
+      "location": "Senior",
       "work_formats": [
         "Remote",
         "Full-time"
       ],
       "languages": [
-        "English",
-        "Portuguese",
-        "Spanish"
+        "Multilingual"
       ],
-      "language_requirement": "English or Portuguese or Spanish",
-      "compensation": "USD 40,000–50,000/year",
+      "language_requirement": "Multilingual",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/1d641cc4-3767-459f-a2ed-cf96b867cd7d",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -9187,7 +9168,7 @@
       "organization": "OpenEarth Foundation",
       "organization_url": "https://theflyway.work/organizations/openearth-foundation",
       "summary": "Open Earth Foundation is building a climate data service for cities. The platform will let municipalities report emissions and risks, plan responses and track the progress of projects.",
-      "location": "Not specified",
+      "location": "Mid level",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -9196,7 +9177,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 55,000–70,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/3de35000-9c0b-4732-88fa-897efd9c9d53",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -9223,7 +9204,7 @@
       "organization": "OpenEarth Foundation",
       "organization_url": "https://theflyway.work/organizations/openearth-foundation",
       "summary": "Open Earth helps cities account for greenhouse gas emissions and track progress against mitigation goals. This engineer develops the data foundations that support consistent city reporting.",
-      "location": "Not specified",
+      "location": "Mid level",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -9232,7 +9213,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 55,000–70,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/d0ea74c0-4fe6-48dd-a9c8-69c573487797",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -9259,7 +9240,7 @@
       "organization": "OpenEarth Foundation",
       "organization_url": "https://theflyway.work/organizations/openearth-foundation",
       "summary": "Open Earth Foundation builds software for climate work. The technical team works across engineering, design and data, combining open-source components with its own products.",
-      "location": "Not specified",
+      "location": "Senior",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -9268,7 +9249,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 50,000–80,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/fa8b9ffb-5886-49d0-8e92-1c9f7309fe3e",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
@@ -9304,7 +9285,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 78,000–88,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/7420d086-9885-4cd9-a1c1-f188f8e555bc",
       "source": "Flyway (https://theflyway.work)",
       "category": "Nature & Biodiversity",
@@ -9340,7 +9321,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 17.13/hour · USD 20.25/hour",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/13a256c0-de56-4e45-9286-a1576ef5886f",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -9376,7 +9357,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 17.13/hour · USD 20.25/hour",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/870e5490-af1d-4a0d-85c0-c981a73c79f2",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -9412,7 +9393,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 65,000–68,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/500f2329-79d9-4888-9ac2-bff0a5403859",
       "source": "Flyway (https://theflyway.work)",
       "category": "Nature & Biodiversity",
@@ -9637,7 +9618,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 36–39/hour",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/c288d65e-f3ab-4f6b-bfb4-57103a7cb842",
       "source": "Flyway (https://theflyway.work)",
       "category": "Nature & Biodiversity",
@@ -9673,7 +9654,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 126,000–154,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/a9b8a58e-d2d2-44fe-ab0d-553c18a89b6c",
       "source": "Flyway (https://theflyway.work)",
       "category": "Nature & Biodiversity",
@@ -9716,7 +9697,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 80,000–88,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/1bd48b0f-4baf-49ac-8264-4e731f9510a4",
       "source": "Flyway (https://theflyway.work)",
       "category": "Nature & Biodiversity",
@@ -9826,7 +9807,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 70,000–85,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/6debebf6-a547-4d4f-83dd-81a704fe57d1",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -9862,7 +9843,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 79,000–92,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/9431bba4-6f39-4c99-9d3b-e368e73edc1e",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -9899,7 +9880,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 79,000–92,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/f0d421f8-3460-408c-af8e-6678dc05860d",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -10010,7 +9991,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 152,000–241,500",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/43c178e2-c941-43c0-911b-0335fa11542d",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -10073,7 +10054,7 @@
       "organization": "Stanford Center for Human and Planetary Health",
       "organization_url": "https://theflyway.work/organizations/stanford-center-for-human-and-planetary-health",
       "summary": "Stanford’s Center for Human and Planetary Health connects research on human health with topics including climate, pollution, disease ecology and food systems. This role helps bring that work to wider audiences.",
-      "location": "Not specified",
+      "location": "Entry level",
       "work_formats": [
         "Remote"
       ],
@@ -10117,7 +10098,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 68,000–72,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/3d1a109c-8448-412e-b657-bb9cd80bf115",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -10146,15 +10127,14 @@
       "organization": "Preferred by Nature",
       "organization_url": "https://theflyway.work/organizations/preferred-by-nature",
       "summary": "Preferred by Nature helps agricultural and forestry producers make their practices more sustainable. This role supports certification in Japan and East Asia, where clients need evidence that they meet relevant standards.",
-      "location": "Not specified",
+      "location": "Mid level",
       "work_formats": [
         "Remote"
       ],
       "languages": [
-        "English",
-        "Japanese"
+        "Multilingual"
       ],
-      "language_requirement": "English + Japanese",
+      "language_requirement": "Multilingual",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/35264b7e-5d63-43e4-ba60-3e2363192ff8",
       "source": "Flyway (https://theflyway.work)",
@@ -10335,7 +10315,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 119,800–234,700/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/478f7848-2349-4605-9da6-7ba1984986ca",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -10400,7 +10380,7 @@
       "organization": "European Climate, Infrastructure and Environment Executive Agency",
       "organization_url": "https://theflyway.work/organizations/european-climate-infrastructure-and-environment-executive-agency",
       "summary": "The EU’s LIFE Clean Energy Transition program funds projects that advance energy efficiency and renewable energy. Its executive agency brings together outside specialists from industry, government, finance, and research.",
-      "location": "Not specified",
+      "location": "Mid level",
       "work_formats": [
         "Remote",
         "Contract",
@@ -10437,7 +10417,7 @@
       "organization": "European Climate, Infrastructure and Environment Executive Agency",
       "organization_url": "https://theflyway.work/organizations/european-climate-infrastructure-and-environment-executive-agency",
       "summary": "The European Union’s Innovation Fund supports projects that can help decarbonize energy and industry, including in storage, renewable energy, low-carbon transport, and other sectors.",
-      "location": "Not specified",
+      "location": "Mid level",
       "work_formats": [
         "Remote"
       ],
@@ -10472,7 +10452,7 @@
       "organization": "Deep Science Ventures",
       "organization_url": "https://theflyway.work/organizations/deep-science-ventures",
       "summary": "Deep Science Ventures and Renaissance Philanthropy are exploring ways to help crops withstand increasingly unpredictable heat and drought. The venture centers on giving plants temporary protection when needed.",
-      "location": "Not specified",
+      "location": "See Flyway listing",
       "work_formats": [
         "Remote",
         "Full-time",
@@ -10482,7 +10462,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "GBP 4,166/month",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/2d94f7b9-c35c-4e9c-90bd-bdb2336f2dc2",
       "source": "Flyway (https://theflyway.work)",
       "category": "Sustainable Agriculture",
@@ -10519,7 +10499,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "GBP 4,166/month",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/845f2970-6d8a-464f-88ac-8bb38e353a31",
       "source": "Flyway (https://theflyway.work)",
       "category": "Sustainable Agriculture",
@@ -10546,7 +10526,7 @@
       "organization": "Deep Science Ventures",
       "organization_url": "https://theflyway.work/organizations/deep-science-ventures",
       "summary": "Deep Science Ventures wants to cut the cost of building high-voltage transmission by starting a company focused on modular construction. Existing approaches rely on large, expensive components and equipment.",
-      "location": "Not specified",
+      "location": "Mid level",
       "work_formats": [
         "Remote",
         "Full-time",
@@ -10556,7 +10536,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "GBP 4,166/month",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/d9a99a8c-2e95-4a9a-81c9-9255d2f2cbce",
       "source": "Flyway (https://theflyway.work)",
       "category": "Carbon & Energy",
@@ -10619,7 +10599,7 @@
       "organization": "4C Services GmbH",
       "organization_url": "https://theflyway.work/organizations/4c-services-gmbh",
       "summary": "4C’s certification program sets social, environmental and economic standards for coffee and cocoa. Its integrity work helps make certified supply chains more accountable and transparent.",
-      "location": "Not specified",
+      "location": "See Flyway listing",
       "work_formats": [
         "Remote",
         "Part-time",
@@ -10664,7 +10644,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 125,000–150,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/d112cb2d-ece7-46bb-be28-b2f6e4c59da5",
       "source": "Flyway (https://theflyway.work)",
       "category": "Nature & Biodiversity",
@@ -10903,7 +10883,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 81,000–85,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/018d9a78-d53f-40d7-a03f-9aad2672955d",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -10939,7 +10919,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 102,866.40–108,280.42",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/641e940c-bd5d-43ce-bf4a-a3bf3cdd7b85",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -10975,7 +10955,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 56,095.20–59,047.58",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/dec9a245-d11f-4a2f-abef-4f737e3e37f2",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -11011,7 +10991,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 135,000–165,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/8f27d3be-070d-4f42-bd08-fd4f65a63eec",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -11049,7 +11029,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 70,000–80,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/def42450-ef03-4fcb-8598-bca814357fca",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -11100,7 +11080,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 110,000–140,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/ad758770-70ea-47fd-8ea3-4a571e5ade9a",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -11136,7 +11116,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 81,000–85,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/0a616ac3-7dfe-4858-b556-325d18ef41a4",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -11172,7 +11152,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 83,000–87,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/7dcf4644-1053-4936-9013-ed08ddf01b5e",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -11208,7 +11188,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 95,000–110,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/a10f2fe3-d4e1-4b27-9cdb-a45fac5fea47",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -11244,7 +11224,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 38.09–51.54/hour",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/fdb44f20-dc91-46fd-abb5-605ad382b5cf",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",
@@ -11280,7 +11260,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 2,600/month",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/8d490e6b-60c4-4704-adff-a2d7976c7778",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Environment",

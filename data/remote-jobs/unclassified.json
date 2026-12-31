@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-31T00:05:12Z",
+  "synced_at_utc": "2026-12-31T08:19:21Z",
   "sector": "unclassified",
   "title": "Awaiting sector classification",
   "source": "https://theflyway.work/topics/remote",
@@ -57,7 +57,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 130,000–150,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/21d01088-f410-41b4-a354-d6caa1d7754c",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -131,7 +131,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 204,300–266,725 · USD 183,870–240,053 · USD 169,569–221,382",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/7f7003e4-6a82-4525-8fe6-d1e9853af5c4",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -307,11 +307,9 @@
         "Remote"
       ],
       "languages": [
-        "English",
-        "French",
-        "German"
+        "Multilingual"
       ],
-      "language_requirement": "English or French or German",
+      "language_requirement": "Multilingual",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/96d9dae7-6dc0-49db-bc4a-5a143f5976cd",
       "source": "Flyway (https://theflyway.work)",
@@ -382,11 +380,10 @@
         "Remote"
       ],
       "languages": [
-        "English",
-        "Hindi"
+        "Multilingual"
       ],
-      "language_requirement": "English + Hindi",
-      "compensation": "INR 8,00,000–12,00,000",
+      "language_requirement": "Multilingual",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/0a668ca2-9069-4fbf-9320-0bebcaf0f22c",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -450,7 +447,7 @@
       "organization": "Rethink Wellbeing",
       "organization_url": "https://theflyway.work/explore?q=Rethink%20Wellbeing",
       "summary": "Rethink Wellbeing is testing whether digital tools can make effective group mental health support more accessible. The role links clinical judgment with research and product decisions for its CBT program.",
-      "location": "Not specified",
+      "location": "Mid level",
       "work_formats": [
         "Remote",
         "Contract"
@@ -459,7 +456,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 40,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/feb33506-38f1-4b23-bcd7-265290063b4e",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -568,7 +565,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 80,000–150,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/2c8d69b6-96ab-4693-9c6f-e0be270df5af",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -711,7 +708,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 130,720–150,800",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/020eb005-67d3-4a1c-b7ee-63f5ad0d1e76",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -749,11 +746,10 @@
         "Full-time"
       ],
       "languages": [
-        "English",
-        "German"
+        "Multilingual"
       ],
-      "language_requirement": "English + German",
-      "compensation": "EUR 55,000–65,000/year",
+      "language_requirement": "Multilingual",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/3dca8e98-a48d-4d1c-93a4-c441d1a75189",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -788,10 +784,9 @@
         "Part-time"
       ],
       "languages": [
-        "English",
-        "German"
+        "Multilingual"
       ],
-      "language_requirement": "English + German",
+      "language_requirement": "Multilingual",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/a4598727-aa70-4ade-8b7f-86037f3c3c60",
       "source": "Flyway (https://theflyway.work)",
@@ -821,7 +816,7 @@
       "organization": "Lyptus Research",
       "organization_url": "https://theflyway.work/explore?q=Lyptus%20Research",
       "summary": "Lyptus Research, an Australian nonprofit, is starting a biosecurity team to assess risks from advances in AI. The scientific lead will also contribute to the organization’s executive leadership.",
-      "location": "Not specified",
+      "location": "Director",
       "work_formats": [
         "Remote",
         "Part-time"
@@ -867,7 +862,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 72,812–91,602/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/b274a67d-8581-49c0-bebd-d0b2aed8537b",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -906,7 +901,7 @@
         "French"
       ],
       "language_requirement": "French",
-      "compensation": "EUR 2,808/month",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/e7b95571-2cd3-4806-b143-f9b371b190bf",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -940,11 +935,10 @@
         "Contract"
       ],
       "languages": [
-        "English",
-        "Korean"
+        "Multilingual"
       ],
-      "language_requirement": "English + Korean",
-      "compensation": "KRW 90,000,000–143,000,000/year",
+      "language_requirement": "Multilingual",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/cb9cf807-caeb-44eb-afa9-6c1a8ce788aa",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -1045,7 +1039,7 @@
       "organization": "Fika",
       "organization_url": "https://theflyway.work/explore?q=Fika",
       "summary": "Fika uses research and technical assistance to improve access for isolated rural communities. Its finance team already uses Sage Intacct for core accounting, and this role extends it across departments.",
-      "location": "Not specified",
+      "location": "Senior",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -1120,17 +1114,16 @@
       "organization": "Effective Altruism Hong Kong",
       "organization_url": "https://theflyway.work/explore?q=Effective%20Altruism%20Hong%20Kong",
       "summary": "Effective Altruism Hong Kong seeks to make its work and GiveWise’s tax-efficient giving platform easier for local donors to discover through conventional and AI-powered search.",
-      "location": "Not specified",
+      "location": "Mid level",
       "work_formats": [
         "Remote",
         "Part-time",
         "Independent consultant"
       ],
       "languages": [
-        "English",
-        "Chinese"
+        "Multilingual"
       ],
-      "language_requirement": "English + Chinese",
+      "language_requirement": "Multilingual",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/3bfc97f0-afcf-4a5a-a80c-71aff595c2ee",
       "source": "Flyway (https://theflyway.work)",
@@ -1268,7 +1261,7 @@
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
       "summary": "Africa Jobs Fund wants export manufacturers in Francophone Africa to create more jobs. The work spans light manufacturing and agricultural processing for buyers in Europe and beyond.",
-      "location": "Not specified",
+      "location": "Director",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -1304,7 +1297,7 @@
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
       "summary": "Africa Jobs Fund backs businesses that connect African workers with employers in Central and Eastern Europe. Demand spans sectors including transport, construction, manufacturing and hospitality.",
-      "location": "Not specified",
+      "location": "Director",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -1338,7 +1331,7 @@
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
       "summary": "This Africa Jobs Fund role focuses on meeting workforce shortages in Germany, Austria, and Switzerland by supporting businesses that connect African workers with employers.",
-      "location": "Not specified",
+      "location": "Director",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -1372,7 +1365,7 @@
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
       "summary": "This Africa Jobs Fund role aims to expand export manufacturing in Africa by attracting producers from Asia, Turkey, and elsewhere to establish local operations.",
-      "location": "Not specified",
+      "location": "Director",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -1406,7 +1399,7 @@
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
       "summary": "Africa Jobs Fund wants to help more African workers access jobs abroad. This role builds on existing work in Portugal and Brazil and explores opportunities across Iberia and Latin America.",
-      "location": "Not specified",
+      "location": "Director",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -1440,7 +1433,7 @@
       "organization": "Africa Jobs Fund",
       "organization_url": "https://theflyway.work/explore?q=Africa%20Jobs%20Fund",
       "summary": "Africa Jobs Fund wants more African workers to access international maritime careers. Its starting point is the cruise sector, where companies hire worldwide for shipboard hospitality and other roles.",
-      "location": "Not specified",
+      "location": "Director",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -1936,7 +1929,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 50/hour",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/a2d6d79b-f284-4445-ab93-461abc543184",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -2041,7 +2034,7 @@
       "organization": "Emergent",
       "organization_url": "https://theflyway.work/explore?q=Emergent",
       "summary": "Emergent buys verified forest carbon credits from national or subnational conservation programmes. This position expands the corporate demand that can direct investment toward protecting and restoring forests.",
-      "location": "Not specified",
+      "location": "Mid level",
       "work_formats": [
         "Remote",
         "Part-time",
@@ -2298,7 +2291,7 @@
       "organization": "Epoch AI",
       "organization_url": "https://theflyway.work/explore?q=Epoch%20AI",
       "summary": "Epoch AI studies what drives advances in artificial intelligence and how those advances could affect society. This recruitment covers several teams working on different aspects of AI progress.",
-      "location": "Not specified",
+      "location": "Mid / Senior",
       "work_formats": [
         "Remote",
         "Full-time"
@@ -2847,7 +2840,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 225,000–250,000 · USD 450,000–500,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/2676a802-5192-4b6a-aac8-ae584d68b2c6",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -2885,7 +2878,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 180,000–200,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/2a4f5570-b952-43f4-a6f9-35dbcd968896",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -2921,7 +2914,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 157,000–192,000 · USD 314,000–384,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/3ce6dfc0-c75d-40b0-aad5-f059cc254986",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -2957,7 +2950,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 175,000–220,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/54b617ad-bf6c-4870-8ac2-e7bd4a111692",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -2993,7 +2986,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 157,000–192,000 · USD 314,000–384,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/8cdbca7c-2744-466f-bba3-4589f71fe10b",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -3029,7 +3022,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 90,000–130,008/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/b2001b69-23fe-4c73-9d21-268531b85cd1",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -3056,7 +3049,7 @@
       "organization": "Animal Welfare Institute",
       "organization_url": "https://theflyway.work/explore?q=Animal%20Welfare%20Institute",
       "summary": "The Animal Welfare Institute works to improve conditions for animals raised for food. This internship supports advocacy on issues such as farm practices, transport and how welfare claims are explained to consumers.",
-      "location": "Not specified",
+      "location": "Entry level",
       "work_formats": [
         "Remote",
         "Internship"
@@ -3213,7 +3206,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 145,000–170,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/92c31454-aaec-4445-996c-c3c0bd49e2c9",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -3251,7 +3244,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 94,000–114,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/0c76bae6-bd54-4dde-aa92-30982817870d",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -3287,7 +3280,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 55–60/hour",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/f14dc498-e1c4-4693-9784-e9872b71a722",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -3357,11 +3350,10 @@
         "Contract"
       ],
       "languages": [
-        "English",
-        "Portuguese"
+        "Multilingual"
       ],
-      "language_requirement": "English + Portuguese",
-      "compensation": "BRL 224,712.36/year",
+      "language_requirement": "Multilingual",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/a49ac301-613c-414e-8119-96ebbbe082c5",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -3432,7 +3424,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 130,000–190,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/154fb9fe-6ffc-41e2-b8f0-c3c342d0b41d",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -3468,7 +3460,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 130,000–160,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/b56905c4-8943-4a99-9eb3-73157a426b85",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -3495,7 +3487,7 @@
       "organization": "Raising The Village",
       "organization_url": "https://theflyway.work/explore?q=Raising%20The%20Village",
       "summary": "Raising The Village works with communities to build lasting ways out of extreme poverty. This role develops promising ideas that could expand the organization’s reach or strengthen its impact.",
-      "location": "Not specified",
+      "location": "Director",
       "work_formats": [
         "Remote",
         "Full-time",
@@ -3532,7 +3524,7 @@
       "organization": "Prevail Fund",
       "organization_url": "https://theflyway.work/explore?q=Prevail%20Fund",
       "summary": "Prevail pools funding from a small group of philanthropists around specific social goals. This leadership role supports the foundation's growing philanthropy team as it develops new funds.",
-      "location": "Not specified",
+      "location": "See Flyway listing",
       "work_formats": [
         "Remote",
         "Full-time",
@@ -3792,10 +3784,9 @@
         "Contract"
       ],
       "languages": [
-        "English",
-        "Spanish"
+        "Multilingual"
       ],
-      "language_requirement": "English + Spanish",
+      "language_requirement": "Multilingual",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/08af4f1c-e183-41d8-8f24-6d1e24bc8354",
       "source": "Flyway (https://theflyway.work)",
@@ -3927,7 +3918,7 @@
       "organization": "Humane World for Animals",
       "organization_url": "https://theflyway.work/organizations/humane-world-for-animals",
       "summary": "Humane World for Animals uses litigation and regulatory work to protect animals. Its legal groups cover farms, companion animals, wildlife and animal research, and legislative review.",
-      "location": "Not specified",
+      "location": "Entry level",
       "work_formats": [
         "Remote",
         "Full-time",
@@ -3998,7 +3989,7 @@
       "organization": "Humane World for Animals",
       "organization_url": "https://theflyway.work/organizations/humane-world-for-animals",
       "summary": "This Humane World for Animals clerkship gives law students practical experience in animal protection law, across areas including farm animals, pets, wildlife, and animals used in research.",
-      "location": "Not specified",
+      "location": "Entry level",
       "work_formats": [
         "Remote",
         "Full-time",
@@ -4076,7 +4067,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 170,100–273,500",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/aa0d2357-3c28-4e5c-b98e-2cd9fac8f19c",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -4152,7 +4143,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 220,000–240,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/a3ad4ec0-db85-44da-a6bb-f2d43518937b",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -4190,7 +4181,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 240,000–270,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/e99d356c-7694-4461-a547-4ee297541635",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -4254,7 +4245,7 @@
       "organization": "Animals Now",
       "organization_url": "https://theflyway.work/explore?q=Animals%20Now",
       "summary": "Challenge 22 seeks mentors to help people who are new to veganism find encouragement and a supportive community as they change their daily habits.",
-      "location": "Not specified",
+      "location": "Entry level",
       "work_formats": [
         "Remote"
       ],
@@ -4298,7 +4289,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "GBP 45,000–90,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/3c8b883d-38ca-41c7-95e2-9486766536e2",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -4334,7 +4325,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "GBP 45,000–90,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/63b93801-b023-4d43-adde-ab2e65f847f8",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -4370,7 +4361,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "GBP 45,000–90,000",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/6e475346-c5ae-4b88-a25e-57a88f0cfe4d",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
@@ -4406,7 +4397,7 @@
         "English"
       ],
       "language_requirement": "English",
-      "compensation": "USD 170,000–190,000/year",
+      "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/1682d7d2-a916-4349-9524-ed27509d99c0",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
