@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-31T08:19:21Z",
+  "synced_at_utc": "2027-01-01T08:43:56Z",
   "sector": "esg-sustainability-and-finance",
   "title": "ESG, Corporate Sustainability & Sustainable Finance",
   "source": "https://theflyway.work/topics/esg-sustainability",
-  "count": 57,
+  "count": 50,
   "jobs": [
     {
       "id": "8a4a9392-58e7-480c-b12b-5690c4209a9a",
@@ -398,45 +398,6 @@
       "deadline": null,
       "deadline_at": null,
       "deadline_policy": null,
-      "sector": "esg-sustainability-and-finance"
-    },
-    {
-      "id": "4ea7043e-c0d2-49c6-87e1-c422f793a4dc",
-      "title": "Senior Director of Corporate Partnerships",
-      "organization": "National Forest Foundation",
-      "organization_url": "https://theflyway.work/organizations/national-forest-foundation",
-      "summary": "The National Forest Foundation works with the US Forest Service to improve forest and watershed health. This role connects that work with private-sector support and priorities.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time",
-        "Open-ended"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/4ea7043e-c0d2-49c6-87e1-c422f793a4dc",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "ESG & Sustainability",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 10,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "Lower 48 United States near a major airport"
-      ],
-      "remote_scope_evidence": "Location: The location for this position is flexible throughout the lower 48 states and requires candidates to be in close proximity to a major airport.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": "Applications will be reviewed on a rolling basis",
       "sector": "esg-sustainability-and-finance"
     },
     {
@@ -1253,41 +1214,6 @@
       "sector": "esg-sustainability-and-finance"
     },
     {
-      "id": "f16aac75-c9e4-4cd3-b170-0ac750fe6ae2",
-      "title": "Director of Community Capital Investments",
-      "organization": "Local Initiatives Support Corporation",
-      "organization_url": "https://theflyway.work/organizations/local-initiatives-support-corporation",
-      "summary": "LISC uses lending and technical assistance to support housing and economic development across New York City and the state. This director focuses on financing locally rooted projects.",
-      "location": "United States",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/f16aac75-c9e4-4cd3-b170-0ac750fe6ae2",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Sustainable Finance",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "esg-sustainability-and-finance"
-    },
-    {
       "id": "90c29b65-390e-4e92-9a5b-3c6afa0a9d0a",
       "title": "Ocean Innovation and Deep-Tech Investment Fund Launch Lead",
       "organization": "UMITO Partners",
@@ -1314,41 +1240,6 @@
       "open_to_career_changers": false,
       "career_change_evidence": null,
       "experience_min_years": 5,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "esg-sustainability-and-finance"
-    },
-    {
-      "id": "8d003be1-b11f-4c10-8be1-bc8015ed47e4",
-      "title": "Senior Associate, Underwriting",
-      "organization": "Local Initiatives Support Corporation",
-      "organization_url": "https://theflyway.work/organizations/local-initiatives-support-corporation",
-      "summary": "LISC’s community development financing supports affordable housing and other local investments. This underwriting role focuses on whether complex multifamily projects can sustain the financing they need.",
-      "location": "United States",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/8d003be1-b11f-4c10-8be1-bc8015ed47e4",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Finance & Investment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 6,
       "remote_scope": "unknown",
       "allowed_work_locations": [],
       "remote_scope_evidence": null,
@@ -1876,82 +1767,6 @@
       "sector": "esg-sustainability-and-finance"
     },
     {
-      "id": "139a162e-16b9-48c0-a3b3-b7447d5f3055",
-      "title": "Senior Director, Transaction Advisory",
-      "organization": "Environmental Defense Fund",
-      "organization_url": "https://theflyway.work/organizations/environmental-defense-fund",
-      "summary": "Help Environmental Defense Fund and its partners protect forests through carbon finance. The role leads a program across four countries in Latin America and the Caribbean.",
-      "location": "Mexico",
-      "work_formats": [
-        "Remote",
-        "Contract"
-      ],
-      "languages": [
-        "Multilingual"
-      ],
-      "language_requirement": "Multilingual",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/139a162e-16b9-48c0-a3b3-b7447d5f3055",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Sustainable Finance",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "Mexico"
-      ],
-      "remote_scope_evidence": "Mexico Remote (Monterrey, Guadalajara or Mexico City preferred).",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "esg-sustainability-and-finance"
-    },
-    {
-      "id": "a1978496-1efb-4784-9990-b521f2979d8c",
-      "title": "Senior Manager, Transaction Advisory",
-      "organization": "Environmental Defense Fund",
-      "organization_url": "https://theflyway.work/organizations/environmental-defense-fund",
-      "summary": "Support Environmental Defense Fund’s work to bring carbon finance to forest conservation. The program serves four Latin American and Caribbean countries, working with governments and advisory partners.",
-      "location": "Mexico",
-      "work_formats": [
-        "Remote",
-        "Contract"
-      ],
-      "languages": [
-        "Multilingual"
-      ],
-      "language_requirement": "Multilingual",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/a1978496-1efb-4784-9990-b521f2979d8c",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Sustainable Finance",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "Mexico"
-      ],
-      "remote_scope_evidence": "Mexico Remote (Monterrey, Guadalajara or Mexico City preferred).",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "esg-sustainability-and-finance"
-    },
-    {
       "id": "7927f8e4-70c0-48ff-8553-a637cffd10bc",
       "title": "Head of Audit",
       "organization": "TDi Sustainability",
@@ -1970,78 +1785,6 @@
       "flyway_url": "https://theflyway.work/jobs/7927f8e4-70c0-48ff-8553-a637cffd10bc",
       "source": "Flyway (https://theflyway.work)",
       "category": "ESG & Reporting",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "esg-sustainability-and-finance"
-    },
-    {
-      "id": "de83a9ca-fd9a-4d5b-bb70-5fd7cf4ab6a5",
-      "title": "Associate Director - Life Cycle Assessment",
-      "organization": "Anthesis Group",
-      "organization_url": "https://theflyway.work/organizations/anthesis-group",
-      "summary": "Join Anthesis’ life cycle assessment practice and help clients use environmental evidence in business decisions. The work extends to emerging technologies, circular systems, and changing supply chains.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/de83a9ca-fd9a-4d5b-bb70-5fd7cf4ab6a5",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Sustainability",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "esg-sustainability-and-finance"
-    },
-    {
-      "id": "ede237ec-9b88-4647-9964-e1c12497a30e",
-      "title": "Associate Director - Life Cycle Assessment",
-      "organization": "Anthesis Group",
-      "organization_url": "https://theflyway.work/organizations/anthesis-group",
-      "summary": "Within Anthesis' Life Cycle Assessment Center of Excellence, this role helps clients understand the environmental implications of business and product choices, including in emerging and circular systems.",
-      "location": "Canada",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/ede237ec-9b88-4647-9964-e1c12497a30e",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Sustainability",
       "visa_sponsorship": "unknown",
       "visa_friendly": false,
       "visa_evidence": null,

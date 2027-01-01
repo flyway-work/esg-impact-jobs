@@ -1,6 +1,6 @@
 # Remote Jobs — ESG, Corporate Sustainability & Sustainable Finance
 
-> Auto-updated daily · Last synced: **2026-12-31** (UTC) · **57** open remote roles  
+> Auto-updated daily · Last synced: **2027-01-01** (UTC) · **50** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/esg-sustainability)**
 
 Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, green investment, and corporate sustainability advisory.
@@ -18,7 +18,6 @@ Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, gre
 | [**VP, Industry Coverage & Advisory (Platform Transactions)**](https://theflyway.work/jobs/bb4cf7da-6102-40ae-a8c1-d8a8f2e529ca) | [Crux](https://theflyway.work/organizations/crux) | Sustainable Finance | United States | Full-time | — | See listing |
 | [**Hubspot & Revenue Systems Lead**](https://theflyway.work/jobs/e5a9fbce-331e-47ce-8db4-0155bfee419a) | [Crux](https://theflyway.work/organizations/crux) | Sustainable Finance | United States | Full-time | — | See listing |
 | [**Senior Platform & Sustainability Expert - APAC**](https://theflyway.work/jobs/7cb836df-54ff-414e-86fe-1221eb40c4d1) | [Sweep](https://theflyway.work/explore?q=Sweep) | Sustainability | Hong Kong | Full-time | — | Multilingual |
-| [**Senior Director of Corporate Partnerships**](https://theflyway.work/jobs/4ea7043e-c0d2-49c6-87e1-c422f793a4dc) | [National Forest Foundation](https://theflyway.work/organizations/national-forest-foundation) | ESG & Sustainability | United States | Full-time, Open-ended | — | English |
 | [**Senior Manager, Structuring (Tax/Preferred Equity)**](https://theflyway.work/jobs/1084af9f-efe9-424a-a416-0de067f7f49a) | [Crux](https://theflyway.work/organizations/crux) | Sustainable Finance | United States | Full-time | — | English |
 | [**Principal, Debt Capital Markets**](https://theflyway.work/jobs/1666edbd-1166-48ed-9f87-8b691faee228) | [Crux](https://theflyway.work/organizations/crux) | Sustainable Finance | United States | Full-time | — | English |
 | [**Principal, Tax Investor Coverage**](https://theflyway.work/jobs/833174df-7d53-404d-9b31-bf11ca80e0f4) | [Crux](https://theflyway.work/organizations/crux) | Sustainable Finance | United States | Full-time | — | English |
@@ -41,9 +40,7 @@ Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, gre
 | [**Sustainability Consultant - Carbon Accounting & Net Zero**](https://theflyway.work/jobs/581b7222-c55a-4c5b-a894-f3d516da2782) | [D2B](https://theflyway.work/organizations/d2b) | ESG & Sustainability | South Africa | Full-time | — | English |
 | [**Structured Finance - Business Development Officer**](https://theflyway.work/jobs/981024ac-4478-44d3-a899-2cefa9051c09) | [Climate First Bank](https://theflyway.work/organizations/climate-first-bank) | Sustainable Finance | United States | No sponsorship | — | English |
 | [**Director of Sustainability**](https://theflyway.work/jobs/28f602fd-1410-4696-847b-2d9e57cbdbc9) | [Everlane](https://theflyway.work/explore?q=Everlane) | ESG & Sustainability | United States | Full-time | — | English |
-| [**Director of Community Capital Investments**](https://theflyway.work/jobs/f16aac75-c9e4-4cd3-b170-0ac750fe6ae2) | [Local Initiatives Support Corporation](https://theflyway.work/organizations/local-initiatives-support-corporation) | Sustainable Finance | United States | Remote | — | English |
 | [**Ocean Innovation and Deep-Tech Investment Fund Launch Lead**](https://theflyway.work/jobs/90c29b65-390e-4e92-9a5b-3c6afa0a9d0a) | [UMITO Partners](https://theflyway.work/explore?q=UMITO%20Partners) | Sustainable Finance | Japan | Contract | — | Japanese |
-| [**Senior Associate, Underwriting**](https://theflyway.work/jobs/8d003be1-b11f-4c10-8be1-bc8015ed47e4) | [Local Initiatives Support Corporation](https://theflyway.work/organizations/local-initiatives-support-corporation) | Finance & Investment | United States | Remote | — | English |
 | [**Asset Manager**](https://theflyway.work/jobs/3e3e16b6-908c-4c83-88c8-1a50c4d41971) | [ROC USA Capital](https://theflyway.work/explore?q=ROC%20USA%20Capital) | Finance | United States | Full-time | — | English |
 | [**Vice President of Lending**](https://theflyway.work/jobs/72309b61-6243-4c59-9c38-13ccf2c69db4) | [ROC USA Capital](https://theflyway.work/explore?q=ROC%20USA%20Capital) | Finance | United States | Full-time | — | English |
 | [**Claims and Labeling Manager**](https://theflyway.work/jobs/0803892c-3c19-4fcd-8f61-54225cd2aaa6) | [Textile Exchange](https://theflyway.work/organizations/textile-exchange) | ESG & Sustainability | United States | Full-time | — | English |
@@ -58,11 +55,7 @@ Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, gre
 | [**Grants Project Manager**](https://theflyway.work/jobs/ab7fab11-e50c-4fa7-93b8-998c8a573d56) | [Climate Finance Solutions](https://theflyway.work/organizations/climate-finance-solutions) | Sustainable Finance | Europe | Contract | — | English |
 | [**Full Stack Software Engineer (CFS Platform)**](https://theflyway.work/jobs/e681e2a0-4434-4426-bb4a-c92116ccccde) | [Climate Finance Solutions](https://theflyway.work/organizations/climate-finance-solutions) | Sustainable Finance | United States | Full-time | — | English |
 | [**Tax Credit Finance and Consulting Manager**](https://theflyway.work/jobs/f53cc2c8-54e3-43c6-a39c-37f2705f1e8e) | [Baker Tilly](https://theflyway.work/organizations/baker-tilly) | Sustainable Finance | United States | Full-time | — | English |
-| [**Senior Director, Transaction Advisory**](https://theflyway.work/jobs/139a162e-16b9-48c0-a3b3-b7447d5f3055) | [Environmental Defense Fund](https://theflyway.work/organizations/environmental-defense-fund) | Sustainable Finance | Mexico | Contract | — | Multilingual |
-| [**Senior Manager, Transaction Advisory**](https://theflyway.work/jobs/a1978496-1efb-4784-9990-b521f2979d8c) | [Environmental Defense Fund](https://theflyway.work/organizations/environmental-defense-fund) | Sustainable Finance | Mexico | Contract | — | Multilingual |
 | [**Head of Audit**](https://theflyway.work/jobs/7927f8e4-70c0-48ff-8553-a637cffd10bc) | [TDi Sustainability](https://theflyway.work/explore?q=TDi%20Sustainability) | ESG & Reporting | Director | Full-time | — | English |
-| [**Associate Director - Life Cycle Assessment**](https://theflyway.work/jobs/de83a9ca-fd9a-4d5b-bb70-5fd7cf4ab6a5) | [Anthesis Group](https://theflyway.work/organizations/anthesis-group) | Sustainability | United States | Full-time | — | English |
-| [**Associate Director - Life Cycle Assessment**](https://theflyway.work/jobs/ede237ec-9b88-4647-9964-e1c12497a30e) | [Anthesis Group](https://theflyway.work/organizations/anthesis-group) | Sustainability | Canada | Full-time | — | English |
 | [**Sustainable Procurement Consultant – ESG, Social Value & Supply Chain**](https://theflyway.work/jobs/27449629-992b-474c-ad4a-ce5882408219) | [Action Sustainability](https://theflyway.work/explore?q=Action%20Sustainability) | Sustainability | United Kingdom | Full-time, Open-ended | — | English |
 
 ---

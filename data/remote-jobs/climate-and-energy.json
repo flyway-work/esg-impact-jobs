@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-31T08:19:21Z",
+  "synced_at_utc": "2027-01-01T08:43:56Z",
   "sector": "climate-and-energy",
   "title": "Climate, Energy, Nature & Environment",
   "source": "https://theflyway.work/topics/climate",
-  "count": 306,
+  "count": 262,
   "jobs": [
     {
       "id": "9ee4097f-df69-441f-be3d-d93847aa0b19",
@@ -71,46 +71,6 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": "2026-12-31",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "0d165b87-feaf-4392-a2c7-aedcc4bbe9a3",
-      "title": "Senior Advisor, Protein Transition",
-      "organization": "Mighty Earth",
-      "organization_url": "https://theflyway.work/explore?q=Mighty%20Earth",
-      "summary": "Mighty Earth wants to stop deforestation linked to cattle and soy production in South America. This advisory role concentrates on supply chains in Brazil, Colombia and Bolivia.",
-      "location": "Bolivia",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "Multilingual"
-      ],
-      "language_requirement": "Multilingual",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/0d165b87-feaf-4392-a2c7-aedcc4bbe9a3",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Forest Conservation",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 10,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "Europe",
-        "Brazil",
-        "Colombia",
-        "Bolivia"
-      ],
-      "remote_scope_evidence": "The consultant can be based in Europe or South America (Brazil, Colombia or Bolivia), and the contract will run from January 2027 to December 2028.",
-      "onsite_requirement": null,
-      "deadline": "2026-12-30",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "climate-and-energy"
@@ -222,42 +182,6 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "7cc3eaa2-97df-4c91-8fab-7e4c7fd9bc59",
-      "title": "Research Fellow — Theoretical Ecology",
-      "organization": "Fairer Fields",
-      "organization_url": "https://theflyway.work/organizations/fairer-fields",
-      "summary": "How predictable are the effects of insecticides on animal populations? Fairer Fields is studying that question to understand how agricultural interventions might affect insect communities and ecosystems.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [],
-      "language_requirement": null,
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/7cc3eaa2-97df-4c91-8fab-7e4c7fd9bc59",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Biodiversity",
-      "visa_sponsorship": "conditional",
-      "visa_friendly": true,
-      "visa_evidence": "We may be able to offer visa sponsorship for exceptional candidates.",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "United States"
-      ],
-      "remote_scope_evidence": "Location: Remote, anywhere in the US, with a preference for staff based in the Washington, DC area.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "0d54b22d-c905-4ff1-b3ea-5e951fbd9425",
       "title": "Senior Ecologist",
       "organization": "SLR Consulting",
@@ -354,44 +278,6 @@
       "remote_scope": "unknown",
       "allowed_work_locations": [],
       "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "2ad1a1ed-9a8d-45d6-b82a-4ddaaa3c255b",
-      "title": "Associate Director, Communications and Marketing, Europe",
-      "organization": "Clean Air Task Force",
-      "organization_url": "https://theflyway.work/organizations/clean-air-task-force",
-      "summary": "Clean Air Task Force works to expand the use of low-carbon energy and other climate technologies. This role connects the organisation’s expertise with European audiences and policy debates.",
-      "location": "Europe",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/2ad1a1ed-9a8d-45d6-b82a-4ddaaa3c255b",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": "Candidates must be authorised to work in their country of residence.",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 7,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "European countries where CATF can legally employ staff"
-      ],
-      "remote_scope_evidence": "Candidates must be authorised to work in their country of residence. The position is open to candidates in European countries where CATF can legally employ staff.",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -738,43 +624,6 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "32c80fba-b4c1-4fd5-8659-ab7c09be3537",
-      "title": "Project Manager, Air Club Partnership, Inspired Air Fund",
-      "organization": "Renaissance Philanthropy",
-      "organization_url": "https://theflyway.work/organizations/renaissance-philanthropy",
-      "summary": "The Inspired Air Fund partners with Air Club to put indoor air quality on the agenda at major international conventions. This role supports their work with public institutions and other signatories.",
-      "location": "Worldwide",
-      "work_formats": [
-        "Remote",
-        "Full-time",
-        "Employee"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/32c80fba-b4c1-4fd5-8659-ab7c09be3537",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": true,
-      "career_change_evidence": "The top candidates will bring their own unique perspectives, experiences, and backgrounds from a variety of industries along with many but not necessarily all the skills listed above.",
-      "experience_min_years": null,
-      "remote_scope": "worldwide",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": "This is a full-time, remote position open to candidates globally (other team members are based in Australia and Washington, DC), with flexible hours across the working week.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "9b0edae7-bfaa-4dc8-ab6e-9ab4461f6e55",
       "title": "Consumer Package Group (CPG) Sales Director",
       "organization": "Arva Intelligence",
@@ -1072,44 +921,6 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "3188f818-6e7e-44f9-8d01-b33cfb4bd247",
-      "title": "Policy Manager - Chain of Custody (m-f-d)",
-      "organization": "FSC International",
-      "organization_url": "https://theflyway.work/organizations/fsc-international",
-      "summary": "The Forest Stewardship Council sets requirements for tracing certified products through supply chains. This role focuses on the quality and consistent application of its chain of custody standards.",
-      "location": "Asia-Pacific",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/3188f818-6e7e-44f9-8d01-b33cfb4bd247",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "Asia Pacific"
-      ],
-      "remote_scope_evidence": "This role is open to candidates based across the Asia Pacific region.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "1f0e9903-f88f-4e18-88d7-f4bd9ad83282",
       "title": "Field Researcher and Coordinator, Indonesia (Contractor)",
       "organization": "Purpose PBC",
@@ -1139,40 +950,6 @@
         "Papua, Indonesia"
       ],
       "remote_scope_evidence": "Based in Papua, with an existing network among local communities, CSOs, and/or media",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "60c6db0c-3073-401a-811d-054b87f8576a",
-      "title": "European Research & Policy Lead (UK, Germany, Poland)",
-      "organization": "Purpose PBC",
-      "organization_url": "https://theflyway.work/organizations/purpose-pbc",
-      "summary": "Purpose is examining how public and political demand shapes changes in the built environment. This role contributes perspectives from the UK, Germany and Poland to wider strategic research.",
-      "location": "Senior",
-      "work_formats": [
-        "Remote",
-        "Contract"
-      ],
-      "languages": [],
-      "language_requirement": null,
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/60c6db0c-3073-401a-811d-054b87f8576a",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -1354,44 +1131,6 @@
       "remote_scope": "unknown",
       "allowed_work_locations": [],
       "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "76455cd8-bc69-4893-b993-a926531df0e7",
-      "title": "Lead Climate Action Coordinator (Climate Corps Fellowship)",
-      "organization": "Strategic Energy Innovations",
-      "organization_url": "https://theflyway.work/organizations/strategic-energy-innovations",
-      "summary": "The Climate Corps Fellowship helps California community colleges advance climate action. This placement supports a statewide effort to strengthen campus practices and make sustainability reporting more useful.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/76455cd8-bc69-4893-b993-a926531df0e7",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "California"
-      ],
-      "remote_scope_evidence": "This is a remote position within California, with the expectation of regular travel to colleges and universities as needed.",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -2163,154 +1902,6 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "3498b5ee-d89d-4d77-a446-37141d94b794",
-      "title": "Senior Director, Policy Team",
-      "organization": "Evergreen Action",
-      "organization_url": "https://theflyway.work/organizations/evergreen-action",
-      "summary": "This Evergreen Action role supports climate policy that lowers costs, cuts pollution, and expands clean energy across areas such as power, transportation, and buildings.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/3498b5ee-d89d-4d77-a446-37141d94b794",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Carbon & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "United States"
-      ],
-      "remote_scope_evidence": "U.S. Remote",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "538aa18b-8842-47b8-bb74-72e174935156",
-      "title": "Regional Digital Campaigner",
-      "organization": "Evergreen Action",
-      "organization_url": "https://theflyway.work/organizations/evergreen-action",
-      "summary": "Evergreen Action works with state partners to make clean energy more affordable and preserve climate gains. Its agenda includes cleaner transport and more efficient buildings.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/538aa18b-8842-47b8-bb74-72e174935156",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Carbon & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "Northeast and Mid-Atlantic United States"
-      ],
-      "remote_scope_evidence": "Remote, Northeast/Mid-Atlantic Region",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "7935a9c4-427f-447d-93d6-45078e087414",
-      "title": "Deputy Director, Institutional Giving",
-      "organization": "Evergreen Action",
-      "organization_url": "https://theflyway.work/organizations/evergreen-action",
-      "summary": "Help fund Evergreen Action’s efforts to cut pollution and make clean energy more affordable. The organization advances practical climate policy with a current focus on US states.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/7935a9c4-427f-447d-93d6-45078e087414",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Carbon & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "ba2a57de-4b3a-491d-8a21-0db4eb9405f1",
-      "title": "Senior Regional Advocate (Energy Markets)",
-      "organization": "Evergreen Action",
-      "organization_url": "https://theflyway.work/organizations/evergreen-action",
-      "summary": "Evergreen Action wants regional electricity markets to support its clean energy and climate goals. This position concentrates on PJM and on state decisions that shape its direction.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/ba2a57de-4b3a-491d-8a21-0db4eb9405f1",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Carbon & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "59294360-9494-42d9-846d-3820f8f74533",
       "title": "Head of Technical Solutions",
       "organization": "CREW Carbon",
@@ -2929,118 +2520,6 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "acd63aa1-7442-4f13-9813-70e9a853db46",
-      "title": "Senior Associate, Communications and Marketing",
-      "organization": "Clean Air Task Force",
-      "organization_url": "https://theflyway.work/organizations/clean-air-task-force",
-      "summary": "Join Clean Air Task Force’s global communications and events team. The nonprofit works to limit climate change by accelerating the development and deployment of low-carbon solutions.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/acd63aa1-7442-4f13-9813-70e9a853db46",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "United States"
-      ],
-      "remote_scope_evidence": "This is a full-time, remote U.S.-based position with the flexibility to work from within the United States and the ability to work typical Eastern Time Zone business hours.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "2e34d516-f34b-4307-9823-1012b932f28f",
-      "title": "Senior Sales Manager DACH",
-      "organization": "exnaton AG",
-      "organization_url": "https://theflyway.work/organizations/exnaton-ag",
-      "summary": "This exnaton sales role serves energy utilities adapting to more flexible demand through products such as energy sharing, dynamic tariffs, and smart electric vehicle charging.",
-      "location": "Switzerland",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [],
-      "language_requirement": null,
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/2e34d516-f34b-4307-9823-1012b932f28f",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "European Union"
-      ],
-      "remote_scope_evidence": "The job can be performed remotely in EU countries, but for this specific role, travelling up to 20% to DACH-based customers would be required.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "0d356414-76af-4b39-a581-b7bf326e5ecf",
-      "title": "EU Affairs Manager",
-      "organization": "Clean Air Task Force",
-      "organization_url": "https://theflyway.work/organizations/clean-air-task-force",
-      "summary": "Clean Air Task Force’s EU Affairs team connects its technical expertise with the people shaping European climate and energy policy. This role supports advocacy across EU institutions and member states.",
-      "location": "Belgium",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/0d356414-76af-4b39-a581-b7bf326e5ecf",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "Brussels"
-      ],
-      "remote_scope_evidence": "Brussels, BE - Remote (Within Location)",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "93a900b8-4232-4ca4-9f66-64298f5774f9",
       "title": "Senior Director, Complex Systems",
       "organization": "Clean Air Task Force",
@@ -3073,44 +2552,6 @@
         "Europe"
       ],
       "remote_scope_evidence": "A flexible, remote working environment within the U.S. or Europe.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "c1ec7c9c-1e54-43ea-9341-56ce40f30742",
-      "title": "Chief of Development",
-      "organization": "Clean Air Task Force",
-      "organization_url": "https://theflyway.work/organizations/clean-air-task-force",
-      "summary": "Clean Air Task Force works to accelerate the adoption of low-carbon technologies and reduce climate risks. This executive role supports the long-term financial stability of the nonprofit and its advocacy affiliate.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/c1ec7c9c-1e54-43ea-9341-56ce40f30742",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "United States"
-      ],
-      "remote_scope_evidence": "United States - Remote (Any Location)",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -4314,49 +3755,10 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "1485ad29-f924-42fa-8a34-b5590356f755",
-      "title": "Berater:in für ökologischen Landbau (m/w/d) - Region Niederbayern u. Bayerischer Wald",
-      "organization": "Beratung für Naturland",
-      "organization_url": "https://theflyway.work/organizations/beratung-fur-naturland",
-      "summary": "The advisory team works with organic livestock producers across Lower Bavaria and the Bavarian Forest, with particular emphasis on dairy herds.",
-      "location": "Germany",
-      "work_formats": [
-        "Remote",
-        "Full-time",
-        "Employee"
-      ],
-      "languages": [
-        "German"
-      ],
-      "language_requirement": "German",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/1485ad29-f924-42fa-8a34-b5590356f755",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "Bavaria"
-      ],
-      "remote_scope_evidence": "Homeoffice Bayern",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "b130babc-fd32-4051-85dd-ef7e6012f8bc",
       "title": "Berater:in für ökologischen Landbau (m/w/d) - Region Allgäu und Vorarlberg",
       "organization": "Beratung für Naturland",
-      "organization_url": "https://theflyway.work/organizations/beratung-fur-naturland",
+      "organization_url": "https://theflyway.work/explore?q=Beratung%20f%C3%BCr%20Naturland",
       "summary": "Organic cattle and dairy farming in the Allgäu and Vorarlberg is the focus of this advisory role with Naturland’s producer network.",
       "location": "Germany",
       "work_formats": [
@@ -5990,7 +5392,7 @@
       "id": "950b6715-5a58-4976-9807-b590834134c1",
       "title": "Partnerships Director, North America",
       "organization": "Kraken Technologies",
-      "organization_url": "https://theflyway.work/organizations/kraken-technologies",
+      "organization_url": "https://theflyway.work/explore?q=Kraken%20Technologies",
       "summary": "Kraken’s North America team wants energy devices from more manufacturers to work with its platform. The role focuses on the business relationships that make those integrations possible.",
       "location": "United States",
       "work_formats": [
@@ -6003,42 +5405,6 @@
       "language_requirement": "English",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/950b6715-5a58-4976-9807-b590834134c1",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": "applicants must have the right to work in the country that they're applying to, at the time of application.",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "a09c2bc1-5111-44fe-b495-bbdb0b759d4e",
-      "title": "Senior Client Delivery Lead - GenerationFlex (w/f/d)",
-      "organization": "Kraken Technologies",
-      "organization_url": "https://theflyway.work/organizations/kraken-technologies",
-      "summary": "Kraken’s GenerationFlex platform helps utilities and asset owners manage renewable generation and grid-scale batteries. The role sits where commercial energy decisions and day-to-day operations meet.",
-      "location": "Germany",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/a09c2bc1-5111-44fe-b495-bbdb0b759d4e",
       "source": "Flyway (https://theflyway.work)",
       "category": "Climate & Energy",
       "visa_sponsorship": "local_auth_required",
@@ -7013,43 +6379,6 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "557a9284-7e89-44d4-a93c-b09192dab2c5",
-      "title": "Senior ML Engineer",
-      "organization": "Relae",
-      "organization_url": "https://theflyway.work/organizations/relae",
-      "summary": "Relae’s power team applies machine learning to electricity markets and grid planning. Its forecasts deal with changing power prices, demand and output from renewable generation.",
-      "location": "United States",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/557a9284-7e89-44d4-a93c-b09192dab2c5",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "United States"
-      ],
-      "remote_scope_evidence": "United States - Remote",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "8e859a5e-02f1-4b8b-8053-6f423bfdd853",
       "title": "Electrical Engineer, Project Power Delivery",
       "organization": "Relae",
@@ -7528,79 +6857,6 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "f7b24520-c286-45aa-90e8-37eef9cba5af",
-      "title": "New York State Lead (Education)",
-      "organization": "SubjectToClimate",
-      "organization_url": "https://theflyway.work/explore?q=SubjectToClimate",
-      "summary": "SubjectToClimate helps teachers bring climate change into the lessons they already teach. This position makes sure the organisation’s resources reflect local needs and reach educators across New York.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Part-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/f7b24520-c286-45aa-90e8-37eef9cba5af",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": true,
-      "career_change_evidence": "We welcome applications from all individuals, regardless of previous teaching experience.",
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": "Though this is a remote position, the State Lead needs to live in the state they are applying for. (New York)",
-      "onsite_requirement": null,
-      "deadline": "2026-12-31",
-      "deadline_at": "2027-01-01T04:00:00+00:00",
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "9f0c9c1e-5396-4ea9-9fbf-55a8c9d57410",
-      "title": "Staff Software Engineer, Data and Partner Platform",
-      "organization": "EnergyHub",
-      "organization_url": "https://theflyway.work/organizations/energyhub",
-      "summary": "EnergyHub’s Data and Partner Platform team supports systems used for utility programmes and access to flexible energy resources. This staff role connects engineering decisions with operational needs.",
-      "location": "United States",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/9f0c9c1e-5396-4ea9-9fbf-55a8c9d57410",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 7,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "United States"
-      ],
-      "remote_scope_evidence": "Remote - United States",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "8d3f9fc7-3f68-469e-8ee9-1fdc24f1d80a",
       "title": "Senior Principal, Industry Coverage & Advisory (Manufacturing & Clean Tech)",
       "organization": "Crux",
@@ -7823,43 +7079,6 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "37a8bf6b-e018-42fe-a6c4-643d2a1ff7e7",
-      "title": "Senior Analytics Engineer",
-      "organization": "EnergyHub",
-      "organization_url": "https://theflyway.work/organizations/energyhub",
-      "summary": "EnergyHub receives data from electric vehicles and chargers participating in utility-managed charging programmes. This role helps the team understand charging behaviour and the performance of those programmes.",
-      "location": "United States",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/37a8bf6b-e018-42fe-a6c4-643d2a1ff7e7",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 3,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "United States"
-      ],
-      "remote_scope_evidence": "Remote - United States",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "f455252e-9120-435b-a33e-381e80cb0a83",
       "title": "Director, River Restoration, Mid-Atlantic Region",
       "organization": "American Rivers",
@@ -8007,44 +7226,6 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "7ff413e7-0b78-427c-9c16-74d8e8678e06",
-      "title": "LNG/Gas Specialist, Asia",
-      "organization": "Institute for Energy Economics and Financial Analysis",
-      "organization_url": "https://theflyway.work/organizations/institute-for-energy-economics-and-financial-analysis",
-      "summary": "The Institute for Energy Economics and Financial Analysis studies how energy and financial markets influence decarbonisation in Asia. This specialist focuses on the role of gas and LNG.",
-      "location": "Asia",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/7ff413e7-0b78-427c-9c16-74d8e8678e06",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate Finance",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 5,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "Asia"
-      ],
-      "remote_scope_evidence": "Remote working, full time, Asia-based",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "9729a824-eda7-4e5b-9500-cf78740f8522",
       "title": "Associate Director - Clean Cooling Collaborative",
       "organization": "ClimateWorks Foundation",
@@ -8073,114 +7254,6 @@
       "remote_scope": "restricted",
       "allowed_work_locations": [],
       "remote_scope_evidence": "We are looking for someone currently based Southeast Asia with a preference on Indonesia, Singapore, Thailand.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "99683802-8207-437b-9968-a77b59277c91",
-      "title": "Director of Climate and Restoration",
-      "organization": "Preferred by Nature",
-      "organization_url": "https://theflyway.work/organizations/preferred-by-nature",
-      "summary": "Preferred by Nature works on sustainable land management and climate-friendly practices. This director joins its Sustainability Certification division and leads the organisation’s shift towards a wider climate and restoration offering.",
-      "location": "Worldwide",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/99683802-8207-437b-9968-a77b59277c91",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Conservation",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 10,
-      "remote_scope": "worldwide",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": "Location: Global Remote status: Fully Remote",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "2bb9294f-f6e5-46fc-9002-081b4200c5b3",
-      "title": "Program Director - Grid Flexibility",
-      "organization": "Kraken Technologies",
-      "organization_url": "https://theflyway.work/organizations/kraken-technologies",
-      "summary": "Kraken is working with a major regulated electric utility on a grid flexibility programme. The initiative focuses on the needs of the utility’s grid operations and control room.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/2bb9294f-f6e5-46fc-9002-081b4200c5b3",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "not_offered",
-      "visa_friendly": false,
-      "visa_evidence": "Please note that, in line with our current recruitment policy, we are unable to offer visa sponsorship for this position; applicants must have the right to work in the country that they're applying to, at the time of application.\\*",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "c498d20d-a734-4213-9571-1b10f4d51905",
-      "title": "VP, Industry Coverage & Advisory (Distributed Generation)",
-      "organization": "Crux",
-      "organization_url": "https://theflyway.work/organizations/crux",
-      "summary": "Crux provides capital services for clean energy and critical infrastructure. This role focuses on developers and owners of distributed generation portfolios within its industry advisory team.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/c498d20d-a734-4213-9571-1b10f4d51905",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -8330,85 +7403,10 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "87b343fd-cd30-4bde-94ff-c8358097adf5",
-      "title": "Associate Director, Business Development & Strategic Partnerships",
-      "organization": "WeaveGrid",
-      "organization_url": "https://theflyway.work/organizations/weavegrid",
-      "summary": "WeaveGrid builds software that helps the electricity grid accommodate transport electrification. This role covers commercial opportunities with utilities and collaboration with vehicle, battery, and charging companies.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/87b343fd-cd30-4bde-94ff-c8358097adf5",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 7,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": "This role may be performed remotely within the United States.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "886dca9b-e273-4194-b728-206762e25170",
-      "title": "Customer Delivery Manager",
-      "organization": "Granular Energy",
-      "organization_url": "https://theflyway.work/organizations/granular-energy",
-      "summary": "Granular Energy helps suppliers and electricity companies handle portfolios for cleaner power. The delivery team makes the platform work for customers with different systems and operational needs.",
-      "location": "Europe",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/886dca9b-e273-4194-b728-206762e25170",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "Mainland Western and Central-West Europe",
-        "Mainland UK"
-      ],
-      "remote_scope_evidence": "Granular Energy is a remote-first organisation and this role is 100% remote. We hire employees that live in mainland Western & Central-West Europe (e.g. France, Germany, Austria, northern Italy, the Netherlands, Belgium, northern Spain, or mainland UK) so they can get to Paris, Brussels, Amsterdam, or London by train within a reasonable time frame 3 times per year (either night train or half-day ride).",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "a8b84013-cd65-46b4-b55e-6ad691f139d8",
       "title": "Senior Commercial Manager",
       "organization": "Granular Energy",
-      "organization_url": "https://theflyway.work/organizations/granular-energy",
+      "organization_url": "https://theflyway.work/explore?q=Granular%20Energy",
       "summary": "Granular Energy helps electricity suppliers and traders match clean power generation with consumption hour by hour. This commercial role serves a market shaped by changing energy certificate rules.",
       "location": "Europe",
       "work_formats": [
@@ -8436,78 +7434,6 @@
         "Locations within a train ride of Paris"
       ],
       "remote_scope_evidence": "Granular Energy is a remote-first organisation. We are flexible on locations that are within a train ride from Paris.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "89ca2deb-67a9-41c5-a010-82066050977a",
-      "title": "Customer Success Associate",
-      "organization": "Granular Energy",
-      "organization_url": "https://theflyway.work/organizations/granular-energy",
-      "summary": "Granular Energy’s platform helps electricity suppliers and companies manage energy certificates. This account role focuses on customers already using the product and understanding what they need from it.",
-      "location": "Europe",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/89ca2deb-67a9-41c5-a010-82066050977a",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 2,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": "We hire people living in mainland Western and Central-West Europe (e.g. France, Germany, the Netherlands, Belgium, Catalonia or mainland UK) who can reach Paris, Brussels, Amsterdam or London by train within 8 hours.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "ba79cb0b-785a-4456-b379-8c56de09b537",
-      "title": "Manager, Policy and Regulatory Affairs",
-      "organization": "WeaveGrid",
-      "organization_url": "https://theflyway.work/organizations/weavegrid",
-      "summary": "WeaveGrid’s utility customers build managed electric vehicle charging and virtual power plant programmes within regulatory rules. This role tracks the policy environment for assigned regions in the United States.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/ba79cb0b-785a-4456-b379-8c56de09b537",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -8652,76 +7578,6 @@
       "remote_scope": "unknown",
       "allowed_work_locations": [],
       "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "11069006-1b34-4540-9a9e-5cbb1c7c886c",
-      "title": "ESG/Sustainability Consultant 1",
-      "organization": "Apex Companies",
-      "organization_url": "https://theflyway.work/organizations/apex-companies",
-      "summary": "Apex helps organizations understand and substantiate their environmental and sustainability performance. This early-career role supports corporate reporting that relies on credible data about impacts such as emissions and resource use.",
-      "location": "United States",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/11069006-1b34-4540-9a9e-5cbb1c7c886c",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": true,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": "This role is remote based in the United States.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "41d54744-0a3a-41a4-ab31-ea85c62af652",
-      "title": "ESG/Sustainability Consultant 2",
-      "organization": "Apex Companies",
-      "organization_url": "https://theflyway.work/organizations/apex-companies",
-      "summary": "Apex helps organizations produce reliable environmental and sustainability information for stakeholders. This role sits in a growing consulting practice that works with corporate data.",
-      "location": "United States",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/41d54744-0a3a-41a4-ab31-ea85c62af652",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": true,
-      "career_change_evidence": null,
-      "experience_min_years": 2,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": "This role is remote based in the United States.",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -8944,49 +7800,10 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "211beb7c-40bf-4a2d-8647-b10644a68a07",
-      "title": "Carbon Accountant - Contract Position",
-      "organization": "Greenplaces",
-      "organization_url": "https://theflyway.work/organizations/greenplaces",
-      "summary": "Organizations need credible carbon footprints to report their climate impact and decide where to cut emissions. This consulting role supports several clients through that work.",
-      "location": "North America",
-      "work_formats": [
-        "Remote",
-        "Full-time",
-        "Contract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/211beb7c-40bf-4a2d-8647-b10644a68a07",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 2,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "North America"
-      ],
-      "remote_scope_evidence": "Applicants must be based in North America. Sponsorship is not available at this time.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "4e83a7fd-81a9-4f70-9de5-e23846037be5",
       "title": "Sustainability Reporting Manager",
       "organization": "Greenplaces",
-      "organization_url": "https://theflyway.work/organizations/greenplaces",
+      "organization_url": "https://theflyway.work/explore?q=Greenplaces",
       "summary": "Greenplaces helps corporate suppliers respond to sustainability reporting requirements from their customers. This role focuses on a portfolio of organizations working across disclosure, ratings and emissions frameworks.",
       "location": "Mid level",
       "work_formats": [
@@ -9049,41 +7866,6 @@
         "Brazil"
       ],
       "remote_scope_evidence": "Location: Remote, Brazil",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "727b7365-317f-4dc3-a92f-f072b79aacd4",
-      "title": "Conservation Support Engineer – Latin America",
-      "organization": "Nimble Gravity",
-      "organization_url": "https://theflyway.work/explore?q=Nimble%20Gravity",
-      "summary": "EarthRanger brings ranger patrols, wildlife tracking and field reports onto one map. This role helps conservation teams in Latin America make the platform part of daily operations.",
-      "location": "Latin America",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "Multilingual"
-      ],
-      "language_requirement": "Multilingual",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/727b7365-317f-4dc3-a92f-f072b79aacd4",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Nature & Biodiversity",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": true,
-      "career_change_evidence": "You do not need to be a programmer.",
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -9271,42 +8053,6 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "7420d086-9885-4cd9-a1c1-f188f8e555bc",
-      "title": "Data Science & Engineering Fellow",
-      "organization": "Intertidal Agency",
-      "organization_url": "https://theflyway.work/explore?q=Intertidal%20Agency",
-      "summary": "Intertidal Agency wants autonomous ocean observations to be easier to use in the World Ocean Database. The fellowship tackles inconsistencies that arise when instruments and providers submit measurements differently.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/7420d086-9885-4cd9-a1c1-f188f8e555bc",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Nature & Biodiversity",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "13a256c0-de56-4e45-9286-a1576ef5886f",
       "title": "Student Assistant for Environmental Justice, GIS, and Data Analysis",
       "organization": "New York State Office of the Attorney General",
@@ -9410,78 +8156,6 @@
         "Lansing area, Michigan"
       ],
       "remote_scope_evidence": "Candidates must live in or near Lansing so they can attend regularly and respond quickly during session.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "51a67608-8085-4f32-af93-d22bd1ad87f0",
-      "title": "Blended Finance Manager",
-      "organization": "Human Planet",
-      "organization_url": "https://theflyway.work/organizations/human-planet",
-      "summary": "Human Planet helps development and climate projects reach investors by connecting business and finance with social and environmental goals. This role supports the advisory firm’s partners across those projects.",
-      "location": "Worldwide",
-      "work_formats": [
-        "Remote",
-        "Part-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/51a67608-8085-4f32-af93-d22bd1ad87f0",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "worldwide",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": "Location: Remote, under our work anywhere, anytime policy.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "9fe70616-6fff-4ab8-96f5-bc1958ca0406",
-      "title": "Impact Investor Engagement Manager",
-      "organization": "Human Planet",
-      "organization_url": "https://theflyway.work/organizations/human-planet",
-      "summary": "Human Planet brings investors together with projects aiming for social and environmental impact. This role helps a partner-led advisory firm build relationships that last beyond individual transactions.",
-      "location": "Worldwide",
-      "work_formats": [
-        "Remote",
-        "Part-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/9fe70616-6fff-4ab8-96f5-bc1958ca0406",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "worldwide",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": "Location: Remote, under our work anywhere, anytime policy.",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -9758,119 +8432,10 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "af8e8ca1-4305-4ad6-b870-1aade30f88a6",
-      "title": "Carbon & MRV Analyst",
-      "organization": "Human Planet",
-      "organization_url": "https://theflyway.work/organizations/human-planet",
-      "summary": "Terrava uses satellite data to support measurement and verification for community and nature-based carbon projects. The analyst helps make the evidence behind those projects usable and defensible.",
-      "location": "EMEA",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/af8e8ca1-4305-4ad6-b870-1aade30f88a6",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "6debebf6-a547-4d4f-83dd-81a704fe57d1",
-      "title": "Engineer I (Remote - US)",
-      "organization": "Energy Solutions",
-      "organization_url": "https://theflyway.work/organizations/energy-solutions",
-      "summary": "Energy Solutions works with utility and efficiency programmes that need reliable estimates of energy savings. This role helps maintain consistent technical standards across equipment and upgrade projects.",
-      "location": "United States",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/6debebf6-a547-4d4f-83dd-81a704fe57d1",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Carbon & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "9431bba4-6f39-4c99-9d3b-e368e73edc1e",
-      "title": "Solar Programs, Trade Ally Manager II (Remote - Chicago, IL - US)",
-      "organization": "Energy Solutions",
-      "organization_url": "https://theflyway.work/organizations/energy-solutions",
-      "summary": "Energy Solutions helps installers and developers participate in solar incentive programmes. This position sits in the distributed energy team, where engagement with market participants helps those programmes work.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/9431bba4-6f39-4c99-9d3b-e368e73edc1e",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Carbon & Energy",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 5,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "Chicago, Illinois region"
-      ],
-      "remote_scope_evidence": "This position is a remote opportunity, but applicants must reside in the Chicago, Illinois region or willing to relocate.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "f0d421f8-3460-408c-af8e-6678dc05860d",
       "title": "Project Manager II (Remote - USA)",
       "organization": "Energy Solutions",
-      "organization_url": "https://theflyway.work/organizations/energy-solutions",
+      "organization_url": "https://theflyway.work/explore?q=Energy%20Solutions",
       "summary": "Energy Solutions runs market-based programs that help customers save energy and water and cut emissions. This project manager keeps several programs moving from design through delivery.",
       "location": "United States",
       "work_formats": [
@@ -9935,41 +8500,6 @@
         "Philippines"
       ],
       "remote_scope_evidence": "100% remote role — work from home anywhere in the Philippines",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "f6482f43-928a-4418-ab87-903649d29bc8",
-      "title": "Associate Director of Food Service",
-      "organization": "EVERY™",
-      "organization_url": "https://theflyway.work/organizations/every",
-      "summary": "Lead the launch of EVERY’s dedicated food service channel for egg proteins made through precision fermentation, bringing its ingredients to restaurants, bakeries, cafés, and institutions.",
-      "location": "United States",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/f6482f43-928a-4418-ab87-903649d29bc8",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "sustainable_agriculture",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -10115,41 +8645,6 @@
         "Contiguous United States"
       ],
       "remote_scope_evidence": "While consideration may be given for remote work in the contiguous United States, DC-based candidates are strongly preferred.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "35264b7e-5d63-43e4-ba60-3e2363192ff8",
-      "title": "Sustainability Specialist",
-      "organization": "Preferred by Nature",
-      "organization_url": "https://theflyway.work/organizations/preferred-by-nature",
-      "summary": "Preferred by Nature helps agricultural and forestry producers make their practices more sustainable. This role supports certification in Japan and East Asia, where clients need evidence that they meet relevant standards.",
-      "location": "Mid level",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "Multilingual"
-      ],
-      "language_requirement": "Multilingual",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/35264b7e-5d63-43e4-ba60-3e2363192ff8",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Sustainable Agriculture",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -10597,7 +9092,7 @@
       "id": "1303631a-3b48-4cf5-9f81-ae8834c2e7a6",
       "title": "Integrity Auditor",
       "organization": "4C Services GmbH",
-      "organization_url": "https://theflyway.work/organizations/4c-services-gmbh",
+      "organization_url": "https://theflyway.work/explore?q=4C%20Services%20GmbH",
       "summary": "4C’s certification program sets social, environmental and economic standards for coffee and cocoa. Its integrity work helps make certified supply chains more accountable and transparent.",
       "location": "See Flyway listing",
       "work_formats": [
@@ -10786,82 +9281,6 @@
         "West Virginia"
       ],
       "remote_scope_evidence": "| LOCATION: | Remote or Hybrid from AK, CA, DC, FL, MD, OR, TX, VA, WA, WV |",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "3d826781-e98f-4943-9fb7-aa71c4af58bf",
-      "title": "Senior Associate, Business Development (Client Solutions)",
-      "organization": "ImpactAssets Capital Partners",
-      "organization_url": "https://theflyway.work/explore?q=ImpactAssets%20Capital%20Partners",
-      "summary": "ImpactAssets helps institutions and donors direct money toward social and environmental goals. This role serves prospective clients across its donor-advised funds, investment advisory and broader investing platform.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/3d826781-e98f-4943-9fb7-aa71c4af58bf",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Sustainability",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "United States"
-      ],
-      "remote_scope_evidence": "This is a US-based role, time zone requirements are flexible across US mainland time zones.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "43cb3c2a-d29a-434b-bb77-7b339ec84ebe",
-      "title": "Senior Associate, Sales Operations",
-      "organization": "ImpactAssets",
-      "organization_url": "https://theflyway.work/explore?q=ImpactAssets",
-      "summary": "Help ImpactAssets grow its client base for investments aimed at benefiting people and the planet. The role works within Client Solutions at an impact investing organization.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/43cb3c2a-d29a-434b-bb77-7b339ec84ebe",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Sustainability",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "United States"
-      ],
-      "remote_scope_evidence": "The Senior Associate, Sales Operations role is a full time, remote position and can work from anywhere in the US with work hours aligning with Eastern Standard Time (with some flexibility).",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -11059,42 +9478,6 @@
         "El Salvador"
       ],
       "remote_scope_evidence": "Location: LATAM - Remote (Colombia, Bolivia, Chile, Ecuador, Paraguay, Peru, Uruguay, Mexico, Costa Rica, Guatemala, Panama, Honduras, Nicaragua, El Salvador)",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "ad758770-70ea-47fd-8ea3-4a571e5ade9a",
-      "title": "Carbon & Energy Markets Manager – Business Developer",
-      "organization": "Anthesis Group",
-      "organization_url": "https://theflyway.work/organizations/anthesis-group",
-      "summary": "Anthesis helps North American organizations pursue decarbonization through carbon credits and renewable energy procurement. The role sits on its Carbon & Energy Markets commercial team.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/ad758770-70ea-47fd-8ea3-4a571e5ade9a",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,

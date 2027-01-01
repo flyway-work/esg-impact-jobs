@@ -1,5 +1,5 @@
 {
-  "synced_at_utc": "2026-12-31T08:19:21Z",
+  "synced_at_utc": "2027-01-01T08:43:56Z",
   "source": "https://theflyway.work/topics/visa-friendly",
   "note": "Employer-level visa-friendliness reflects documented work-visa sponsorship, permit processing, or immigration facilitation in reviewed employer policies or notices. It is not a blanket guarantee for every role; verify sponsorship terms on each listing.",
   "verified_with_evidence_count": 110,
@@ -101,6 +101,44 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Lawrence Livermore National Laboratory",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 10,
+      "active_remote_jobs_on_flyway": 0,
+      "has_dedicated_flyway_page": false,
+      "flyway_url": "https://theflyway.work/explore?q=Lawrence%20Livermore%20National%20Laboratory",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "Yes. Our Immigration team works with you to get work authorization for both full-time roles and internships.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.llnl.gov/join-our-team/careers/events-resources"
+        },
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": null,
+          "quote": "visa sponsorship support varies by position and department",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.llnl.gov/join-our-team/careers/student-internship-veteran-programs"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "INRAE",
       "countries": [
         "FR"
@@ -110,7 +148,7 @@
       ],
       "latest_checked_at": "2026-11-25",
       "currently_hiring": true,
-      "active_open_jobs_on_flyway": 9,
+      "active_open_jobs_on_flyway": 8,
       "active_remote_jobs_on_flyway": 0,
       "has_dedicated_flyway_page": true,
       "flyway_url": "https://theflyway.work/organizations/inrae",
@@ -575,34 +613,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Texas A&M University",
-      "countries": [
-        "US"
-      ],
-      "support_types": [
-        "Work visa sponsorship available"
-      ],
-      "latest_checked_at": "2026-11-25",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 3,
-      "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": true,
-      "flyway_url": "https://theflyway.work/organizations/texas-a-and-m-university",
-      "evidence": [
-        {
-          "country": "US",
-          "outcome": "sponsor_available",
-          "support_type": "Work visa sponsorship available",
-          "evidence_type": "employer_policy",
-          "role": "Eligible direct appointments, subject to the H-1B pause above",
-          "quote": "Sponsorship for nonimmigrant statuses (H-1B, O-1, TN, E-3) is based on the position and at the discretion of the hiring unit.",
-          "checked_at": "2026-11-25",
-          "source_url": "https://facultyaffairs.tamu.edu.prod.sites-marcom.cloud.tamu.edu/immigration-affairs/resources-for-hiring-units/guidelines-for-employing-international-employees.html"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "University of Oxford",
       "countries": [
         "GB"
@@ -770,6 +780,34 @@
           "quote": "The HR A&O Officer will coordinate with the Travel Unit and government authorities as applicable.",
           "checked_at": "2026-11-26",
           "source_url": "https://www.spc.int/sites/default/files/tenderfiles/2025-02/Annex%207-%20HR%20Standard%20Operation%20Procedure-Onboarding.pdf"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Texas A&M University",
+      "countries": [
+        "US"
+      ],
+      "support_types": [
+        "Work visa sponsorship available"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 0,
+      "has_dedicated_flyway_page": true,
+      "flyway_url": "https://theflyway.work/organizations/texas-a-and-m-university",
+      "evidence": [
+        {
+          "country": "US",
+          "outcome": "sponsor_available",
+          "support_type": "Work visa sponsorship available",
+          "evidence_type": "employer_policy",
+          "role": "Eligible direct appointments, subject to the H-1B pause above",
+          "quote": "Sponsorship for nonimmigrant statuses (H-1B, O-1, TN, E-3) is based on the position and at the discretion of the hiring unit.",
+          "checked_at": "2026-11-25",
+          "source_url": "https://facultyaffairs.tamu.edu.prod.sites-marcom.cloud.tamu.edu/immigration-affairs/resources-for-hiring-units/guidelines-for-employing-international-employees.html"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -946,34 +984,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "GFZ Helmholtz-Zentrum für Geoforschung",
-      "countries": [
-        "DE"
-      ],
-      "support_types": [
-        "Immigration & visa application assistance"
-      ],
-      "latest_checked_at": "2026-11-25",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 1,
-      "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": true,
-      "flyway_url": "https://theflyway.work/organizations/gfz-helmholtz-zentrum-fur-geoforschung",
-      "evidence": [
-        {
-          "country": "DE",
-          "outcome": "facilitation_only",
-          "support_type": "Immigration & visa application assistance",
-          "evidence_type": "employer_hr_policy",
-          "role": "International doctoral researchers, postdocs and guest researchers",
-          "quote": "Visa: Hosting Agreement, arranging appointments with the local immigration offices in Germany",
-          "checked_at": "2026-11-25",
-          "source_url": "https://www.gfz.de/en/centre/international/welcome-center/service-for-internationals"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Ghent University",
       "countries": [
         "BE"
@@ -997,44 +1007,6 @@
           "quote": "It is the university’s responsibility as an employer to apply for the authorisations you need",
           "checked_at": "2026-11-25",
           "source_url": "https://www.ugent.be/plone_portal/en/work/talent/next-steps"
-        }
-      ],
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Lawrence Livermore National Laboratory",
-      "countries": [
-        "US"
-      ],
-      "support_types": [
-        "Work visa sponsorship available"
-      ],
-      "latest_checked_at": "2026-11-25",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 1,
-      "active_remote_jobs_on_flyway": 0,
-      "has_dedicated_flyway_page": true,
-      "flyway_url": "https://theflyway.work/organizations/lawrence-livermore-national-laboratory",
-      "evidence": [
-        {
-          "country": "US",
-          "outcome": "sponsor_available",
-          "support_type": "Work visa sponsorship available",
-          "evidence_type": "employer_policy",
-          "role": null,
-          "quote": "Yes. Our Immigration team works with you to get work authorization for both full-time roles and internships.",
-          "checked_at": "2026-11-25",
-          "source_url": "https://www.llnl.gov/join-our-team/careers/events-resources"
-        },
-        {
-          "country": "US",
-          "outcome": "sponsor_available",
-          "support_type": "Work visa sponsorship available",
-          "evidence_type": "employer_policy",
-          "role": null,
-          "quote": "visa sponsorship support varies by position and department",
-          "checked_at": "2026-11-25",
-          "source_url": "https://www.llnl.gov/join-our-team/careers/student-internship-veteran-programs"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -1928,6 +1900,34 @@
           "quote": "We’re able to sponsor visas",
           "checked_at": "2026-11-26",
           "source_url": "https://generality.org/careers/senior-product-engineer/"
+        }
+      ],
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "GFZ Helmholtz-Zentrum für Geoforschung",
+      "countries": [
+        "DE"
+      ],
+      "support_types": [
+        "Immigration & visa application assistance"
+      ],
+      "latest_checked_at": "2026-11-25",
+      "currently_hiring": false,
+      "active_open_jobs_on_flyway": 0,
+      "active_remote_jobs_on_flyway": 0,
+      "has_dedicated_flyway_page": false,
+      "flyway_url": "https://theflyway.work/topics/visa-friendly",
+      "evidence": [
+        {
+          "country": "DE",
+          "outcome": "facilitation_only",
+          "support_type": "Immigration & visa application assistance",
+          "evidence_type": "employer_hr_policy",
+          "role": "International doctoral researchers, postdocs and guest researchers",
+          "quote": "Visa: Hosting Agreement, arranging appointments with the local immigration offices in Germany",
+          "checked_at": "2026-11-25",
+          "source_url": "https://www.gfz.de/en/centre/international/welcome-center/service-for-internationals"
         }
       ],
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
@@ -3772,22 +3772,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "GiveDirectly",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 17,
-      "active_remote_jobs_on_flyway": 16,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Fundraising",
-        "Impact Research",
-        "International Development",
-        "Other"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/givedirectly",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "NVIDIA",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 16,
@@ -3876,10 +3860,44 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Evidence Action",
+      "organization": "GiveDirectly",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 10,
       "active_remote_jobs_on_flyway": 10,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Fundraising",
+        "Impact Research",
+        "International Development",
+        "Other"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/givedirectly",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Lawrence Livermore National Laboratory",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 10,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": true,
+      "countries_with_evidence": [
+        "US"
+      ],
+      "categories": [
+        "Climate & Environment",
+        "Impact Research",
+        "Climate Policy",
+        "Energy"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Lawrence%20Livermore%20National%20Laboratory",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Evidence Action",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 9,
+      "active_remote_jobs_on_flyway": 9,
       "has_verbatim_evidence_record": false,
       "countries_with_evidence": [],
       "categories": [
@@ -3887,33 +3905,6 @@
         "International Development"
       ],
       "flyway_url": "https://theflyway.work/organizations/evidence-action",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "GiveWell",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 9,
-      "active_remote_jobs_on_flyway": 9,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "International Development"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/givewell",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Clean Air Task Force",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 8,
-      "active_remote_jobs_on_flyway": 8,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Climate & Environment",
-        "Climate & Energy"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/clean-air-task-force",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -3929,19 +3920,6 @@
         "Global Health"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Last%20Mile%20Health",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Rutgers, The State University of New Jersey",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 8,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Other"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/rutgers-the-state-university-of-new-jersey",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -3972,21 +3950,6 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/explore?q=National%20Institute%20of%20Environmental%20Health%20Sciences%20(NIEHS)",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Prosper Global",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 7,
-      "active_remote_jobs_on_flyway": 3,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Energy Transition",
-        "Impact Research",
-        "International Development"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/prosper-global",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4108,6 +4071,21 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Prosper Global",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 6,
+      "active_remote_jobs_on_flyway": 3,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Energy Transition",
+        "Impact Research",
+        "International Development"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/prosper-global",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Swedish University of Agricultural Sciences",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 6,
@@ -4150,6 +4128,19 @@
         "Climate Finance"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Baker%20Tilly%20(US)",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "GiveWell",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 5,
+      "active_remote_jobs_on_flyway": 5,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "International Development"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/givewell",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4197,6 +4188,19 @@
         "Global Health"
       ],
       "flyway_url": "https://theflyway.work/explore?q=McGill%20University",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Rutgers, The State University of New Jersey",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 5,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Other"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/rutgers-the-state-university-of-new-jersey",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4254,6 +4258,20 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Clean Air Task Force",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 4,
+      "active_remote_jobs_on_flyway": 4,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Climate & Environment",
+        "Climate & Energy"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/clean-air-task-force",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Clinton Health Access Initiative (CHAI)",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 4,
@@ -4264,37 +4282,6 @@
         "Policy & Programs"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Clinton%20Health%20Access%20Initiative%20(CHAI)",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "EcoVadis",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 4,
-      "active_remote_jobs_on_flyway": 4,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Other",
-        "ESG"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/ecovadis",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Environmental Defense Fund",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 4,
-      "active_remote_jobs_on_flyway": 4,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Sustainable Finance",
-        "Climate",
-        "Climate Economics",
-        "Climate Finance",
-        "ESG"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/environmental-defense-fund",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4528,20 +4515,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "National University of Singapore",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 3,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Impact Research",
-        "Other"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/national-university-of-singapore",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Reflective",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 3,
@@ -4553,36 +4526,6 @@
         "Other"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Reflective",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Renaissance Philanthropy",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 3,
-      "active_remote_jobs_on_flyway": 3,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Climate & Environment",
-        "Nature & Biodiversity",
-        "Other"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/renaissance-philanthropy",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Texas A&M University",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 3,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": true,
-      "countries_with_evidence": [
-        "US"
-      ],
-      "categories": [
-        "Impact Research"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/texas-a-and-m-university",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4727,6 +4670,20 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "EcoVadis",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 2,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Other",
+        "ESG"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/ecovadis",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Educate!",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 2,
@@ -4758,17 +4715,34 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Fairer Fields",
+      "organization": "Environmental Defense Fund",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 2,
       "active_remote_jobs_on_flyway": 2,
       "has_verbatim_evidence_record": false,
       "countries_with_evidence": [],
       "categories": [
+        "Sustainable Finance",
+        "Climate",
+        "Climate Economics",
+        "Climate Finance",
+        "ESG"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/environmental-defense-fund",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Fairer Fields",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 1,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
         "Other",
         "Biodiversity"
       ],
-      "flyway_url": "https://theflyway.work/organizations/fairer-fields",
+      "flyway_url": "https://theflyway.work/explore?q=Fairer%20Fields",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4809,6 +4783,20 @@
         "policy"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Kairos",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Landell Mills",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Impact Research",
+        "Policy & Programs"
+      ],
+      "flyway_url": "https://theflyway.work/explore?q=Landell%20Mills",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4868,6 +4856,20 @@
         "other"
       ],
       "flyway_url": "https://theflyway.work/explore?q=Moreton%20School",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "National University of Singapore",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Impact Research",
+        "Other"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/national-university-of-singapore",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -4939,20 +4941,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Right To Play",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 2,
-      "active_remote_jobs_on_flyway": 1,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Policy & Programs",
-        "International Development"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/right-to-play",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Taptap Send",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 2,
@@ -4981,6 +4969,21 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Texas A&M University",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 2,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": true,
+      "countries_with_evidence": [
+        "US"
+      ],
+      "categories": [
+        "Impact Research"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/texas-a-and-m-university",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Textile Exchange",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 2,
@@ -5005,34 +5008,6 @@
         "Policy & Programs"
       ],
       "flyway_url": "https://theflyway.work/explore?q=The%20Humane%20League",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "The University of Hong Kong",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 2,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Climate",
-        "ESG & Sustainability",
-        "Other"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/the-university-of-hong-kong",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "ThinkWell",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 2,
-      "active_remote_jobs_on_flyway": 2,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "International Development"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/thinkwell",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -5277,7 +5252,7 @@
       "categories": [
         "Other"
       ],
-      "flyway_url": "https://theflyway.work/organizations/ecole-normale-superieure-psl",
+      "flyway_url": "https://theflyway.work/explore?q=%C3%89cole%20normale%20sup%C3%A9rieure%20%E2%80%93%20PSL",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -5290,7 +5265,7 @@
       "categories": [
         "sustainable_agriculture"
       ],
-      "flyway_url": "https://theflyway.work/organizations/every",
+      "flyway_url": "https://theflyway.work/explore?q=EVERY%E2%84%A2",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -5452,38 +5427,6 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
-      "organization": "Landell Mills",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 1,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": false,
-      "countries_with_evidence": [],
-      "categories": [
-        "Impact Research",
-        "Policy & Programs"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/landell-mills",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
-      "organization": "Lawrence Livermore National Laboratory",
-      "currently_hiring": true,
-      "active_open_jobs_on_flyway": 1,
-      "active_remote_jobs_on_flyway": 0,
-      "has_verbatim_evidence_record": true,
-      "countries_with_evidence": [
-        "US"
-      ],
-      "categories": [
-        "Climate & Environment",
-        "Impact Research",
-        "Climate Policy",
-        "Energy"
-      ],
-      "flyway_url": "https://theflyway.work/organizations/lawrence-livermore-national-laboratory",
-      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
-    },
-    {
       "organization": "Lead Exposure Elimination Project",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 1,
@@ -5563,7 +5506,7 @@
       "categories": [
         "Other"
       ],
-      "flyway_url": "https://theflyway.work/organizations/mines-paris-psl",
+      "flyway_url": "https://theflyway.work/explore?q=MINES%20Paris%20%E2%80%93%20PSL",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
@@ -5699,6 +5642,35 @@
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {
+      "organization": "Renaissance Philanthropy",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 1,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Climate & Environment",
+        "Nature & Biodiversity",
+        "Other"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/renaissance-philanthropy",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "Right To Play",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 1,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Policy & Programs",
+        "International Development"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/right-to-play",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
       "organization": "Sesame Workshop",
       "currently_hiring": true,
       "active_open_jobs_on_flyway": 1,
@@ -5748,6 +5720,34 @@
         "ESG"
       ],
       "flyway_url": "https://theflyway.work/organizations/the-hershey-company",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "The University of Hong Kong",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 0,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "Climate",
+        "ESG & Sustainability",
+        "Other"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/the-university-of-hong-kong",
+      "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
+    },
+    {
+      "organization": "ThinkWell",
+      "currently_hiring": true,
+      "active_open_jobs_on_flyway": 1,
+      "active_remote_jobs_on_flyway": 1,
+      "has_verbatim_evidence_record": false,
+      "countries_with_evidence": [],
+      "categories": [
+        "International Development"
+      ],
+      "flyway_url": "https://theflyway.work/organizations/thinkwell",
       "source": "Flyway (https://theflyway.work/topics/visa-friendly)"
     },
     {

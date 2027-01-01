@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2026-12-31T08:19:21Z",
+  "synced_at_utc": "2027-01-01T08:43:56Z",
   "sector": "unclassified",
   "title": "Awaiting sector classification",
   "source": "https://theflyway.work/topics/remote",
-  "count": 122,
+  "count": 115,
   "jobs": [
     {
       "id": "c2bff586-97d5-498e-bc8f-1d34c51d14f8",
@@ -37,43 +37,6 @@
         "Europe"
       ],
       "remote_scope_evidence": "Remote-first in Europe, with the option of attending an office in Oslo or receiving a co-working pass on demand.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "unclassified"
-    },
-    {
-      "id": "21d01088-f410-41b4-a354-d6caa1d7754c",
-      "title": "Events and Community Manager, Center for Civic Futures",
-      "organization": "Renaissance Philanthropy",
-      "organization_url": "https://theflyway.work/organizations/renaissance-philanthropy",
-      "summary": "The Center for Civic Futures brings government officials, technology builders and funders together around responsible uses of artificial intelligence and other emerging technologies in public service.",
-      "location": "United States",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/21d01088-f410-41b4-a354-d6caa1d7754c",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Unclassified",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "United States"
-      ],
-      "remote_scope_evidence": "This position is a fully remote, US based role with occasional travel for convenings and partner meetings.",
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
@@ -847,45 +810,6 @@
       "sector": "unclassified"
     },
     {
-      "id": "b274a67d-8581-49c0-bebd-d0b2aed8537b",
-      "title": "Manager, Partnerships & Development",
-      "organization": "Last Mile Health",
-      "organization_url": "https://theflyway.work/explore?q=Last%20Mile%20Health",
-      "summary": "This Last Mile Health role helps build the funding relationships that sustain its work with governments to integrate community health workers into national health systems.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Full-time",
-        "Employee"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/b274a67d-8581-49c0-bebd-d0b2aed8537b",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Unclassified",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "Eastern Seaboard of the United States"
-      ],
-      "remote_scope_evidence": "This role is remote and open to candidates located in the Eastern Seaboard of the United States with US work authorization.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "unclassified"
-    },
-    {
       "id": "e7b95571-2cd3-4806-b143-f9b371b190bf",
       "title": "Community Manager X",
       "organization": "L214",
@@ -1073,7 +997,7 @@
       "id": "ec9098ff-1d00-4af0-9e03-9f553c6d91b9",
       "title": "Chief of Staff",
       "organization": "Fairer Fields",
-      "organization_url": "https://theflyway.work/organizations/fairer-fields",
+      "organization_url": "https://theflyway.work/explore?q=Fairer%20Fields",
       "summary": "Work with Fairer Fields’ CEO as the organization expands its programs on animal and human welfare in plant agriculture. Its current focus includes more humane insecticide practices.",
       "location": "United States",
       "work_formats": [
@@ -2066,82 +1990,6 @@
       "sector": "unclassified"
     },
     {
-      "id": "bf4dec7a-0ba4-49a3-bc28-ddd8a122fc43",
-      "title": "Senior AI/ML Engineer",
-      "organization": "EcoVadis",
-      "organization_url": "https://theflyway.work/organizations/ecovadis",
-      "summary": "EcoVadis provides sustainability ratings for businesses and their supply chains. Its AI Center of Excellence builds reusable capability so different units can apply their data to operational problems.",
-      "location": "Spain",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/bf4dec7a-0ba4-49a3-bc28-ddd8a122fc43",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Unclassified",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "Spain"
-      ],
-      "remote_scope_evidence": "Location: Hybrid in Barcelona (2 days per week in the office) / Full remote from Spain",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "unclassified"
-    },
-    {
-      "id": "ea9f1893-be81-45f9-9341-7cba9536d5c4",
-      "title": "Senior AI/ML Engineer",
-      "organization": "EcoVadis",
-      "organization_url": "https://theflyway.work/organizations/ecovadis",
-      "summary": "EcoVadis’s AI team builds tools for a business sustainability ratings platform. The role helps the company bring machine learning into applications used to assess environmental, social and ethical risks.",
-      "location": "Poland",
-      "work_formats": [
-        "Remote",
-        "Full-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/ea9f1893-be81-45f9-9341-7cba9536d5c4",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Unclassified",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "Poland"
-      ],
-      "remote_scope_evidence": "Location: Hybrid in Warsaw (2 days per week in the office) / Full remote from Poland",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "unclassified"
-    },
-    {
       "id": "38d5f152-92e9-4621-85ba-93562230c5dd",
       "title": "Member of Technical Staff",
       "organization": "Lucid Computing",
@@ -2527,42 +2375,6 @@
       "visa_policy_url": "https://jobs.lever.co/apolloresearch/7800a936-b216-4fcc-92f2-b6e496302b26",
       "open_to_career_changers": true,
       "career_change_evidence": "We don't require a formal background or industry experience and welcome self-taught candidates.",
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "unclassified"
-    },
-    {
-      "id": "94820b1d-4e87-48a3-a8e2-125b22428261",
-      "title": "Technical Grant Writer",
-      "organization": "AI Alignment Foundation",
-      "organization_url": "https://theflyway.work/explore?q=AI%20Alignment%20Foundation",
-      "summary": "The AI Alignment Foundation conducts technical alignment research and funds approaches that larger institutions overlook. This role helps potential funders understand projects still at an early stage.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Part-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/94820b1d-4e87-48a3-a8e2-125b22428261",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Unclassified",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": true,
-      "career_change_evidence": "You do not need to be an AI researcher or someone who has done grant writing in the past",
       "experience_min_years": null,
       "remote_scope": "unknown",
       "allowed_work_locations": [],
@@ -3318,43 +3130,6 @@
       "language_requirement": "English",
       "compensation": null,
       "flyway_url": "https://theflyway.work/jobs/725ab2ee-088c-4413-8dc8-699246ea86b0",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Unclassified",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "unclassified"
-    },
-    {
-      "id": "a49ac301-613c-414e-8119-96ebbbe082c5",
-      "title": "Finance & Administrative Officer",
-      "organization": "350.org",
-      "organization_url": "https://theflyway.work/organizations/350-org",
-      "summary": "Manage donor/grant finances, project and proposal budgets, reporting, compliance, contracts and HR administration for 350 Brasil. Remote within Brazil, with occasional travel. Full-time 36-hour consultancy requiring fluent Portuguese and English.",
-      "location": "Brazil",
-      "work_formats": [
-        "Remote",
-        "Full-time",
-        "Contract"
-      ],
-      "languages": [
-        "Multilingual"
-      ],
-      "language_requirement": "Multilingual",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/a49ac301-613c-414e-8119-96ebbbe082c5",
       "source": "Flyway (https://theflyway.work)",
       "category": "Unclassified",
       "visa_sponsorship": "unknown",
@@ -4198,41 +3973,6 @@
         "United States"
       ],
       "remote_scope_evidence": "This role location is flexible anywhere within the United States for fully remote candidates.",
-      "onsite_requirement": null,
-      "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "unclassified"
-    },
-    {
-      "id": "467e0a52-68b6-40c9-a1a8-116231c4b530",
-      "title": "Product Manager, Knowledge Graph, Education",
-      "organization": "Learning Commons",
-      "organization_url": "https://theflyway.work/explore?q=Learning%20Commons",
-      "summary": "Learning Commons’ Knowledge Graph gives developers a shared source linking academic standards, learning materials, and education research so they can build better tools for classrooms.",
-      "location": "United States",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/467e0a52-68b6-40c9-a1a8-116231c4b530",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Unclassified",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
       "deadline_at": null,
