@@ -1,9 +1,9 @@
 {
   "generated_from": "Flyway verified employer visa sponsorship research (https://theflyway.work/topics/visa-friendly)",
-  "seed_updated_at": "2026-12-31",
+  "seed_updated_at": "2027-01-02",
   "verified_with_evidence_count": 111,
   "total_evidence_quotes": 160,
-  "all_visa_friendly_employers_count": 299,
+  "all_visa_friendly_employers_count": 301,
   "verified_with_evidence": [
     {
       "organization": "80,000 Hours",
@@ -2989,10 +2989,9 @@
     },
     {
       "organization": "ERM",
-      "open_jobs_seed": 95,
-      "open_remote_jobs_seed": 4,
+      "open_jobs_seed": 88,
+      "open_remote_jobs_seed": 2,
       "categories": [
-        "Circular Economy",
         "Climate & Environment",
         "environment",
         "Environment",
@@ -3008,7 +3007,7 @@
     },
     {
       "organization": "Nanyang Technological University",
-      "open_jobs_seed": 54,
+      "open_jobs_seed": 53,
       "open_remote_jobs_seed": 0,
       "categories": [
         "Carbon & Energy",
@@ -3020,7 +3019,7 @@
     },
     {
       "organization": "Linköpings Universitet",
-      "open_jobs_seed": 52,
+      "open_jobs_seed": 50,
       "open_remote_jobs_seed": 0,
       "categories": [
         "clean_energy",
@@ -3028,8 +3027,7 @@
         "climate_environment",
         "esg",
         "impact_research",
-        "other",
-        "sustainability"
+        "other"
       ]
     },
     {
@@ -3048,7 +3046,7 @@
     },
     {
       "organization": "PATH",
-      "open_jobs_seed": 46,
+      "open_jobs_seed": 45,
       "open_remote_jobs_seed": 8,
       "categories": [
         "International Development",
@@ -3092,7 +3090,7 @@
     },
     {
       "organization": "Evidence Action",
-      "open_jobs_seed": 26,
+      "open_jobs_seed": 25,
       "open_remote_jobs_seed": 10,
       "categories": [
         "其他",
@@ -3119,7 +3117,7 @@
     },
     {
       "organization": "Central Queensland Hospital and Health Service",
-      "open_jobs_seed": 19,
+      "open_jobs_seed": 20,
       "open_remote_jobs_seed": 0,
       "categories": [
         "other"
@@ -3305,6 +3303,16 @@
       ]
     },
     {
+      "organization": "National Institute of Environmental Health Sciences (NIEHS)",
+      "open_jobs_seed": 8,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Climate & Environment",
+        "Other",
+        "other"
+      ]
+    },
+    {
       "organization": "Ocean Conservancy",
       "open_jobs_seed": 8,
       "open_remote_jobs_seed": 5,
@@ -3325,29 +3333,11 @@
       ]
     },
     {
-      "organization": "National Institute of Environmental Health Sciences (NIEHS)",
-      "open_jobs_seed": 7,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Climate & Environment",
-        "Other"
-      ]
-    },
-    {
       "organization": "Rare",
       "open_jobs_seed": 7,
       "open_remote_jobs_seed": 1,
       "categories": [
         "Nature & Biodiversity"
-      ]
-    },
-    {
-      "organization": "Rutgers University–New Brunswick",
-      "open_jobs_seed": 7,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "其他",
-        "Climate & Environment"
       ]
     },
     {
@@ -3425,6 +3415,15 @@
       ]
     },
     {
+      "organization": "Rutgers University–New Brunswick",
+      "open_jobs_seed": 6,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "其他",
+        "Climate & Environment"
+      ]
+    },
+    {
       "organization": "Swedish University of Agricultural Sciences",
       "open_jobs_seed": 6,
       "open_remote_jobs_seed": 0,
@@ -3453,24 +3452,6 @@
       ]
     },
     {
-      "organization": "International Union for Conservation of Nature",
-      "open_jobs_seed": 5,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Nature & Biodiversity"
-      ]
-    },
-    {
-      "organization": "McGill University",
-      "open_jobs_seed": 5,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "AI Safety",
-        "Environmental Science",
-        "Global Health"
-      ]
-    },
-    {
       "organization": "Rutgers, The State University of New Jersey",
       "open_jobs_seed": 5,
       "open_remote_jobs_seed": 0,
@@ -3485,14 +3466,6 @@
       "categories": [
         "Clean Energy",
         "Environmental Compliance"
-      ]
-    },
-    {
-      "organization": "University of Bern",
-      "open_jobs_seed": 5,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Impact Research"
       ]
     },
     {
@@ -3530,33 +3503,6 @@
       ]
     },
     {
-      "organization": "Medair",
-      "open_jobs_seed": 4,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Policy & Programs",
-        "International Development"
-      ]
-    },
-    {
-      "organization": "One Acre Fund",
-      "open_jobs_seed": 4,
-      "open_remote_jobs_seed": 2,
-      "categories": [
-        "Policy & Programs",
-        "Sustainable Agriculture",
-        "其他"
-      ]
-    },
-    {
-      "organization": "Örebro Universitet",
-      "open_jobs_seed": 4,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "other"
-      ]
-    },
-    {
       "organization": "ŌURA",
       "open_jobs_seed": 4,
       "open_remote_jobs_seed": 4,
@@ -3573,13 +3519,11 @@
       ]
     },
     {
-      "organization": "The University of Hong Kong",
+      "organization": "University of Bern",
       "open_jobs_seed": 4,
       "open_remote_jobs_seed": 0,
       "categories": [
-        "Climate",
-        "ESG & Sustainability",
-        "其他"
+        "Impact Research"
       ]
     },
     {
@@ -3645,6 +3589,14 @@
       ]
     },
     {
+      "organization": "Croydon College",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
+      ]
+    },
+    {
       "organization": "e.l.f. Beauty",
       "open_jobs_seed": 3,
       "open_remote_jobs_seed": 0,
@@ -3653,12 +3605,11 @@
       ]
     },
     {
-      "organization": "Human Rights Watch",
+      "organization": "International Union for Conservation of Nature",
       "open_jobs_seed": 3,
-      "open_remote_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
       "categories": [
-        "Impact Research",
-        "Policy & Programs"
+        "Nature & Biodiversity"
       ]
     },
     {
@@ -3676,6 +3627,24 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "Policy & Programs"
+      ]
+    },
+    {
+      "organization": "London South East Colleges",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "clean_energy",
+        "other"
+      ]
+    },
+    {
+      "organization": "McGill University",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "AI Safety",
+        "Environmental Science"
       ]
     },
     {
@@ -3697,21 +3666,29 @@
       ]
     },
     {
+      "organization": "One Acre Fund",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 1,
+      "categories": [
+        "Policy & Programs",
+        "Sustainable Agriculture",
+        "其他"
+      ]
+    },
+    {
+      "organization": "Örebro Universitet",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
+      ]
+    },
+    {
       "organization": "Reflective",
       "open_jobs_seed": 3,
       "open_remote_jobs_seed": 3,
       "categories": [
         "Policy & Programs",
-        "其他"
-      ]
-    },
-    {
-      "organization": "Renaissance Philanthropy",
-      "open_jobs_seed": 3,
-      "open_remote_jobs_seed": 3,
-      "categories": [
-        "Climate & Environment",
-        "Nature & Biodiversity",
         "其他"
       ]
     },
@@ -3741,6 +3718,14 @@
       ]
     },
     {
+      "organization": "Townsville Hospital and Health Service",
+      "open_jobs_seed": 3,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
+      ]
+    },
+    {
       "organization": "University of Maryland, College Park",
       "open_jobs_seed": 3,
       "open_remote_jobs_seed": 1,
@@ -3755,16 +3740,6 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "Climate Policy"
-      ]
-    },
-    {
-      "organization": "University of Twente",
-      "open_jobs_seed": 3,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "Climate & Energy",
-        "Sustainable Technology",
-        "Sustainable Transport"
       ]
     },
     {
@@ -3837,7 +3812,7 @@
       ]
     },
     {
-      "organization": "International Telecommunication Union (ITU)",
+      "organization": "Human Rights Watch",
       "open_jobs_seed": 2,
       "open_remote_jobs_seed": 1,
       "categories": [
@@ -3927,6 +3902,15 @@
       ]
     },
     {
+      "organization": "Renaissance Philanthropy",
+      "open_jobs_seed": 2,
+      "open_remote_jobs_seed": 2,
+      "categories": [
+        "Climate & Environment",
+        "其他"
+      ]
+    },
+    {
       "organization": "Target",
       "open_jobs_seed": 2,
       "open_remote_jobs_seed": 0,
@@ -3953,11 +3937,12 @@
       ]
     },
     {
-      "organization": "Townsville Hospital and Health Service",
+      "organization": "The University of Hong Kong",
       "open_jobs_seed": 2,
       "open_remote_jobs_seed": 0,
       "categories": [
-        "other"
+        "Climate",
+        "其他"
       ]
     },
     {
@@ -4156,6 +4141,14 @@
       ]
     },
     {
+      "organization": "Jewell Academy Bournemouth",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "other"
+      ]
+    },
+    {
       "organization": "Kraft Heinz",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 0,
@@ -4188,6 +4181,14 @@
       ]
     },
     {
+      "organization": "Medair",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "International Development"
+      ]
+    },
+    {
       "organization": "MINES Paris – PSL",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 0,
@@ -4209,14 +4210,6 @@
       "open_remote_jobs_seed": 0,
       "categories": [
         "Carbon & Energy"
-      ]
-    },
-    {
-      "organization": "OECD",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 0,
-      "categories": [
-        "其他"
       ]
     },
     {
@@ -4308,19 +4301,19 @@
       ]
     },
     {
-      "organization": "UNESCO",
-      "open_jobs_seed": 1,
-      "open_remote_jobs_seed": 1,
-      "categories": [
-        "Policy & Programs"
-      ]
-    },
-    {
       "organization": "United Nations Foundation",
       "open_jobs_seed": 1,
       "open_remote_jobs_seed": 1,
       "categories": [
         "Climate & Environment"
+      ]
+    },
+    {
+      "organization": "University of Twente",
+      "open_jobs_seed": 1,
+      "open_remote_jobs_seed": 0,
+      "categories": [
+        "Sustainable Transport"
       ]
     },
     {
@@ -4433,12 +4426,6 @@
     },
     {
       "organization": "Conservation X Labs Inc",
-      "open_jobs_seed": 0,
-      "open_remote_jobs_seed": 0,
-      "categories": []
-    },
-    {
-      "organization": "Croydon College",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4654,6 +4641,12 @@
       "categories": []
     },
     {
+      "organization": "International Telecommunication Union (ITU)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
       "organization": "Ipas",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
@@ -4793,6 +4786,12 @@
     },
     {
       "organization": "North Carolina Cooperative Extension (NC State Extension)",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "OECD",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []
@@ -4991,6 +4990,12 @@
     },
     {
       "organization": "UNDP - United Nations Development Programme",
+      "open_jobs_seed": 0,
+      "open_remote_jobs_seed": 0,
+      "categories": []
+    },
+    {
+      "organization": "UNESCO",
       "open_jobs_seed": 0,
       "open_remote_jobs_seed": 0,
       "categories": []

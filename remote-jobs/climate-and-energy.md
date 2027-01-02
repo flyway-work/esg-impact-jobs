@@ -1,6 +1,6 @@
 # Remote Jobs — Climate, Energy, Nature & Environment
 
-> Auto-updated daily · Last synced: **2027-01-01** (UTC) · **262** open remote roles  
+> Auto-updated daily · Last synced: **2027-01-02** (UTC) · **258** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/climate)**
 
 Remote roles across climate science, clean energy, carbon markets, biodiversity, conservation, circular economy, sustainable agriculture, and water.
@@ -8,7 +8,6 @@ Remote roles across climate science, clean energy, carbon markets, biodiversity,
 | Role (Flyway Listing) | Organization | Category | Listed Location | Tags | Compensation | Languages |
 | --- | --- | --- | --- | --- | --- | --- |
 | [**Community Organiser, UK**](https://theflyway.work/jobs/9ee4097f-df69-441f-be3d-d93847aa0b19) | [Action Speaks Louder](https://theflyway.work/organizations/action-speaks-louder) | Climate & Environment | United Kingdom | Existing work authorization required | — | English |
-| [**Reproductive Biologist, Safer Landscapes, Wildlife Technology Fund**](https://theflyway.work/jobs/68c11898-8628-4a60-bc6f-d590333d956e) | [Renaissance Philanthropy](https://theflyway.work/organizations/renaissance-philanthropy) | Nature & Biodiversity | United States | Remote | — | See listing |
 | [**Associate, Lead Exposure**](https://theflyway.work/jobs/1ae467aa-4e81-4663-8814-196bac37c213) | [Clinton Health Access Initiative](https://theflyway.work/organizations/clinton-health-access-initiative) | Environmental Health | Senior | Full-time | — | See listing |
 | [**Senior Marketing Manager**](https://theflyway.work/jobs/aed39338-172d-4cc3-a8b9-2f46a7640757) | [Enode](https://theflyway.work/organizations/enode) | Clean Energy | Europe | Full-time | — | See listing |
 | [**Forward Deployed Engineer**](https://theflyway.work/jobs/e637fe33-3ef2-4320-a423-90a8df8e64f2) | [Enode](https://theflyway.work/organizations/enode) | Clean Energy | Europe | Full-time | — | See listing |
@@ -54,7 +53,6 @@ Remote roles across climate science, clean energy, carbon markets, biodiversity,
 | [**Senior Electrical Engineer**](https://theflyway.work/jobs/de8ca436-d9f7-4dd9-bb97-66e777f8acfb) | [SLR Consulting](https://theflyway.work/organizations/slr-consulting) | Climate & Environment | United States | Full-time, Open-ended | — | English |
 | [**Principal Mine Waste Engineer**](https://theflyway.work/jobs/e68381ca-9ab7-4d9d-9005-80d73dc2071b) | [SLR Consulting](https://theflyway.work/organizations/slr-consulting) | Climate & Environment | United Kingdom | Full-time | — | English |
 | [**Principal Resource Geologist**](https://theflyway.work/jobs/f6171838-65f3-4cd7-aa4a-60b3f6c0a3ca) | [SLR Consulting](https://theflyway.work/organizations/slr-consulting) | Climate & Environment | Canada | Full-time, Open-ended | — | English |
-| [**Utility Project Support Specialist**](https://theflyway.work/jobs/d6d12052-48b7-4afe-972a-2b6d25c1acbb) | [ERM](https://theflyway.work/organizations/erm) | Climate & Environment | United States | Part-time | — | English |
 | [**Environmental Writer (French)**](https://theflyway.work/jobs/d24e047b-6134-43da-9268-a1f24635f95e) | [The Starfish Canada](https://theflyway.work/explore?q=The%20Starfish%20Canada) | Climate & Environment | Canada | Remote | — | French |
 | [**Sales Associate**](https://theflyway.work/jobs/690dbb35-3fc1-4ede-9d3e-0e194be0c20a) | [Voltus](https://theflyway.work/organizations/voltus) | Carbon & Energy | United States | Full-time, Employee, No sponsorship | — | English |
 | [**Technical Director, Africa**](https://theflyway.work/jobs/5aa72c20-80dd-48fa-8a27-4af4c8b4edcf) | [Pure Earth](https://theflyway.work/organizations/pure-earth) | Environment & Conservation | Africa | Full-time | — | English |
@@ -63,7 +61,6 @@ Remote roles across climate science, clean energy, carbon markets, biodiversity,
 | [**Staff Scientist, Modeling Applications**](https://theflyway.work/jobs/6d526942-adf4-4913-822c-2d4efb92a8f8) | [[C]Worthy](https://theflyway.work/organizations/c-worthy) | Climate & Environment | United States | Full-time | — | English |
 | [**Call Team Volunteer**](https://theflyway.work/jobs/cb62b16c-ff0e-4bdf-98e8-7a4926969cba) | [Greenpeace UK](https://theflyway.work/organizations/greenpeace-uk) | Environmental Communications | Entry level | Remote | — | English |
 | [**Program Officer**](https://theflyway.work/jobs/d79829eb-34f6-4422-991e-98ae25733338) | [Greenhouse Gas Management Institute](https://theflyway.work/organizations/greenhouse-gas-management-institute) | Climate & Environment | Mid level | Remote | — | English |
-| [**Europe Philanthropy Lead (Fixed-Term)**](https://theflyway.work/jobs/c9c65840-364d-4ac1-ad87-1b6d3d018367) | [One Acre Fund](https://theflyway.work/organizations/one-acre-fund) | Sustainable Agriculture | Europe | Contract, Existing work authorization required | — | English |
 | [**S.Korea Program Coordinator**](https://theflyway.work/jobs/84998825-57f4-4442-a872-ceb640650f02) | [Action Speaks Louder](https://theflyway.work/organizations/action-speaks-louder) | Environmental Sustainability | South Korea | Full-time | — | See listing |
 | [**Regional Campaign Manager, Northern California**](https://theflyway.work/jobs/2599af16-d8f5-41c5-aaaa-0f7f4906c90e) | [Greenlight America](https://theflyway.work/organizations/greenlight-america) | Environmental Sustainability | United States | Full-time | — | English |
 | [**Senior People Operations Manager**](https://theflyway.work/jobs/9a8ff954-45a6-4189-a799-a1651a07786f) | [Greenlight America](https://theflyway.work/organizations/greenlight-america) | Environmental Sustainability | United States | Full-time | — | English |
@@ -210,7 +207,6 @@ Remote roles across climate science, clean energy, carbon markets, biodiversity,
 | [**Singapore Shipping Manager**](https://theflyway.work/jobs/8205328a-7b32-41f1-89d1-a289ad65091b) | [Pacific Environment](https://theflyway.work/explore?q=Pacific%20Environment) | Climate & Energy | Singapore | Full-time | — | See listing |
 | [**Senior Commercial Manager**](https://theflyway.work/jobs/a8b84013-cd65-46b4-b55e-6ad691f139d8) | [Granular Energy](https://theflyway.work/explore?q=Granular%20Energy) | Climate & Energy | Europe | Full-time | — | English |
 | [**Senior / Principal Ecologist – Product & Domain Specialist**](https://theflyway.work/jobs/24ab8a2a-1217-4ebd-ae18-5eb12ce4ab3b) | [Coreo (Natural Apptitude Ltd)](https://theflyway.work/explore?q=Coreo%20(Natural%20Apptitude%20Ltd)) | Nature & Biodiversity | United Kingdom | Part-time | — | English |
-| [**Mitarbeiter:in für Öffentlichkeitsarbeit und Organisation**](https://theflyway.work/jobs/4be3b946-a426-4c86-b918-1721d048b220) | [BUND Hessen e.V. – Kreisverband Bergstraße](https://theflyway.work/explore?q=BUND%20Hessen%20e.V.%20%E2%80%93%20Kreisverband%20Bergstra%C3%9Fe) | Climate & Environment | Germany | Part-time | — | German |
 | [**Technical Due Diligence Consultant**](https://theflyway.work/jobs/c62fdc5b-119b-403a-8fb4-508fc61171b6) | [Relae](https://theflyway.work/organizations/relae) | Climate & Environment | Mid level | Contract | — | English |
 | [**Group Public Affairs & Engagement Manager**](https://theflyway.work/jobs/de1e0042-e3cb-489a-89c4-c77e27d17da9) | [Biffa Waste Services](https://theflyway.work/explore?q=Biffa%20Waste%20Services) | Climate & Environment | United Kingdom | Contract | — | English |
 | [**Account Executive Germany - KITRO, AI Food Waste Solution**](https://theflyway.work/jobs/e96738a6-4561-4d5e-876c-3d2461b9120b) | [KITRO](https://theflyway.work/organizations/kitro) | Food Systems & Agriculture | Europe | Full-time | — | Multilingual |

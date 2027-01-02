@@ -1,6 +1,6 @@
 # Remote Jobs — International Development, Global Health & Social Impact
 
-> Auto-updated daily · Last synced: **2027-01-01** (UTC) · **90** open remote roles  
+> Auto-updated daily · Last synced: **2027-01-02** (UTC) · **89** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/international-development)**
 
 Remote roles across international development, humanitarian response, global health, human rights, education, and social-impact nonprofits.
@@ -52,7 +52,6 @@ Remote roles across international development, humanitarian response, global hea
 | [**Senior Philanthropy Officer**](https://theflyway.work/jobs/c2740c7e-8978-40ed-9026-3c3952c33ddb) | [Evidence Action](https://theflyway.work/organizations/evidence-action) | International Development | United States | Full-time, Existing work authorization required | — | See listing |
 | [**Associate, Program Finance**](https://theflyway.work/jobs/b1f0b35f-c422-4708-9f90-d1cfe11840a0) | [Evidence Action](https://theflyway.work/organizations/evidence-action) | International Development | United States | Full-time, Existing work authorization required | — | See listing |
 | [**Trustee**](https://theflyway.work/jobs/9c320313-f95b-4c21-99d9-0393d169a6b8) | [Institute for Human Rights and Business](https://theflyway.work/explore?q=Institute%20for%20Human%20Rights%20and%20Business) | Human Rights | Worldwide | Remote | Unpaid | See listing |
-| [**Scientific Communications and Content Assistant**](https://theflyway.work/jobs/27481f4b-b335-4482-a118-2eb15f4fc392) | [Humane Slaughter Association](https://theflyway.work/explore?q=Humane%20Slaughter%20Association) | Animal Welfare | United Kingdom | Full-time, Open-ended, Existing work authorization required | — | See listing |
 | [**Head of Monitoring, Evaluation and Learning**](https://theflyway.work/jobs/3cb3a8b8-cd05-426b-8591-f7390b8a34ec) | [Ansh](https://theflyway.work/explore?q=Ansh) | Global Health | India | Full-time | — | English |
 | [**Director of Development**](https://theflyway.work/jobs/6012e6af-30b5-48a5-b85f-984b21087db6) | [Imagine Worldwide](https://theflyway.work/explore?q=Imagine%20Worldwide) | Education and International Development | United States | Remote | — | See listing |
 | [**Director of Strategy and Growth**](https://theflyway.work/jobs/e052bd7f-a8a6-4919-93f9-f587883dbe37) | [Semilla Nueva](https://theflyway.work/explore?q=Semilla%20Nueva) | International Development | Guatemala | Remote | — | See listing |
@@ -90,7 +89,7 @@ Remote roles across international development, humanitarian response, global hea
 | [**Senior Communications Officer, Editorial & Production**](https://theflyway.work/jobs/738e348e-2869-4169-b09b-cefd8df98a27) | [GiveWell](https://theflyway.work/organizations/givewell) | International Development | Canada | Full-time | — | English |
 | [**Senior Recruiter, Research**](https://theflyway.work/jobs/8c35fd7f-2de7-43d4-9856-7c3daac4c4e1) | [GiveWell](https://theflyway.work/organizations/givewell) | International Development | Multiple countries | Full-time, Career-changer friendly | — | English |
 | [**Senior Researcher**](https://theflyway.work/jobs/f20533e1-bdc8-440f-a302-9d8906789b3b) | [GiveWell](https://theflyway.work/organizations/givewell) | International Development | Multiple countries | Full-time, Conditional sponsorship, Employer policy | — | English |
-| [**Sr. Director/Director, Health Financing**](https://theflyway.work/jobs/08cf2db2-3366-4a7e-92d6-55ef50001989) | [ThinkWell](https://theflyway.work/organizations/thinkwell) | International Development | Worldwide | Remote | — | English |
+| [**Sr. Director/Director, Health Financing**](https://theflyway.work/jobs/08cf2db2-3366-4a7e-92d6-55ef50001989) | [ThinkWell](https://theflyway.work/organizations/thinkwell) | International Development | Worldwide | Existing work authorization required | — | English |
 | [**Policy Analyst**](https://theflyway.work/jobs/0eba0aa5-2ac0-41c5-9970-c80fcad00445) | [FedWriters](https://theflyway.work/organizations/fedwriters) | Health | United States | Full-time, Career-changer friendly | — | English |
 | [**Human Centered Design Expert**](https://theflyway.work/jobs/1b3545da-da71-442f-8811-581c4f14302e) | [FedWriters](https://theflyway.work/organizations/fedwriters) | Health | United States | Full-time | — | English |
 | [**Project Manager**](https://theflyway.work/jobs/4977329b-50b6-4d36-8efa-be9f81041cbd) | [FedWriters](https://theflyway.work/organizations/fedwriters) | Health | United States | Full-time, Career-changer friendly | — | English |

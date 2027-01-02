@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2027-01-01T08:43:56Z",
+  "synced_at_utc": "2027-01-02T00:05:49Z",
   "sector": "climate-and-energy",
   "title": "Climate, Energy, Nature & Environment",
   "source": "https://theflyway.work/topics/climate",
-  "count": 262,
+  "count": 258,
   "jobs": [
     {
       "id": "9ee4097f-df69-441f-be3d-d93847aa0b19",
@@ -38,39 +38,6 @@
       "remote_scope_evidence": "Location: Home-based, remote role, based in the UK, with a preference for London or Southern England.",
       "onsite_requirement": null,
       "deadline": "2027-01-05",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "68c11898-8628-4a60-bc6f-d590333d956e",
-      "title": "Reproductive Biologist, Safer Landscapes, Wildlife Technology Fund",
-      "organization": "Renaissance Philanthropy",
-      "organization_url": "https://theflyway.work/organizations/renaissance-philanthropy",
-      "summary": "The Wildlife Technology Fund’s Safer Landscapes programme seeks humane alternatives to rodenticides. Its research aims to address harm to wildlife while meeting practical needs for rodent management.",
-      "location": "United States",
-      "work_formats": [
-        "Remote"
-      ],
-      "languages": [],
-      "language_requirement": null,
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/68c11898-8628-4a60-bc6f-d590333d956e",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Nature & Biodiversity",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-31",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "climate-and-energy"
@@ -1716,42 +1683,6 @@
       "sector": "climate-and-energy"
     },
     {
-      "id": "d6d12052-48b7-4afe-972a-2b6d25c1acbb",
-      "title": "Utility Project Support Specialist",
-      "organization": "ERM",
-      "organization_url": "https://theflyway.work/organizations/erm",
-      "summary": "When utility line projects are announced, customers need a reliable way to understand what the work means for them. This ERM role supports a client near Danville, Illinois.",
-      "location": "United States",
-      "work_formats": [
-        "Remote",
-        "Part-time"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/d6d12052-48b7-4afe-972a-2b6d25c1acbb",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-31",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
       "id": "d24e047b-6134-43da-9268-a1f24635f95e",
       "title": "Environmental Writer (French)",
       "organization": "The Starfish Canada",
@@ -2039,44 +1970,6 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "c9c65840-364d-4ac1-ad87-1b6d3d018367",
-      "title": "Europe Philanthropy Lead (Fixed-Term)",
-      "organization": "One Acre Fund",
-      "organization_url": "https://theflyway.work/organizations/one-acre-fund",
-      "summary": "This One Acre Fund role builds a new base of philanthropic support for its work helping African smallholder farmers improve the productivity of their farms.",
-      "location": "Europe",
-      "work_formats": [
-        "Remote",
-        "Contract"
-      ],
-      "languages": [
-        "English"
-      ],
-      "language_requirement": "English",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/c9c65840-364d-4ac1-ad87-1b6d3d018367",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Sustainable Agriculture",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "Europe"
-      ],
-      "remote_scope_evidence": "One Acre Fund seeks an entrepreneurial executive based in any European country, with a high level of autonomy, to spearhead our strategic expansion across Europe.",
-      "onsite_requirement": null,
-      "deadline": "2026-12-31",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "climate-and-energy"
@@ -7472,42 +7365,6 @@
       "remote_scope_evidence": null,
       "onsite_requirement": null,
       "deadline": null,
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "climate-and-energy"
-    },
-    {
-      "id": "4be3b946-a426-4c86-b918-1721d048b220",
-      "title": "Mitarbeiter:in für Öffentlichkeitsarbeit und Organisation",
-      "organization": "BUND Hessen e.V. – Kreisverband Bergstraße",
-      "organization_url": "https://theflyway.work/explore?q=BUND%20Hessen%20e.V.%20%E2%80%93%20Kreisverband%20Bergstra%C3%9Fe",
-      "summary": "BUND’s Bergstraße district group works on nature, climate and species protection. This role helps a largely volunteer team stay organized and keep local supporters informed.",
-      "location": "Germany",
-      "work_formats": [
-        "Remote",
-        "Part-time"
-      ],
-      "languages": [
-        "German"
-      ],
-      "language_requirement": "German",
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/4be3b946-a426-4c86-b918-1721d048b220",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Climate & Environment",
-      "visa_sponsorship": "unknown",
-      "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": null,
-      "remote_scope": "unknown",
-      "allowed_work_locations": [],
-      "remote_scope_evidence": null,
-      "onsite_requirement": null,
-      "deadline": "2026-12-31",
       "deadline_at": null,
       "deadline_policy": null,
       "sector": "climate-and-energy"

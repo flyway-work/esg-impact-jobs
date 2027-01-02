@@ -1,6 +1,6 @@
 # Remote Jobs — ESG, Corporate Sustainability & Sustainable Finance
 
-> Auto-updated daily · Last synced: **2027-01-01** (UTC) · **50** open remote roles  
+> Auto-updated daily · Last synced: **2027-01-02** (UTC) · **49** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/esg-sustainability)**
 
 Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, green investment, and corporate sustainability advisory.
@@ -9,7 +9,6 @@ Remote roles across ESG reporting, CSRD/GHG disclosure, sustainable finance, gre
 | --- | --- | --- | --- | --- | --- | --- |
 | [**Principal Process Safety Consultant**](https://theflyway.work/jobs/8a4a9392-58e7-480c-b12b-5690c4209a9a) | [SLR Consulting](https://theflyway.work/organizations/slr-consulting) | ESG & Reporting | United Kingdom | Full-time | — | English |
 | [**Principal Technical Consultant, Archaeologist**](https://theflyway.work/jobs/f566816b-8a40-4087-bf1f-0c0f3d1ca743) | [ERM](https://theflyway.work/organizations/erm) | ESG & Reporting | United States | Full-time | — | English |
-| [**Fachkraft für Arbeitssicherheit / Sicherheitsfachkraft**](https://theflyway.work/jobs/3d4309fe-5106-4be2-a8a4-c1324071fc64) | [ERM](https://theflyway.work/organizations/erm) | ESG & Reporting | Germany | Full-time, Open-ended | — | Multilingual |
 | [**Senior Machine Learning Engineer - Responsible AI**](https://theflyway.work/jobs/92efcdea-9b53-4993-93d8-a5dff6fb0f33) | [Atlassian](https://theflyway.work/explore?q=Atlassian) | ESG & Reporting | India | Remote | — | English |
 | [**Finance Accelerator for Solar + Storage (FASST) Consultant**](https://theflyway.work/jobs/e85977dd-34d4-4a5c-9971-4bd8a56618ce) | [Global Solar Council](https://theflyway.work/organizations/global-solar-council) | Sustainable Finance | Mid level | Independent consultant | — | English |
 | [**Account Executive**](https://theflyway.work/jobs/8b3d0fad-96f0-4d1c-9d9a-83057f30d333) | [McPherson Strategies](https://theflyway.work/explore?q=McPherson%20Strategies) | ESG & Social Impact | United States | Remote | — | English |

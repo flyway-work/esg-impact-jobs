@@ -1,9 +1,9 @@
 {
-  "synced_at_utc": "2027-01-01T08:43:56Z",
+  "synced_at_utc": "2027-01-02T00:05:49Z",
   "sector": "international-development-and-impact",
   "title": "International Development, Global Health & Social Impact",
   "source": "https://theflyway.work/topics/international-development",
-  "count": 90,
+  "count": 89,
   "jobs": [
     {
       "id": "6e8981b6-e884-4393-ba30-89c018d15534",
@@ -1768,43 +1768,6 @@
       "sector": "international-development-and-impact"
     },
     {
-      "id": "27481f4b-b335-4482-a118-2eb15f4fc392",
-      "title": "Scientific Communications and Content Assistant",
-      "organization": "Humane Slaughter Association",
-      "organization_url": "https://theflyway.work/explore?q=Humane%20Slaughter%20Association",
-      "summary": "The Humane Slaughter Association promotes science-based approaches to animal welfare. This communications role helps make that evidence useful to a wider audience and supports work across the charities.",
-      "location": "United Kingdom",
-      "work_formats": [
-        "Remote",
-        "Full-time",
-        "Open-ended"
-      ],
-      "languages": [],
-      "language_requirement": null,
-      "compensation": null,
-      "flyway_url": "https://theflyway.work/jobs/27481f4b-b335-4482-a118-2eb15f4fc392",
-      "source": "Flyway (https://theflyway.work)",
-      "category": "Animal Welfare",
-      "visa_sponsorship": "local_auth_required",
-      "visa_friendly": false,
-      "visa_evidence": "you must reside in the UK and have the right to work in the UK to apply for this role.",
-      "visa_basis": "job_notice",
-      "visa_policy_url": null,
-      "open_to_career_changers": false,
-      "career_change_evidence": null,
-      "experience_min_years": 2,
-      "remote_scope": "restricted",
-      "allowed_work_locations": [
-        "United Kingdom"
-      ],
-      "remote_scope_evidence": "Please note, you must reside in the UK and have the right to work in the UK to apply for this role.",
-      "onsite_requirement": null,
-      "deadline": "2026-12-31",
-      "deadline_at": null,
-      "deadline_policy": null,
-      "sector": "international-development-and-impact"
-    },
-    {
       "id": "3cb3a8b8-cd05-426b-8591-f7390b8a34ec",
       "title": "Head of Monitoring, Evaluation and Learning",
       "organization": "Ansh",
@@ -3258,10 +3221,10 @@
       "flyway_url": "https://theflyway.work/jobs/08cf2db2-3366-4a7e-92d6-55ef50001989",
       "source": "Flyway (https://theflyway.work)",
       "category": "International Development",
-      "visa_sponsorship": "unknown",
+      "visa_sponsorship": "local_auth_required",
       "visa_friendly": false,
-      "visa_evidence": null,
-      "visa_basis": null,
+      "visa_evidence": "Candidates must be authorized to work in their country of residence, with meaningful working overlap with U.S. Eastern time. Travel up to 30%.",
+      "visa_basis": "job_notice",
       "visa_policy_url": null,
       "open_to_career_changers": false,
       "career_change_evidence": null,

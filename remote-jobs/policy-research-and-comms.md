@@ -1,6 +1,6 @@
 # Remote Jobs — Policy, Impact Research, Communications & Data
 
-> Auto-updated daily · Last synced: **2027-01-01** (UTC) · **97** open remote roles  
+> Auto-updated daily · Last synced: **2027-01-02** (UTC) · **95** open remote roles  
 > Full filters, search, and original employer links: **[View](https://theflyway.work/topics/remote-research)**
 
 Remote roles across climate & impact policy, empirical research, science/grant communications, data analysis, and software/technology for impact.
@@ -102,8 +102,6 @@ Remote roles across climate & impact policy, empirical research, science/grant c
 | [**Senior Research Manager, Global Health & Development**](https://theflyway.work/jobs/642e73a2-eeb9-4d17-8a15-c22eb91fbf70) | [Ambitious Impact](https://theflyway.work/organizations/ambitious-impact) | Impact Research | United Kingdom | Full-time | — | English |
 | [**William Randolph Hearst Fellow**](https://theflyway.work/jobs/5766f66e-1845-490f-b3ee-8ef4ec06094f) | [Aspen Institute](https://theflyway.work/organizations/aspen-institute) | Impact Research | United States | Internship | — | English |
 | [**Director, International Government Relations**](https://theflyway.work/jobs/08b56174-7256-4c2e-b709-f726d921ee09) | [Ocean Conservancy](https://theflyway.work/organizations/ocean-conservancy) | Policy & Programs | United States | Full-time | — | English |
-| [**Roster: Internal AI and Automation Consultant**](https://theflyway.work/jobs/dc6b2202-9531-42a7-8869-d55c6f1e1464) | [International Telecommunication Union](https://theflyway.work/organizations/international-telecommunication-union) | Impact Research | Mid level | Independent consultant | — | English |
-| [**HR Policy Consultant Roster**](https://theflyway.work/jobs/cfba8d4e-dcfa-41c7-bcd1-3191f9176e8f) | [UNESCO](https://theflyway.work/explore?q=UNESCO) | Policy & Programs | France | Independent consultant | — | English |
 
 ---
 *Source: [Flyway](https://theflyway.work) — totally free job board for climate, ESG, sustainability, and social-impact roles.*

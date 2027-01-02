@@ -10,9 +10,9 @@
 *Built for both job seekers and AI agents. Powered by [**Flyway**](https://theflyway.work) (totally free).*
 
 [![Website](https://img.shields.io/badge/Website-theflyway.work-159F5B?style=flat-square)](https://theflyway.work)
-[![Last Updated](https://img.shields.io/badge/Last_Updated-2027--01--01-2b60c7?style=flat-square)](https://theflyway.work/explore)
-[![Open Remote Jobs](https://img.shields.io/badge/Open_Remote_Jobs-618-159F5B?style=flat-square)](./remote-jobs/README.md)
-[![Visa-Sponsoring Orgs](https://img.shields.io/badge/Visa_Friendly_Orgs-299-6b45a0?style=flat-square)](./visa-sponsoring-organizations/README.md)
+[![Last Updated](https://img.shields.io/badge/Last_Updated-2027--01--02-2b60c7?style=flat-square)](https://theflyway.work/explore)
+[![Open Remote Jobs](https://img.shields.io/badge/Open_Remote_Jobs-610-159F5B?style=flat-square)](./remote-jobs/README.md)
+[![Visa-Sponsoring Orgs](https://img.shields.io/badge/Visa_Friendly_Orgs-301-6b45a0?style=flat-square)](./visa-sponsoring-organizations/README.md)
 [![Languages](https://img.shields.io/badge/Working_Languages-10-48627f?style=flat-square)](./topics/regions-languages-and-guides.md)
 [![License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-555555?style=flat-square)](./LICENSE)
 
@@ -26,11 +26,11 @@
 
 This repository is automatically synced **every day** from [**Flyway**](https://theflyway.work) — a totally free job board covering full-time, remote, part-time, contract, and short-term opportunities in **climate, ESG, sustainability, biodiversity, global health, and international development**. Expired listings drop off automatically so every link stays live.
 
-| Folder | What You'll Find | Current Snapshot (2027-01-01) |
+| Folder | What You'll Find | Current Snapshot (2027-01-02) |
 | --- | --- | --- |
 | [**`topics/`**](./topics/README.md) | Curated topic hubs, world regions, 54+ countries, 12 working languages & 10 career guides | **72** topics |
-| [**`remote-jobs/`**](./remote-jobs/README.md) | All currently open remote ESG, climate & impact roles organized by sector (links to live Flyway pages) | **618** open remote jobs · 22 visa-friendly (1 offered, 21 conditional) |
-| [**`visa-sponsoring-organizations/`**](./visa-sponsoring-organizations/README.md) | Verified ESG & impact employers offering visa sponsorship or work-permit assistance, with verbatim quotes | **299** visa-friendly orgs (110 with policy/job quotes) |
+| [**`remote-jobs/`**](./remote-jobs/README.md) | All currently open remote ESG, climate & impact roles organized by sector (links to live Flyway pages) | **610** open remote jobs · 22 visa-friendly (1 offered, 21 conditional) |
+| [**`visa-sponsoring-organizations/`**](./visa-sponsoring-organizations/README.md) | Verified ESG & impact employers offering visa sponsorship or work-permit assistance, with verbatim quotes | **301** visa-friendly orgs (110 with policy/job quotes) |
 | [**`data/`**](./data/README.md) | Clean JSON & CSV datasets + schema specifically structured for AI agents & scripts | `remote-jobs.json`, `visa-organizations.json`, `topics.json` |
 
 ## Live Market Benchmark (2027-01-01)
@@ -39,10 +39,10 @@ Auto-synced from the [**Flyway Green & Impact Hiring Index**](https://theflyway.
 
 | Metric | Live Value | Source |
 | --- | --- | --- |
-| Open topic-eligible jobs | **1,467** across 552 employers & 105 countries | [Hiring Index](https://theflyway.work/insights) |
-| Fully remote share | **42.1%** (618 remote; 16 explicitly worldwide) | [Remote jobs](https://theflyway.work/topics/remote) |
-| Median disclosed annual pay | **US$84,448** (n = 192 annualized roles) | [data.json](https://theflyway.work/insights/data.json) |
-| Non-English working languages | **18.1%** (265 roles across 10 language hubs) | [Languages](https://theflyway.work/languages) |
+| Open topic-eligible jobs | **1,419** across 532 employers & 105 countries | [Hiring Index](https://theflyway.work/insights) |
+| Fully remote share | **43%** (610 remote; 16 explicitly worldwide) | [Remote jobs](https://theflyway.work/topics/remote) |
+| Median disclosed annual pay | **US$84,448** (n = 187 annualized roles) | [data.json](https://theflyway.work/insights/data.json) |
+| Non-English working languages | **17.3%** (246 roles across 10 language hubs) | [Languages](https://theflyway.work/languages) |
 
 ---
 
@@ -75,7 +75,7 @@ Auto-synced from the [**Flyway Green & Impact Hiring Index**](https://theflyway.
 
 ## Latest Remote ESG & Impact Openings (Preview)
 
-Showing the latest **15** of **618** open remote roles. Browse all sectors in [**`remote-jobs/`**](./remote-jobs/README.md) or filter interactively on [**theflyway.work/topics/remote**](https://theflyway.work/topics/remote).
+Showing the latest **15** of **610** open remote roles. Browse all sectors in [**`remote-jobs/`**](./remote-jobs/README.md) or filter interactively on [**theflyway.work/topics/remote**](https://theflyway.work/topics/remote).
 
 | Role (Flyway Listing) | Organization | Category | Listed Location | Compensation |
 | --- | --- | --- | --- | --- |
@@ -83,7 +83,6 @@ Showing the latest **15** of **618** open remote roles. Browse all sectors in [*
 | [**Senior Manager, Financial Planning and Analysis (FP&A)**](https://theflyway.work/jobs/6e8981b6-e884-4393-ba30-89c018d15534) | [Spark Microgrants](https://theflyway.work/organizations/spark-microgrants) | International Development | United States | — |
 | [**Code Club Community Coordinator (Scotland)**](https://theflyway.work/jobs/447eb3be-b587-4b88-a43e-eb15ccb29002) | [Raspberry Pi Foundation](https://theflyway.work/explore?q=Raspberry%20Pi%20Foundation) | Education | United Kingdom | — |
 | [**Computer Science Trainer (Odisha)**](https://theflyway.work/jobs/69ca1003-e217-4933-90f8-00a4aa9a6fa5) | [Raspberry Pi Foundation](https://theflyway.work/explore?q=Raspberry%20Pi%20Foundation) | Education | India | — |
-| [**Reproductive Biologist, Safer Landscapes, Wildlife Technology Fund**](https://theflyway.work/jobs/68c11898-8628-4a60-bc6f-d590333d956e) | [Renaissance Philanthropy](https://theflyway.work/organizations/renaissance-philanthropy) | Nature & Biodiversity | United States | — |
 | [**Associate, Lead Exposure**](https://theflyway.work/jobs/1ae467aa-4e81-4663-8814-196bac37c213) | [Clinton Health Access Initiative](https://theflyway.work/organizations/clinton-health-access-initiative) | Environmental Health | Senior | — |
 | [**Vice President, Intelligence & Impact**](https://theflyway.work/jobs/87317797-29c8-4fed-8407-88b3b38bcc25) | [Mercy For Animals](https://theflyway.work/explore?q=Mercy%20For%20Animals) | Animal Welfare | Worldwide | — |
 | [**Undercover Investigator, United States (Contractor)**](https://theflyway.work/jobs/e0a4300d-6915-4dd0-95be-e75fc5eb7cd5) | [Mercy For Animals](https://theflyway.work/explore?q=Mercy%20For%20Animals) | Animal Welfare | United States | — |
@@ -94,24 +93,25 @@ Showing the latest **15** of **618** open remote roles. Browse all sectors in [*
 | [**Principal Marine Ecologist – Offshore Energy**](https://theflyway.work/jobs/8524d828-b2a1-42ad-91b3-139adaba2ebe) | [SLR Consulting](https://theflyway.work/organizations/slr-consulting) | Nature & Biodiversity | United States | — |
 | [**Program Associate, Superhot Rock Geothermal**](https://theflyway.work/jobs/df97d05c-21f2-4b53-aa81-3fcc7bc9e49f) | [Clean Air Task Force](https://theflyway.work/organizations/clean-air-task-force) | Climate & Energy | United States | — |
 | [**Manager, Philanthropy**](https://theflyway.work/jobs/f7d2ac0d-0f61-47f4-ae0d-9c938004b66f) | [GiveDirectly](https://theflyway.work/organizations/givedirectly) | Fundraising | United States | — |
+| [**Planned Giving Manager**](https://theflyway.work/jobs/2dcbc0e7-4c10-4bb3-a19d-3f311e4fb30d) | [GiveDirectly](https://theflyway.work/organizations/givedirectly) | Fundraising | Mid level | — |
 
 ---
 
 ## Verified Visa-Sponsoring Organizations Hiring Now (Preview)
 
-Showing **12** of **299** verified visa-friendly employers (**110** with **159** verbatim policy/posting quotes). See full evidence in [**`visa-sponsoring-organizations/`**](./visa-sponsoring-organizations/README.md) or browse live openings at [**theflyway.work/topics/visa-friendly**](https://theflyway.work/topics/visa-friendly).
+Showing **12** of **301** verified visa-friendly employers (**110** with **159** verbatim policy/posting quotes). See full evidence in [**`visa-sponsoring-organizations/`**](./visa-sponsoring-organizations/README.md) or browse live openings at [**theflyway.work/topics/visa-friendly**](https://theflyway.work/topics/visa-friendly).
 
 | Organization | Open Jobs on Flyway | Remote Jobs | Evidence Countries | Live Flyway Page |
 | --- | ---: | ---: | --- | --- |
 | **Penn State** | 150 | 7 | US | [View on Flyway](https://theflyway.work/organizations/penn-state) |
-| **ERM** | 95 | 4 | Verified employer | [View on Flyway](https://theflyway.work/organizations/erm) |
+| **ERM** | 88 | 2 | Verified employer | [View on Flyway](https://theflyway.work/organizations/erm) |
 | **Northeastern University** | 42 | 5 | US | [View on Flyway](https://theflyway.work/organizations/northeastern-university) |
 | **Solidarités International** | 30 | 0 | Verified employer | [View on Flyway](https://theflyway.work/organizations/solidarites-international) |
 | **SLR Consulting** | 25 | 18 | Verified employer | [View on Flyway](https://theflyway.work/organizations/slr-consulting) |
 | **Google** | 21 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Google) |
 | **Mars** | 21 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Mars) |
-| **Central Queensland Hospital and Health Service** | 19 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Central%20Queensland%20Hospital%20and%20Health%20Service) |
-| **Nanyang Technological University** | 18 | 0 | Verified employer | [View on Flyway](https://theflyway.work/organizations/nanyang-technological-university) |
+| **Central Queensland Hospital and Health Service** | 20 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Central%20Queensland%20Hospital%20and%20Health%20Service) |
+| **Nanyang Technological University** | 17 | 0 | Verified employer | [View on Flyway](https://theflyway.work/organizations/nanyang-technological-university) |
 | **NVIDIA** | 16 | 3 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=NVIDIA) |
 | **Gates Foundation** | 14 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=Gates%20Foundation) |
 | **L’Oréal** | 13 | 0 | Verified employer | [View on Flyway](https://theflyway.work/explore?q=L%E2%80%99Or%C3%A9al) |
@@ -135,6 +135,6 @@ Showing **12** of **299** verified visa-friendly employers (**110** with **159**
 ## Automated Daily Sync & Contributing
 
 - **Daily refresh:** GitHub Actions runs `node scripts/sync.mjs` daily at **01:30 UTC** using public Flyway endpoints (no private credentials) and updates this repository automatically when listings or counts change.
-- **Last synced (UTC):** `2027-01-01T08:43:56Z`
+- **Last synced (UTC):** `2027-01-02T00:05:49Z`
 - **Source & attribution:** All job listings, topic counts, and employer visa evidence are maintained by [**Flyway**](https://theflyway.work). Dataset licensed under [CC BY 4.0](./LICENSE) (please attribute **Flyway — https://theflyway.work** when reusing or citing).
 - **Contribute:** Know an ESG, climate, or social-impact organization that sponsors visas? [Open an Issue with public evidence](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml) or read [CONTRIBUTING.md](./CONTRIBUTING.md).
