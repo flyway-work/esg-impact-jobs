@@ -33,16 +33,16 @@ This repository is automatically synced **every day** from [**Flyway**](https://
 | [**`visa-sponsoring-organizations/`**](./visa-sponsoring-organizations/README.md) | Verified ESG & impact employers offering visa sponsorship or work-permit assistance, with verbatim quotes | **301** visa-friendly orgs (110 with policy/job quotes) |
 | [**`data/`**](./data/README.md) | Clean JSON & CSV datasets + schema specifically structured for AI agents & scripts | `remote-jobs.json`, `visa-organizations.json`, `topics.json` |
 
-## Live Market Benchmark (2027-01-01)
+## Live Market Benchmark (2027-01-02)
 
 Auto-synced from the [**Flyway Green & Impact Hiring Index**](https://theflyway.work/insights) ([JSON](https://theflyway.work/insights/data.json) · [CSV](https://theflyway.work/insights/daily.csv)). Role-level visa counts and verified employer records remain tracked separately in this directory.
 
 | Metric | Live Value | Source |
 | --- | --- | --- |
-| Open topic-eligible jobs | **1,419** across 532 employers & 105 countries | [Hiring Index](https://theflyway.work/insights) |
-| Fully remote share | **43%** (610 remote; 16 explicitly worldwide) | [Remote jobs](https://theflyway.work/topics/remote) |
+| Open topic-eligible jobs | **1,421** across 534 employers & 105 countries | [Hiring Index](https://theflyway.work/insights) |
+| Fully remote share | **42.9%** (610 remote; 16 explicitly worldwide) | [Remote jobs](https://theflyway.work/topics/remote) |
 | Median disclosed annual pay | **US$84,448** (n = 187 annualized roles) | [data.json](https://theflyway.work/insights/data.json) |
-| Non-English working languages | **17.3%** (246 roles across 10 language hubs) | [Languages](https://theflyway.work/languages) |
+| Non-English working languages | **17.4%** (247 roles across 10 language hubs) | [Languages](https://theflyway.work/languages) |
 
 ---
 
@@ -135,6 +135,6 @@ Showing **12** of **301** verified visa-friendly employers (**110** with **159**
 ## Automated Daily Sync & Contributing
 
 - **Daily refresh:** GitHub Actions runs `node scripts/sync.mjs` daily at **01:30 UTC** using public Flyway endpoints (no private credentials) and updates this repository automatically when listings or counts change.
-- **Last synced (UTC):** `2027-01-02T00:05:49Z`
+- **Last synced (UTC):** `2027-01-02T08:06:35Z`
 - **Source & attribution:** All job listings, topic counts, and employer visa evidence are maintained by [**Flyway**](https://theflyway.work). Dataset licensed under [CC BY 4.0](./LICENSE) (please attribute **Flyway — https://theflyway.work** when reusing or citing).
 - **Contribute:** Know an ESG, climate, or social-impact organization that sponsors visas? [Open an Issue with public evidence](https://github.com/flyway-work/esg-impact-jobs/issues/new?template=suggest-visa-organization.yml) or read [CONTRIBUTING.md](./CONTRIBUTING.md).

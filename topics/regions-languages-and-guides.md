@@ -18,7 +18,7 @@
 ## World Regions (6)
 
 - [**North America**](https://theflyway.work/locations/north-america) — Browse 523 open climate, ESG and impact jobs across North America, including 123 fully remote openings across Climate & Environment, Nature & Biodiversity, Social Impact.
-- [**Europe**](https://theflyway.work/locations/europe) — Browse 239 open climate, ESG and impact jobs across Europe, including 45 fully remote openings across Nature & Biodiversity, Climate & Environment, Carbon & Energy.
+- [**Europe**](https://theflyway.work/locations/europe) — Browse 241 open climate, ESG and impact jobs across Europe, including 45 fully remote openings across Nature & Biodiversity, Climate & Environment, Policy & Programs.
 - [**Asia-Pacific**](https://theflyway.work/locations/asia-pacific) — Browse 138 open climate, ESG and impact jobs across Asia-Pacific, including 25 fully remote openings across Policy & Programs, Climate & Environment, Nature & Biodiversity.
 - [**Africa**](https://theflyway.work/locations/africa) — Browse 65 open climate, ESG and impact jobs across Africa, including 15 fully remote openings across Policy & Programs, International Development, Water & Sanitation.
 - [**Latin America & Caribbean**](https://theflyway.work/locations/latin-america) — Browse 50 open climate, ESG and impact jobs across Latin America & Caribbean, including 18 fully remote openings across International Development, Circular Economy, Climate & Environment.
@@ -55,7 +55,7 @@
 - [**Spanish**](https://theflyway.work/languages/spanish) — Browse 16 open Spanish-language climate, ESG and impact jobs, including 9 fully remote openings across Policy & Programs, Circular Economy, Climate & Energy.
 - [**Dutch**](https://theflyway.work/languages/dutch) — Browse 14 open Dutch-language climate, ESG and impact jobs, including flexible, contract and part-time openings across Environment & Conservation, Nature & Biodiversity, Carbon & Energy.
 - [**Portuguese**](https://theflyway.work/languages/portuguese) — Browse 10 open Portuguese-language climate, ESG and impact jobs, including 4 fully remote openings across Environment, Water & Sanitation, Climate & Energy.
-- [**Swedish**](https://theflyway.work/languages/swedish) — Browse 8 open Swedish-language climate, ESG and impact jobs, including flexible, contract and part-time openings across Climate & Environment, Carbon & Energy, Circular Economy.
+- [**Swedish**](https://theflyway.work/languages/swedish) — Browse 9 open Swedish-language climate, ESG and impact jobs, including flexible, contract and part-time openings across Climate & Environment, Carbon & Energy, Circular Economy.
 - [**Czech**](https://theflyway.work/languages/czech) — Browse 7 open Czech-language climate, ESG and impact jobs, including 1 fully remote opening across Policy & Programs, Climate & Energy, Animal Welfare.
 - [**Hindi**](https://theflyway.work/languages/hindi) — Browse 7 open Hindi-language climate, ESG and impact jobs, including 2 fully remote openings across Climate & Environment, Animal Welfare, Carbon & Energy.
 
@@ -90,6 +90,7 @@
 | **Indonesia** | [View](https://theflyway.work/locations/indonesia) | Browse 11 open climate, ESG and impact jobs in Indonesia, including 9 fully remote openings across Climate & Environment, Impact Research, International Development. |
 | **Malawi** | [View](https://theflyway.work/locations/malawi) | Browse 11 open climate, ESG and impact jobs in Malawi, including 9 fully remote openings across International Development, Policy & Programs, Impact Research. |
 | **Rwanda** | [View](https://theflyway.work/locations/rwanda) | Browse 10 open climate, ESG and impact jobs in Rwanda, including 9 fully remote openings across International Development, Policy & Programs, Impact Research. |
+| **Sweden** | [View](https://theflyway.work/locations/sweden) | Browse 10 open climate, ESG and impact jobs in Sweden, including flexible, contract and part-time openings across Climate & Environment, Carbon & Energy, Circular Economy. |
 | **Switzerland** | [View](https://theflyway.work/locations/switzerland) | Browse 10 open climate, ESG and impact jobs in Switzerland, including 2 fully remote openings across Impact Research, Nature & Biodiversity, International Development. |
 | **Cameroon** | [View](https://theflyway.work/locations/cameroon) | Browse 9 open climate, ESG and impact jobs in Cameroon, including 6 fully remote openings across International Development, Policy & Programs, Impact Research. |
 | **Democratic Republic of the Congo** | [View](https://theflyway.work/locations/democratic-republic-of-the-congo) | Browse 9 open climate, ESG and impact jobs in Democratic Republic of the Congo, including 7 fully remote openings across International Development, Impact Research, Nature & Biodiversity. |
@@ -100,7 +101,6 @@
 | **Czechia** | [View](https://theflyway.work/locations/czechia) | Browse 8 open climate, ESG and impact jobs in Czechia, including flexible, contract and part-time openings across Nature & Biodiversity, Policy & Programs, Animal Welfare. |
 | **Mozambique** | [View](https://theflyway.work/locations/mozambique) | Browse 8 open climate, ESG and impact jobs in Mozambique, including 6 fully remote openings across International Development, Impact Research, Policy & Programs. |
 | **Philippines** | [View](https://theflyway.work/locations/philippines) | Browse 8 open climate, ESG and impact jobs in Philippines, including 7 fully remote openings across International Development, Policy & Programs, Carbon & Energy. |
-| **Sweden** | [View](https://theflyway.work/locations/sweden) | Browse 8 open climate, ESG and impact jobs in Sweden, including flexible, contract and part-time openings across Climate & Environment, Carbon & Energy, Circular Economy. |
 | **Belgium** | [View](https://theflyway.work/locations/belgium) | Browse 7 open climate, ESG and impact jobs in Belgium, including 4 fully remote openings across Policy & Programs, Climate & Energy, Climate & Environment. |
 | **Poland** | [View](https://theflyway.work/locations/poland) | Browse 7 open climate, ESG and impact jobs in Poland, including 7 fully remote openings across International Development, Impact Research. |
 | **Ecuador** | [View](https://theflyway.work/locations/ecuador) | Browse 6 open climate, ESG and impact jobs in Ecuador, including 6 fully remote openings across International Development, Policy & Programs, Climate & Environment. |
